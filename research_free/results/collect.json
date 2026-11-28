@@ -3,44 +3,109 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/fishermen-drown-after-boat-capsizes/4388822",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/rs-125-million-goat-to-a-female-businessman/4388927",
   "candidate filter: collected=1",
   "to write: 1 Erode district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Erode; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/fishermen-dro",
-  "NOT filed (N) விசைப்படகு மோதி பரிசல் கவிழ்ந்தது நீச்சல் அடித்து : not Erode district news (the story's first lines name another place and no Erode place)",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min",
-  "filed: 0 Erode district stories (target 1), reels only",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/rs-125-millio",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "ok groq/openai/gpt-oss-120b (7s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (5s)",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/openai/gpt-oss-120b (6s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)"
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கோபி பெண் தொழிலதிபரிடம் ரூ.1.25 கோடி மோசடி; டிஜிட்டல் கைது போலியானது",
+   "english_headline": "Gobichettipalayam businesswoman Chitra loses Rs 1.25 crore in fake 'digital arrest' fraud; Chennai cyber crime police probing",
+   "category": "Crime & Safety",
+   "location": "Gobichettipalayam, Erode district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சைபர் மோசடி",
+    "loc": "கோபி",
+    "hl1": "கோபி பெண்ணிடம் ரூ.1.25 கோடி மோசடி",
+    "hl2": "டிஜிட்டல் கைது என்று",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கோபியைச் சேர்ந்த பெண் தொழிலதிபர் <b>ரூ.1.25 கோடி</b> இழந்தார்",
+       "மத்திய உளவுப் பிரிவு அதிகாரி எனக் கூறி மிரட்டல்",
+       "டிஜிட்டல் கைது எனக் கூறி பணம் கேட்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "பணம் எப்படி?",
+      "lines": [
+       "<b>200 சவரன்</b> நகைகளை வங்கியில் அடமானம் வைத்தார்",
+       "பணத்தை மர்ம நபர்களின் வங்கிக் கணக்கில் செலுத்தினார்",
+       "மகன் மூலம் மோசடி தெரியவந்தது"
+      ]
+     },
+     {
+      "title": "போலீசார் நடவடிக்கை",
+      "lines": [
+       "ஈரோடு சைபர் கிரைம் போலீசார் எச்சரித்தும் பணம்",
+       "மோசடி தொகை <b>1 கோடிக்கு</b> மேல் என்பதால் சென்னை சைபர்",
+       "மர்ம நபர்களைப் போலீசார் தேடி வருகின்றனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோபியில் பெண் தொழிலதிபரிடம் ஒரு கோடியே 25 லட்சம் ரூபாய் மோசடி நடந்துள்ளது. கோபியைச் சேர்ந்த 48 வயது தொழிலதிபர் சித்ராவுக்கு அடையாளம் தெரியாத எண்ணிலிருந்து அழைப்பு வந்தது. பேசியவர் தன்னை மத்திய உளவுப் பிரிவு அதிகாரி எனக் கூறிக்கொண்டார். உங்கள் அடையாள அட்டைகளை வைத்து மோசடி நடந்துள்ளதாகவும், டிஜிட்டல் முறையில் கைது செய்யப்போவதாகவும் மிரட்டினார். வழக்கில் இருந்து விடுவிக்க அபராதம் செலுத்த வேண்டும் என்று பல கோடி ரூபாய் கேட்டனர். இதனால் சித்ரா தனது 200 சவரன் நகைகளை வங்கியில் அடமானம் வைத்து, ஒரு கோடியே 25 லட்சம் ரூபாய் பெற்றார். ஈரோடு சைபர் கிரைம் போலீசார் அவரிடமும், வெளி மாநிலத்தில் உள்ள அவரது மகனிடமும், டிஜிட்டல் கைது போலியானது, அவர்கள் மோசடி கும்பல் என்று எச்சரித்தனர். ஆனால் எச்சரிக்கையை மீறி, மர்ம நபர் கூறிய வங்கிக் கணக்கில் சித்ரா பணத்தைச் செலுத்தினார். பின்னர் தான் மோசடி கும்பலிடம் பணத்தை இழந்தது மகனுக்குத் தெரியவந்தது. சித்ரா ஆன்லைனில் சைபர் கிரைம் போலீசில் புகார் அளித்தார். மோசடி தொகை ஒரு கோடிக்கு மேல் உள்ளதால், சென்னை சைபர் கிரைம் போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர். மர்ம நபர்களை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கோபியில் டிஜிட்டல் கைது மோசடி: பெண் தொழிலதிபரிடம் ரூ.1.25 கோடி பறிப்பு\n\n📰 முழு விவரம்:\nகோபியைச் சேர்ந்த 48 வயது பெண் தொழிலதிபர் சித்ராவுக்கு அடையாளம் தெரியாத எண்ணிலிருந்து வாட்ஸ்அப்பில் அழைப்பு வந்தது. பேசியவர் தன்னை மத்திய உளவுப் பிரிவு அதிகாரி எனக் கூறினார்.\nஉங்கள் அடையாள அட்டைகளை வைத்து மோசடி நடந்துள்ளதாகவும், டிஜிட்டல் முறையில் கைது செய்யப் போவதாகவும் மிரட்டி, வழக்கில் இருந்து விடுவிக்க அபராதம் கேட்டனர்.\nஇதனால் சித்ரா 200 சவரன் நகைகளை வங்கியில் அடமானம் வைத்து ரூ.1.25 கோடி பெற்று, மர்ம நபர் கூறிய வங்கிக் கணக்கில் செலுத்தினார்.\nஈரோடு சைபர் கிரைம் போலீசார் டிஜிட்டல் கைது போலியானது என எச்சரித்தும் பணம் செலுத்தப்பட்டது. பின்னர் மகன் மூலம் மோசடி தெரியவந்தது.\nசித்ரா ஆன்லைனில் சைபர் கிரைம் போலீசில் புகார் அளித்தார். மோசடி தொகை ஒரு கோடிக்கு மேல் என்பதால் சென்னை சைபர் கிரைம் போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர். மர்ம நபர்களை போலீசார் தேடி வருகின்றனர்.\n🛡️ அடையாளம் தெரியாத அழைப்பில் பணம் கேட்டால் நம்ப வேண்டாம்; உடனே 1930ஐ அழையுங்கள்.\n\nGobichettipalayam digital arrest fraud Rs 1.25 crore | Erode news\n📍 கோபி, ஈரோடு மாவட்டம் | 28 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Gobichettipalayam #ErodeNews #ஈரோடு",
+   "prompts": "A police officer in khaki stands at the main gate of the Gobichettipalayam police station, looking down at a clipboard as other uniformed officers linger behind the stone façade; the building shows typical Tamil Nadu government architecture with a tiled roof and a modest flagpole. The scene is set on a quiet street lined with a few palm trees and a low wall of shops, giving the sense of a small town centre. The officer is seen from behind, his shoulders and cap visible, while the police station entrance and its steps dominate the frame. Daylight illuminates the scene, clear sky, and the camera is positioned at eye level with a 35 mm lens, capturing a wide view of the station and surrounding street. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up shows a black smartphone placed on a plain wooden table; the screen displays a blurred WhatsApp call notification with the caller’s name unreadable, indicating the fraudulent ‘digital arrest’ call. A hand, shown from the wrist down and wearing a simple bracelet, holds the phone, emphasizing the personal nature of the scam. Beside the phone lies a loosely tied bundle of Indian rupee notes, the edges of the cash visible but no serial numbers or text, symbolising the Rs 1.25 crore that the victim transferred. The background is a neutral wall with faint plaster texture, keeping focus on the phone and cash. The shot is taken slightly high, using a 35 mm lens to capture the objects clearly while keeping the hand and phone in sharp focus. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/rs-125-million-goat-to-a-female-businessman/4388927",
+   "published": "2026-11-28T23:04:49+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: numbers not found in the article: 1930",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795897950/erode360/yfz2stjak1zog4nofdq5.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795897955/erode360/vycygfoweddw801sw11e.jpg"
+   ]
+  }
+ ]
 }
