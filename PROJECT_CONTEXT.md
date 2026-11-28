@@ -86,6 +86,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-28 | `f64d683` | parrot rasipalan reel: the whole scene fits the area that is free on Instagram, Facebook and YouTube Shorts (owner 28 Nov) - the row of 12 cards the parrot picks from was at y 1650-1800, under the caption, and the page name under the top bar; the scene is drawn a little smaller and lower, positions unchanged |
+| 2026-11-28 | `35803cc` | stories shared / Instagram pause |
+| 2026-11-28 | `b05bde2` | stories shared / Instagram pause |
+| 2026-11-28 | `7e1901a` | stories shared / Instagram pause |
 | 2026-11-28 | `fe7f976` | posting: one common posting day for every page (owner 28 Nov) - normal news 06:00-13:00 and 16:00-22:00 IST, the weakest hours 13:00-16:00 left out (time-sensitive and urgent news still post), the best news kept for 08:00-10:00 and 18:00-20:00, and the gap shrinks so every written news posts the same day; a news that waited 12 hours goes first; a news the owner starts by hand posts at once. YouTube also takes a news reel left from yesterday; the dashboard shows written / posted / waiting / not posting with the reason (the Facebook count stayed 0). Top 5: the watchdog starts it when GitHub does not (it ran on no page on its first evening). News reader: a small circle on 1 news in 4, after the headline, not on news about a death |
 | 2026-11-28 | `f363c2b` | stories shared / Instagram pause |
 | 2026-11-28 | `bf5bf54` | stories shared / Instagram pause |
@@ -112,8 +116,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-28 | `9eabfac` | stories shared / Instagram pause |
 | 2026-11-28 | `d1f0057` | powercut: notices written |
 | 2026-11-28 | `c889e22` | stories shared / Instagram pause |
-| 2026-11-28 | `315403b` | stories shared / Instagram pause |
-| 2026-11-28 | `0f2dc4f` | stories shared / Instagram pause |
-| 2026-11-28 | `f28a120` | stories shared / Instagram pause |
-| 2026-11-28 | `8b7d538` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
