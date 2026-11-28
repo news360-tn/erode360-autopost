@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `d12c8a2` | Backend Campaigns (owner 28-29 Nov): a sponsor ad in the bottom space of news reels, added in the News360 Backend - pages, dates, every news or a number a day or in total, normal / priority / all news; a sample reel first, published only after Approve, Reject or Retry sample with points; the ad starts at the 5th second, never at the start of the video |
+| 2026-11-28 | `dd0ac8c` | stories shared / Instagram pause |
+| 2026-11-28 | `ff28515` | stories shared / Instagram pause |
+| 2026-11-28 | `60aab0b` | stories shared / Instagram pause |
+| 2026-11-28 | `f3dc034` | stories shared / Instagram pause |
+| 2026-11-28 | `b12b1f9` | stories shared / Instagram pause |
+| 2026-11-28 | `5354b6c` | stories shared / Instagram pause |
+| 2026-11-28 | `68f3b69` | stories shared / Instagram pause |
+| 2026-11-28 | `530abca` | stories shared / Instagram pause |
+| 2026-11-28 | `195a259` | stories shared / Instagram pause |
 | 2026-11-28 | `8de702e` | tests: the parrot layout test reads its numbers from the file itself (the test machine has no numpy, so the reel file cannot be imported there) |
 | 2026-11-28 | `df51d0c` | stories shared / Instagram pause |
 | 2026-11-28 | `f64d683` | parrot rasipalan reel: the whole scene fits the area that is free on Instagram, Facebook and YouTube Shorts (owner 28 Nov) - the row of 12 cards the parrot picks from was at y 1650-1800, under the caption, and the page name under the top bar; the scene is drawn a little smaller and lower, positions unchanged |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-28 | `907f979` | stories shared / Instagram pause |
 | 2026-11-28 | `a82e956` | stories shared / Instagram pause |
 | 2026-11-28 | `4b54127` | stories shared / Instagram pause |
-| 2026-11-28 | `ab03a47` | stories shared / Instagram pause |
-| 2026-11-28 | `f6e9979` | stories shared / Instagram pause |
-| 2026-11-28 | `dcc9818` | stories shared / Instagram pause |
-| 2026-11-28 | `39af20a` | stories shared / Instagram pause |
-| 2026-11-28 | `9660e37` | stories shared / Instagram pause |
-| 2026-11-28 | `3d25f2f` | stories shared / Instagram pause |
-| 2026-11-28 | `b1f5d68` | stories shared / Instagram pause |
-| 2026-11-28 | `79f52fd` | Backend Add news (owner 28 Nov): a news typed in the News360 Backend - content, extra details, follow-up, link, picture, note with instructions, format reel / post / carousel - is taken by the page job, written by the usual writer and posted through every usual check; only DASH_POSTERS logins may add |
-| 2026-11-28 | `e5be142` | stories shared / Instagram pause |
-| 2026-11-28 | `9eabfac` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
