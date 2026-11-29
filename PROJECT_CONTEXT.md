@@ -87,6 +87,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `6cf04f3` | Captions: the word for evidence is no longer deleted (owner 29 Nov - Coimbatore RN-806 went out as a broken line); only its use as a source label is removed or reported |
+| 2026-11-29 | `e636aae` | stories shared / Instagram pause |
+| 2026-11-29 | `9b34642` | pick: picked news saved |
+| 2026-11-29 | `7b9c628` | stories shared / Instagram pause |
+| 2026-11-29 | `5b30cde` | pick: picked news saved |
+| 2026-11-29 | `dca4411` | pick: list sent |
+| 2026-11-29 | `7407c86` | stories shared / Instagram pause |
 | 2026-11-29 | `bdbcc66` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
 | 2026-11-29 | `f4920d4` | stories shared / Instagram pause |
 | 2026-11-29 | `2c3a203` | stories shared / Instagram pause |
@@ -110,11 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `d96387d` | posted RN-355 |
 | 2026-11-29 | `de8c2bc` | stories shared / Instagram pause |
 | 2026-11-29 | `4ac9c35` | autofix: corrected held news |
-| 2026-11-29 | `6568b47` | stories shared / Instagram pause |
-| 2026-11-29 | `80de8f1` | stories shared / Instagram pause |
-| 2026-11-29 | `4f15a27` | stories shared / Instagram pause |
-| 2026-11-29 | `391c694` | facebook RN-367 |
-| 2026-11-29 | `62be32e` | posted RN-367 |
-| 2026-11-29 | `5250388` | stories shared / Instagram pause |
-| 2026-11-29 | `bcf7e50` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
