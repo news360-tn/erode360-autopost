@@ -87,6 +87,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `bdbcc66` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
+| 2026-11-29 | `f4920d4` | stories shared / Instagram pause |
+| 2026-11-29 | `2c3a203` | stories shared / Instagram pause |
+| 2026-11-29 | `3684320` | pick: written and posted |
+| 2026-11-29 | `246d7e0` | facebook RN-365 |
+| 2026-11-29 | `5ff3ac4` | posted RN-365 |
+| 2026-11-29 | `99b8a11` | history posted |
+| 2026-11-29 | `cb579c8` | stories shared / Instagram pause |
 | 2026-11-29 | `38ede61` | history workflow: no Google voice key on this page (the page speaks with the free Valluvar voice only - the existing voice rule test) |
 | 2026-11-29 | `6394cae` | stories shared / Instagram pause |
 | 2026-11-29 | `d40c314` | history reel on this page (owner 29 Nov: "history reels as all pages") - one sourced story a day at 07:15 IST, made here because this repository holds the page's Instagram and Facebook access; the same job as on the Namakkal page (history/, lanes/), the news voice, no approval hold; the watchdog starts it when GitHub skips the schedule |
@@ -109,12 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `62be32e` | posted RN-367 |
 | 2026-11-29 | `5250388` | stories shared / Instagram pause |
 | 2026-11-29 | `bcf7e50` | stories shared / Instagram pause |
-| 2026-11-29 | `6fbeb11` | stories shared / Instagram pause |
-| 2026-11-29 | `523ce0a` | stories shared / Instagram pause |
-| 2026-11-29 | `01eb598` | facebook RN-366 |
-| 2026-11-29 | `826a173` | posted RN-366 |
-| 2026-11-29 | `c0463d9` | stories shared / Instagram pause |
-| 2026-11-29 | `578774c` | stories shared / Instagram pause |
-| 2026-11-29 | `2a14a6d` | pick: picked news saved |
-| 2026-11-29 | `3c3ac8e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
