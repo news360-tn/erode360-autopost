@@ -87,6 +87,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `fd37195` | Safe first: Facebook 8 news a day an hour apart on the six limited pages (urgent news spaced too, owner news first); YouTube never above 10 uploads in a rolling 24 hours on the capped channels, no wasted tries after a refusal, the real reason for a 403 |
+| 2026-11-29 | `d02c57e` | stories shared / Instagram pause |
+| 2026-11-29 | `a53b25c` | stories shared / Instagram pause |
+| 2026-11-29 | `e8b7b9e` | pick: written and posted |
+| 2026-11-29 | `e5c4b5d` | stories shared / Instagram pause |
+| 2026-11-29 | `f3c923f` | stories shared / Instagram pause |
+| 2026-11-29 | `fba7a99` | stories shared / Instagram pause |
+| 2026-11-29 | `f8d8c3a` | stories shared / Instagram pause |
+| 2026-11-29 | `f803edb` | facebook RN-372 |
+| 2026-11-29 | `823c378` | posted RN-372 |
+| 2026-11-29 | `e719eb4` | stories shared / Instagram pause |
+| 2026-11-29 | `82ff968` | pick: picked news saved |
+| 2026-11-29 | `c1d20ad` | stories shared / Instagram pause |
+| 2026-11-29 | `bff780c` | pick: picked news saved |
+| 2026-11-29 | `919d836` | pick: list sent |
 | 2026-11-29 | `bbb8324` | Facebook news caption names its source (owner 29 Nov): it ended with the stray heading line and named no source on every news - the short text took the heading instead of the Source line |
 | 2026-11-29 | `1f96ac2` | stories shared / Instagram pause |
 | 2026-11-29 | `755990c` | stories shared / Instagram pause |
@@ -102,19 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `65cd319` | stories shared / Instagram pause |
 | 2026-11-29 | `5729d00` | stories shared / Instagram pause |
 | 2026-11-29 | `bff5547` | stories shared / Instagram pause |
-| 2026-11-29 | `500805d` | stories shared / Instagram pause |
-| 2026-11-29 | `eb2a093` | stories shared / Instagram pause |
-| 2026-11-29 | `65179e1` | stories shared / Instagram pause |
-| 2026-11-29 | `1a85052` | stories shared / Instagram pause |
-| 2026-11-29 | `e58d65b` | stories shared / Instagram pause |
-| 2026-11-29 | `93439ba` | stories shared / Instagram pause |
-| 2026-11-29 | `1c50127` | stories shared / Instagram pause |
-| 2026-11-29 | `851e22a` | stories shared / Instagram pause |
-| 2026-11-29 | `5d6d935` | stories shared / Instagram pause |
-| 2026-11-29 | `49bb89e` | stories shared / Instagram pause |
-| 2026-11-29 | `6e3f61b` | stories shared / Instagram pause |
-| 2026-11-29 | `c9ca2c2` | stories shared / Instagram pause |
-| 2026-11-29 | `ce68995` | stories shared / Instagram pause |
-| 2026-11-29 | `966aab7` | stories shared / Instagram pause |
-| 2026-11-29 | `8250493` | pick: written and posted |
 <!-- recent-changes:end -->
