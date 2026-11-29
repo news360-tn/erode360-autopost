@@ -3,196 +3,105 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://pukaarpetti.dailythanthi.com/water/news-68942",
-  "manual link added: https://pukaarpetti.dailythanthi.com/sewage/news-68941",
-  "candidate filter: collected=2",
-  "to write: 2 Erode district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Erode; time left 79 min",
-  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/sewage/news-68941",
-  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-68942",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "manual link added: https://pukaarpetti.dailythanthi.com/garbage/news-68944",
+  "candidate filter: collected=1",
+  "to write: 1 Erode district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Erode; time left 79 min",
+  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/garbage/news-68944",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min",
-  "filed: 2 Erode district stories (target 2), reels only",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (9s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok gemini/gemini-3.5-flash (11s)",
+  "ok groq/openai/gpt-oss-120b (7s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5"
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "கருங்கல்பாளையத்தில் சாக்கடை தேங்கி சுகாதாரச் சீர்கேடு",
-   "english_headline": "Sewer drain in Karungalpalayam 26th ward, Erode, left uncleaned for months; sewage stagnates and disease risk rises",
+   "tamil_headline": "புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ: புகைமூட்டத்தால் அவதி",
+   "english_headline": "Garbage set on fire near Ayyappan temple road in Punjai Puliyampatti, smoke causing breathing trouble for commuters and residents",
    "category": "Civic Issues",
-   "location": "Karungalpalayam 26th ward, Erode Corporation, Erode district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Erode 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சுகாதாரம்",
-    "loc": "கருங்கல்பாளையம், ஈரோடு",
-    "hl1": "கருங்கல்பாளையத்தில் சாக்கடை தேக்கம்",
-    "hl2": "நோய் பரவும் அபாயம்",
-    "slides": [
-     {
-      "title": "என்ன பிரச்சனை?",
-      "lines": [
-       "கருங்கல்பாளையம் 26-வது வார்டில் சாக்கடை தேக்கம்",
-       "கலைஞர் நகர், சமயபுரம் மாரியம்மன் கோவில் ரோடு வீதி",
-       "சாக்கடை கால்வாய் பல மாதங்களாக சுத்தம் செய்யப்படவில்லை"
-      ]
-     },
-     {
-      "title": "பாதிப்பு என்ன?",
-      "lines": [
-       "கழிவுநீர் செல்ல வழியின்றி தேங்கி கிடக்கிறது",
-       "சுகாதார சீர்கேடு ஏற்பட்டு நோய் பரவ வாய்ப்புள்ளது"
-      ]
-     },
-     {
-      "title": "கோரிக்கை",
-      "lines": [
-       "சாக்கடை கால்வாயை சுத்தம் செய்ய வேண்டும்",
-       "அதிகாரிகள் உடனடி நடவடிக்கை எடுக்க வேண்டும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கருங்கல்பாளையம் 26-வது வார்டில் சாக்கடை கால்வாய் பல மாதங்களாக சுத்தம் செய்யப்படாமல் உள்ளது. கலைஞர் நகர், சமயபுரம் மாரியம்மன் கோவில் ரோடு வீதியில் கழிவுநீர் செல்ல வழியின்றி தேங்கி கிடக்கிறது. இதனால் சுகாதார சீர்கேடு ஏற்பட்டு நோய் பரவ வாய்ப்புள்ளது. எனவே சாக்கடை கால்வாயை சுத்தம் செய்ய அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என்று பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கருங்கல்பாளையத்தில் சாக்கடை தேக்கம்: நோய் பரவும் அபாயம்\n\n📰 முழு விவரம்:\nஈரோடு மாநகராட்சிக்குட்பட்ட கருங்கல்பாளையம் 26-வது வார்டில், கலைஞர் நகர் சமயபுரம் மாரியம்மன் கோவில் ரோடு வீதியில் சாக்கடை கால்வாய் பல மாதங்களாக சுத்தம் செய்யப்படாமல் உள்ளது.\nஇதனால் கழிவுநீர் செல்ல வழியின்றி தேங்கி கிடக்கிறது. சுகாதார சீர்கேடு ஏற்பட்டு நோய் பரவ வாய்ப்புள்ளது.\nசாக்கடை கால்வாயை சுத்தம் செய்ய அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என்று கோரப்பட்டுள்ளது.\n\n📍 இடம்: கலைஞர் நகர், சமயபுரம் மாரியம்மன் கோவில் ரோடு வீதி, கருங்கல்பாளையம் 26-வது வார்டு\nℹ️ மக்கள் கவனத்திற்கு: கழிவுநீர் தேக்கத்தால் நோய் பரவும் அபாயம் உள்ளதால் கவனமாக இருங்கள்.\n\nErode Karungalpalayam sewer drain blocked, disease risk | Erode news\n📍 கருங்கல்பாளையம், ஈரோடு மாநகராட்சி | 29 நவம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Karungalpalayam #ErodeNews #ஈரோடு",
-   "prompts": "A stagnant, black sewage-filled concrete drain runs along a narrow residential street in Kalaignar Nagar, Karungalpalayam, Erode, its water still and covered with a dark scum, showing that the sewage has not moved for months. The drain lies beside the road edge, with low concrete houses with tiled and sheet roofs and a small shop front on one side, and a temple gopuram visible further along the street that leads to the Samayapuram Mariamman temple. Two or three local residents in a shirt and saree or salwar stand at a distance on the far pavement, seen from behind and slightly blurred, while a two-wheeler is parked near the houses. The scene is in bright daylight with a hazy sky typical of the Erode plains. Shot at eye level, 35 mm, wide enough to show the street, the houses and the drain together. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the open concrete sewer drain in Erode's Karungalpalayam street, its surface packed with grey silt, plastic waste and dark stagnant sewage that has no outlet to flow into. Dried mud and wet grime line the concrete edges, with a few stray leaves floating on the surface and a pale patch of wet ground beside the drain where the water has spread. Slightly out of focus on the far side, a bare concrete wall and a pair of worn sandals on the pavement show that residents walk right beside it. Natural midday daylight, shot at a low angle, 35 mm, close enough to show the stagnant water and the clogged drain clearly. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://pukaarpetti.dailythanthi.com/sewage/news-68941",
-   "published": "2026-11-29T20:00:30+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 49 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795964712/erode360/uubmwkkmwlbae2uirztx.jpg",
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795964716/erode360/pqb7sbwu7wh02zalqhbu.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "வெள்ளோட்டாம்பரப்பில் மழைநீர் தேக்கம்: நிரந்தரத் தீர்வு கேட்கும் மக்கள்",
-   "english_headline": "Rainwater stagnates on Mariamman temple street in Vellottamparappu after a barrier built on North Street 3; residents ask for a permanent solution",
-   "category": "Civic Issues",
-   "location": "Periya Semmandampalayam, Vellottamparappu town panchayat, Erode district",
+   "location": "Punjai Puliyampatti, Erode district",
    "importance": "Medium",
    "scope": "",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை பிரச்சனை",
-    "loc": "வெள்ளோட்டாம்பரப்பு",
-    "hl1": "வெள்ளோட்டாம்பரப்பில் மழைநீர் தேக்கம்",
-    "hl2": "நிரந்தரத் தீர்வு கோரிக்கை",
+    "cat": "சுகாதாரப் பிரச்சினை",
+    "loc": "புஞ்சைபுளியம்பட்டி",
+    "hl1": "புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ",
+    "hl2": "புகைமூட்டத்தால்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன நடக்கிறது?",
       "lines": [
-       "பெரிய செம்மாண்டம்பாளையம் மாரியம்மன் கோவில் வீதியில் மழைநீர்",
-       "வடக்கு வீதி 3 தெற்கு முனையில் கான்கிரீட் தடுப்பு மேடு",
-       "தடுப்பால் வடக்கே செல்லும் மழைநீர் தடைபடுகிறது"
+       "அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் குப்பைக்குத் தீ வைப்பு",
+       "கொட்டப்படும் குப்பைகளை எரிப்பதால் புகைமூட்டம்",
+       "புகையால் சாலை முழுவதும் மங்கலாகத் தெரிகிறது"
       ]
      },
      {
-      "title": "ஏன் ஆபத்து?",
+      "title": "யாருக்குப்",
       "lines": [
-       "சாமி ஊர்வலம் வரும்போது மழைநீர் தெருவில் நிற்கிறது",
-       "தேங்கிய நீரால் நோய் பரவ வாய்ப்புள்ளது",
-       "தடுப்பு மேடு ஒரு அடி உயரம்"
+       "வாகன ஓட்டிகளுக்கு சுவாசக் கோளாறு",
+       "பொதுமக்களுக்கும் சுவாசக் கோளாறு",
+       "புகையால் பல்வேறு பாதிப்புகள் ஏற்படுகின்றன"
       ]
      },
      {
-      "title": "மக்கள் கோரிக்கை",
+      "title": "அதிகாரிகளுக்கு",
       "lines": [
-       "தெருவில் தேங்கும் மழைநீரை நிரந்தரமாக அகற்ற வேண்டும்",
-       "நடவடிக்கை எடுக்கப்படுமா என மக்கள் கேட்கிறார்கள்"
+       "குப்பைகளை உடனடியாக அப்புறப்படுத்த வேண்டும்",
+       "குப்பை கொட்டுவதை தடுக்க நடவடிக்கை வேண்டும்",
+       "அதிகாரிகள் விரைந்து நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வெள்ளோட்டாம்பரப்பு பேரூராட்சிக்கு உட்பட்ட பெரிய செம்மாண்டம்பாளையம் மாரியம்மன் கோவில் வீதியில் மழைநீர் தேங்கி நிற்கிறது. வடக்கு வீதி 3இல் தெற்கு முனையில் ஒரு அடி உயரத்தில் கான்கிரீட் தடுப்பு மேடை தன்னிச்சையாகப் போடப்பட்டுள்ளது. இந்தத் தடுப்பால் வடக்கே செல்லும் மழைநீர் தடைபடுகிறது. அதனால் சாமி ஊர்வலம் வரும்போது மழைநீர் மாரியம்மன் கோவில் வீதியில் தேங்கி நிற்கிறது. தேங்கிய நீரால் நோய் பரவ வாய்ப்புள்ளது. இந்தப் பகுதியில் பேரூராட்சி சார்பில் கான்கிரீட் சாலை போடப்பட்டது. தெருவில் தேங்கும் மழைநீரை நிரந்தரமாக அகற்ற அதிகாரிகள் நடவடிக்கை எடுப்பார்களா என மக்கள் கேட்கின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வெள்ளோட்டாம்பரப்பில் மாரியம்மன் கோவில் வீதியில் மழைநீர் தேக்கம்\n\n📰 முழு விவரம்:\nவெள்ளோட்டாம்பரப்பு பேரூராட்சிக்கு உட்பட்ட பெரிய செம்மாண்டம்பாளையம் மாரியம்மன் கோவில் வீதியில் மழைநீர் தேங்கி நிற்கிறது.\nபேரூராட்சி சார்பில் வடக்கு வீதி 3இல் கான்கிரீட் சாலை போடப்பட்டது.\nஅதன் பிறகு, வடக்கு வீதி 3இன் தெற்கு முனையில் ஒரு அடி உயரத்தில் கான்கிரீட் தடுப்பு மேடை தன்னிச்சையாகப் போடப்பட்டுள்ளது.\nஇந்தத் தடுப்பால் வடக்கே செல்லும் மழைநீர் தடைபட்டு, சாமி ஊர்வலம் வரும்போது மாரியம்மன் கோவில் வீதியில் தேங்கி நிற்கிறது.\nதேங்கிய நீரால் நோய் பரவ வாய்ப்புள்ளது.\nதெருவில் தேங்கும் மழைநீரை நிரந்தரமாக அகற்ற நடவடிக்கை எடுக்கப்படுமா என மக்கள் கேட்கின்றனர்.\n\nVellottamparappu rainwater stagnation Mariamman street | Erode news\n📍 பெரிய செம்மாண்டம்பாளையம், வெள்ளோட்டாம்பரப்பு, ஈரோடு மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #மழைநீர் #ஈரோடு",
-   "prompts": "A narrow concrete street in Periya Semmandampalayam near the Mariamman temple in Vellottamparappu town panchayat, Erode district, has rainwater standing in shallow pools across its width after the rain. Low, tiled and concrete houses line both sides, with a small temple gopuram visible at the end of the lane. Two or three village residents, seen from behind and far away, stand at the roadside looking at the flooded road, one holding a plastic bucket; a few devotees in dhotis and sarees walk carefully through the puddles. Near the street junction a raised concrete barrier about one foot high cuts across the road, and the rainwater is pooled behind it instead of draining away. Daylight after rain, grey clouds, wet glossy road surface. Camera at eye level, 35 mm lens, wide enough to show the street, the temple and the barrier. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a one-foot-high concrete barrier built across the south end of a narrow village street in Periya Semmandampalayam, Erode district. Rainwater stands stagnant in the shallow channel on the upper side of the barrier, with muddy edges, wet concrete cracks and a few fallen leaves floating on the surface. Behind it, the newly laid grey concrete road runs into the distance, lined by low houses and a temple wall. Two residents' bare feet and the hem of a veshti are visible at the edge of the frame, seen from behind. Overcast daylight, wet concrete with a dull sheen. Camera at slightly high angle, 35 mm lens, focus on the barrier and the trapped water. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://pukaarpetti.dailythanthi.com/water/news-68942",
-   "published": "2026-11-29T20:01:44+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "புஞ்சைபுளியம்பட்டியில் அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் கொட்டப்படும் குப்பைகளுக்குத் தீ வைத்து எரிக்கப்படுகிறது. இதனால் சாலை முழுவதும் புகைமூட்டமாகக் காணப்படுகிறது. இந்தப் புகையால் வாகன ஓட்டிகளும் பொதுமக்களும் சுவாசக் கோளாறுக்கு ஆளாகிறார்கள். சாலையில் குப்பைகள் கொட்டப்படுவதைத் தடுக்கவும், கொட்டப்பட்ட குப்பைகளை அப்புறப்படுத்தவும் அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ: புகைமூட்டத்தால் அவதி\n\n📰 முழு விவரம்:\nபுஞ்சைபுளியம்பட்டி அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் கொட்டப்படும் குப்பைகளுக்குத் தீ வைத்து எரிக்கப்படுகிறது. இதனால் சாலையில் புகைமூட்டமாகக் காணப்படுகிறது.\nவாகன ஓட்டிகளும் பொதுமக்களும் சுவாசக் கோளாறுக்கு ஆளாகிறார்கள்.\nகுப்பைகளை அப்புறப்படுத்தவும், கொட்டுவதைத் தடுக்கவும் அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என கோரிக்கை எழுந்துள்ளது.\n\n📍 இடம்: அய்யப்பன் கோவில் எதிரே உள்ள சாலை, புஞ்சைபுளியம்பட்டி\nℹ️ மக்கள் கவனத்திற்கு: குப்பைகளை சாலையில் கொட்டவோ எரிக்கவோ வேண்டாம்\n\nPunjai Puliyampatti garbage burning smoke | Erode news\n📍 புஞ்சைபுளியம்பட்டி, ஈரோடு மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #Punjaipuliyampatti",
+   "prompts": "A roadside heap of mixed household garbage burns near a temple road in Punjai Puliyampatti, Erode district, with thick grey-white smoke rising and drifting low across the tarmac. Two-wheelers slow down and ride through the haze with their riders' heads turned away and cloths held over their faces, seen from behind and from a distance. On one side of the road stand the outer wall, gopuram tip and gateway of a small Ayyappan temple, with a few plain shop fronts and houses beside it. Some pedestrians in shirts and sarees walk along the footpath, partly hidden by the smoke. The light is hazy daylight, the sky dull and the air thick. Shot at eye level on a 35 mm lens, wide enough to show the temple, the road, the burning garbage and the smoke spreading across the street. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a pile of mixed garbage on the roadside, plastic bags, dry leaves and scraps smouldering with orange embers and black charred patches, while a thick plume of smoke curls upward. Behind the heap, the edge of the road and a concrete roadside drain are visible, with a two-wheeler's handlebar and a rider's hand partly visible at the edge of the frame, the rider seen from behind and blurred. Hazy daylight, smoke drifting across the frame. Shot at slightly high angle on a 35 mm lens to show the burning heap in the foreground and the smoke rising over the road beyond. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://pukaarpetti.dailythanthi.com/garbage/news-68944",
+   "published": "2026-11-29T20:03:57+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 46 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795964730/erode360/arehgixdb1xk2xnfeh66.jpg",
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795964735/erode360/ycmqfgwqpi2sxujjpe6x.jpg"
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795971665/erode360/mejfkulx08vehhjdbow9.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795971670/erode360/g6w1a4m0uca9zocpsblg.jpg"
    ]
   }
  ]
