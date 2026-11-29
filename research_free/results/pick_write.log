@@ -1,6 +1,6 @@
-writing [N]: சுவரில் மொபட் மோதிய விபத்தில் விவசாயி பலி
-writing [N]: ஓடையில் இருந்து நுரையுடன் சாயக்கழிவு காவிரியில் கலப்பு
-writing [N]: நிலக்கடலை அறுவடை நடக்கும் நிலத்தில் செம்மண் கொள்ளை
+writing [N]: குண்டேரிபள்ளத்தில் 36.20 மி.மீ., மழை
+writing [N]: வெள்ளத்தடுப்பு சுவர் அமைக்க கோரிக்கை
+writing [N]: பள்ளி கட்டடத்தை அகற்ற பெற்றோர் மனு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -58,147 +58,126 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok groq/qwen/qwen3.8-27b (4s)
+attempt 1 groq/qwen/qwen3.8-27b: 2 problems
+  reel_script has 55 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானிசாகர் ('மாவட்டத்தில் பிற இடங்களில் பெய்த மழை விபரம் (மி.மீ.,ல்): கொட')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  reel_script says the factories 'வெளியேற்றின' (discharged) the waste, which is consistent, but the caption and slides say the factories 'வழக்கம்' (habitually) open waste without treatment; the caption grammar 'திறக்க வழக்கம்' is ungrammatical and does not convey a clear meaning in Tamil
-  slides_spec 'காரணம்' slide says 'சுத்திகரிப்பு செய்யாமல் திறந்தனர்' and 'மழையால் பகலிலும் கழிவு வெளியேறியது' mixes the habitual practice of factories with the rain-caused daytime discharge into one causal point, which is not clearly supported as a single cause
-  slides_spec 'மக்கள் கோரிக்கை' slide says 'குடிநீர் பாதிப்பு உள்ளது' (drinking water is affected), but the article only says the water is used as drinking water and does not explicitly state that drinking water has been affected; this is an overstatement
-  caption 'மக்களுக்கு கவனத்திற்கு' line says 'அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்', which attributes a demand to officials that the article does not make; the article only says action should be taken, without naming authorities
-  caption says 'காவிரி நீர் பம்பிங் ஸ்டேஷனில் சென்று ... குடிநீராக பயன்படுத்தப்படுகிறது' mixes the pumping station detail into the causal flow; the article says water from the pumping station is used, which is roughly consistent but the sentence structure conflates two facts
-  reel_script omits that the waste mixed with the river in a 'நுரையுடன்' (foamy) form, a key visible detail in the article headline, and omits the cause that the waste contains toxic (நச்சுத்தன்மை) substances from the article's demand
-  slides_spec 'hl2' 'பல லட்சம் லிட்டர் கழிவு' is consistent, but the slides 'சம்பவம்' point 'நேற்று முன்தினம் இரவு முதல் தொடர்ந்தது' is fine; no further invented facts found
-attempt 1 groq/qwen/qwen3.8-27b: 7 problems
-  fact-check: reel_script says the factories 'வெளியேற்றின' (discharged) the waste, which is consistent, but the caption and slides say the factories 'வழக்கம்' (habitually) open waste without treatment; the caption grammar 'திறக்க வழக்கம்' is ungrammatical and does not convey a clear meaning in Tamil
-  fact-check: slides_spec 'காரணம்' slide says 'சுத்திகரிப்பு செய்யாமல் திறந்தனர்' and 'மழையால் பகலிலும் கழிவு வெளியேறியது' mixes the habitual practice of factories with the rain-caused daytime discharge into one causal point, which is not clearly supported as a single cause
-  fact-check: slides_spec 'மக்கள் கோரிக்கை' slide says 'குடிநீர் பாதிப்பு உள்ளது' (drinking water is affected), but the article only says the water is used as drinking water and does not explicitly state that drinking water has been affected; this is an overstatement
-  fact-check: caption 'மக்களுக்கு கவனத்திற்கு' line says 'அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்', which attributes a demand to officials that the article does not make; the article only says action should be taken, without naming authorities
-  fact-check: caption says 'காவிரி நீர் பம்பிங் ஸ்டேஷனில் சென்று ... குடிநீராக பயன்படுத்தப்படுகிறது' mixes the pumping station detail into the causal flow; the article says water from the pumping station is used, which is roughly consistent but the sentence structure conflates two facts
-  fact-check: reel_script omits that the waste mixed with the river in a 'நுரையுடன்' (foamy) form, a key visible detail in the article headline, and omits the cause that the waste contains toxic (நச்சுத்தன்மை) substances from the article's demand
-  fact-check: slides_spec 'hl2' 'பல லட்சம் லிட்டர் கழிவு' is consistent, but the slides 'சம்பவம்' point 'நேற்று முன்தினம் இரவு முதல் தொடர்ந்தது' is fine; no further invented facts found
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 55 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'புன்செய்புளியம்பட்டி', e.g. 'புன்செய்புளியம்பட்டி: ...' or 'புன்செய்புளியம்பட்டி-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides must have 3 or 4 items
+images made: 2 for 'Parents petition to demolish old unused '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0836","first":"RN-365"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 4 problems
-  Article says the waste was released from the stream (ஓடை) into the Cauvery; the draft's reel_script and caption say the waste was opened/released in the stream and then 'flowed into' the Cauvery, which is consistent, but the draft's headline wording 'ஓடையில் இருந்து நுரையுடன்' is fine; however the reel_script states 'நுரையுடன்' and the caption says 'நுரையுடன் ... கலந்தன' while the article does not mention foam at all, so the foam detail is an invented detail
-  Article does not mention foam (நுரை) anywhere; 'foam' is added in the headline, slides and caption and is not in the article
-  Article says the waste is from 'சாய, சலவை, பிளீச்சிங், தோல் ஆலைகள்' in general; the draft's slides attribute 'பல லட்சம் லிட்டர்' only to the stream discharge, which is correct, but the reel_script says the Cauvery water flows through the pumping station and is used for drinking by 'ஈரோடு உட்பட பல மாவட்ட மக்கள்' - consistent, but the reel_script's line that the waste 'திறக்கப்பட்டன' was done at 'நேற்று முன்தினம் இரவு முதல்' is consistent with the article
-  Reel_script omits the article's point that the pollution is due to ongoing rain prompting factories to discharge waste both night and day only as a secondary detail - not a critical omission; however the reel_script says 'வைராபாளையம் அருகே காவிரி ஆற்றில் நுரையுடன் சாயக்கழிவு கலந்துள்ளது' as its opening claim, which the article supports only as 'வைராபாளையம் அருகே காவிரி ஆற்றில் சென்று கலந்தது'
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: Article says the waste was released from the stream (ஓடை) into the Cauvery; the draft's reel_script and caption say the waste was opened/released in the stream and then 'flowed into' the Cauvery, which is consistent, but the draft's headline wording 'ஓடையில் இருந்து நுரையுடன்' is fine; however the reel_script states 'நுரையுடன்' and the caption says 'நுரையுடன் ... கலந்தன' while the article does not mention foam at all, so the foam detail is an invented detail
-  fact-check: Article does not mention foam (நுரை) anywhere; 'foam' is added in the headline, slides and caption and is not in the article
-  fact-check: Article says the waste is from 'சாய, சலவை, பிளீச்சிங், தோல் ஆலைகள்' in general; the draft's slides attribute 'பல லட்சம் லிட்டர்' only to the stream discharge, which is correct, but the reel_script says the Cauvery water flows through the pumping station and is used for drinking by 'ஈரோடு உட்பட பல மாவட்ட மக்கள்' - consistent, but the reel_script's line that the waste 'திறக்கப்பட்டன' was done at 'நேற்று முன்தினம் இரவு முதல்' is consistent with the article
-  fact-check: Reel_script omits the article's point that the pollution is due to ongoing rain prompting factories to discharge waste both night and day only as a secondary detail - not a critical omission; however the reel_script says 'வைராபாளையம் அருகே காவிரி ஆற்றில் நுரையுடன் சாயக்கழிவு கலந்துள்ளது' as its opening claim, which the article supports only as 'வைராபாளையம் அருகே காவிரி ஆற்றில் சென்று கலந்தது'
+  The reel_script says the flood wall demand is for Krishna Nagar 'in Erode' and the slide says 'ஈரோடு மாநகராட்சி 56வது வார்டு' — these match the article, so no issue there.
+  The reel_script states 'சாலையோரம் மண் அரிப்பு ஏற்பட்டு வருகிறது' and the article says 'மண் அரிப்பு ஏற்பட்டு வருகிறது' without mentioning the roadside; this adds a location detail not stated in the article.
+  The caption says 'சாலையோரம் சேதம் ஏற்பட்டு சாலை பாதிக்கப்படுகிறது' — the article only says the road is damaged by rainwater flow; 'சாலையோரம்' (roadside) is an added detail, and the sentence is redundant rather than a clear factual statement.
+  The reel_script uses 'வெள்ளத்தடுப்பு சுவர் அமைக்க வேண்டும் என்று மக்கள் கோரிக்கை வைத்துள்ளனர்' in the opening and the closing sentence repeats the demand, but the article's core demand (protect the tarred road and ensure public safety) is covered; no major omission found.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the flood wall demand is for Krishna Nagar 'in Erode' and the slide says 'ஈரோடு மாநகராட்சி 56வது வார்டு' — these match the article, so no issue there.
+  fact-check: The reel_script states 'சாலையோரம் மண் அரிப்பு ஏற்பட்டு வருகிறது' and the article says 'மண் அரிப்பு ஏற்பட்டு வருகிறது' without mentioning the roadside; this adds a location detail not stated in the article.
+  fact-check: The caption says 'சாலையோரம் சேதம் ஏற்பட்டு சாலை பாதிக்கப்படுகிறது' — the article only says the road is damaged by rainwater flow; 'சாலையோரம்' (roadside) is an added detail, and the sentence is redundant rather than a clear factual statement.
+  fact-check: The reel_script uses 'வெள்ளத்தடுப்பு சுவர் அமைக்க வேண்டும் என்று மக்கள் கோரிக்கை வைத்துள்ளனர்' in the opening and the closing sentence repeats the demand, but the article's core demand (protect the tarred road and ensure public safety) is covered; no major omission found.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says Sennimalai had 1 mm rain, but the article gives 1 without a unit ambiguity issue; however the reel_script adds the claim 'மழை தொடர்வதால் பொதுமக்கள் கவனமாக இருங்கள்' (people should be careful because rain continues), an advisory not stated in the article
+  reel_script says the 36.20 mm rain is the district's highest, which the article supports, but it adds that the rain is 'part of' the rain falling for several days, which is a loose causal framing not in the article
+  slides_spec third slide invents claims: 'மாவட்டத்தில் பல இடங்களில் மழை தொடர்கிறது' (rain continues in many places) and 'வெளியூர் பயணத்தின்போது கவனமாக இருங்கள்' (be careful when travelling out of town), neither of which appears in the article
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says Sennimalai had 1 mm rain, but the article gives 1 without a unit ambiguity issue; however the reel_script adds the claim 'மழை தொடர்வதால் பொதுமக்கள் கவனமாக இருங்கள்' (people should be careful because rain continues), an advisory not stated in the article
+  fact-check: reel_script says the 36.20 mm rain is the district's highest, which the article supports, but it adds that the rain is 'part of' the rain falling for several days, which is a loose causal framing not in the article
+  fact-check: slides_spec third slide invents claims: 'மாவட்டத்தில் பல இடங்களில் மழை தொடர்கிறது' (rain continues in many places) and 'வெளியூர் பயணத்தின்போது கவனமாக இருங்கள்' (be careful when travelling out of town), neither of which appears in the article
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கிருஷ்ணா நகரில் வெள்ளத்தடுப்பு சுவர் கோரிக்கை' -> 'கிருஷ்ணா நகரில் சுவர் கோரிக்கை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  slides_spec 'என்ன நடந்தது?' slide says the theft happened at 'புங்கம்பள்ளி அருகே விவசாய நிலத்தில', but the article says the land is near Pungampalli, which is consistent; however the slide 'எப்போது?' reads 'நிலத்தின் உரிமையாளர் பழனிச்சாமி' as a time-related line, mixing ownership info with timing, which is a mixed-fact sentence
-  slides_spec 'எப்போது?' slide states the theft time as 'நள்ளிரவில்' and the arrival at the field as 'அறுவடை பணிக்காகச் சென்றபோது', mixing two separate events in one slide
-  reel_script omits the detail that the complaint was filed at the police station with the land owner's statement about the theft having been reported by Palanichamy, which is present in the article; the reel mentions the complaint but not that it was lodged by the owner himself, a minor omission
-  slides_spec 'போலீஸ் நடவடிக்கை' slide line 'புன்செய்புளியம்பட்டி போலீசில் புகார் அளிக்கப்பட்டது' does not say by whom, while the article says Palanichamy filed it; the reel_script says அவர் புகாரளித்துள்ளார, so the slide is less specific than the source
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: slides_spec 'என்ன நடந்தது?' slide says the theft happened at 'புங்கம்பள்ளி அருகே விவசாய நிலத்தில', but the article says the land is near Pungampalli, which is consistent; however the slide 'எப்போது?' reads 'நிலத்தின் உரிமையாளர் பழனிச்சாமி' as a time-related line, mixing ownership info with timing, which is a mixed-fact sentence
-  fact-check: slides_spec 'எப்போது?' slide states the theft time as 'நள்ளிரவில்' and the arrival at the field as 'அறுவடை பணிக்காகச் சென்றபோது', mixing two separate events in one slide
-  fact-check: reel_script omits the detail that the complaint was filed at the police station with the land owner's statement about the theft having been reported by Palanichamy, which is present in the article; the reel mentions the complaint but not that it was lodged by the owner himself, a minor omission
-  fact-check: slides_spec 'போலீஸ் நடவடிக்கை' slide line 'புன்செய்புளியம்பட்டி போலீசில் புகார் அளிக்கப்பட்டது' does not say by whom, while the article says Palanichamy filed it; the reel_script says அவர் புகாரளித்துள்ளார, so the slide is less specific than the source
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the 36.20 mm rain was the district's highest rain amount ('இது மாவட்டத்தில் அதிகபட்ச மழை அளவாகும்'); the article only says Gundaripallam had the highest figure among the listed places, not the whole district, so this overstates the claim.
+  The caption and slides also claim 'மாவட்டத்தில் அதிகபட்சம்' (highest in the district), an overstatement of the article's listing-based claim.
+  The slides_spec line 'நேற்று முன்தினம் குண்டேரிபள்ளத்தில் 36.20 மி.மீ. மழை' is fine, but the slide 'இது மாவட்டத்தில் அதிகபட்ச மழை அளவு' repeats the same unsupported district-wide superlative.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the 36.20 mm rain was the district's highest rain amount ('இது மாவட்டத்தில் அதிகபட்ச மழை அளவாகும்'); the article only says Gundaripallam had the highest figure among the listed places, not the whole district, so this overstates the claim.
+  fact-check: The caption and slides also claim 'மாவட்டத்தில் அதிகபட்சம்' (highest in the district), an overstatement of the article's listing-based claim.
+  fact-check: The slides_spec line 'நேற்று முன்தினம் குண்டேரிபள்ளத்தில் 36.20 மி.மீ. மழை' is fine, but the slide 'இது மாவட்டத்தில் அதிகபட்ச மழை அளவு' repeats the same unsupported district-wide superlative.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  source/outlet name or link appears: ஆதாரம்
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Farmer dies after moped hits side wall n'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0735","first":"RN-362"}
-posting job started at once
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption says the posting-date information is 'நேற்று முன்தினம் இரவு முதல்' (since the night before yesterday) under '🗓️ நாள்', which mixes the article's time reference with the posting date line; the article gives no calendar date, so the date reference is unclear.
-  The reel_script states the sewage is 'திறந்துவிடப்பட்டன' and the article says the effluent was 'திறக்கப்பட்ட' from the ஓடை, but the draft's 'நேற்று முன்தினம் இரவு முதல் கழிவு வெளியேற்றம்' under slides_spec 'எப்போது?' merges the start time with the ongoing rain/discharge facts, mixing two different facts into one line.
-  The slides_spec 'hl2' headline 'காவிரியில் நுரையுடன் கழிவு' adds the detail 'நுரையுடன் (with foam)' which is in the article's title but the body text never describes foam, so the reference is only partly supported.
-  The tamil_headline says 'பொதுமக்கள் கவலை' (public worried), an emotional claim about public concern that the article does not state; the article only reports the residents' demand for a treatment plant.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption says the posting-date information is 'நேற்று முன்தினம் இரவு முதல்' (since the night before yesterday) under '🗓️ நாள்', which mixes the article's time reference with the posting date line; the article gives no calendar date, so the date reference is unclear.
-  fact-check: The reel_script states the sewage is 'திறந்துவிடப்பட்டன' and the article says the effluent was 'திறக்கப்பட்ட' from the ஓடை, but the draft's 'நேற்று முன்தினம் இரவு முதல் கழிவு வெளியேற்றம்' under slides_spec 'எப்போது?' merges the start time with the ongoing rain/discharge facts, mixing two different facts into one line.
-  fact-check: The slides_spec 'hl2' headline 'காவிரியில் நுரையுடன் கழிவு' adds the detail 'நுரையுடன் (with foam)' which is in the article's title but the body text never describes foam, so the reference is only partly supported.
-  fact-check: The tamil_headline says 'பொதுமக்கள் கவலை' (public worried), an emotional claim about public concern that the article does not state; the article only reports the residents' demand for a treatment plant.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Red soil stolen from groundnut harvest f'
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0735","first":"RN-363"}
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Dye and tannery waste released from Pich'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0735","first":"RN-364"}
+images made: 2 for 'Residents of Krishna Nagar in Erode dema'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0837","first":"RN-366"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Gundaripallam records 36.20 mm rain, hig'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0837","first":"RN-367"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/paddy-harvest-land-looted/4389126
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/farmer-killed-as-moped-hits-wall/4389134
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dye-waste-mixed-with-foam-from-stream-into-cauvery/4389127
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/demand-for-construction-of-flood-proof-wall/4389129
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/rain-in-kunderipallam-3620-/4389131
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/parents-petition-to-demolish-school-building/4389130
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
