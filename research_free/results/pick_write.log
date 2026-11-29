@@ -1,11 +1,9 @@
-writing [N]: தொழில் நுட்ப உதவியாளர் பணிக்கு விண்ணப்பிக்கலாம்
-writing [N]: தீபம் ஏற்றும் உத்தரவுக்கு ஈரோட்டில் கொண்டாட்டம்
-writing [N]: இந்து முன்னணி கொண்டாட்டம்
+writing [N]: வேளாண் விளை பொருட்களுக்கு அக்மார்க் சான்று பெற அழைப்பு
+writing [N]: பறவை எச்சங்களால் பூங்காவில் துர்நாற்றம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -16,223 +14,138 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+writing [N]: வாக்காளர் பட்டியல் பார்வையாளர் கலந்தாய்வு
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  reel_script has English words (bharatkosh, dmi, gov, in) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  source/outlet name or link appears: www.
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('தமிழகத்தில், ஈரோடு-1 (திண்டல்-போன்: 9842370603), ஈரோடு-2 (சூ')
+  known issue english_in_voice: voice script has English words the voice skips (bharatkosh, dmi, gov, in) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கவுந்தப்பாடி' and the news itself, e.g. 'கவுந்தப்பாடி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 7
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  source/outlet name or link appears: www.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (21); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 7
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('தமிழகத்தில், ஈரோடு-1 (திண்டல்-போன்: 9842370603), ஈரோடு-2 (சூ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1550. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has numbers without their meaning (21); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1550. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the celebration was 'in Veerappanchatram' as a headline-level location, but the article places it in Veerappanchatram Mariamman Kovil area, which is consistent; however the slides_spec 'loc' and headline use 'வீரப்பன்சத்திரம்' fine — no issue there. Problem: the reel_script says 'பலர்' (many) departed early for Thiruparankundram in slides, but the article only says 'Erode South BJP and Hindu Munnani members' went; the word 'பலர்' is an unsupported quantifier.
-  The reel_script's line that the police 'advised' celebration be avoided is stated as fact in the sentence 'கொண்டாட்டத்தைத் தவிர்குமாறு போலீஸ் அதிகாரிகள்... அறிவுறுத்தியதாகக் கூறப்படுகிறது' — acceptable, but the slides_spec line 'கொண்டாட்டத்தை தவிர்க்க போலீசார் அறிவுறுத்தியதாக' attributes it to 'போலீசார்' (police in general) rather than police officers who called Hindu Munnani figures, a minor shift.
-  The slides_spec line 'ஈரோடு மாநகர் மாவட்ட ஹிந்து முன்னணி ஏற்பாடு' and 'hl2' headline are fine, but the slides_spec 'நடந்தது என்ன?' slide claims the celebration was held 'நேற்று' in the Mariamman Kovil area, while the first slide's line 'நேற்று வீரப்பன்சத்திரம் மாரியம்மன் கோவில் பகுதியில் நடந்தது' is consistent; no problem there.
-  The reel_script states 'ஈரோடு தெற்கு பா ஜ வினர் மற்றும் ஹிந்து முன்னணியினர்' went to Thiruparankundram 'நேற்று அதிகாலை' — consistent with the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the celebration was 'in Veerappanchatram' as a headline-level location, but the article places it in Veerappanchatram Mariamman Kovil area, which is consistent; however the slides_spec 'loc' and headline use 'வீரப்பன்சத்திரம்' fine — no issue there. Problem: the reel_script says 'பலர்' (many) departed early for Thiruparankundram in slides, but the article only says 'Erode South BJP and Hindu Munnani members' went; the word 'பலர்' is an unsupported quantifier.
-  fact-check: The reel_script's line that the police 'advised' celebration be avoided is stated as fact in the sentence 'கொண்டாட்டத்தைத் தவிர்குமாறு போலீஸ் அதிகாரிகள்... அறிவுறுத்தியதாகக் கூறப்படுகிறது' — acceptable, but the slides_spec line 'கொண்டாட்டத்தை தவிர்க்க போலீசார் அறிவுறுத்தியதாக' attributes it to 'போலீசார்' (police in general) rather than police officers who called Hindu Munnani figures, a minor shift.
-  fact-check: The slides_spec line 'ஈரோடு மாநகர் மாவட்ட ஹிந்து முன்னணி ஏற்பாடு' and 'hl2' headline are fine, but the slides_spec 'நடந்தது என்ன?' slide claims the celebration was held 'நேற்று' in the Mariamman Kovil area, while the first slide's line 'நேற்று வீரப்பன்சத்திரம் மாரியம்மன் கோவில் பகுதியில் நடந்தது' is consistent; no problem there.
-  fact-check: The reel_script states 'ஈரோடு தெற்கு பா ஜ வினர் மற்றும் ஹிந்து முன்னணியினர்' went to Thiruparankundram 'நேற்று அதிகாலை' — consistent with the article.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the job is in Kavundappadi (கவுந்தப்பாடி-இல்), and the headline and slides place it there too, but the article only gives Kavundappadi as the address for sending applications, not as the job location; the job is in Erode district.
-  The reel_script says the applicants must be aged 27 to 65 and that prior experience gets priority (முன் அனுபவம் உள்ளவர்களுக்கு முன்னுரிமை); the article says applicants with prior experience are eligible, not that they get priority.
-  The caption says the qualification-holders are 'தகுதியுடையவர்கள்' and states 'வயது 27 முதல் 65 வரை இருக்க வேண்டும்' and 'முன் அனுபவம்' as eligibility, which is consistent, but the caption's 'மக்கள் கவனத்திற்கு' line advising applicants to send documents in advance is an invented instruction not present in the article.
-  The caption's English line 'Erode technical assistant farm job apply by 4 Dec' is not an issue on its own, but the reel_script's instruction to send applications to the address without mentioning that they must be sent 'முன்' (in advance) is a minor omission of the article's 'வரும் டிச., 4 க்குள் முன்' phrasing, which is ungrammatical in the source and the draft does not clarify it.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the job is in Kavundappadi (கவுந்தப்பாடி-இல்), and the headline and slides place it there too, but the article only gives Kavundappadi as the address for sending applications, not as the job location; the job is in Erode district.
-  fact-check: The reel_script says the applicants must be aged 27 to 65 and that prior experience gets priority (முன் அனுபவம் உள்ளவர்களுக்கு முன்னுரிமை); the article says applicants with prior experience are eligible, not that they get priority.
-  fact-check: The caption says the qualification-holders are 'தகுதியுடையவர்கள்' and states 'வயது 27 முதல் 65 வரை இருக்க வேண்டும்' and 'முன் அனுபவம்' as eligibility, which is consistent, but the caption's 'மக்கள் கவனத்திற்கு' line advising applicants to send documents in advance is an invented instruction not present in the article.
-  fact-check: The caption's English line 'Erode technical assistant farm job apply by 4 Dec' is not an issue on its own, but the reel_script's instruction to send applications to the address without mentioning that they must be sent 'முன்' (in advance) is a minor omission of the article's 'வரும் டிச., 4 க்குள் முன்' phrasing, which is ungrammatical in the source and the draft does not clarify it.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft says the reel script's event happened 'நேற்று மாலை' (yesterday evening) — the article says நேற்று மாலை, so this matches; no problem found there.
-  reel_script says ரமேஷ் is 'ஒன்றிய தலைவர', but the article says 'சென்னிமலை ஒன்றிய தலைவர் ரமேஷ்' — consistent; however the reel_script and slides_spec omit the 'சென்னிமலை' qualifier for ரமேஷ், which is a minor difference.
-  The sentence 'இந்து முன்னணியினர் தீபம் ஏற்றி கொண்டாடினர்' in the reel_script attributes the lighting of the lamp to the celebration, and the slides_spec says 'இந்து முன்னணியினர் தீபம் ஏற்றினர்' under 'என்ன நடந்தது?', which is consistent with the article but the reel_script's first sentence reads as if the lamp lighting itself was done in Chennimalai generally rather than at the Ekaanda Venkatesa Perumal temple.
-  The reel_script says 'இந்த கொண்டாட்டம் நடைபெற்றது' at the temple, but the 'சென்னிமலை' location is stated generically; the article places the event at the temple in Chennimalai, so this is acceptable.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft says the reel script's event happened 'நேற்று மாலை' (yesterday evening) — the article says நேற்று மாலை, so this matches; no problem found there.
-  fact-check: reel_script says ரமேஷ் is 'ஒன்றிய தலைவர', but the article says 'சென்னிமலை ஒன்றிய தலைவர் ரமேஷ்' — consistent; however the reel_script and slides_spec omit the 'சென்னிமலை' qualifier for ரமேஷ், which is a minor difference.
-  fact-check: The sentence 'இந்து முன்னணியினர் தீபம் ஏற்றி கொண்டாடினர்' in the reel_script attributes the lighting of the lamp to the celebration, and the slides_spec says 'இந்து முன்னணியினர் தீபம் ஏற்றினர்' under 'என்ன நடந்தது?', which is consistent with the article but the reel_script's first sentence reads as if the lamp lighting itself was done in Chennimalai generally rather than at the Ekaanda Venkatesa Perumal temple.
-  fact-check: The reel_script says 'இந்த கொண்டாட்டம் நடைபெற்றது' at the temple, but the 'சென்னிமலை' location is stated generically; the article places the event at the temple in Chennimalai, so this is acceptable.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok groq/qwen/qwen3.8-27b (1s)
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  numbers not found in the article: 7
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say 'நேற்று மாலை' refers to the event, which matches the article's 'நேற்று மாலை', so no date conflict there; however the caption adds a specific date (நவம்பர் 28, 2026) that is not stated in the article.
-  The slides_spec and reel_script say 'தீபம் ஏற்றப்பட்டது' at the temple, which is consistent with the article, but the slide 'எங்கே?' line 'இனிப்பும் வழங்கப்பட்டது' places sweets distribution under location, mixing unrelated facts into one slide.
-  The caption's 'Chennimalai Hindu Munnani lamp lighting and crackers celebration' English line is not part of the Tamil text, but it describes the event consistently with the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say 'நேற்று மாலை' refers to the event, which matches the article's 'நேற்று மாலை', so no date conflict there; however the caption adds a specific date (நவம்பர் 28, 2026) that is not stated in the article.
-  fact-check: The slides_spec and reel_script say 'தீபம் ஏற்றப்பட்டது' at the temple, which is consistent with the article, but the slide 'எங்கே?' line 'இனிப்பும் வழங்கப்பட்டது' places sweets distribution under location, mixing unrelated facts into one slide.
-  fact-check: The caption's 'Chennimalai Hindu Munnani lamp lighting and crackers celebration' English line is not part of the Tamil text, but it describes the event consistently with the article.
-ok groq/qwen/qwen3.8-27b (2s)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok groq/qwen/qwen3.8-27b (3s)
 proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says 'சென்னிமலை ஒன்றிய இந்து முன்னணி சார்பில் ஏகாந்த வெங்கடேச பெருமாள் கோவிலில் தீபம் ஏற்றப்பட்டது', which conflates the temple-pillar lamp lighting in Thirupparankundram with a lamp lit at the Chennimalai temple; the article says the Chennimalai event celebrated that lighting, not that a lamp was lit there
-  reel_script's first sentence says the Hindu Munnani lit a lamp, but the article says they celebrated by lighting lamps at the temple, so the description is loosely mixed with the Thirupparankundram fact
-  slides_spec 'என்ன நடந்தது?' says the Thirupparankundram pillar lamp lighting was celebrated and the Chennimalai event was organized, but the first line 'தீபத்தூண் தீப ஏற்றத்தைக் கொண்டாட்டம்' is ungrammatical/unclear in Tamil
-  slides_spec 'எங்கே, எப்போது?' slide says 'தீபம் ஏற்றி பட்டாசு வெடித்தனர' without the sweets distribution, which is an omission rather than an error but the slide's Tamil is also incomplete
-  slides_spec 'யார்' slide omits any mention of the sweets distribution, and the reel_script's attribution of the lamp lighting to Hindu Munnani at the temple is not stated in the article as a single act
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says 'சென்னிமலை ஒன்றிய இந்து முன்னணி சார்பில் ஏகாந்த வெங்கடேச பெருமாள் கோவிலில் தீபம் ஏற்றப்பட்டது', which conflates the temple-pillar lamp lighting in Thirupparankundram with a lamp lit at the Chennimalai temple; the article says the Chennimalai event celebrated that lighting, not that a lamp was lit there
-  fact-check: reel_script's first sentence says the Hindu Munnani lit a lamp, but the article says they celebrated by lighting lamps at the temple, so the description is loosely mixed with the Thirupparankundram fact
-  fact-check: slides_spec 'என்ன நடந்தது?' says the Thirupparankundram pillar lamp lighting was celebrated and the Chennimalai event was organized, but the first line 'தீபத்தூண் தீப ஏற்றத்தைக் கொண்டாட்டம்' is ungrammatical/unclear in Tamil
-  fact-check: slides_spec 'எங்கே, எப்போது?' slide says 'தீபம் ஏற்றி பட்டாசு வெடித்தனர' without the sweets distribution, which is an omission rather than an error but the slide's Tamil is also incomplete
-  fact-check: slides_spec 'யார்' slide omits any mention of the sweets distribution, and the reel_script's attribution of the lamp lighting to Hindu Munnani at the temple is not stated in the article as a single act
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Slide 3 line 'நேற்று அதிகாலை சிலர் திருப்பரங்குன்றம் தீப' is truncated and has no clear meaning; it mixes the trip-to-Thiruparankundram fact with an unfinished sentence
-  Slide 3 line 'கெடுபிடிகள் இல்லை; வாகனங்களின் எண்ணிக்கையை மட்டும்' is incomplete and does not convey that police only recorded how many people and which vehicles travelled
-  Slide 1 line 'மதுரை திருப்பரங்குன்றம் மலை தீப உத்தரவை வரவேற்பு' is an ungrammatical fragment that does not clearly state the celebration welcomed the Supreme Court order
-  Slide 2 line 'ஈரோடு தெற்கு பா.ஜ.வினரும் பங்கேற்றனர்' wrongly states that BJP members took part in the Veerappanchatram celebration; the article only says they travelled to Thiruparankundram to watch the lamp lighting
-  The reel_script states the Erode South BJP members travelled to Thiruparankundram but the slides_spec line implies they participated in the local celebration, mixing two different events
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Slide 3 line 'நேற்று அதிகாலை சிலர் திருப்பரங்குன்றம் தீப' is truncated and has no clear meaning; it mixes the trip-to-Thiruparankundram fact with an unfinished sentence
-  fact-check: Slide 3 line 'கெடுபிடிகள் இல்லை; வாகனங்களின் எண்ணிக்கையை மட்டும்' is incomplete and does not convey that police only recorded how many people and which vehicles travelled
-  fact-check: Slide 1 line 'மதுரை திருப்பரங்குன்றம் மலை தீப உத்தரவை வரவேற்பு' is an ungrammatical fragment that does not clearly state the celebration welcomed the Supreme Court order
-  fact-check: Slide 2 line 'ஈரோடு தெற்கு பா.ஜ.வினரும் பங்கேற்றனர்' wrongly states that BJP members took part in the Veerappanchatram celebration; the article only says they travelled to Thiruparankundram to watch the lamp lighting
-  fact-check: The reel_script states the Erode South BJP members travelled to Thiruparankundram but the slides_spec line implies they participated in the local celebration, mixing two different events
-hl1 shortened at a natural break: 'வீரப்பன்சத்திரத்தில் பட்டாசு, இனிப்புக் கொண்டாட்டம்' -> 'வீரப்பன்சத்திரத்தில் கொண்டாட்டம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1545. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-real photo: no picture on the source page -> AI pictures
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1640. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Erode Hindu Munnani celebrates Supreme C'
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1028","first":"RN-368"}
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Erode district election officials consul'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1238","first":"RN-371"}
 posting job started at once
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Erode farmers invited to get Agmark cert'
 ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 35 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Hindu Munnani celebrates in Chennimalai '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1029","first":"RN-369"}
-real photo: no picture on the source page -> AI pictures
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1238","first":"RN-372"}
+real photo: vision check resting (free quota busy)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Erode district technical assistant (farm'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1029","first":"RN-370"}
+images made: 2 for 'Gobichettipalayam park smells due to bir'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1238","first":"RN-373"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/you-can-apply-for-the-post-of-technical-assistant/4389141
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/erode-celebrates-order-to-light-a-bonfire/4389132
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/celebration-of-the-hindu-front/4389138
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electoral-roll-auditor-consultation/4389144
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/call-for-agmark-certification-for-agri-produce/4389120
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-stench-in-the-park-from-the-remains-of-birds/4389123
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -240,11 +153,11 @@ candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'pollinations': 2})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'pollinations': 4})
-auto images: 1 of 1 stories ({'pollinations': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
