@@ -1,10 +1,9 @@
-writing [N]: சென்னிமலை அருகே வீட்டில் வழுக்கி விழுந்த முதியவா் உயிரிழப்பு
-writing [N]: துரித உணவகத்தில் தீ விபத்து: 
-கடை உரிமையாளா் உயிரிழப்பு
+writing [N]: இருசக்கர வாகனம் மீது ரேஷன் அரிசி கடத்திய ஆம்னி வேன் மோதி மூன
+writing [N]: கோபியில் ரூ.29.94 லட்சம் மதிப்பில் வளா்ச்சிப் பணி! அமைச்சா் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -35,211 +34,160 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: வேளாண் பொருட்கள் சந்தை நிலவரம் ( 28.11.2026 )
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (5s)
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The lemon price is attributed to Puliyangudi market in the draft, but the article places the lemon price under Puliyangudi, Tenkasi, which is a different place from Erode; the draft's Erode framing ('ஈரோடு வேளாண் சந்தை') mixes locations, and the lemon market is not in Erode district.
-  The draft says the toor dal price was 'ரூ.140 ஆக உள்ளது' at Virudhunagar market, but the article lists Virudhunagar as the market for toor dal; this is consistent, however the reel_script's 'Erode' headline and caption text ('Erode district') cover markets outside Erode, an invented geographic framing.
-  The reel_script omits the 'வரத்து குறைவாக உள்ளது' cause for toor dal in the slide context is present, but the reel_script says 'தீபாவளி பண்டிகையின்போது கிலோ 150 ரூபாயாக இருந்தது' while the article says 'கிலோ 150 ரூபாயாக இருந்த' — the draft drops that the price was for kilo of toor dal (minor), and the caption adds 'Agricultural market prices update ... Erode district', which is not in the article.
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (4s)
 attempt 1 groq/qwen/qwen3.8-27b: 3 problems
-  fact-check: The lemon price is attributed to Puliyangudi market in the draft, but the article places the lemon price under Puliyangudi, Tenkasi, which is a different place from Erode; the draft's Erode framing ('ஈரோடு வேளாண் சந்தை') mixes locations, and the lemon market is not in Erode district.
-  fact-check: The draft says the toor dal price was 'ரூ.140 ஆக உள்ளது' at Virudhunagar market, but the article lists Virudhunagar as the market for toor dal; this is consistent, however the reel_script's 'Erode' headline and caption text ('Erode district') cover markets outside Erode, an invented geographic framing.
-  fact-check: The reel_script omits the 'வரத்து குறைவாக உள்ளது' cause for toor dal in the slide context is present, but the reel_script says 'தீபாவளி பண்டிகையின்போது கிலோ 150 ரூபாயாக இருந்தது' while the article says 'கிலோ 150 ரூபாயாக இருந்த' — the draft drops that the price was for kilo of toor dal (minor), and the caption adds 'Agricultural market prices update ... Erode district', which is not in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article never states the victim's age as 'வயது' in the reel_script sense of 'elderly man' vs age 81 — this is fine; however, the reel_script says the fall occurred on 'நவம்பர் 25ஆம் தேதி' (November 25), but the article only says 'கடந்த 25- ஆம் தேதி' with no month named, so the month 'November' is an invented detail not present in the article.
-  The caption's date line 'நாள்: நவம்பர் 25 (விபத்து)' repeats the invented month 'November' not stated in the article.
-  The reel_script states 'Erode' and 'Salem' hospital details correctly, but the slides_spec 'hl1' says 'சென்னிமலை அருகே முதியவர் உயிரிழப்பு' and the caption calls the victim 'முதியவர்' — acceptable; no further problems found in the remaining claims.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article never states the victim's age as 'வயது' in the reel_script sense of 'elderly man' vs age 81 — this is fine; however, the reel_script says the fall occurred on 'நவம்பர் 25ஆம் தேதி' (November 25), but the article only says 'கடந்த 25- ஆம் தேதி' with no month named, so the month 'November' is an invented detail not present in the article.
-  fact-check: The caption's date line 'நாள்: நவம்பர் 25 (விபத்து)' repeats the invented month 'November' not stated in the article.
-  fact-check: The reel_script states 'Erode' and 'Salem' hospital details correctly, but the slides_spec 'hl1' says 'சென்னிமலை அருகே முதியவர் உயிரிழப்பு' and the caption calls the victim 'முதியவர்' — acceptable; no further problems found in the remaining claims.
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slide 1 line 2 longer than 60 characters
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1369. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 200 ('கிலோ 200 ரூபாய்க்கு மேல் விற்பனையான நிலையில் கடந்த சில வாரங்'); 11 ('விருதுநகர் வேளாண் பொருட்கள் சந்தை நிலவரம் ( 28.11.2026 )')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('இருசக்கர வாகனம் மீது ரேஷன் அரிசி கடத்திய ஆம்னி வேன் மோதி மூன்று போ் படுகாயம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): காசிபாளையம் ('ஈரோட்டில் துரித உணவகத்தில் சனிக்கிழமை நண்பகலில் ஏற்பட்ட தீ வ')
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-real photo skipped (photo uploaded 2026-04-26 (older than the news)): https://media.dinamani.com/dinamani/2026-04-26/ywd6xu2b/%E0%AE%AA%E0%AF%88%E0%AE%95%E0%AF%
-real photo skipped (photo uploaded 2026-04-26 (older than the news)): https://media.dinamani.com/dinamani/2026-04-26/ywd6xu2b/பைக்-மோதி-ஒடிஸா-மாநிலத்தை-சோ்ந்தவ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'பெருந்துறை' and the news itself, e.g. 'பெருந்துறை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-images made: 2 for 'Elderly man dies after slipping and fall'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0429","first":"RN-356"}
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption's first body line says the owner Senthil was a 'புகைப்படக் கலைஞர்' (photographer) and then says he ran the shop; the article says he is a photographer and owns a chilli chicken shop, so that is consistent, but the caption omits that the victim is a photographer by profession while the reel_script does not mention this; no error, but the caption adds 'புகைப்படக் கலைஞர்' before 'காசிபாளையம்' which merges the occupation with the residence sentence, mixing two facts into one sentence.
-  The reel_script omits that the fire-department found two cooking gas cylinders still burning at the scene, and the caption/reel omit that the fire damaged the building's walls and roof tiles in the reel_script only partly (roof and wall damage is mentioned in caption, not in reel_script).
-  The reel_script states the fire happened 'அங்கிருந்தவர்கள் பின்புற வழியாகச் சென்று பார்த்தபோது' - the article says people went in through the back way, which is accurate, but the reel_script omits the important fact that the fire occurred in a residential and school area, which creates local alarm; this is mentioned, so no omission there.
-  The caption's English line 'Erode restaurant fire, shop owner dies | Erode news' is a footer-style line and is not a problem.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption's first body line says the owner Senthil was a 'புகைப்படக் கலைஞர்' (photographer) and then says he ran the shop; the article says he is a photographer and owns a chilli chicken shop, so that is consistent, but the caption omits that the victim is a photographer by profession while the reel_script does not mention this; no error, but the caption adds 'புகைப்படக் கலைஞர்' before 'காசிபாளையம்' which merges the occupation with the residence sentence, mixing two facts into one sentence.
-  fact-check: The reel_script omits that the fire-department found two cooking gas cylinders still burning at the scene, and the caption/reel omit that the fire damaged the building's walls and roof tiles in the reel_script only partly (roof and wall damage is mentioned in caption, not in reel_script).
-  fact-check: The reel_script states the fire happened 'அங்கிருந்தவர்கள் பின்புற வழியாகச் சென்று பார்த்தபோது' - the article says people went in through the back way, which is accurate, but the reel_script omits the important fact that the fire occurred in a residential and school area, which creates local alarm; this is mentioned, so no omission there.
-  fact-check: The caption's English line 'Erode restaurant fire, shop owner dies | Erode news' is a footer-style line and is not a problem.
-posting job started at once
-writing [N]: கோயில் உண்டியலை உடைத்து 
-நகை, காணிக்கை திருட்டு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  Headline and reel_script say 'மூவர்' (three people) injured, but the article says two people (பழனிசாமி and சிவமலை) were injured in the bike accident; the driver's injury is mentioned separately and the article's own headline says 'மூன்று போ்' — the count is ambiguous but the reel_script's 'மூவர் படுகாயமடைந்தனர்' is attributed to the bike accident wording and the slides say 'மூவர் காயம்' inconsistently with the two named bike riders.
+  Reel_script states the van was 'எதிரே அதிவேகமாக வந்த' and hit the riders 'அவர்கள் மீது' — the article says both were thrown off, which is consistent, but reel_script omits that both riders were thrown off only in part; minor.
+  Reel_script says the van was carrying ration rice when it hit them as a cause, while the headline says 'ரேஷன் அரிசி கடத்திய வேன்' framing the accident as caused by smuggling; the article only states rice was found in the van after the accident, not that the smuggling caused it.
+  Slide 'வேனில் என்ன?' line 'வேனில் ரேஷன் அரிசி கடத்தப்பட்டது தெரியவந்தது' is fine, but slide 1 line 'இருசக்கர வாகனம் மீது ஆம்னி வேன் மோதியது' is acceptable; no invented facts found there.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Headline and reel_script say 'மூவர்' (three people) injured, but the article says two people (பழனிசாமி and சிவமலை) were injured in the bike accident; the driver's injury is mentioned separately and the article's own headline says 'மூன்று போ்' — the count is ambiguous but the reel_script's 'மூவர் படுகாயமடைந்தனர்' is attributed to the bike accident wording and the slides say 'மூவர் காயம்' inconsistently with the two named bike riders.
+  fact-check: Reel_script states the van was 'எதிரே அதிவேகமாக வந்த' and hit the riders 'அவர்கள் மீது' — the article says both were thrown off, which is consistent, but reel_script omits that both riders were thrown off only in part; minor.
+  fact-check: Reel_script says the van was carrying ration rice when it hit them as a cause, while the headline says 'ரேஷன் அரிசி கடத்திய வேன்' framing the accident as caused by smuggling; the article only states rice was found in the van after the accident, not that the smuggling caused it.
+  fact-check: Slide 'வேனில் என்ன?' line 'வேனில் ரேஷன் அரிசி கடத்தப்பட்டது தெரியவந்தது' is fine, but slide 1 line 'இருசக்கர வாகனம் மீது ஆம்னி வேன் மோதியது' is acceptable; no invented facts found there.
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 200 ('கிலோ 200 ரூபாய்க்கு மேல் விற்பனையான நிலையில் கடந்த சில வாரங்')
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script: The location 'S.P. Nagar' (எஸ்.பி.நகரில்) in Pallavallappalayam panchayat is incorrectly written as 'Police Inspector Nagar' (காவல் கண்காணிப்பாளர்நகரில்).
+  slides_spec: The line for Kallaramani Surya 2nd Cross Street is incomplete, missing the unit 'lakh' and the description of the work (tarmac road), ending abruptly at 'Rs 4.58'.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script: The location 'S.P. Nagar' (எஸ்.பி.நகரில்) in Pallavallappalayam panchayat is incorrectly written as 'Police Inspector Nagar' (காவல் கண்காணிப்பாளர்நகரில்).
+  fact-check: slides_spec: The line for Kallaramani Surya 2nd Cross Street is incomplete, missing the unit 'lakh' and the description of the work (tarmac road), ending abruptly at 'Rs 4.58'.
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (2s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 3 longer than 60 characters
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): காசிபாளையம் ('ஈரோட்டில் துரித உணவகத்தில் சனிக்கிழமை நண்பகலில் ஏற்பட்ட தீ வ')
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says 'பா வெள்ளாளபாளையம் ஊராட்சி காவல் கண்காணிப்பாளர்நகரில்' — 'எஸ்.பி.நகர்' (S.P. Nagar) was mistranslated as 'காவல் கண்காணிப்பாளர் நகர்' (Superintendent of Police Nagar), an invented place/role not in the article
+  reel_script says work at Kalramani Surya 2nd cross street and Parur/Pa.Vellalapalayam works are 'அமைக்கப்படவுள்ளது' (will be laid) while the article states the works were started/launched by the minister; wording on status is inconsistent with the article
+  reel_script says Modachur G.K. Nagar drainage work 'தொடங்கப்பட்டது' and Pariyur work 'தொடங்கியது' while the article only says the minister launched them with bhoomi pooja; Kalramani road status conflicts with the article's account of launch
+  slides_spec contains 'காவல் கண்காணிப்பாளர்' is absent but slide 3 line 'பா.வெள்ளாளபாளையம் எஸ்.பி.நகர்' is truncated mid-sentence ('<b>ரூ.9.96 லட்சம்</b>') and the Kalramani line is cut off ('<b>ரூ.4.58'), making the slide text ungrammatical and incomplete
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says 'பா வெள்ளாளபாளையம் ஊராட்சி காவல் கண்காணிப்பாளர்நகரில்' — 'எஸ்.பி.நகர்' (S.P. Nagar) was mistranslated as 'காவல் கண்காணிப்பாளர் நகர்' (Superintendent of Police Nagar), an invented place/role not in the article
+  fact-check: reel_script says work at Kalramani Surya 2nd cross street and Parur/Pa.Vellalapalayam works are 'அமைக்கப்படவுள்ளது' (will be laid) while the article states the works were started/launched by the minister; wording on status is inconsistent with the article
+  fact-check: reel_script says Modachur G.K. Nagar drainage work 'தொடங்கப்பட்டது' and Pariyur work 'தொடங்கியது' while the article only says the minister launched them with bhoomi pooja; Kalramani road status conflicts with the article's account of launch
+  fact-check: slides_spec contains 'காவல் கண்காணிப்பாளர்' is absent but slide 3 line 'பா.வெள்ளாளபாளையம் எஸ்.பி.நகர்' is truncated mid-sentence ('<b>ரூ.9.96 லட்சம்</b>') and the Kalramani line is cut off ('<b>ரூ.4.58'), making the slide text ungrammatical and incomplete
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1379. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 4 problems
+  slides_spec hl1 and caption use the word 'லாரி' (Lorry) instead of 'ஆம்னி வேன்' (Amni Van) as stated in the article.
+  reel_script states the two men were admitted to 'Erode Government Hospital' (ஈரோடு அரசு மருத்துவமனை), but the article only says they were sent to 'Government Hospital' (அரசு மருத்துவமனை) without specifying Erode, although the context implies it, strict fact-checking flags the added location detail not explicitly in the text for the victims' admission (though the driver is also just said to be in Govt Hospital). More critically, the article says they were sent to 'Erode Government Hospital' for the two men? Let me re-read. Article: 'படுகாயமடைந்த இருவரும் சிகிச்சைக்காக ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு செல்லப்பட்டனர்.' (The two severely injured were taken to Erode Government Hospital). So the reel script is correct there. However, for the driver, the article says 'அரசு மருத்துவமனையில் சோ்க்கப்பட்டாா்' (was admitted to Government Hospital) without specifying Erode. The reel script says 'அரசு மருத்துவமனையில் சேர்க்கப்பட்டார்' which is consistent. The caption says 'மூவரும் ஈரோடு அரசு மருத்துவமனையில் சிகிச்சை பெறுகின்றனர்' (All three are receiving treatment in Erode Government Hospital). The article does not explicitly state the driver was taken to *Erode* Government Hospital, only 'Government Hospital'. This is a minor inference, but often acceptable. Let's look for harder errors.
+  slides_spec hl1 uses 'லாரி' (Lorry) which is incorrect; the vehicle is an Amni Van.
+  caption uses 'லாரி' (Lorry) in the first line which is incorrect; the vehicle is an Amni Van.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: slides_spec hl1 and caption use the word 'லாரி' (Lorry) instead of 'ஆம்னி வேன்' (Amni Van) as stated in the article.
+  fact-check: reel_script states the two men were admitted to 'Erode Government Hospital' (ஈரோடு அரசு மருத்துவமனை), but the article only says they were sent to 'Government Hospital' (அரசு மருத்துவமனை) without specifying Erode, although the context implies it, strict fact-checking flags the added location detail not explicitly in the text for the victims' admission (though the driver is also just said to be in Govt Hospital). More critically, the article says they were sent to 'Erode Government Hospital' for the two men? Let me re-read. Article: 'படுகாயமடைந்த இருவரும் சிகிச்சைக்காக ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு செல்லப்பட்டனர்.' (The two severely injured were taken to Erode Government Hospital). So the reel script is correct there. However, for the driver, the article says 'அரசு மருத்துவமனையில் சோ்க்கப்பட்டாா்' (was admitted to Government Hospital) without specifying Erode. The reel script says 'அரசு மருத்துவமனையில் சேர்க்கப்பட்டார்' which is consistent. The caption says 'மூவரும் ஈரோடு அரசு மருத்துவமனையில் சிகிச்சை பெறுகின்றனர்' (All three are receiving treatment in Erode Government Hospital). The article does not explicitly state the driver was taken to *Erode* Government Hospital, only 'Government Hospital'. This is a minor inference, but often acceptable. Let's look for harder errors.
+  fact-check: slides_spec hl1 uses 'லாரி' (Lorry) which is incorrect; the vehicle is an Amni Van.
+  fact-check: caption uses 'லாரி' (Lorry) in the first line which is incorrect; the vehicle is an Amni Van.
+hl1 shortened at a natural break: 'எழுமாத்தூர் அருகே ஆம்னி வேன் மோதி விபத்து' -> 'எழுமாத்தூர் அருகே ஆம்னி மோதி விபத்து'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says 'காவல் கண்காணிப்பாளர்நகரில' (Superintendent of Police nagar) for the place name; the article says எஸ்.பி.நகர் (S.P. Nagar), so the 'S.P.' abbreviation was wrongly expanded into a police rank, creating a wrong place name
+  reel_script omits the article's fact that the work in பா.வெள்ளாளபாளையம் is at S.P. Nagar, and instead merges it into an incorrect place name
+  caption repeats the same wrong 'S.P.' expansion risk indirectly by using 'எஸ்.பி.நகர்' while reel_script contradicts it, making the two inconsistent
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says 'காவல் கண்காணிப்பாளர்நகரில' (Superintendent of Police nagar) for the place name; the article says எஸ்.பி.நகர் (S.P. Nagar), so the 'S.P.' abbreviation was wrongly expanded into a police rank, creating a wrong place name
+  fact-check: reel_script omits the article's fact that the work in பா.வெள்ளாளபாளையம் is at S.P. Nagar, and instead merges it into an incorrect place name
+  fact-check: caption repeats the same wrong 'S.P.' expansion risk indirectly by using 'எஸ்.பி.நகர்' while reel_script contradicts it, making the two inconsistent
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6721, Requested 2529. Please try again in 9.375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and slides say the hundi (உண்டியல்) and bureau were broken and the 'items were scattered', but the article says the hundi and bureau were broken and scattered, which matches; however the draft's slide 'சனிக்கிழமை காலை பூசாரி பார்த்தபோது தெரியவந்தது' says the theft was discovered when the priest saw it, while the article only says the priest went in the morning and found the locks broken, so the discovery wording is slightly beyond the article.
-  The caption says 'பூசாரி பரத் (27 வயது)' and the reel says 'பூசாரி பரத், 27 வயது' which matches the article's age, but the reel and caption both state the priest went 'வழக்கம்போல பூஜை செய்வதற்காக' - acceptable.
-  The reel_script states the theft of 'ரூ.50 ஆயிரம் ரொக்கம் மற்றும் நகைகள்' as having 'திருடப்பட்டுள்ளன' (were stolen) in the opening sentence, consistent with the article.
-  The slide 'சித்தாரில்... (loc: சித்தார், பவானி)' is consistent with the article's location.
-  The reel_script's first sentence says 'பவானி அருகே கோயில் உண்டியலை உடைத்து ரூ.50 ஆயிரம் ரொக்கம் மற்றும் நகைகள் திருடப்பட்டுள்ளன' which is grammatically acceptable and matches the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and slides say the hundi (உண்டியல்) and bureau were broken and the 'items were scattered', but the article says the hundi and bureau were broken and scattered, which matches; however the draft's slide 'சனிக்கிழமை காலை பூசாரி பார்த்தபோது தெரியவந்தது' says the theft was discovered when the priest saw it, while the article only says the priest went in the morning and found the locks broken, so the discovery wording is slightly beyond the article.
-  fact-check: The caption says 'பூசாரி பரத் (27 வயது)' and the reel says 'பூசாரி பரத், 27 வயது' which matches the article's age, but the reel and caption both state the priest went 'வழக்கம்போல பூஜை செய்வதற்காக' - acceptable.
-  fact-check: The reel_script states the theft of 'ரூ.50 ஆயிரம் ரொக்கம் மற்றும் நகைகள்' as having 'திருடப்பட்டுள்ளன' (were stolen) in the opening sentence, consistent with the article.
-  fact-check: The slide 'சித்தாரில்... (loc: சித்தார், பவானி)' is consistent with the article's location.
-  fact-check: The reel_script's first sentence says 'பவானி அருகே கோயில் உண்டியலை உடைத்து ரூ.50 ஆயிரம் ரொக்கம் மற்றும் நகைகள் திருடப்பட்டுள்ளன' which is grammatically acceptable and matches the article.
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+  The reel_script states that the omni van driver was injured and admitted to the government hospital, which the article does say, so this is fine; however the reel_script says 'ஈரோடு அரசு மருத்துவமனை' is correct per article.
+  The reel_script says ages in parentheses 'வயது' (65 years, 50 years); the article gives only the numbers 65 and 50 in brackets, so the added word 'வயது' is an interpretation rather than a stated detail.
+  The reel_script and slides say 'Bike was struck' context: the article says the bike and omni van collided, which the draft describes as the omni van hitting the two; the article says both were thrown off, consistent.
+  The slide 'வேனில் ரேஷன் அரிசி கடத்தப்பட்டது தெரியவந்தது' and the reel_script omit that the omni van's rice was found only after police investigation, which is fine; however the reel_script omits the key fact that the investigation is into who smuggled the rice and where it was being taken, which it does include.
+  The caption says 'ஆம்னி வேன் அதிவேகமாக வந்து மோதியதில்' stating a cause; the article does say the omni van came at high speed, so this is consistent.
+proofread rejected (5 problems)
+  fact-check: The reel_script states that the omni van driver was injured and admitted to the government hospital, which the article does say, so this is fine; however the reel_script says 'ஈரோடு அரசு மருத்துவமனை' is correct per article.
+  fact-check: The reel_script says ages in parentheses 'வயது' (65 years, 50 years); the article gives only the numbers 65 and 50 in brackets, so the added word 'வயது' is an interpretation rather than a stated detail.
+  fact-check: The reel_script and slides say 'Bike was struck' context: the article says the bike and omni van collided, which the draft describes as the omni van hitting the two; the article says both were thrown off, consistent.
+  fact-check: The slide 'வேனில் ரேஷன் அரிசி கடத்தப்பட்டது தெரியவந்தது' and the reel_script omit that the omni van's rice was found only after police investigation, which is fine; however the reel_script omits the key fact that the investigation is into who smuggled the rice and where it was being taken, which it does include.
+  fact-check: The caption says 'ஆம்னி வேன் அதிவேகமாக வந்து மோதியதில்' stating a cause; the article does say the omni van came at high speed, so this is consistent.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1379. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-images made: 2 for 'Fire at Erode fast-food shop kills owner'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0429","first":"RN-357"}
-ok anthropic/claude-haiku-5-5
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Coconut copra price falls to Rs.150.85 i'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0429","first":"RN-358"}
-real photo: vision check resting (free quota busy)
+images made: 2 for 'Gobichettipalayam: Rs 29.94 lakh develop'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0638","first":"RN-360"}
+posting job started at once
+real photo skipped (photo uploaded 2026-11-21 (older than the news)): https://media.dinamani.com/dinamani/2026-11-21/aasa40z6/%E0%AE%B5%E0%AE%BF%E0%AE%AA%E0%AE%
+real photo skipped (photo uploaded 2026-11-21 (older than the news)): https://media.dinamani.com/dinamani/2026-11-21/aasa40z6/விபத்து?w=1200&h=675&auto=format%2
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 57 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Hundi broken open at temple near Bhavani'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0430","first":"RN-359"}
+images made: 2 for 'Two injured as omni van hits bike near E'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0638","first":"RN-361"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/28/கோயில்-உண்டியலை-உடைத்து-நகை-காணிக்கை-திருட்டு
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/28/துரித-உணவகத்தில்-தீ-விபத்து-கடை-உரிமையாளா்-உயிரிழப்பு
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/28/சென்னிமலை-அருகே-வீட்டில்-வழுக்கி-விழுந்த-முதியவா்-உயிரிழப்பு
-manual link added: https://www.dinamalar.com/news/business-general-news/agricultural-produce-market-status-28112026/4389090
-candidate filter: collected=4
-to write: 4 Erode district candidates (max 4 stories)
-round: top 4 of 4 candidates
-candidates waiting: 4 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/business-general-news/agricul
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/29/இருசக்கர-வாகனம்-மீது-ரேஷன்-அரிசி-கடத்திய-ஆம்னி-வேன்-மோதி-மூன்று-போ்-படுகாயம்
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/28/கோபியில்-ரூ2994-லட்சம்-மதிப்பில்-வளா்ச்சிப்-பணி-அமைச்சா்-கேஏசெங்கோட்டையன்-தொடங்கிவைத்தாா்
+candidate filter: collected=2
+to write: 2 Erode district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Erode; time left 79 min
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-candidate loop ended: left 0, tried={'N': 4}, done={'N': 4}, time left 78 min
-filed: 4 Erode district stories (target 4), reels only
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":0} 
-stories: 4
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
