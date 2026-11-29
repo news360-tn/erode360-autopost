@@ -3,15 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://pukaarpetti.dailythanthi.com/garbage/news-68944",
+  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/29/பள்ளி-ஆசிரியரிடம்-ரூ9278-லட்சம்-மோசடி-இளைஞா்-கைது",
   "candidate filter: collected=1",
   "to write: 1 Erode district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Erode; time left 79 min",
-  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/garbage/news-68944",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
   "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -19,89 +19,90 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
+  "ok groq/openai/gpt-oss-120b (2s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ: புகைமூட்டத்தால் அவதி",
-   "english_headline": "Garbage set on fire near Ayyappan temple road in Punjai Puliyampatti, smoke causing breathing trouble for commuters and residents",
-   "category": "Civic Issues",
-   "location": "Punjai Puliyampatti, Erode district",
-   "importance": "Medium",
+   "tamil_headline": "பள்ளி ஆசிரியரிடம் ரூ.92.78 லட்சம் மோசடி: இளைஞர் கைது",
+   "english_headline": "Erode teacher duped of Rs 92.78 lakh in online stock trading fraud; youth arrested",
+   "category": "Crime & Safety",
+   "location": "Anthiyur, Erode district",
+   "importance": "High",
    "scope": "",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சுகாதாரப் பிரச்சினை",
-    "loc": "புஞ்சைபுளியம்பட்டி",
-    "hl1": "புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ",
-    "hl2": "புகைமூட்டத்தால்",
+    "cat": "மோசடி கைது",
+    "loc": "அந்தியூர்",
+    "hl1": "அந்தியூரில் ரூ.92 லட்சம் மோசடி",
+    "hl2": "இளைஞர் கைது",
     "slides": [
      {
-      "title": "என்ன நடக்கிறது?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் குப்பைக்குத் தீ வைப்பு",
-       "கொட்டப்படும் குப்பைகளை எரிப்பதால் புகைமூட்டம்",
-       "புகையால் சாலை முழுவதும் மங்கலாகத் தெரிகிறது"
+       "பங்குச் சந்தையில் அதிக லாபம் எனக்கூறி மோசடி",
+       "அந்தியூர், நகலூர் ஆசிரியர் செல்வராஜிடம் <b>ரூ.92.78",
+       "2025 அக்டோபர் 16 முதல் டிசம்பர் 18 வரை பணம் முதலீடு"
       ]
      },
      {
-      "title": "யாருக்குப்",
+      "title": "எப்படி",
       "lines": [
-       "வாகன ஓட்டிகளுக்கு சுவாசக் கோளாறு",
-       "பொதுமக்களுக்கும் சுவாசக் கோளாறு",
-       "புகையால் பல்வேறு பாதிப்புகள் ஏற்படுகின்றன"
+       "வாட்ஸ்ஆப்பில் வந்த லிங்க் மூலம் முதலீடு",
+       "தொடக்கத்தில் ரூ.10 ஆயிரம் முதலீடு, <b>ரூ.1,000</b> லாபம்",
+       "மொத்த லாபம் <b>ரூ.6 லட்சம்</b> மட்டுமே கிடைத்தது"
       ]
      },
      {
-      "title": "அதிகாரிகளுக்கு",
+      "title": "கைது எப்படி?",
       "lines": [
-       "குப்பைகளை உடனடியாக அப்புறப்படுத்த வேண்டும்",
-       "குப்பை கொட்டுவதை தடுக்க நடவடிக்கை வேண்டும்",
-       "அதிகாரிகள் விரைந்து நடவடிக்கை எடுக்க வேண்டும்"
+       "ஈரோடு சைபர் கிரைம் போலீசில் புகார் அளிக்கப்பட்டது",
+       "ஈரோடு ரயில்வே மைதானம் அருகே நின்ற நபர் பிடிபட்டார்",
+       "சதீஷ்குமார் (37 வயது) ஈரோடு கிளைச் சிறையில் அடைக்கப்பட்டார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "புஞ்சைபுளியம்பட்டியில் அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் கொட்டப்படும் குப்பைகளுக்குத் தீ வைத்து எரிக்கப்படுகிறது. இதனால் சாலை முழுவதும் புகைமூட்டமாகக் காணப்படுகிறது. இந்தப் புகையால் வாகன ஓட்டிகளும் பொதுமக்களும் சுவாசக் கோளாறுக்கு ஆளாகிறார்கள். சாலையில் குப்பைகள் கொட்டப்படுவதைத் தடுக்கவும், கொட்டப்பட்ட குப்பைகளை அப்புறப்படுத்தவும் அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 புஞ்சைபுளியம்பட்டியில் குப்பைக்குத் தீ: புகைமூட்டத்தால் அவதி\n\n📰 முழு விவரம்:\nபுஞ்சைபுளியம்பட்டி அய்யப்பன் கோவில் எதிரே உள்ள சாலையில் கொட்டப்படும் குப்பைகளுக்குத் தீ வைத்து எரிக்கப்படுகிறது. இதனால் சாலையில் புகைமூட்டமாகக் காணப்படுகிறது.\nவாகன ஓட்டிகளும் பொதுமக்களும் சுவாசக் கோளாறுக்கு ஆளாகிறார்கள்.\nகுப்பைகளை அப்புறப்படுத்தவும், கொட்டுவதைத் தடுக்கவும் அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என கோரிக்கை எழுந்துள்ளது.\n\n📍 இடம்: அய்யப்பன் கோவில் எதிரே உள்ள சாலை, புஞ்சைபுளியம்பட்டி\nℹ️ மக்கள் கவனத்திற்கு: குப்பைகளை சாலையில் கொட்டவோ எரிக்கவோ வேண்டாம்\n\nPunjai Puliyampatti garbage burning smoke | Erode news\n📍 புஞ்சைபுளியம்பட்டி, ஈரோடு மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #Punjaipuliyampatti",
-   "prompts": "A roadside heap of mixed household garbage burns near a temple road in Punjai Puliyampatti, Erode district, with thick grey-white smoke rising and drifting low across the tarmac. Two-wheelers slow down and ride through the haze with their riders' heads turned away and cloths held over their faces, seen from behind and from a distance. On one side of the road stand the outer wall, gopuram tip and gateway of a small Ayyappan temple, with a few plain shop fronts and houses beside it. Some pedestrians in shirts and sarees walk along the footpath, partly hidden by the smoke. The light is hazy daylight, the sky dull and the air thick. Shot at eye level on a 35 mm lens, wide enough to show the temple, the road, the burning garbage and the smoke spreading across the street. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a pile of mixed garbage on the roadside, plastic bags, dry leaves and scraps smouldering with orange embers and black charred patches, while a thick plume of smoke curls upward. Behind the heap, the edge of the road and a concrete roadside drain are visible, with a two-wheeler's handlebar and a rider's hand partly visible at the edge of the frame, the rider seen from behind and blurred. Hazy daylight, smoke drifting across the frame. Shot at slightly high angle on a 35 mm lens to show the burning heap in the foreground and the smoke rising over the road beyond. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://pukaarpetti.dailythanthi.com/garbage/news-68944",
-   "published": "2026-11-29T20:03:57+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 46 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "அந்தியூர் ஆசிரியரிடம் ரூ.92 லட்சத்து 78 ஆயிரம் மோசடி செய்த இளைஞர் கைது செய்யப்பட்டார். அந்தியூர், நகலூரைச் சேர்ந்த செல்வராஜ், சின்ன பருவாச்சி அரசுப் பள்ளி ஆசிரியர். பங்குச் சந்தையில் அதிக லாபம் தரும் முதலீடு குறித்து ஆன்லைனில் தேடிக்கொண்டிருந்தார். அப்போது வாட்ஸ்ஆப்பில் ஒருவர் லிங்க் அனுப்பினார். அதை நம்பிய செல்வராஜ், முதலில் ரூ.10 ஆயிரம் முதலீடு செய்தார். 2025 அக்டோபர் 16 முதல் டிசம்பர் 18 வரை மொத்தம் ரூ.92 லட்சத்து 78 ஆயிரம் முதலீடு செய்தார். கிடைத்த லாபம் ரூ.6 லட்சம் மட்டுமே. டிசம்பர் 18க்குப் பின் லிங்க் செயல்படவில்லை; பணத்தையும் எடுக்க முடியவில்லை. ஈரோடு சைபர் கிரைம் போலீசில் புகார் அளிக்கப்பட்டது. போலீசார் ஈரோடு ரயில்வே மைதானம் அருகே நின்ற நபரைப் பிடித்தனர். விசாரணையில் அவர் பவானி அருகே காடையாம்பட்டியைச் சேர்ந்த சதீஷ்குமார் (37 வயது) என்பது தெரிந்தது. பணம் எதுவும் மீட்கப்படவில்லை. நீதிமன்றத்தில் ஆஜர்படுத்தி ஈரோடு கிளைச் சிறையில் அடைத்தனர். காவலில் எடுத்து விசாரிக்கவும் சைபர் கிரைம் போலீசார் முடிவு செய்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அந்தியூர் ஆசிரியரிடம் ரூ.92 லட்சம் மோசடி: இளைஞர் கைது\n\n📰 முழு விவரம்:\nபங்குச் சந்தையில் அதிக லாபம் எனக்கூறி, அந்தியூர், நகலூரைச் சேர்ந்த சின்ன பருவாச்சி அரசுப் பள்ளி ஆசிரியர் செல்வராஜிடம் ரூ.92.78 லட்சம் மோசடி செய்யப்பட்டது. 2025 அக்டோபர் 16ஆம் தேதி ஆன்லைனில் முதலீட்டு விவரம் தேடியபோது, வாட்ஸ்ஆப்பில் ஒருவர் லிங்க் அனுப்பினார். அதை நம்பி செல்வராஜ் முதலில் ரூ.10 ஆயிரம் முதலீடு செய்தார்; ரூ.1,000 லாபம் கிடைத்தது.\n💰 2025 அக்டோபர் 16 முதல் டிசம்பர் 18 வரை மொத்தம் ரூ.92 லட்சத்து 78 ஆயிரம் முதலீடு செய்யப்பட்டது. கிடைத்த லாபம் ரூ.6 லட்சம் மட்டுமே.\n🔒 டிசம்பர் 18க்குப் பின் லிங்க் செயல்படவில்லை; பணத்தையும் எடுக்க முடியவில்லை; அந்த நபரையும் தொடர்புகொள்ள முடியவில்லை.\n📞 ஈரோடு சைபர் கிரைம் காவல் நிலையத்தில் புகார் அளிக்கப்பட்டு வழக்குப் பதிவு செய்யப்பட்டது.\n👮 ஈரோடு ரயில்வே மைதானம் அருகே நின்ற நபரைப் போலீசார் பிடித்தனர். அவர் மோசடியில் ஈடுபட்டதை ஒப்புக்கொண்டார்.\n🏠 அவர் பவானி அருகே காடையாம்பட்டியைச் சேர்ந்த சதீஷ்குமார் (37 வயது) என விசாரணையில் தெரியவந்தது. தற்போது ஈரோடு சாஸ்திரி நகரில் வசிக்கிறார்.\n⚖️ பணம் எதுவும் மீட்கப்படவில்லை. நீதிமன்றத்தில் ஆஜர்படுத்தி ஈரோடு கிளைச் சிறையில் அடைக்கப்பட்டார். காவலில் எடுத்து விசாரிக்க சைபர் கிரைம் போலீசார் முடிவு செய்துள்ளனர்.\n\nErode teacher duped Rs 92.78 lakh online stock fraud | Erode news\n📍 அந்தியூர், ஈரோடு மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Anthiyur #ErodeNews #ஈரோடு",
+   "prompts": "A police officer in khaki handcuffs a nervous‑looking young man as other officers stand guard, completing the arrest of the online fraud suspect. PLACE: The open, paved area of Erode Railway Ground, with railway tracks and a low fence visible in the background, typical of the city’s peripheral transport zones. PEOPLE: Two to three police officers in standard khaki uniforms, one kneeling to secure the suspect’s wrists, the suspect—a single male in casual clothing—faces away, his back to the camera. VEHICLES / OBJECTS: A dark‑blue police jeep parked nearby, its flashing lights off, and a metal handcuff set glinting on the officer’s hand. TIME + LIGHT + WEATHER: Daylight, clear sky, bright ambient light casting soft shadows. CAMERA: Eye‑level, 35 mm lens, medium‑wide framing to include the ground, officers and vehicle.” Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view captures the metal handcuffs clasped around the suspect’s wrists, the chain linking them to a police officer’s belt, symbolising the fraud case’s conclusion. PLACE: Same railway ground, focusing on the concrete slab where the suspect is seated on a low wall, with the railway track’s gravel edge blurred behind. PEOPLE: Only the suspect’s forearms and the officer’s gloved hand are visible; both are turned away from the camera, preserving anonymity. VEHICLES / OBJECTS: The handcuffs are the sole detailed object, shining under daylight; the police jeep’s rear bumper is faintly seen in the background. TIME + LIGHT + WEATHER: Mid‑day sun provides even illumination, no shadows obscuring the metal. CAMERA: Slightly high angle, 35 mm lens, tight close‑up to emphasize the handcuffs as the story’s key evidence. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/29/பள்ளி-ஆசிரியரிடம்-ரூ9278-லட்சம்-மோசடி-இளைஞா்-கைது",
+   "published": "2026-11-29T18:36:00.000Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 51 ('பங்குச் சந்தை முதலீட்டில் அதிக லாபம் ஈட்டலாம் எனக்கூறி பள்ளி')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795971665/erode360/mejfkulx08vehhjdbow9.jpg",
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795971670/erode360/g6w1a4m0uca9zocpsblg.jpg"
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795979066/erode360/yeffbzbjei8dcetwjntt.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1795979076/erode360/wvzaigmv1flz9sagwasl.jpg"
    ]
   }
  ]
