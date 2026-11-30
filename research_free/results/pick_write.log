@@ -1,0 +1,74 @@
+writing [N]: நீதிமன்ற மின் மோட்டரை திருடிய 3 போ் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  POCSO news: a person is named (சரவணன், சக்திவேல், கந்தன், கிரி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 31 ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); கருங்கல்பாளையம் ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); 4 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); ஆப்பக்கூடல் ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); சித்தோடு ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: a person is named (சரவணன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  hl1 (the first headline on screen) must name the place 'ஈரோடு நகரம்', e.g. 'ஈரோடு நகரம்: ...' or 'ஈரோடு நகரம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 31 ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); கருங்கல்பாளையம் ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); 47 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); 4 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); 26 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); சித்தோடு ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: a person is named (சரவணன், சக்திவேல், கந்தன், கிரி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (5s)
+proofread rejected (6 problems)
+  POCSO news: a person is named (சரவணன், சக்திவேல், கந்தன், கிரி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 3 line 1 longer than 60 characters
+  reel_script has 91 words; need 94-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 31 ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); கருங்கல்பாளையம் ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); 4 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); ஆப்பக்கூடல் ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); சித்தோடு ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (3s)
+real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%
+real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/கைது.jfif?w=1200&h=675&auto=format
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Three men arrested for stealing court's '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0232","first":"RN-414"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/நீதிமன்ற-மின்-மோட்டரை-திருடிய-3-போ்-கைது
+candidate filter: collected=1
+to write: 1 Erode district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
+filed: 1 Erode district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
