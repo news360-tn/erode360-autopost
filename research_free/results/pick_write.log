@@ -1,11 +1,11 @@
-writing [N]: ஈரோட்டில் வீட்டில் தீ விபத்து
-writing [N]: குட்காவுடன் 3 பேர் கைது
-writing [N]: மின் மோட்டாரில் ஒயர் திருட முயற்சி ஷாக் அடித்ததால் தப்பி ஓடி
+writing [N]: குண்டேரிப்பள்ளம் நீர்மட்டம் ஒரே நாளில் ஒரு அடி உயர்வு
+writing [N]: குண்டேரிபள்ளத்தில் 28 மி.மீ., மழை பதிவு
+writing [N]: நீர் திறப்பு இல்லை-ஏமாற்றிய மழை 36,510 ஏக்கர் நெல் சாகுபடி ப
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -56,163 +56,130 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (3s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (4s)
+attempt 1 groq/qwen/qwen3.8-27b: 2 problems
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நம்பியூர் ('பிற இடங்களில் பெய்த மழை விபரம் (மி.மீ.,ல்): ஈரோடு, சென்னிமலை'); பவானிசாகர் ('பிற இடங்களில் பெய்த மழை விபரம் (மி.மீ.,ல்): ஈரோடு, சென்னிமலை')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  caption must contain the exact follow line
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 135 ('கடந்தாண்டு, 135 ஏக்கரில் சாகுபடி செய்யப்பட்ட கம்பு, நடப்பாண்'); 422 ('கடந்தாண்டு, 422 ஏக்கர் சாகுபடி செய்யப்பட்டிருந்த பருத்தி, 46')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கொங்கர்பாளையம்', e.g. 'கொங்கர்பாளையம்: ...' or 'கொங்கர்பாளையம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 9 problems
-  The draft says the fire happened 'in a house' in Karungalpalayam; the article says it was at Vishwanathan's house on Pachiyappa Sandhu, which matches, but the reel_script and caption say the fire was 'in the hall'... (this part is fine) — however, the caption states the date as '29 நவம்பர்' and 'நேற்று', which is not in the article and is an invented date detail
-  The reel_script and caption say the fire happened 'நேற்று மாலை' on the caption's footer date, but the article only says 'நேற்று மாலை' without any date, so '29 நவம்பர்' is an invented date
-  The reel_script places the cow incident 'அதே நேரத்தில்' (at the same time), which is not stated in the article
-  The reel_script names the area 'பச்சியப்பா சந்தி' while the article says 'பச்சியப்பா சந்து' (minor spelling deviation of place name)
-  The reel_script and caption omit the owner's name (விஸ்வநாதன்) and the owner of the cow (குமார), which are important who-facts of the article
-  The reel_script says 'ஈரோடு தீயணைப்பு துறைக்கு மக்கள் தகவல் தெரிவித்தனர்' and 'தீயணைப்பு வீரர்கள் அங்கு வந்து' but the caption and slides say the cow was in 'புதூர்' while the article says 'ஈரோடு 46 புதூர் கருக்கம்பாளையம்', so the location is partly altered
-  The caption says the cow was in a 'கழிவுநீர் கால்வாய்' (sewage canal) which matches the article, but the slide says only 'கால்வாய்' — minor, not a fact error
-  The caption's safety line 'மின் கசிவு இருந்தால் உடனடியாக மின்சாரத்தை துண்டிக்கவும்' is advice not present in the article, an invented addition
-  The headline and slides say 'ஈரோட்டில் மின் கசிவு தீ' while the article says the cause was மின் கசிவு; this matches, but the reel_script's sentence 'ஈரோடு கருங்கல்பாளையத்தில் மின் கசிவு காரணமாக வீட்டில் தீ விபத்து நடைபெற்றது' mixes the location of the house into the city-level place, which is acceptable
-attempt 1 groq/qwen/qwen3.8-27b: 9 problems
-  fact-check: The draft says the fire happened 'in a house' in Karungalpalayam; the article says it was at Vishwanathan's house on Pachiyappa Sandhu, which matches, but the reel_script and caption say the fire was 'in the hall'... (this part is fine) — however, the caption states the date as '29 நவம்பர்' and 'நேற்று', which is not in the article and is an invented date detail
-  fact-check: The reel_script and caption say the fire happened 'நேற்று மாலை' on the caption's footer date, but the article only says 'நேற்று மாலை' without any date, so '29 நவம்பர்' is an invented date
-  fact-check: The reel_script places the cow incident 'அதே நேரத்தில்' (at the same time), which is not stated in the article
-  fact-check: The reel_script names the area 'பச்சியப்பா சந்தி' while the article says 'பச்சியப்பா சந்து' (minor spelling deviation of place name)
-  fact-check: The reel_script and caption omit the owner's name (விஸ்வநாதன்) and the owner of the cow (குமார), which are important who-facts of the article
-  fact-check: The reel_script says 'ஈரோடு தீயணைப்பு துறைக்கு மக்கள் தகவல் தெரிவித்தனர்' and 'தீயணைப்பு வீரர்கள் அங்கு வந்து' but the caption and slides say the cow was in 'புதூர்' while the article says 'ஈரோடு 46 புதூர் கருக்கம்பாளையம்', so the location is partly altered
-  fact-check: The caption says the cow was in a 'கழிவுநீர் கால்வாய்' (sewage canal) which matches the article, but the slide says only 'கால்வாய்' — minor, not a fact error
-  fact-check: The caption's safety line 'மின் கசிவு இருந்தால் உடனடியாக மின்சாரத்தை துண்டிக்கவும்' is advice not present in the article, an invented addition
-  fact-check: The headline and slides say 'ஈரோட்டில் மின் கசிவு தீ' while the article says the cause was மின் கசிவு; this matches, but the reel_script's sentence 'ஈரோடு கருங்கல்பாளையத்தில் மின் கசிவு காரணமாக வீட்டில் தீ விபத்து நடைபெற்றது' mixes the location of the house into the city-level place, which is acceptable
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  slides_spec.loc says 'பவானிசாகர், ஈரோடு மாவட்டம்' (Bhavanisagar), but the article only names Erode district; Bhavanisagar is mentioned only as a dam that did not release water, not as the location of the report
+  slides_spec.hl1 'பவானிசாகரில் நெல் சாகுபடி பாழ்' places the crop loss in Bhavanisagar, which the article does not state
+  reel_script says the 36,510 acres of paddy were ruined 'போதிய மழை பெய்யாததும், நீர் வினியோகம் இல்லாததும் இதற்கு காரணம்' - the article attributes the loss to lack of rain and water supply, which is consistent, but the reel_script also states the Bhavanisagar dam had no water supply; this is in the article, so no issue here
+  reel_script states 'கடந்தாண்டு 49,967 ஏக்கரில் நெல் சாகுபடி செய்யப்பட்டது' - correct per article; however the reel_script never mentions the 36,510 acre figure's relation to the 13,457 acre current figure, which is fine
+  slides_spec.slides third slide says 'கரும்பு: 31,493 இலிருந்து 30,665 ஏக்கராக குறைவு' - accurate per article
+  reel_script 'கேழ்வரகு 5,846 ஏக்கரிலிருந்து 10,247 ஏக்கராக அதிகரித்துள்ளது' - accurate per article
+  caption says 'கேழ்வரகு' and 'பருத்தி' figures accurately; caption's 'வரகு: 54 ஏக்கர்' is accurate
+  reel_script omits the important figures of millet (கம்பு) increase is included; no missing key fact, but the caption states '36,510 ஏக்கர் நெற்பயிர் சாகுபடி பாழானது' while the headline frames it as 'நீர் திறப்பு இல்லை' which is the article's headline - acceptable
+claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
+  fact-check: slides_spec.loc says 'பவானிசாகர், ஈரோடு மாவட்டம்' (Bhavanisagar), but the article only names Erode district; Bhavanisagar is mentioned only as a dam that did not release water, not as the location of the report
+  fact-check: slides_spec.hl1 'பவானிசாகரில் நெல் சாகுபடி பாழ்' places the crop loss in Bhavanisagar, which the article does not state
+  fact-check: reel_script says the 36,510 acres of paddy were ruined 'போதிய மழை பெய்யாததும், நீர் வினியோகம் இல்லாததும் இதற்கு காரணம்' - the article attributes the loss to lack of rain and water supply, which is consistent, but the reel_script also states the Bhavanisagar dam had no water supply; this is in the article, so no issue here
+  fact-check: reel_script states 'கடந்தாண்டு 49,967 ஏக்கரில் நெல் சாகுபடி செய்யப்பட்டது' - correct per article; however the reel_script never mentions the 36,510 acre figure's relation to the 13,457 acre current figure, which is fine
+  fact-check: slides_spec.slides third slide says 'கரும்பு: 31,493 இலிருந்து 30,665 ஏக்கராக குறைவு' - accurate per article
+  fact-check: reel_script 'கேழ்வரகு 5,846 ஏக்கரிலிருந்து 10,247 ஏக்கராக அதிகரித்துள்ளது' - accurate per article
+  fact-check: caption says 'கேழ்வரகு' and 'பருத்தி' figures accurately; caption's 'வரகு: 54 ஏக்கர்' is accurate
+  fact-check: reel_script omits the important figures of millet (கம்பு) increase is included; no missing key fact, but the caption states '36,510 ஏக்கர் நெற்பயிர் சாகுபடி பாழானது' while the headline frames it as 'நீர் திறப்பு இல்லை' which is the article's headline - acceptable
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'புன்செய்புளியம்பட்டி', e.g. 'புன்செய்புளியம்பட்டி: ...' or 'புன்செய்புளியம்பட்டி-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 98
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1666. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+real photo: no picture on the source page -> AI pictures
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.
-  The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.
-  The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.
-  The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.
-  fact-check: The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.
-  fact-check: The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.
-  fact-check: The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'புன்செய்புளியம்பட்டியில் ஒயர் திருட்டு முயற்சி' -> 'புன்செய்புளியம்பட்டியில் ஒயர் முயற்சி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  The caption's body section adds the date line '🗓️ நாள்: நேற்று (நவம்பர் 29)' — this is not a footer element per the rules; however the posting date is treated as today's date, so this is acceptable only if the article's publication date matches; the article gives no date, so the date 'நவம்பர் 29' is an unsupported claim
-  The reel_script states the house fire happened 'நேற்று மாலை' (yesterday evening) and the caption repeats it; the article only says 'நேற்று மாலை', so this matches — no issue there
-  The reel_script and slides_spec omit that the fire was in the 'ஹால்' (hall) of the house in the caption/script only partially; the script does mention ஹால், so no omission there
-  The reel_script says the cow fell into a '2 அடி ஆழ கழிவுநீர் கால்வாய்' — matches the article; no problem
-  The slides_spec 'loc' field and hl1 headline say 'கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து' — consistent with the article, no problem
-  The reel_script says the fire-fighting team left after confirming the fire was fully extinguished ('திரும்பிச் சென்றனர') — the article says they left ('கிளம்பி சென்றனர'), matching; no problem
-  The reel_script omits the fact that the cow was rescued alive from the drain only partially — it says 'உயிருடன் மீட்டனர', which is included, so no omission
-  The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான' — matches article
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: The caption's body section adds the date line '🗓️ நாள்: நேற்று (நவம்பர் 29)' — this is not a footer element per the rules; however the posting date is treated as today's date, so this is acceptable only if the article's publication date matches; the article gives no date, so the date 'நவம்பர் 29' is an unsupported claim
-  fact-check: The reel_script states the house fire happened 'நேற்று மாலை' (yesterday evening) and the caption repeats it; the article only says 'நேற்று மாலை', so this matches — no issue there
-  fact-check: The reel_script and slides_spec omit that the fire was in the 'ஹால்' (hall) of the house in the caption/script only partially; the script does mention ஹால், so no omission there
-  fact-check: The reel_script says the cow fell into a '2 அடி ஆழ கழிவுநீர் கால்வாய்' — matches the article; no problem
-  fact-check: The slides_spec 'loc' field and hl1 headline say 'கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து' — consistent with the article, no problem
-  fact-check: The reel_script says the fire-fighting team left after confirming the fire was fully extinguished ('திரும்பிச் சென்றனர') — the article says they left ('கிளம்பி சென்றனர'), matching; no problem
-  fact-check: The reel_script omits the fact that the cow was rescued alive from the drain only partially — it says 'உயிருடன் மீட்டனர', which is included, so no omission
-  fact-check: The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான' — matches article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+  The reel_script says the dam water level rose to 35 feet 'yesterday' (நேற்று), but the article only says it rose to 35 feet on 'yesterday' in the sense of the day the article covers; this is consistent, so no problem here
+  The reel_script places the dam as 'கொங்கர்பாளையம் அருகே' (near Kongarpalayam), while the article says the dam is built in Kongarpalayam village itself; 'near' is an altered location detail
+  The reel_script says the dam was built 'குண்டேரிப்பள்ளம் ஆற்றின் குறுக்கே' and the article matches, but the slides_spec 'loc' and 'hl1' attribute the location as 'கொங்கர்பாளையம்' which is consistent with the article
+  The caption says 'முழு கொள்ளளவு 42 அடி' directly after '35 அடியாக அதிகரித்தது', which is acceptable; no further mismatch found
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the dam water level rose to 35 feet 'yesterday' (நேற்று), but the article only says it rose to 35 feet on 'yesterday' in the sense of the day the article covers; this is consistent, so no problem here
+  fact-check: The reel_script places the dam as 'கொங்கர்பாளையம் அருகே' (near Kongarpalayam), while the article says the dam is built in Kongarpalayam village itself; 'near' is an altered location detail
+  fact-check: The reel_script says the dam was built 'குண்டேரிப்பள்ளம் ஆற்றின் குறுக்கே' and the article matches, but the slides_spec 'loc' and 'hl1' attribute the location as 'கொங்கர்பாளையம்' which is consistent with the article
+  fact-check: The caption says 'முழு கொள்ளளவு 42 அடி' directly after '35 அடியாக அதிகரித்தது', which is acceptable; no further mismatch found
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '3 arrested for selling Hans and gutka in'
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The draft says the fire was in Karungalpalayam, but the article says Karungalpalayam is only the locality of the house, which is near Gandhi statue; the headline and reel_script mix this up, though it is roughly consistent.
-  The reel_script says the fire was 'நேற்று மாலை' in the hall, but the article says 'hall' only as 'ஹாலில்' - acceptable; however the reel_script calls it 'ஒரு வீட்டின் ஹாலில்' which is fine.
-  The reel_script and slides_spec mention the cow rescue in the same sentence block as the house fire, mixing two separate incidents without clear separation in the slides (e.g., 'குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர்' is an incomplete, ungrammatical sentence, lacking the word 'கால்வாயில்' and a clear verb).
-  The reel_script states 'அங்கு சென்ற தீயணைப்பு வீரர்கள் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர்' - accurate, but the slide line 'தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் வீரர்கள்' is an incomplete sentence with no verb, making it unclear in Tamil.
-  The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு' and then the rescue is described; the article says the cow was 'விழுந்தது' into a drain 2 feet deep, but the slide lines 'ஈரோடு தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி' is an incomplete sentence missing the object (the cow) and the rescue result.
-  The reel_script omits the key result that the cow was rescued alive in the slide text, though the reel_script itself includes it; the slides lines for the cow rescue are ungrammatical and do not state the outcome clearly.
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: The draft says the fire was in Karungalpalayam, but the article says Karungalpalayam is only the locality of the house, which is near Gandhi statue; the headline and reel_script mix this up, though it is roughly consistent.
-  fact-check: The reel_script says the fire was 'நேற்று மாலை' in the hall, but the article says 'hall' only as 'ஹாலில்' - acceptable; however the reel_script calls it 'ஒரு வீட்டின் ஹாலில்' which is fine.
-  fact-check: The reel_script and slides_spec mention the cow rescue in the same sentence block as the house fire, mixing two separate incidents without clear separation in the slides (e.g., 'குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர்' is an incomplete, ungrammatical sentence, lacking the word 'கால்வாயில்' and a clear verb).
-  fact-check: The reel_script states 'அங்கு சென்ற தீயணைப்பு வீரர்கள் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர்' - accurate, but the slide line 'தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் வீரர்கள்' is an incomplete sentence with no verb, making it unclear in Tamil.
-  fact-check: The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு' and then the rescue is described; the article says the cow was 'விழுந்தது' into a drain 2 feet deep, but the slide lines 'ஈரோடு தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி' is an incomplete sentence missing the object (the cow) and the rescue result.
-  fact-check: The reel_script omits the key result that the cow was rescued alive in the slide text, though the reel_script itself includes it; the slides lines for the cow rescue are ungrammatical and do not state the outcome clearly.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-395"}
+images made: 2 for 'No water release, poor rain: 36,510 acre'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0926","first":"RN-398"}
 posting job started at once
-real photo: no picture on the source page -> AI pictures
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 781, Requested 417. Please try again in 11.88s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கொங்கர்பாளையம்', e.g. 'கொங்கர்பாளையம்: ...' or 'கொங்கர்பாளையம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Thief injured by electric shock while cu'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-396"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Gundaripallam records 28 mm rain; Gobi 2'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0926","first":"RN-399"}
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Electrical short circuit sparks fire in '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-397"}
+images made: 2 for 'Kundaripallam dam water level rises by o'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0926","first":"RN-400"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-water-level-rises-by-one-foot-in-a-single-day/4389985
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/no-water-supply-36510-acres-of-paddy-crop-damaged-due-to-deceptive-rains/4389983
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-records-28--rains/4389988
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates

@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-water-level-rises-by-one-foot-in-a-single-day/4389985",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/no-water-supply-36510-acres-of-paddy-crop-damaged-due-to-deceptive-rains/4389983",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-records-28--rains/4389988",
   "candidate filter: collected=3",
   "to write: 3 Erode district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -25,58 +25,71 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (3s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
@@ -85,192 +98,178 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "ஈரோட்டில் ஹான்ஸ், குட்கா விற்ற 3 பேர் கைது",
-   "english_headline": "3 arrested for selling Hans and gutka in Erode",
-   "category": "Crime & Safety",
-   "location": "Veerappanchatram, Suramp­atti and Mullampparappu, Erode district",
-   "importance": "Medium",
-   "scope": "local",
+   "tamil_headline": "நீர் திறப்பு இல்லை: 36,510 ஏக்கர் நெல் சாகுபடி பாழ்",
+   "english_headline": "No water release, poor rain: 36,510 acres of paddy in Erode district ruined",
+   "category": "Weather & Agriculture",
+   "location": "பவானிசாகர், Erode district",
+   "importance": "High",
+   "scope": "district",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "குற்றச் செய்தி",
-    "loc": "ஈரோடு",
-    "hl1": "ஈரோட்டில் குட்கா விற்ற 3 பேர் கைது",
-    "hl2": "ஹான்ஸ், கூல் லீப் பறிமுதல்",
+    "cat": "விவசாயம்",
+    "loc": "ஈரோடு மாவட்டம்",
+    "hl1": "ஈரோட்டில் 36,510 ஏக்கர் நெல் பாழ்",
+    "hl2": "மழையின்மை, நீர் இல்லை",
     "slides": [
      {
-      "title": "வீரப்பன்சத்திரம்",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "வீரப்பன்பாளையத்தில் <b>10 பாக்கெட்</b> ஹான்ஸ் வைத்திருந்த",
-       "வீரப்பன்சத்திரம் போலீசார் நடவடிக்கை",
-       "விற்பனைக்காக வைத்திருந்ததாகப் போலீசார் தெரிவித்தனர்"
+       "போதிய மழையின்மை, நீர் வினியோகம் இல்லை",
+       "<b>36,510 ஏக்கர்</b> நெற்பயிர் சாகுபடி பாழானது",
+       "காவிரி, பவானிசாகர் அணையிலும் நீர் வினியோகம் இல்லை"
       ]
      },
      {
-      "title": "சூரம்பட்டி",
+      "title": "நெல் நிலை",
       "lines": [
-       "காமராஜர் வீதி முருகன் பெட்டிக் கடையில் <b>25 பாக்கெட்</b>",
-       "பாலமுருகன், <b>48</b>, கைது",
-       "சூரம்பட்டி போலீசார் நடவடிக்கை"
+       "கடந்தாண்டு <b>49,967 ஏக்கர்</b> நெல் சாகுபடி",
+       "இந்தாண்டு தற்போது <b>13,457 ஏக்கர்</b> மட்டும்",
+       "வேளாண்மை துறை அதிகாரிகள் தகவல்"
       ]
      },
      {
-      "title": "முள்ளாம்பரப்பு",
+      "title": "பிற பயிர்கள்",
       "lines": [
-       "நெல்லை முத்து மளிகையில் ஹான்ஸ் <b>13 பாக்கெட்</b>, கூல்",
-       "விமல் <b>22 பாக்கெட்</b>, ஸ்வாகத் <b>11 பாக்கெட்</b>",
-       "ராஜ பெருமாள், <b>45</b>, தாலுகா போலீசார் கைது"
+       "மக்காச்சோளம்: 32,687 → 22,363 ஏக்கர்",
+       "கேழ்வரகு: 5,846 → 10,247 ஏக்கர்",
+       "கரும்பு: 31,493 → 30,665 ஏக்கர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஈரோட்டில் தடை செய்யப்பட்ட குட்கா பொருட்களை விற்ற மூன்று பேர் போலீசாரால் கைது செய்யப்பட்டனர். ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக 10 பாக்கெட் ஹான்ஸ் வைத்திருந்த ஜெயபாலன், 46 வயது நபரை வீரப்பன்சத்திரம் போலீசார் கைது செய்தனர். ஈரோடு காமராஜர் வீதியில் உள்ள முருகன் பெட்டிக் கடையில் 25 பாக்கெட் ஹான்ஸ் வைத்திருந்த பாலமுருகன், 48 வயது நபரை சூரம்பட்டி போலீசார் கைது செய்தனர். முள்ளாம்பரப்பில் உள்ள நெல்லை முத்து மளிகைக் கடையில் ஹான்ஸ் 13 பாக்கெட், கூல் லீப் 18 பாக்கெட், விமல் 22 பாக்கெட், ஸ்வாகத் 11 பாக்கெட் விற்பனைக்கு வைக்கப்பட்டிருந்தது. இதையடுத்து ராஜ பெருமாள், 45 வயது நபரை தாலுகா போலீசார் கைது செய்தனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஈரோட்டில் குட்கா விற்ற 3 பேர் கைது\n\n📰 முழு விவரம்:\nஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக 10 பாக்கெட் ஹான்ஸ் வைத்திருந்த ஜெயபாலன் (46 வயது), வீரப்பன்சத்திரம் போலீசாரால் கைது செய்யப்பட்டார்.\nஈரோடு காமராஜர் வீதி முருகன் பெட்டிக் கடையில் 25 பாக்கெட் ஹான்ஸ் வைத்திருந்த பாலமுருகன் (48 வயது), சூரம்பட்டி போலீசாரால் கைது செய்யப்பட்டார்.\nமுள்ளாம்பரப்பு நெல்லை முத்து மளிகையில் ஹான்ஸ் 13 பாக்கெட், கூல் லீப் 18 பாக்கெட், விமல் 22 பாக்கெட், ஸ்வாகத் 11 பாக்கெட் விற்பனைக்கு வைத்திருந்த ராஜ பெருமாள் (45 வயது), தாலுகா போலீசாரால் கைது செய்யப்பட்டார்.\n📍 இடங்கள்: வீரப்பன்பாளையம், காமராஜர் வீதி, முள்ளாம்பரப்பு\n👮 நடவடிக்கை: மூவரும் போலீசாரால் கைது\n\nErode 3 arrested for gutka Hans sale | Erode news\n📍 ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #குட்கா",
-   "prompts": "A row of tobacco packets seized by police is laid out on a wooden table inside a small Erode provision shop on a busy town street, with two Tamil Nadu police constables in khaki uniform standing behind it while a third officer writes in a notebook. Dozens of small packets of Hans and gutka, along with packets of Cool Lip, Vimal and Swagath, are stacked in neat piles on the table, and the shelves behind are stocked with loose packets, plastic bags and bottles. The shop is a narrow, dim-lit grocery front with a tin shutter pulled half-up, and a few shop customers and passers-by in shirts, trousers and sarees stand at a distance on the pavement outside, seen from behind or slightly blurred. Daylight streams in through the open shutter, with a Tamil Nadu bus and two-wheelers parked along the road. Shot at eye level, 35 mm lens, wide enough to show the shop interior, the seized packets and the officers. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a plastic bag and cardboard box full of seized tobacco product packets - Hans, gutka and Cool Lip - piled on a blue police tarpaulin on the ground outside a small Erode shop front, with a khaki-uniformed police hand, seen only from the wrist down, sorting through the packets. The packets are small, crinkled and of mixed colours, with no readable text, and a few loose sachets scatter across the cloth. Behind, slightly out of focus, a dim provision shop shutter and a concrete pavement with a two-wheeler parked nearby. Daylight, soft shadows, a dusty Erode street. Shot at close range, 35 mm lens, shallow depth of field, eye level. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977",
-   "published": "2026-11-30T06:19:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')",
+   "reel_script": "ஈரோடு மாவட்டத்தில் 36,510 ஏக்கர் நெற்பயிர் சாகுபடி பாழானது. போதிய பருவமழை பெய்யாததும், நீர் வினியோகம் இல்லாததும் இதற்குக் காரணம். காவிரியிலும் போதிய நீர்வரத்து இல்லை. பவானிசாகர் அணையிலும் நீர் வினியோகம் இல்லை. வேளாண்மை துறை அதிகாரிகள் இதைத் தெரிவித்துள்ளனர். கடந்தாண்டு மாவட்டத்தில் 49,967 ஏக்கரில் நெல் சாகுபடி செய்யப்பட்டது. இந்தாண்டு தற்போது வரை 13,457 ஏக்கர் மட்டுமே சாகுபடியாகியுள்ளது. மக்காச்சோளம் கடந்தாண்டு 32,687 ஏக்கரிலிருந்து தற்போது 22,363 ஏக்கராகக் குறைந்துள்ளது. கேழ்வரகு 5,846 ஏக்கரிலிருந்து 10,247 ஏக்கராக அதிகரித்துள்ளது. கரும்பு 31,493 ஏக்கரிலிருந்து 30,665 ஏக்கராகக் குறைந்துள்ளது. மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஈரோட்டில் நீர் திறப்பு இல்லை: 36,510 ஏக்கர் நெல் சாகுபடி பாழ்\n\n📰 முழு விவரம்:\nஈரோடு மாவட்டத்தில் போதிய மழையின்மை, நீர் வினியோகம் இல்லாததால் 36,510 ஏக்கர் நெற்பயிர் சாகுபடி பாழானது. இந்தாண்டு எதிர்பார்த்த பருவமழை பெய்யவில்லை. காவிரியிலும் போதிய நீர்வரத்து இல்லை. பவானிசாகர் அணையிலும் நீர் வினியோகம் இல்லை.\n🌾 கடந்தாண்டு 49,967 ஏக்கரில் நெல் சாகுபடி; இந்தாண்டு தற்போது வரை 13,457 ஏக்கர் மட்டுமே.\n🌽 மக்காச்சோளம்: கடந்தாண்டு 32,687 ஏக்கர்; தற்போது 22,363 ஏக்கர்.\n🌾 கேழ்வரகு: 5,846 → 10,247 ஏக்கர். கம்பு: 135 → 138 ஏக்கர். பருத்தி: 422 → 462 ஏக்கர். வரகு: 54 ஏக்கர்.\n🎋 கரும்பு: 31,493 → 30,665 ஏக்கர்.\n📞 தகவல்: வேளாண்மை துறை அதிகாரிகள்\n\nErode paddy ruined, no water release | Erode news\n📍 ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #விவசாயம்",
+   "prompts": "A vast expanse of paddy fields in Erode district stands dry and withered under a harsh sun, illustrating the crop failure. The place is a rural agricultural area near the Bhavani river, where the water level is visibly low. In the distance, a few farmers in simple shirts and trousers stand looking at the dry land, seen from behind. The fields are filled with brown, dead paddy stalks instead of green growth. The Bhavani dam structure is visible in the background with minimal water flow. The time is midday with bright, harsh daylight and clear, dry weather. The camera is positioned at eye level, 35 mm, wide enough to show the scale of the ruined fields and the dry river. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the dry, cracked earth in a paddy field in Erode district, showing the severe lack of moisture. The place is a specific plot within the 36,510 acres of ruined crop. No people are in the immediate frame, but the focus is on the withered paddy plants standing stiff and brown in the dry soil. The ground is parched and dusty, with no signs of irrigation or rain. The time is daylight, with strong shadows indicating a sunny day. The camera is slightly high, 35 mm, focusing on the texture of the dry soil and the dead crops to emphasize the agricultural loss. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/no-water-supply-36510-acres-of-paddy-crop-damaged-due-to-deceptive-rains/4389983",
+   "published": "2026-11-30T06:24:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/0e8305d96d6fce27.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/aa7d30f1af1709f1.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/318e17ad910860a2.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/05164d43f102e47a.jpg"
    ]
   },
   {
-   "tamil_headline": "புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயர் திருட்டு முயற்சி: திருடன் தப்பியோட்டம்",
-   "english_headline": "Thief injured by electric shock while cutting motor wire at Punjai Puliyampatti farm; police search on",
-   "category": "Crime & Safety",
-   "location": "Nallur Desipalayam, Punjai Puliyampatti, Erode district",
+   "tamil_headline": "குண்டேரிபள்ளத்தில் 28 மி.மீ. மழை: கோபியில் 23.40 மி.மீ.",
+   "english_headline": "Gundaripallam records 28 mm rain; Gobi 23.40 mm, Elanthakuttaimedu 23 mm, Nambiyur 21 mm across Erode district",
+   "category": "Weather & Agriculture",
+   "location": "Gundaripallam, Erode district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மழை பதிவு",
+    "loc": "குண்டேரிபள்ளம், ஈரோடு",
+    "hl1": "குண்டேரிபள்ளத்தில் 28 மி.மீ. மழை",
+    "hl2": "கோபியில் 23.40 மி.மீ.",
+    "slides": [
+     {
+      "title": "அதிகபட்ச மழை",
+      "lines": [
+       "நேற்று முன்தினம் குண்டேரிபள்ளத்தில் <b>28 மி.மீ.</b> மழை பெய்தது",
+       "ஈரோடு மாவட்டத்தில் சில நாட்களாக மழை பெய்து வருகிறது",
+       "இது மாவட்டத்தில் பதிவான அதிகபட்ச மழை"
+      ]
+     },
+     {
+      "title": "மற்ற இடங்கள்",
+      "lines": [
+       "கோபி <b>23.40 மி.மீ.</b>, எலந்தகுட்டைமேடு <b>23 மி.மீ.</b>",
+       "நம்பியூர் <b>21 மி.மீ.</b>, கவுந்தப்பாடி <b>6.80 மி.மீ.</b>",
+       "சத்தி <b>11.30 மி.மீ.</b>, கொடிவேரி <b>9.40 மி.மீ.</b>"
+      ]
+     },
+     {
+      "title": "மேலும் பதிவுகள்",
+      "lines": [
+       "வரட்டுப்பள்ளம் அணை <b>8.40 மி.மீ.</b>, பவானி <b>4.60 மி.மீ.</b>",
+       "ஈரோடு, சென்னிமலை தலா <b>1 மி.மீ.</b>",
+       "பவானிசாகர் <b>1 மி.மீ.</b>"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குண்டேரிபள்ளத்தில் நேற்று முன்தினம் அதிகபட்சமாக 28 மில்லிமீட்டர் மழை பெய்தது. ஈரோடு மாவட்டத்தில் சில நாட்களாக மழை பெய்து வருகிறது. கோபியில் 23.40 மில்லிமீட்டர் மழை பதிவானது. எலந்தகுட்டைமேட்டில் 23 மில்லிமீட்டர் மழை பெய்தது. நம்பியூரில் 21 மில்லிமீட்டர் மழை பதிவானது. சத்தியில் 11.30 மில்லிமீட்டர் மழை பெய்தது. கொடிவேரியில் 9.40 மில்லிமீட்டர் மழை பதிவானது. வரட்டுப்பள்ளம் அணையில் 8.40 மில்லிமீட்டர் மழை பெய்தது. கவுந்தப்பாடியில் 6.80 மில்லிமீட்டர் மழை பதிவானது. பவானியில் 4.60 மில்லிமீட்டர் மழை பெய்தது. ஈரோடு மற்றும் சென்னிமலையில் தலா 1 மில்லிமீட்டர் மழை பதிவானது. பவானிசாகரில் 1 மில்லிமீட்டர் மழை பெய்தது. மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌧️ குண்டேரிபள்ளத்தில் 28 மி.மீ. மழை பதிவு | கோபியில் 23.40 மி.மீ.\n\n📰 முழு விவரம்:\nஈரோடு மாவட்டத்தில் சில தினங்களாக மழை பெய்து வருகிறது. நேற்று முன்தினம் குண்டேரிபள்ளத்தில் அதிகபட்சமாக 28 மி.மீ. மழை பெய்தது.\n🌧️ பிற இடங்களில் பதிவான மழை (மி.மீ.):\nஈரோடு தலா 1, சென்னிமலை தலா 1, பவானி 4.60, கவுந்தப்பாடி 6.80, வரட்டுப்பள்ளம் அணை 8.40, கோபி 23.40, எலந்தகுட்டைமேடு 23, கொடிவேரி 9.40, நம்பியூர் 21, சத்தி 11.30, பவானிசாகர் 1.\n\nGundaripallam 28 mm rain, Gobi 23.40 mm | Erode news\n📍 குண்டேரிபள்ளம், ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Gobichettipalayam #மழை #ErodeNews",
+   "prompts": "A farmer in a white veshti and shirt stands at the edge of a wet paddy field in rural Gundaripallam, Erode district, looking over the green crop after several days of rain. Behind him the field is glistening with standing rainwater between rows of young paddy, and a narrow mud bund runs toward a line of palm trees. Dark grey monsoon clouds hang low over the flat farmland and the light is soft and diffused, late morning. A farm track of wet earth leads away, with a parked two-wheeler and a few bundles of harvested straw at the side. The camera is at eye level, 35 mm, wide enough to show the whole field, the farmer seen from behind at a distance, and the sky. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a rain gauge standing in an open farm field in Gundaripallam, Erode district, its clear measuring tube filled with rainwater up to the 28 mm mark. Wet soil, scattered paddy stalks and a few drops of water beaded on the grass surround the base, and the blurred green of sugarcane fields fills the background. Overcast daylight after rain gives soft, even light with no harsh shadows. The camera is low and close, around 35 mm, focused on the gauge and water level so the rainfall measurement is the clear story, with the farmland softly out of focus behind. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-records-28--rains/4389988",
+   "published": "2026-11-30T06:26:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/7ef2b13affc7f6b9.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/3e7870c64ef192bd.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "குண்டேரிப்பள்ளம் அணை நீர்மட்டம் ஒரே நாளில் ஒரு அடி உயர்வு",
+   "english_headline": "Kundaripallam dam water level rises by one foot in a single day after heavy rain in catchment",
+   "category": "Weather & Agriculture",
+   "location": "Kongarpalayam village, D.N.Palayam union, Gobichettipalayam taluk, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "திருட்டு முயற்சி",
-    "loc": "புன்செய்புளியம்பட்டி",
-    "hl1": "புன்செய்புளியம்பட்டியில் ஒயர் முயற்சி",
-    "hl2": "ஷாக் அடித்து திருடன்",
+    "cat": "அணை நீர்மட்டம்",
+    "loc": "கொங்கர்பாளையம், கோபி",
+    "hl1": "குண்டேரிப்பள்ளம் அணை ஒரு அடி உயர்வு",
+    "hl2": "நீர்மட்டம் 35 அடி",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "நல்லூர் தேசிபாளையம் பிரிவு பகுதியில் ஒரு தோட்டம்",
-       "27ம் தேதி இரவு ஒருவர் உள்ளே புகுந்தார்",
-       "மின் மோட்டாருக்குச் செல்லும் ஒயரை வெட்டினார்"
+       "நீர்ப்பிடிப்பு பகுதியில் பலத்த மழை பெய்தது",
+       "அணை நீர்மட்டம் ஒரே நாளில் <b>ஒரு அடி</b> உயர்ந்தது",
+       "நீர்மட்டம் தற்போது <b>35 அடி</b>"
       ]
      },
      {
-      "title": "ஷாக் அடித்தது",
+      "title": "எங்கே?",
       "lines": [
-       "கட்டர் இயந்திரம் மூலம் ஒயரை வெட்டும்போது மின்சாரம் தாக்கியது",
-       "காயமடைந்த திருடன் அங்கிருந்து தப்பி ஓடினார்",
-       "சத்தம் கேட்டு அருகிலுள்ள விவசாயிகள் வந்ததால் தப்பினார்"
+       "கொங்கர்பாளையம் கிராமம், டி.என்.பாளையம் யூனியன்",
+       "குண்டேரிப்பள்ளம் ஆற்றின் குறுக்கே அணை உள்ளது",
+       "குன்றி, விளாங்கோம்பை பகுதி மழை நீராதாரம்"
       ]
      },
      {
-      "title": "போலீஸ் நடவடிக்கை",
+      "title": "மழை அளவு",
       "lines": [
-       "தோட்ட உரிமையாளர் கணேசன் அளித்த புகாரில் வழக்குப்பதிவு",
-       "புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்தனர்",
-       "காயத்துடன் தப்பிய திருடனை போலீசார் தேடி வருகின்றனர்"
+       "நேற்று முன்தினம் இரவு <b>28 மி.மீ.</b> மழை பெய்தது",
+       "அணையின் முழு கொள்ளளவு <b>42 அடி</b>",
+       "2,498 ஏக்கர் நிலங்கள் அணை மூலம் பாசனம் பெறுகின்றன"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயரைத் திருட முயன்றவர் மின்சாரம் தாக்கி காயமடைந்து தப்பியோடினார். நல்லூர் தேசிபாளையம் பிரிவு பகுதியைச் சேர்ந்த 55 வயது கணேசனின் தோட்டத்தில் இந்த சம்பவம் நடந்தது. கடந்த 27ஆம் தேதி இரவு தோட்டத்துக்குள் புகுந்த ஒருவர், மின் மோட்டாருக்குச் செல்லும் ஒயரை கட்டர் இயந்திரம் மூலம் வெட்டினார். அப்போது மின்சாரம் தாக்கியது. காயமடைந்த அந்த நபர், சத்தம் கேட்டு அக்கம்பக்கத்து விவசாயிகள் வந்ததால் தப்பி ஓடினார். தோட்ட உரிமையாளர் கணேசன் அளித்த புகாரின்படி, புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்தனர். காயத்துடன் தப்பிய திருடனை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயர் திருட முயன்றவர் ஷாக் அடித்து தப்பியோட்டம்\n\n📰 முழு விவரம்:\nநல்லூர் தேசிபாளையம் பிரிவு பகுதியைச் சேர்ந்த 55 வயது கணேசனின் தோட்டத்தில், கடந்த 27ஆம் தேதி இரவு ஒருவர் புகுந்தார். மின் மோட்டாருக்குச் செல்லும் ஒயரை கட்டர் இயந்திரம் மூலம் வெட்டியபோது மின்சாரம் தாக்கியது. காயமடைந்த அவர், சத்தம் கேட்டு அக்கம்பக்கத்து விவசாயிகள் வந்ததால் தப்பி ஓடினார். கணேசனின் புகாரின்படி புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்து, காயத்துடன் தப்பிய திருடனைத் தேடி வருகின்றனர்.\n\n📍 இடம்: நல்லூர் தேசிபாளையம் பிரிவு, புன்செய்புளியம்பட்டி\n🗓️ நாள்: கடந்த 27ஆம் தேதி இரவு\n👮 நடவடிக்கை: புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு; திருடனைத் தேடும் பணி நடைபெறுகிறது\n\nPunjai Puliyampatti motor wire theft, thief flees after shock | Erode news\n📍 புன்செய்புளியம்பட்டி, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Punjaipuliyampatti #ErodeNews #ஈரோடு",
-   "prompts": "A cover shot of a farm field at night on the outskirts of Punjai Puliyampatti in Erode district, Tamil Nadu. Dim light from a distant street lamp and a torch beam reveals an electric motor shed beside a paddy field, with an electric pole and hanging wires. In the middle distance, two or three farmers in shirts and veshti stand together, seen from behind, lit by a torch, watching the field after hearing a noise. Paddy and sugarcane fields stretch into the darkness, with a few low trees and the faint outline of the Sathyamangalam forest hills in the background. Shot at night, eye level, 35 mm lens, wide enough to show the farm and the lone pump shed. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail shot of a cut electric wire hanging from a pump motor's junction box on a farm at night. A rusted metal cutter tool lies on the damp earth beside a torn, frayed cable end, lit by a single torch beam against a dark background of paddy stalks. Behind it, out of focus, the outline of an electric motor shed and a concrete pole. Night time, slightly high angle, 35 mm lens, shallow depth of field with no people visible. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995",
-   "published": "2026-11-30T06:30:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "குண்டேரிப்பள்ளம் அணை நீர்மட்டம் ஒரே நாளில் ஒரு அடி உயர்ந்துள்ளது. நீர்ப்பிடிப்பு பகுதியில் நேற்று முன்தினம் இரவு 28 மில்லிமீட்டர் மழை பெய்ததால் இந்த உயர்வு ஏற்பட்டது. அணையின் நீர்மட்டம் நேற்று 35 அடியாக அதிகரித்தது. கோபி அருகே டி என் பாளையம் யூனியன் கொங்கர்பாளையம் கிராமத்தில் குண்டேரிப்பள்ளம் ஆற்றின் குறுக்கே இந்த அணை கட்டப்பட்டுள்ளது. குன்றி, விளாங்கோம்பை பகுதியில் பெய்யும் மழையே அணைக்கு நீராதாரமாக உள்ளது. இடது, வலது கரை பாசனம் மூலம் 2,498 ஏக்கர் நிலங்கள் பாசனம் பெறுகின்றன. மலை, முகடுகளுக்கு நடுவே அமைந்துள்ள இந்த அணை யானை, மான், காட்டெருமை உள்ளிட்ட விலங்குகளின் குடிநீர் தேவையையும் பூர்த்தி செய்கிறது. அணையின் முழு கொள்ளளவு 42 அடி ஆகும். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💧 கோபியில் குண்டேரிப்பள்ளம் அணை நீர்மட்டம் ஒரே நாளில் ஒரு அடி உயர்வு\n\n📰 முழு விவரம்:\nநீர்ப்பிடிப்பு பகுதியில் பெய்த பலத்த மழையால் குண்டேரிப்பள்ளம் அணை நீர்மட்டம் ஒரு அடி உயர்ந்தது. நேற்று முன்தினம் இரவு 28 மி.மீ. மழை கொட்டித் தீர்த்ததால், நீர்மட்டம் நேற்று ஒரே நாளில் 35 அடியாக அதிகரித்தது. அணையின் முழு கொள்ளளவு 42 அடி ஆகும்.\n📍 இடம்: கொங்கர்பாளையம் கிராமம், டி.என்.பாளையம் யூனியன், கோபி\n💦 நீராதாரம்: குன்றி, விளாங்கோம்பை பகுதியில் பெய்யும் மழை\n🌾 பாசனம்: இடது, வலது கரை பாசனம் மூலம் 2,498 ஏக்கர் நிலங்கள் பயன்பெறுகின்றன.\n🐘 இந்த அணை யானை, மான், காட்டெருமை உள்ளிட்ட விலங்குகளின் குடிநீர் தேவையையும் பூர்த்தி செய்கிறது.\n\nKundaripallam dam water level up one foot in a day | Gobichettipalayam news\n📍 கொங்கர்பாளையம், கோபி, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Gobichettipalayam #ErodeNews #ஈரோடு",
+   "prompts": "A wide, calm view of the Kundaripallam dam in Kongarpalayam village, Gobichettipalayam taluk, Erode district, with its concrete spillway and water held high behind it after a day of heavy rain in the catchment. The reservoir is noticeably fuller than before, its surface reflecting the grey-green forest hills of the Kunri and Vilangombai catchment that rise steeply around the dam. Dark monsoon clouds are breaking up over the ridges and wet green jungle covers the slopes. On the stone edge of the bund, two or three villagers in shirts and veshti stand far off and seen from behind, looking at the rising water, while a few cattle graze on the grassy bank below. Paddy fields of the irrigated lands stretch in the distance toward the plains. Early morning daylight, soft and cool after the rain. Camera at eye level, 35 mm lens, wide enough to show the dam wall, the reservoir and the hills together. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the dam's concrete wall and spillway where the water level has climbed, with a visible wet mark on the stone showing the new height of the reservoir just above the waterline. Brown-green water flows steadily over the spillway into the Kundaripallam stream, foam and small ripples forming on the surface. Wet moss and damp earth line the edge, and the dense forest hills of the catchment blur softly in the background. A pair of wild deer or a small herd of wild animals drinks at the water's edge in the distance, seen from far. No people are close to the frame. Soft overcast daylight after rain, camera slightly high, 35 mm lens, shallow depth of field focused on the spillway and the water. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kunderipallam-water-level-rises-by-one-foot-in-a-single-day/4389985",
+   "published": "2026-11-30T06:24:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கொங்கர்பாளையம்', e.g. 'கொங்கர்பாளையம்: ...' or 'கொங்கர்பாளையம்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/9c761109ba1c4fd4.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/75e66bfd324a63de.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "ஈரோடு கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து",
-   "english_headline": "Electrical short circuit sparks fire in a house in Karungalpalayam, Erode; cow rescued from sewage canal in Erode",
-   "category": "Crime & Safety",
-   "location": "Karungalpalayam, Erode city, Erode district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Erode 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "தீ விபத்து",
-    "loc": "கருங்கல்பாளையம், ஈரோடு",
-    "hl1": "கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து",
-    "hl2": "மின் கசிவால் ஹாலில்",
-    "slides": [
-     {
-      "title": "தீ விபத்து",
-      "lines": [
-       "ஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே பச்சியப்பா சந்து",
-       "விஸ்வநாதன் வீட்டின் ஹாலில் மின் ஒயரில் தீப்பிடித்தது",
-       "காரணம்: மின் கசிவு"
-      ]
-     },
-     {
-      "title": "தீ அணைப்பு",
-      "lines": [
-       "அப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்கு தகவல் தெரிவித்தனர்",
-       "அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர்",
-       "தீயணைப்புத் துறையினர் தீ முழுமையாக அணைந்ததை உறுதி செய்தனர்"
-      ]
-     },
-     {
-      "title": "பசு மீட்பு",
-      "lines": [
-       "ஈரோடு 46 புதூர் கருக்கம்பாளையத்தை சேர்ந்த குமாரின் பசு மாடு",
-       "2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது",
-       "தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி உயிருடன் மீட்டனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "ஈரோடு கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது. ஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே உள்ள பச்சியப்பா சந்து பகுதியில் விஸ்வநாதன் வீட்டின் ஹாலில் உள்ள மின் ஒயரில் தீப்பிடித்தது. மின் கசிவு காரணமாக இந்தத் தீ விபத்து நடந்தது. அப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்குத் தகவல் தெரிவித்தனர். அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர். தீயணைப்புத் துறையினர் அங்கு சென்று தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர். இதேபோல், ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது. மாட்டால் எழுந்து வர முடியவில்லை. தகவலின்படி சென்ற ஈரோடு தீயணைப்பு நிலைய வீரர்கள் ஒரு மணி நேரம் போராடி பசு மாட்டை உயிருடன் மீட்டனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🔥 கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து\n\n📰 முழு விவரம்:\nஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே பச்சியப்பா சந்து பகுதியில் உள்ள விஸ்வநாதன் வீட்டின் ஹாலில் மின் ஒயரில் தீப்பிடித்தது. மின் கசிவு காரணமாக இந்தத் தீ விபத்து ஏற்பட்டது.\nஅப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்குத் தகவல் தெரிவித்தனர். அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர். தீயணைப்புத் துறையினர் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பினர்.\n\n🐄 ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது. ஈரோடு தீயணைப்பு நிலைய வீரர்கள் ஒரு மணி நேரம் போராடி பசு மாட்டை உயிருடன் மீட்டனர்.\n\n📍 இடம்: கருங்கல்பாளையம், ஈரோடு\n🗓️ நாள்: நேற்று மாலை\n\nErode house fire short circuit, cow rescued | Erode news\n📍 கருங்கல்பாளையம், ஈரோடு | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Karungalpalayam #ErodeNews #ஈரோடு",
-   "prompts": "A Erode fire service firefighter in uniform hauls a cow out of a shallow concrete sewage canal in Karungalpalayam, Erode, with a red fire tender parked on the narrow road behind him. The place is a narrow residential lane near the Gandhi statue in Karungalpalayam, lined with old concrete houses with tiled roofs, electric poles and overhead wires, and a dusty roadside drain. Two or three local men in shirts and veshti stand at a distance on the edge of the road, watching, seen from behind and slightly blurred. The cow is wet and muddy, its legs still pressed against the concrete edge of the canal, and a firefighter's rope or harness is looped around its body. It is early evening with soft fading daylight and a warm sky, no rain. Camera: eye level, slightly high, 35 mm lens, wide enough to show the lane, the drain, the fire tender and the houses. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an exposed electrical wire and a blackened junction box on the wall of a house hall in Karungalpalayam, Erode, where a short circuit caused a fire. The black scorch marks spread across the plaster and the cut ends of copper wires hang from a switch board near the ceiling, with a few loose wires dangling and a charred patch on the wall. In the background, out of focus, two local residents in shirts and a fire service man in khaki uniform stand in the doorway of the hall, seen from behind. The room is dim with light from a single doorway in the evening, a cement floor and a plastic chair visible, with no readable signs or labels. Camera: close-up at eye level, 35 mm, shallow depth of field, showing the damaged wiring and wall clearly. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994",
-   "published": "2026-11-30T06:30:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.; fact-check: The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.; fact-check: The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.; fact-check: The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 4 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/a2a673967beaeaf0.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/beb79fd22d1886cb.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/93d0e96d510bf2d7.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/b6ba93b0ac95c531.jpg"
    ]
   }
  ]
