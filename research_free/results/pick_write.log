@@ -1,12 +1,12 @@
-writing [N]: எலக்ட்ரீஷியனிடம் 2 கிலோ கஞ்சா பறிமுதல்
-writing [N]: மொபைல் கடையில் திருட்டு
-writing [N]: 35 மதுபாட்டில்களுடன் 3 பேர் கைது
+writing [N]: ஈரோட்டில் வீட்டில் தீ விபத்து
+writing [N]: குட்காவுடன் 3 பேர் கைது
+writing [N]: மின் மோட்டாரில் ஒயர் திருட முயற்சி ஷாக் அடித்ததால் தப்பி ஓடி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -53,187 +53,166 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): கருங்கல்பாளையம் ('இதேபோல் ஈரோடு மணல்மேடு பகுதியில், 12 மது பாட்டில்களை விற்க வ')
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the police patrol was 'near Moongilpalayam' and the article says the patrol was in Perundurai near Moongilpalayam, so the place is slightly altered but roughly consistent; however, the reel_script describes the second case as occurring 'near Engur' in a different location context, which is consistent with the article.
-  The reel_script's second case says Chennimalai police conducted the search 'near Engur' in the Sipcot area, which matches the article, but the reel_script omits that the accused (Ajay Kumar) was arrested, which is an important fact of the article.
-  The slide 'சென்னிமலை சம்பவம்' line says 'பிடிபட்டார்' (was caught) while the article describes the search and seizure; the arrest result is only mentioned in the last line, so the wording is acceptable.
-  The reel_script states Sudharsan's arrest and that ganja was seized, but the reel_script's first line 'பெருந்துறை அருகே 2 கிலோ கஞ்சாவுடன் ஒருவர் கைது செய்யப்பட்டார்' merges the headline fact with the second case, mixing two facts into one sentence in the caption's opening line.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the police patrol was 'near Moongilpalayam' and the article says the patrol was in Perundurai near Moongilpalayam, so the place is slightly altered but roughly consistent; however, the reel_script describes the second case as occurring 'near Engur' in a different location context, which is consistent with the article.
-  fact-check: The reel_script's second case says Chennimalai police conducted the search 'near Engur' in the Sipcot area, which matches the article, but the reel_script omits that the accused (Ajay Kumar) was arrested, which is an important fact of the article.
-  fact-check: The slide 'சென்னிமலை சம்பவம்' line says 'பிடிபட்டார்' (was caught) while the article describes the search and seizure; the arrest result is only mentioned in the last line, so the wording is acceptable.
-  fact-check: The reel_script states Sudharsan's arrest and that ganja was seized, but the reel_script's first line 'பெருந்துறை அருகே 2 கிலோ கஞ்சாவுடன் ஒருவர் கைது செய்யப்பட்டார்' merges the headline fact with the second case, mixing two facts into one sentence in the caption's opening line.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption needs 5 hashtags (Instagram max), has 10
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 9 problems
+  The draft says the fire happened 'in a house' in Karungalpalayam; the article says it was at Vishwanathan's house on Pachiyappa Sandhu, which matches, but the reel_script and caption say the fire was 'in the hall'... (this part is fine) — however, the caption states the date as '29 நவம்பர்' and 'நேற்று', which is not in the article and is an invented date detail
+  The reel_script and caption say the fire happened 'நேற்று மாலை' on the caption's footer date, but the article only says 'நேற்று மாலை' without any date, so '29 நவம்பர்' is an invented date
+  The reel_script places the cow incident 'அதே நேரத்தில்' (at the same time), which is not stated in the article
+  The reel_script names the area 'பச்சியப்பா சந்தி' while the article says 'பச்சியப்பா சந்து' (minor spelling deviation of place name)
+  The reel_script and caption omit the owner's name (விஸ்வநாதன்) and the owner of the cow (குமார), which are important who-facts of the article
+  The reel_script says 'ஈரோடு தீயணைப்பு துறைக்கு மக்கள் தகவல் தெரிவித்தனர்' and 'தீயணைப்பு வீரர்கள் அங்கு வந்து' but the caption and slides say the cow was in 'புதூர்' while the article says 'ஈரோடு 46 புதூர் கருக்கம்பாளையம்', so the location is partly altered
+  The caption says the cow was in a 'கழிவுநீர் கால்வாய்' (sewage canal) which matches the article, but the slide says only 'கால்வாய்' — minor, not a fact error
+  The caption's safety line 'மின் கசிவு இருந்தால் உடனடியாக மின்சாரத்தை துண்டிக்கவும்' is advice not present in the article, an invented addition
+  The headline and slides say 'ஈரோட்டில் மின் கசிவு தீ' while the article says the cause was மின் கசிவு; this matches, but the reel_script's sentence 'ஈரோடு கருங்கல்பாளையத்தில் மின் கசிவு காரணமாக வீட்டில் தீ விபத்து நடைபெற்றது' mixes the location of the house into the city-level place, which is acceptable
+attempt 1 groq/qwen/qwen3.8-27b: 9 problems
+  fact-check: The draft says the fire happened 'in a house' in Karungalpalayam; the article says it was at Vishwanathan's house on Pachiyappa Sandhu, which matches, but the reel_script and caption say the fire was 'in the hall'... (this part is fine) — however, the caption states the date as '29 நவம்பர்' and 'நேற்று', which is not in the article and is an invented date detail
+  fact-check: The reel_script and caption say the fire happened 'நேற்று மாலை' on the caption's footer date, but the article only says 'நேற்று மாலை' without any date, so '29 நவம்பர்' is an invented date
+  fact-check: The reel_script places the cow incident 'அதே நேரத்தில்' (at the same time), which is not stated in the article
+  fact-check: The reel_script names the area 'பச்சியப்பா சந்தி' while the article says 'பச்சியப்பா சந்து' (minor spelling deviation of place name)
+  fact-check: The reel_script and caption omit the owner's name (விஸ்வநாதன்) and the owner of the cow (குமார), which are important who-facts of the article
+  fact-check: The reel_script says 'ஈரோடு தீயணைப்பு துறைக்கு மக்கள் தகவல் தெரிவித்தனர்' and 'தீயணைப்பு வீரர்கள் அங்கு வந்து' but the caption and slides say the cow was in 'புதூர்' while the article says 'ஈரோடு 46 புதூர் கருக்கம்பாளையம்', so the location is partly altered
+  fact-check: The caption says the cow was in a 'கழிவுநீர் கால்வாய்' (sewage canal) which matches the article, but the slide says only 'கால்வாய்' — minor, not a fact error
+  fact-check: The caption's safety line 'மின் கசிவு இருந்தால் உடனடியாக மின்சாரத்தை துண்டிக்கவும்' is advice not present in the article, an invented addition
+  fact-check: The headline and slides say 'ஈரோட்டில் மின் கசிவு தீ' while the article says the cause was மின் கசிவு; this matches, but the reel_script's sentence 'ஈரோடு கருங்கல்பாளையத்தில் மின் கசிவு காரணமாக வீட்டில் தீ விபத்து நடைபெற்றது' mixes the location of the house into the city-level place, which is acceptable
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and caption state the shop is in 'கோபி கடைவீதி' (Gobi main bazaar) and the slides say 'கோபி கடைவீதியில்'; the article only says the owner runs the shop on கோபி கடைவீதி, which is consistent, so no issue here — however the slides_spec loc and reel_script both say 'ஒரு செல்போன் கடையில' which is fine.
-  The reel_script says the owner 'கோதண்டராமன் (39 வயது)' — the article says age 39, which matches; no issue.
-  The slide 'போலீஸ் விசாரணை' line 'கோபி போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர்' states that a case was registered (வழக்குப் பதிவு செய்து), which is not in the article; the article only says the police are investigating based on the complaint.
-  The slide line 'திருடர்களைப் பிடிக்க விசாரணை தொடர்கிறது' (investigation is continuing to catch the thieves) is an embellishment not stated in the article.
-  The slide line 'மர்ம நபர்கள் கடைக்குள் புகுந்து திருடினர்' describes the thieves entering the shop, which the article does not explicitly say; it only says the 30 phones were stolen and the shutter was half-open.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and caption state the shop is in 'கோபி கடைவீதி' (Gobi main bazaar) and the slides say 'கோபி கடைவீதியில்'; the article only says the owner runs the shop on கோபி கடைவீதி, which is consistent, so no issue here — however the slides_spec loc and reel_script both say 'ஒரு செல்போன் கடையில' which is fine.
-  fact-check: The reel_script says the owner 'கோதண்டராமன் (39 வயது)' — the article says age 39, which matches; no issue.
-  fact-check: The slide 'போலீஸ் விசாரணை' line 'கோபி போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர்' states that a case was registered (வழக்குப் பதிவு செய்து), which is not in the article; the article only says the police are investigating based on the complaint.
-  fact-check: The slide line 'திருடர்களைப் பிடிக்க விசாரணை தொடர்கிறது' (investigation is continuing to catch the thieves) is an embellishment not stated in the article.
-  fact-check: The slide line 'மர்ம நபர்கள் கடைக்குள் புகுந்து திருடினர்' describes the thieves entering the shop, which the article does not explicitly say; it only says the 30 phones were stolen and the shutter was half-open.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'புன்செய்புளியம்பட்டி', e.g. 'புன்செய்புளியம்பட்டி: ...' or 'புன்செய்புளியம்பட்டி-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 98
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  The reel_script says Sudharsan was caught after police patrolled near Moongilpalayam; the article says the patrol was on the day and place stated, consistent — but the reel_script and caption attribute the arrest and seizure of 2 kg ganja to the Perundurai police without issue; however, the slides_spec line 'கைது செய்யப்பட்டார்' for Sudharsan is supported by the article.
-  The caption says both men were arrested ('இருவரும் கைது') and the caption says Sudharsan was arrested and ganja seized, which is supported; however, the reel_script says Ajay Kumar was 'அவர் சிப்காட் நான்காவது கிராஸில் உள்ள நிறுவன விடுதியில் தங்கி பணியாற்றி வந்ததும்' — supported.
-  The reel_script and caption say Ajay Kumar was in Sipcot 'நான்காவது கிராஸில்' — the article says 'நான்கா-வது கிராஸ்' which matches.
-  The reel_script states Sudharsan was 'பிடிபட்டார்' after police patrol, article says he was caught while walking with a bag — consistent.
-  The caption states 'மூங்கில்பாளையத்தில்' and 'பெருந்துறை அருகே' — article says near Moongilpalayam, which is consistent.
-  The caption's footer date '30 நவம்பர் 2026 (நேற்று)' is excluded from review as a posting-date line, so no issue there.
-  slides_spec hl2 says 'சிப்காட்டிலும் 1.1 கிலோ' — the article says 1,100 grams, which equals 1.1 kg; consistent.
-  The reel_script says 'கோர்ட்டில் ஆஜர்படுத்தப்பட்டு, கிளை சிறையில் அடைக்கப்பட்டார்' — the article says the same, consistent.
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: The reel_script says Sudharsan was caught after police patrolled near Moongilpalayam; the article says the patrol was on the day and place stated, consistent — but the reel_script and caption attribute the arrest and seizure of 2 kg ganja to the Perundurai police without issue; however, the slides_spec line 'கைது செய்யப்பட்டார்' for Sudharsan is supported by the article.
-  fact-check: The caption says both men were arrested ('இருவரும் கைது') and the caption says Sudharsan was arrested and ganja seized, which is supported; however, the reel_script says Ajay Kumar was 'அவர் சிப்காட் நான்காவது கிராஸில் உள்ள நிறுவன விடுதியில் தங்கி பணியாற்றி வந்ததும்' — supported.
-  fact-check: The reel_script and caption say Ajay Kumar was in Sipcot 'நான்காவது கிராஸில்' — the article says 'நான்கா-வது கிராஸ்' which matches.
-  fact-check: The reel_script states Sudharsan was 'பிடிபட்டார்' after police patrol, article says he was caught while walking with a bag — consistent.
-  fact-check: The caption states 'மூங்கில்பாளையத்தில்' and 'பெருந்துறை அருகே' — article says near Moongilpalayam, which is consistent.
-  fact-check: The caption's footer date '30 நவம்பர் 2026 (நேற்று)' is excluded from review as a posting-date line, so no issue there.
-  fact-check: slides_spec hl2 says 'சிப்காட்டிலும் 1.1 கிலோ' — the article says 1,100 grams, which equals 1.1 kg; consistent.
-  fact-check: The reel_script says 'கோர்ட்டில் ஆஜர்படுத்தப்பட்டு, கிளை சிறையில் அடைக்கப்பட்டார்' — the article says the same, consistent.
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.
+  The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.
+  The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.
+  The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.
+  fact-check: The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.
+  fact-check: The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.
+  fact-check: The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says Prakash was arrested for selling liquor (விற்பனைக்காக), and the article says he was holding 11 brandy bottles for sale (விற்க வைத்திருந்த); this is fine. However, the reel_script omits that Prakash is from Chennai Perambur, which is an important fact of the article's arrest details, though the caption includes it.
-  The reel_script states that Prabhu is 45 years old and that he was arrested with 12 liquor bottles; the article supports this, but the reel_script omits that Hanifa and Prabhu's arrests were made by police, while the sentence 'அவர் கருங்கல்பாளையம் ராஜாஜிபுரத்தைச் சேர்ந்தவர் ஆவார்' is grammatically acceptable and correct.
-  slides_spec card 'போலீசாரின்' is an ungrammatical and incomplete Tamil phrase with no clear meaning as a slide title.
-  slides_spec line 'விற்பனைக்காக வைத்திருந்த மது பாட்டில்கள் கைப்பற்றப்பட்டன' is in the 'போலீசாரின்' slide and wording mixes the seizure with patrol timing, mixing two separate facts into one card.
-  The caption attributes Prakash's arrest to Chinapuram without a clear article claim and lists 'நடவடிக்கை: மதுவிலக்கு போலீசார் 3 பேரையும் கைது செய்தனர்' which is consistent, but the caption's sentence for Hanifa omits that he is from Erode Muthukumaraswamy third street as a separate fact, which is still accurate.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says Prakash was arrested for selling liquor (விற்பனைக்காக), and the article says he was holding 11 brandy bottles for sale (விற்க வைத்திருந்த); this is fine. However, the reel_script omits that Prakash is from Chennai Perambur, which is an important fact of the article's arrest details, though the caption includes it.
-  fact-check: The reel_script states that Prabhu is 45 years old and that he was arrested with 12 liquor bottles; the article supports this, but the reel_script omits that Hanifa and Prabhu's arrests were made by police, while the sentence 'அவர் கருங்கல்பாளையம் ராஜாஜிபுரத்தைச் சேர்ந்தவர் ஆவார்' is grammatically acceptable and correct.
-  fact-check: slides_spec card 'போலீசாரின்' is an ungrammatical and incomplete Tamil phrase with no clear meaning as a slide title.
-  fact-check: slides_spec line 'விற்பனைக்காக வைத்திருந்த மது பாட்டில்கள் கைப்பற்றப்பட்டன' is in the 'போலீசாரின்' slide and wording mixes the seizure with patrol timing, mixing two separate facts into one card.
-  fact-check: The caption attributes Prakash's arrest to Chinapuram without a clear article claim and lists 'நடவடிக்கை: மதுவிலக்கு போலீசார் 3 பேரையும் கைது செய்தனர்' which is consistent, but the caption's sentence for Hanifa omits that he is from Erode Muthukumaraswamy third street as a separate fact, which is still accurate.
-hl1 shortened at a natural break: 'ஈரோட்டில் 35 மது பாட்டில்களுடன் 3 பேர் கைது' -> 'ஈரோட்டில் 35 மது பாட்டில்களுடன் 3 பேர்'
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'புன்செய்புளியம்பட்டியில் ஒயர் திருட்டு முயற்சி' -> 'புன்செய்புளியம்பட்டியில் ஒயர் முயற்சி'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 real photo: no picture on the source page -> AI pictures
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  The caption's body section adds the date line '🗓️ நாள்: நேற்று (நவம்பர் 29)' — this is not a footer element per the rules; however the posting date is treated as today's date, so this is acceptable only if the article's publication date matches; the article gives no date, so the date 'நவம்பர் 29' is an unsupported claim
+  The reel_script states the house fire happened 'நேற்று மாலை' (yesterday evening) and the caption repeats it; the article only says 'நேற்று மாலை', so this matches — no issue there
+  The reel_script and slides_spec omit that the fire was in the 'ஹால்' (hall) of the house in the caption/script only partially; the script does mention ஹால், so no omission there
+  The reel_script says the cow fell into a '2 அடி ஆழ கழிவுநீர் கால்வாய்' — matches the article; no problem
+  The slides_spec 'loc' field and hl1 headline say 'கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து' — consistent with the article, no problem
+  The reel_script says the fire-fighting team left after confirming the fire was fully extinguished ('திரும்பிச் சென்றனர') — the article says they left ('கிளம்பி சென்றனர'), matching; no problem
+  The reel_script omits the fact that the cow was rescued alive from the drain only partially — it says 'உயிருடன் மீட்டனர', which is included, so no omission
+  The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான' — matches article
+claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
+  fact-check: The caption's body section adds the date line '🗓️ நாள்: நேற்று (நவம்பர் 29)' — this is not a footer element per the rules; however the posting date is treated as today's date, so this is acceptable only if the article's publication date matches; the article gives no date, so the date 'நவம்பர் 29' is an unsupported claim
+  fact-check: The reel_script states the house fire happened 'நேற்று மாலை' (yesterday evening) and the caption repeats it; the article only says 'நேற்று மாலை', so this matches — no issue there
+  fact-check: The reel_script and slides_spec omit that the fire was in the 'ஹால்' (hall) of the house in the caption/script only partially; the script does mention ஹால், so no omission there
+  fact-check: The reel_script says the cow fell into a '2 அடி ஆழ கழிவுநீர் கால்வாய்' — matches the article; no problem
+  fact-check: The slides_spec 'loc' field and hl1 headline say 'கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து' — consistent with the article, no problem
+  fact-check: The reel_script says the fire-fighting team left after confirming the fire was fully extinguished ('திரும்பிச் சென்றனர') — the article says they left ('கிளம்பி சென்றனர'), matching; no problem
+  fact-check: The reel_script omits the fact that the cow was rescued alive from the drain only partially — it says 'உயிருடன் மீட்டனர', which is included, so no omission
+  fact-check: The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான' — matches article
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Reel script and caption say 'இருவர் கைது' (two people arrested) in the opening, but the article describes two separate cases with two arrests, which is consistent; however the caption and reel say the second person was taken into custody and jailed while the article only says he was arrested and remanded to branch jail, which matches — no change needed there, so this item is withdrawn.
-  The reel_script says 'போலீசார் ரோந்து சென்றனர்' and slides say Perundurai police patrolled, but the reel_script's second case says சென்னிமலை போலீசார் 'நேற்று சோதனை நடத்தினர்' while the article places the Chennimalai police action in the SIPCOT area of Eengoor, which is consistent.
-  The caption and reel_script describe Sudharsan's arrest as made after he 'stated' he was taking ganja to sell; the article says he told police this, which is consistent.
-  Slide 3 says Ajaykumar was 'பிடிபட்டார்' at SIPCOT area under a 'சோதனை' based on information about selling ganja; the article mentions the tip-off about ganja sales, so this is consistent.
-  The slide title 'முதல் சம்பவம்' and the caption wording 'இருவரும் கைது' are consistent with the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Reel script and caption say 'இருவர் கைது' (two people arrested) in the opening, but the article describes two separate cases with two arrests, which is consistent; however the caption and reel say the second person was taken into custody and jailed while the article only says he was arrested and remanded to branch jail, which matches — no change needed there, so this item is withdrawn.
-  fact-check: The reel_script says 'போலீசார் ரோந்து சென்றனர்' and slides say Perundurai police patrolled, but the reel_script's second case says சென்னிமலை போலீசார் 'நேற்று சோதனை நடத்தினர்' while the article places the Chennimalai police action in the SIPCOT area of Eengoor, which is consistent.
-  fact-check: The caption and reel_script describe Sudharsan's arrest as made after he 'stated' he was taking ganja to sell; the article says he told police this, which is consistent.
-  fact-check: Slide 3 says Ajaykumar was 'பிடிபட்டார்' at SIPCOT area under a 'சோதனை' based on information about selling ganja; the article mentions the tip-off about ganja sales, so this is consistent.
-  fact-check: The slide title 'முதல் சம்பவம்' and the caption wording 'இருவரும் கைது' are consistent with the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '3 arrested for selling Hans and gutka in'
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The draft says the fire was in Karungalpalayam, but the article says Karungalpalayam is only the locality of the house, which is near Gandhi statue; the headline and reel_script mix this up, though it is roughly consistent.
+  The reel_script says the fire was 'நேற்று மாலை' in the hall, but the article says 'hall' only as 'ஹாலில்' - acceptable; however the reel_script calls it 'ஒரு வீட்டின் ஹாலில்' which is fine.
+  The reel_script and slides_spec mention the cow rescue in the same sentence block as the house fire, mixing two separate incidents without clear separation in the slides (e.g., 'குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர்' is an incomplete, ungrammatical sentence, lacking the word 'கால்வாயில்' and a clear verb).
+  The reel_script states 'அங்கு சென்ற தீயணைப்பு வீரர்கள் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர்' - accurate, but the slide line 'தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் வீரர்கள்' is an incomplete sentence with no verb, making it unclear in Tamil.
+  The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு' and then the rescue is described; the article says the cow was 'விழுந்தது' into a drain 2 feet deep, but the slide lines 'ஈரோடு தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி' is an incomplete sentence missing the object (the cow) and the rescue result.
+  The reel_script omits the key result that the cow was rescued alive in the slide text, though the reel_script itself includes it; the slides lines for the cow rescue are ungrammatical and do not state the outcome clearly.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The draft says the fire was in Karungalpalayam, but the article says Karungalpalayam is only the locality of the house, which is near Gandhi statue; the headline and reel_script mix this up, though it is roughly consistent.
+  fact-check: The reel_script says the fire was 'நேற்று மாலை' in the hall, but the article says 'hall' only as 'ஹாலில்' - acceptable; however the reel_script calls it 'ஒரு வீட்டின் ஹாலில்' which is fine.
+  fact-check: The reel_script and slides_spec mention the cow rescue in the same sentence block as the house fire, mixing two separate incidents without clear separation in the slides (e.g., 'குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர்' is an incomplete, ungrammatical sentence, lacking the word 'கால்வாயில்' and a clear verb).
+  fact-check: The reel_script states 'அங்கு சென்ற தீயணைப்பு வீரர்கள் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர்' - accurate, but the slide line 'தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் வீரர்கள்' is an incomplete sentence with no verb, making it unclear in Tamil.
+  fact-check: The reel_script says 'ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு' and then the rescue is described; the article says the cow was 'விழுந்தது' into a drain 2 feet deep, but the slide lines 'ஈரோடு தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி' is an incomplete sentence missing the object (the cow) and the rescue result.
+  fact-check: The reel_script omits the key result that the cow was rescued alive in the slide text, though the reel_script itself includes it; the slides lines for the cow rescue are ungrammatical and do not state the outcome clearly.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Three arrested in Erode with 35 liquor b'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0633","first":"RN-392"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-395"}
 posting job started at once
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '30 mobile phones worth Rs.1.80 lakh stol'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0633","first":"RN-393"}
+images made: 2 for 'Thief injured by electric shock while cu'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-396"}
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Electrician arrested with 2 kg ganja in '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0633","first":"RN-394"}
+images made: 2 for 'Electrical short circuit sparks fire in '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0841","first":"RN-397"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-35-bottles-of-wine-arrested/4389981
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/theft-at-mobile-shop/4389991
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electrician-has-2-kg-of-cannabis-seized/4389986
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates

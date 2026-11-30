@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-35-bottles-of-wine-arrested/4389981",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/theft-at-mobile-shop/4389991",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electrician-has-2-kg-of-cannabis-seized/4389986",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994",
   "candidate filter: collected=3",
   "to write: 3 Erode district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -25,10 +25,10 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -48,33 +48,25 @@
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (7s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
@@ -82,6 +74,16 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
@@ -89,26 +91,9 @@
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
@@ -118,172 +103,174 @@
  ],
  "stories": [
   {
-   "tamil_headline": "ஈரோட்டில் 35 மதுபாட்டில்களுடன் 3 பேர் கைது",
-   "english_headline": "Three arrested in Erode with 35 liquor bottles by excise police",
+   "tamil_headline": "ஈரோட்டில் ஹான்ஸ், குட்கா விற்ற 3 பேர் கைது",
+   "english_headline": "3 arrested for selling Hans and gutka in Erode",
    "category": "Crime & Safety",
-   "location": "Erode city, Erode district",
+   "location": "Veerappanchatram, Suramp­atti and Mullampparappu, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கைது செய்தி",
+    "cat": "குற்றச் செய்தி",
     "loc": "ஈரோடு",
-    "hl1": "ஈரோட்டில் 35 மது பாட்டில்களுடன் 3 பேர்",
-    "hl2": "மதுவிலக்கு போலீசார்",
+    "hl1": "ஈரோட்டில் குட்கா விற்ற 3 பேர் கைது",
+    "hl2": "ஹான்ஸ், கூல் லீப் பறிமுதல்",
     "slides": [
      {
-      "title": "முதல் கைது",
+      "title": "வீரப்பன்சத்திரம்",
       "lines": [
-       "சீனாபுரம் பகுதியில் ரோந்துப் பணி",
-       "11 பிராந்தி பாட்டில்கள் விற்க வைத்திருந்தவர் கைது",
-       "பிரகாஷ், <b>47</b> வயது, சென்னை பெரம்பூரைச் சேர்ந்தவர்"
+       "வீரப்பன்பாளையத்தில் <b>10 பாக்கெட்</b> ஹான்ஸ் வைத்திருந்த",
+       "வீரப்பன்சத்திரம் போலீசார் நடவடிக்கை",
+       "விற்பனைக்காக வைத்திருந்ததாகப் போலீசார் தெரிவித்தனர்"
       ]
      },
      {
-      "title": "இரண்டாவது கைது",
+      "title": "சூரம்பட்டி",
       "lines": [
-       "மணல்மேடு பகுதியில் <b>12</b> மது பாட்டில்களுடன் ஹனீபா கைது",
-       "முத்துகுமாரசாமி மூன்றாவது வீதியைச் சேர்ந்தவர்"
+       "காமராஜர் வீதி முருகன் பெட்டிக் கடையில் <b>25 பாக்கெட்</b>",
+       "பாலமுருகன், <b>48</b>, கைது",
+       "சூரம்பட்டி போலீசார் நடவடிக்கை"
       ]
      },
      {
-      "title": "மூன்றாவது கைது",
+      "title": "முள்ளாம்பரப்பு",
       "lines": [
-       "பி.பெ.அக்ரஹாரம் பகுதியில் <b>12</b> மது பாட்டில்களுடன் கைது",
-       "கருங்கல்பாளையம் ராஜாஜிபுரம் பிரபு, <b>45</b> வயது"
+       "நெல்லை முத்து மளிகையில் ஹான்ஸ் <b>13 பாக்கெட்</b>, கூல்",
+       "விமல் <b>22 பாக்கெட்</b>, ஸ்வாகத் <b>11 பாக்கெட்</b>",
+       "ராஜ பெருமாள், <b>45</b>, தாலுகா போலீசார் கைது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஈரோட்டில் 3 பேர் 35 மது பாட்டில்களுடன் கைது செய்யப்பட்டனர். நேற்று முன்தினம் சீனாபுரம் பகுதியில் மதுவிலக்கு போலீசார் ரோந்து சென்றனர். அப்போது 11 பிராந்தி பாட்டில்களை விற்பனைக்கு வைத்திருந்த பிரகாஷ், 47 வயது, கைது செய்யப்பட்டார். மலை சீனாபுரம் மாட்டுதாவணியைச் சேர்ந்த அவர் சென்னை பெரம்பூரைச் சேர்ந்தவர். இதேபோல் ஈரோடு மணல்மேடு பகுதியில் 12 மது பாட்டில்களை விற்பனைக்கு வைத்திருந்த ஹனீபா கைது செய்யப்பட்டார். அவர் ஈரோடு முத்துகுமாரசாமி மூன்றாவது வீதியைச் சேர்ந்தவர். ஈரோடு பி பெ அக்ரஹாரம் பகுதியில் 12 மதுபாட்டில்களுடன் கருங்கல்பாளையம் ராஜாஜிபுரம் பிரபு, 45 வயது, கைது செய்யப்பட்டார். மூவரையும் போலீசார் கைது செய்தனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஈரோட்டில் 35 மது பாட்டில்களுடன் 3 பேர் கைது\n\n📰 முழு விவரம்:\nஈரோடு மதுவிலக்கு போலீசார் நேற்று முன்தினம் சீனாபுரம் பகுதியில் ரோந்து சென்றனர். அப்போது 11 பிராந்தி பாட்டில்களை விற்பனைக்கு வைத்திருந்த மலை சீனாபுரம் மாட்டுதாவணியைச் சேர்ந்த பிரகாஷ், 47 வயது, கைது செய்யப்பட்டார். அவர் சென்னை பெரம்பூரைச் சேர்ந்தவர்.\nஈரோடு மணல்மேடு பகுதியில் 12 மது பாட்டில்களை விற்பனைக்கு வைத்திருந்த ஈரோடு முத்துகுமாரசாமி மூன்றாவது வீதியைச் சேர்ந்த ஹனீபா கைது செய்யப்பட்டார்.\nஈரோடு பி.பெ.அக்ரஹாரம் பகுதியில் 12 மதுபாட்டில்களுடன் கருங்கல்பாளையம் ராஜாஜிபுரம் பிரபு, 45 வயது, கைது செய்யப்பட்டார்.\n📍 இடம்: ஈரோடு, சீனாபுரம், மணல்மேடு, பி.பெ.அக்ரஹாரம்\n🗓️ நாள்: நவம்பர் 28, 2026\n👮 நடவடிக்கை: மதுவிலக்கு போலீசார் மூவரையும் கைது செய்தனர்.\n\nErode 35 liquor bottles three arrested | Erode news\n📍 ஈரோடு, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #Erode",
-   "prompts": "A pair of Tamil Nadu excise police in khaki uniform stand beside three men in shirts and veshti, seen from behind and slightly blurred, on a dusty roadside lane in Erode city, while a police officer lays out 35 brandy and liquor bottles on a folding table in the open. The lane has low concrete houses with tiled roofs, a two-wheeler parked at the edge, and a few onlookers standing far away. Daylight, slightly overcast morning. Camera at eye level, 35 mm, wide enough to show the street and the table of seized bottles. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of 35 seized liquor bottles, mostly brandy bottles with dark glass and no readable labels, arranged in neat rows on a plain wooden or metal table in a police station yard in Erode city. Khaki-uniformed police boots and sleeves visible at the edge of the frame, a concrete wall and a few plastic chairs behind. Daylight, soft neutral light. Camera slightly high, 35 mm, focus on the bottles with the police presence softly blurred in the background. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-35-bottles-of-wine-arrested/4389981",
-   "published": "2026-11-30T06:22:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "ஈரோட்டில் தடை செய்யப்பட்ட குட்கா பொருட்களை விற்ற மூன்று பேர் போலீசாரால் கைது செய்யப்பட்டனர். ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக 10 பாக்கெட் ஹான்ஸ் வைத்திருந்த ஜெயபாலன், 46 வயது நபரை வீரப்பன்சத்திரம் போலீசார் கைது செய்தனர். ஈரோடு காமராஜர் வீதியில் உள்ள முருகன் பெட்டிக் கடையில் 25 பாக்கெட் ஹான்ஸ் வைத்திருந்த பாலமுருகன், 48 வயது நபரை சூரம்பட்டி போலீசார் கைது செய்தனர். முள்ளாம்பரப்பில் உள்ள நெல்லை முத்து மளிகைக் கடையில் ஹான்ஸ் 13 பாக்கெட், கூல் லீப் 18 பாக்கெட், விமல் 22 பாக்கெட், ஸ்வாகத் 11 பாக்கெட் விற்பனைக்கு வைக்கப்பட்டிருந்தது. இதையடுத்து ராஜ பெருமாள், 45 வயது நபரை தாலுகா போலீசார் கைது செய்தனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஈரோட்டில் குட்கா விற்ற 3 பேர் கைது\n\n📰 முழு விவரம்:\nஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக 10 பாக்கெட் ஹான்ஸ் வைத்திருந்த ஜெயபாலன் (46 வயது), வீரப்பன்சத்திரம் போலீசாரால் கைது செய்யப்பட்டார்.\nஈரோடு காமராஜர் வீதி முருகன் பெட்டிக் கடையில் 25 பாக்கெட் ஹான்ஸ் வைத்திருந்த பாலமுருகன் (48 வயது), சூரம்பட்டி போலீசாரால் கைது செய்யப்பட்டார்.\nமுள்ளாம்பரப்பு நெல்லை முத்து மளிகையில் ஹான்ஸ் 13 பாக்கெட், கூல் லீப் 18 பாக்கெட், விமல் 22 பாக்கெட், ஸ்வாகத் 11 பாக்கெட் விற்பனைக்கு வைத்திருந்த ராஜ பெருமாள் (45 வயது), தாலுகா போலீசாரால் கைது செய்யப்பட்டார்.\n📍 இடங்கள்: வீரப்பன்பாளையம், காமராஜர் வீதி, முள்ளாம்பரப்பு\n👮 நடவடிக்கை: மூவரும் போலீசாரால் கைது\n\nErode 3 arrested for gutka Hans sale | Erode news\n📍 ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #குட்கா",
+   "prompts": "A row of tobacco packets seized by police is laid out on a wooden table inside a small Erode provision shop on a busy town street, with two Tamil Nadu police constables in khaki uniform standing behind it while a third officer writes in a notebook. Dozens of small packets of Hans and gutka, along with packets of Cool Lip, Vimal and Swagath, are stacked in neat piles on the table, and the shelves behind are stocked with loose packets, plastic bags and bottles. The shop is a narrow, dim-lit grocery front with a tin shutter pulled half-up, and a few shop customers and passers-by in shirts, trousers and sarees stand at a distance on the pavement outside, seen from behind or slightly blurred. Daylight streams in through the open shutter, with a Tamil Nadu bus and two-wheelers parked along the road. Shot at eye level, 35 mm lens, wide enough to show the shop interior, the seized packets and the officers. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a plastic bag and cardboard box full of seized tobacco product packets - Hans, gutka and Cool Lip - piled on a blue police tarpaulin on the ground outside a small Erode shop front, with a khaki-uniformed police hand, seen only from the wrist down, sorting through the packets. The packets are small, crinkled and of mixed colours, with no readable text, and a few loose sachets scatter across the cloth. Behind, slightly out of focus, a dim provision shop shutter and a concrete pavement with a two-wheeler parked nearby. Daylight, soft shadows, a dusty Erode street. Shot at close range, 35 mm lens, shallow depth of field, eye level. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-people-with-gutkha-arrested/4389977",
+   "published": "2026-11-30T06:19:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): திண்டல் ('ஈரோடு:ஈரோடு வீரப்பன்பாளையத்தில் விற்பனைக்காக, 10 பாக்கெட் ஹா')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/6709e0aea8dccf45.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/4989009acb249fce.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/0e8305d96d6fce27.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/aa7d30f1af1709f1.jpg"
    ]
   },
   {
-   "tamil_headline": "கோபியில் மொபைல் கடையில் 30 செல்போன்கள் திருட்டு",
-   "english_headline": "30 mobile phones worth Rs.1.80 lakh stolen from a mobile shop in Gobichettipalayam",
+   "tamil_headline": "புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயர் திருட்டு முயற்சி: திருடன் தப்பியோட்டம்",
+   "english_headline": "Thief injured by electric shock while cutting motor wire at Punjai Puliyampatti farm; police search on",
    "category": "Crime & Safety",
-   "location": "Gobichettipalayam town, Erode district",
+   "location": "Nallur Desipalayam, Punjai Puliyampatti, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "திருட்டு",
-    "loc": "கோபி",
-    "hl1": "கோபியில் மொபைல் கடையில் திருட்டு",
-    "hl2": "30 செல்போன்கள் களவு",
+    "cat": "திருட்டு முயற்சி",
+    "loc": "புன்செய்புளியம்பட்டி",
+    "hl1": "புன்செய்புளியம்பட்டியில் ஒயர் முயற்சி",
+    "hl2": "ஷாக் அடித்து திருடன்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "கோபி கடைவீதியில் செல்போன் கடையில் திருட்டு",
-       "மர்ம நபர்கள் <b>30</b> செல்போன்களை எடுத்துச் சென்றனர்",
-       "மதிப்பு <b>1.80 லட்சம்</b> ரூபாய்"
+       "நல்லூர் தேசிபாளையம் பிரிவு பகுதியில் ஒரு தோட்டம்",
+       "27ம் தேதி இரவு ஒருவர் உள்ளே புகுந்தார்",
+       "மின் மோட்டாருக்குச் செல்லும் ஒயரை வெட்டினார்"
       ]
      },
      {
-      "title": "எப்படித்",
+      "title": "ஷாக் அடித்தது",
       "lines": [
-       "கடை உரிமையாளர் கோதண்டராமன் கடையைத் திறந்தார்",
-       "ஷட்டர் பாதி திறந்த நிலையில் கிடந்தது",
-       "கடைக்குள் சென்றபோது திருட்டு தெரியவந்தது"
+       "கட்டர் இயந்திரம் மூலம் ஒயரை வெட்டும்போது மின்சாரம் தாக்கியது",
+       "காயமடைந்த திருடன் அங்கிருந்து தப்பி ஓடினார்",
+       "சத்தம் கேட்டு அருகிலுள்ள விவசாயிகள் வந்ததால் தப்பினார்"
       ]
      },
      {
       "title": "போலீஸ் நடவடிக்கை",
       "lines": [
-       "கோதண்டராமன் புகாரின்படி வழக்கு",
-       "கோபி போலீசார் விசாரணை நடத்துகின்றனர்",
-       "கடை உரிமையாளர் கோதண்டராமன், 39"
+       "தோட்ட உரிமையாளர் கணேசன் அளித்த புகாரில் வழக்குப்பதிவு",
+       "புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்தனர்",
+       "காயத்துடன் தப்பிய திருடனை போலீசார் தேடி வருகின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கோபி கடைவீதியில் உள்ள ஒரு செல்போன் கடையில் 30 செல்போன்கள் திருட்டுப் போயுள்ளன. மதிப்பு 1.80 லட்சம் ரூபாய். கோபி அருகே முத்துவேலப்பன் வீதியைச் சேர்ந்த கோதண்டராமன் (39 வயது), கோபி கடைவீதியில் செல்போன் விற்பனை மற்றும் சர்வீஸ் சென்டர் கடை நடத்தி வருகிறார். நேற்று முன்தினம் காலை அவர் கடையைத் திறக்கச் சென்றார். அப்போது ஷட்டர் பாதி திறந்த நிலையில் கிடந்தது. கடைக்குள் சென்று பார்த்தபோது செல்போன்கள் களவு போயிருப்பது தெரியவந்தது. கோதண்டராமனின் புகாரின்படி கோபி போலீசார் விசாரணை நடத்துகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கோபியில் மொபைல் கடையில் 30 செல்போன்கள் திருட்டு: 1.80 லட்சம் ரூபாய் மதிப்பு\n\n📰 முழு விவரம்:\nகோபி அருகே முத்துவேலப்பன் வீதியைச் சேர்ந்த கோதண்டராமன் (39 வயது), கோபி கடைவீதியில் செல்போன் விற்பனை மற்றும் சர்வீஸ் சென்டர் கடை நடத்தி வருகிறார்.\nநேற்று முன்தினம் காலை கடையைத் திறக்கச் சென்றபோது ஷட்டர் பாதி திறந்த நிலையில் கிடந்தது.\nகடைக்குள் சென்று பார்த்தபோது 1.80 லட்சம் ரூபாய் மதிப்புள்ள 30 செல்போன்களை மர்ம நபர்கள் திருடிச் சென்றிருப்பது தெரியவந்தது.\nகோதண்டராமனின் புகாரின்படி கோபி போலீசார் விசாரணை நடத்துகின்றனர்.\n\n📍 இடம்: கோபி கடைவீதி, ஈரோடு மாவட்டம்\n🗓️ நாள்: நேற்று முன்தினம் (நவ. 28, 2026) காலை\n👮 நடவடிக்கை: கோபி போலீசார் விசாரணை\n\nGobichettipalayam mobile shop theft 30 phones | Erode news\n📍 கோபி, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Gobichettipalayam #திருட்டு #ErodeNews",
-   "prompts": "A mobile phone shop on the Gobichettipalayam shopping street has its metal roller shutter pulled only half-way up in the early morning, a clear sign of a break-in. The shop owner, a man in his late thirties in a plain shirt and trousers, stands near the half-raised shutter with his back to the camera, looking inside. Around the shopfront are typical Tamil Nadu town-street scenes: a few two-wheelers parked at the kerb, a faded shop board with its lettering left blank, and a dusty street with morning sunlight falling on the pavement. The shutter's bottom edge and the dark gap beneath it are the focus, with the metal grille bars and the lock hanging loose. Daylight, early morning, soft warm light. Camera at eye level, 35 mm lens, wide enough to show the shopfront and the street. No readable text, signboards or logos. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of the inside of a mobile phone shop after a theft: a glass display counter and wooden shelves with several empty spaces where mobile phones once sat, scattered empty phone cardboard boxes and loose cables on the counter. The bare shelves and gaps tell the story of thirty phones taken. Faint morning light enters through the half-open shutter at the front of the shop, casting a pale stripe across the floor and counter. A police officer in khaki uniform stands at the edge of the frame, seen from behind, examining the counter. Tamil Nadu town shop interior, dusty tiled floor, a few hanging wires on the wall. Camera slightly high, 35 mm macro-like close framing, shallow depth of field. No readable text, brand names, product labels or faces. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/theft-at-mobile-shop/4389991",
-   "published": "2026-11-30T06:27:00+05:30",
+   "reel_script": "புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயரைத் திருட முயன்றவர் மின்சாரம் தாக்கி காயமடைந்து தப்பியோடினார். நல்லூர் தேசிபாளையம் பிரிவு பகுதியைச் சேர்ந்த 55 வயது கணேசனின் தோட்டத்தில் இந்த சம்பவம் நடந்தது. கடந்த 27ஆம் தேதி இரவு தோட்டத்துக்குள் புகுந்த ஒருவர், மின் மோட்டாருக்குச் செல்லும் ஒயரை கட்டர் இயந்திரம் மூலம் வெட்டினார். அப்போது மின்சாரம் தாக்கியது. காயமடைந்த அந்த நபர், சத்தம் கேட்டு அக்கம்பக்கத்து விவசாயிகள் வந்ததால் தப்பி ஓடினார். தோட்ட உரிமையாளர் கணேசன் அளித்த புகாரின்படி, புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்தனர். காயத்துடன் தப்பிய திருடனை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 புன்செய்புளியம்பட்டியில் மின் மோட்டார் ஒயர் திருட முயன்றவர் ஷாக் அடித்து தப்பியோட்டம்\n\n📰 முழு விவரம்:\nநல்லூர் தேசிபாளையம் பிரிவு பகுதியைச் சேர்ந்த 55 வயது கணேசனின் தோட்டத்தில், கடந்த 27ஆம் தேதி இரவு ஒருவர் புகுந்தார். மின் மோட்டாருக்குச் செல்லும் ஒயரை கட்டர் இயந்திரம் மூலம் வெட்டியபோது மின்சாரம் தாக்கியது. காயமடைந்த அவர், சத்தம் கேட்டு அக்கம்பக்கத்து விவசாயிகள் வந்ததால் தப்பி ஓடினார். கணேசனின் புகாரின்படி புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு செய்து, காயத்துடன் தப்பிய திருடனைத் தேடி வருகின்றனர்.\n\n📍 இடம்: நல்லூர் தேசிபாளையம் பிரிவு, புன்செய்புளியம்பட்டி\n🗓️ நாள்: கடந்த 27ஆம் தேதி இரவு\n👮 நடவடிக்கை: புன்செய்புளியம்பட்டி போலீசார் வழக்குப் பதிவு; திருடனைத் தேடும் பணி நடைபெறுகிறது\n\nPunjai Puliyampatti motor wire theft, thief flees after shock | Erode news\n📍 புன்செய்புளியம்பட்டி, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Punjaipuliyampatti #ErodeNews #ஈரோடு",
+   "prompts": "A cover shot of a farm field at night on the outskirts of Punjai Puliyampatti in Erode district, Tamil Nadu. Dim light from a distant street lamp and a torch beam reveals an electric motor shed beside a paddy field, with an electric pole and hanging wires. In the middle distance, two or three farmers in shirts and veshti stand together, seen from behind, lit by a torch, watching the field after hearing a noise. Paddy and sugarcane fields stretch into the darkness, with a few low trees and the faint outline of the Sathyamangalam forest hills in the background. Shot at night, eye level, 35 mm lens, wide enough to show the farm and the lone pump shed. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail shot of a cut electric wire hanging from a pump motor's junction box on a farm at night. A rusted metal cutter tool lies on the damp earth beside a torn, frayed cable end, lit by a single torch beam against a dark background of paddy stalks. Behind it, out of focus, the outline of an electric motor shed and a concrete pole. Night time, slightly high angle, 35 mm lens, shallow depth of field with no people visible. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/thief-escapes-after-attempting-to-steal-wire-from-electric-motor/4389995",
+   "published": "2026-11-30T06:30:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/160aedf37271870a.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/2a231db847ecd032.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/9c761109ba1c4fd4.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/75e66bfd324a63de.jpg"
    ]
   },
   {
-   "tamil_headline": "பெருந்துறையில் 2 கிலோ கஞ்சாவுடன் எலக்ட்ரீஷியன் கைது",
-   "english_headline": "Electrician arrested with 2 kg ganja in Perundurai; another man held in Chennimalai with 1.1 kg ganja",
+   "tamil_headline": "ஈரோடு கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து",
+   "english_headline": "Electrical short circuit sparks fire in a house in Karungalpalayam, Erode; cow rescued from sewage canal in Erode",
    "category": "Crime & Safety",
-   "location": "Perundurai, Erode district",
-   "importance": "High",
-   "scope": "",
+   "location": "Karungalpalayam, Erode city, Erode district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போதைப் பொருள்",
-    "loc": "பெருந்துறை",
-    "hl1": "பெருந்துறையில் 2 கிலோ கஞ்சா பறிமுதல்",
-    "hl2": "எலக்ட்ரீஷியன் கைது",
+    "cat": "தீ விபத்து",
+    "loc": "கருங்கல்பாளையம், ஈரோடு",
+    "hl1": "கருங்கல்பாளையத்தில் வீட்டில் தீ விபத்து",
+    "hl2": "மின் கசிவால் ஹாலில்",
     "slides": [
      {
-      "title": "பெருந்துறை சம்பவம்",
+      "title": "தீ விபத்து",
       "lines": [
-       "மூங்கில்பாளையம் அருகே போலீசார் ரோந்தில் பிடித்தனர்",
-       "சாணார்பாளையம் சுதர்சன், <b>20 வயது</b>, கையில் பையுடன் சென்றார்",
-       "பையில் <b>2 கிலோ</b> கஞ்சா இருந்தது"
+       "ஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே பச்சியப்பா சந்து",
+       "விஸ்வநாதன் வீட்டின் ஹாலில் மின் ஒயரில் தீப்பிடித்தது",
+       "காரணம்: மின் கசிவு"
       ]
      },
      {
-      "title": "கைது நடவடிக்கை",
+      "title": "தீ அணைப்பு",
       "lines": [
-       "விஜயமங்கலம் பகுதியில் கஞ்சா விற்கக் கொண்டு சென்றதாக",
-       "சுதர்சன் கைது செய்யப்பட்டார்",
-       "கஞ்சா பறிமுதல் செய்யப்பட்டது"
+       "அப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்கு தகவல் தெரிவித்தனர்",
+       "அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர்",
+       "தீயணைப்புத் துறையினர் தீ முழுமையாக அணைந்ததை உறுதி செய்தனர்"
       ]
      },
      {
-      "title": "சென்னிமலை சம்பவம்",
+      "title": "பசு மீட்பு",
       "lines": [
-       "ஈங்கூர் சிப்காட் பகுதியில் கஞ்சா விற்பனை தகவலின்படி சோதனை",
-       "பீஹாரைச் சேர்ந்த அஜய்குமார், <b>26 வயது</b>, பிடிபட்டார்",
-       "<b>1,100 கிராம்</b> கஞ்சா பறிமுதல், கோர்ட்டில் ஆஜர்"
+       "ஈரோடு 46 புதூர் கருக்கம்பாளையத்தை சேர்ந்த குமாரின் பசு மாடு",
+       "2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது",
+       "தீயணைப்பு வீரர்கள் ஒரு மணி நேரம் போராடி உயிருடன் மீட்டனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "பெருந்துறை அருகே 2 கிலோ கஞ்சாவுடன் ஒருவர் கைது செய்யப்பட்டார். நேற்று மதியம் பெருந்துறை போலீசார் மூங்கில்பாளையம் அருகே ரோந்து சென்றனர். அப்போது கையில் பையுடன் நடந்து வந்த சாணார்பாளையத்தைச் சேர்ந்த சுதர்சன், 20 வயது, என்பவரை போலீசார் பிடித்து விசாரித்தனர். பையை சோதனை செய்ததில் 2 கிலோ கஞ்சா இருந்தது. எலக்ட்ரீஷியனான அவர், விஜயமங்கலம் பகுதியில் கஞ்சா விற்க கொண்டு செல்வதாக தெரிவித்தார். போலீசார் சுதர்சனை கைது செய்து கஞ்சாவை பறிமுதல் செய்தனர். மற்றொரு சம்பவத்தில், சென்னிமலை போலீசார் ஈங்கூர் அருகே சிப்காட் பகுதியில் சோதனை நடத்தினர். கஞ்சா விற்பதாகக் கிடைத்த தகவலின்படி இந்தச் சோதனை நடைபெற்றது. பீஹார் மாநிலத்தைச் சேர்ந்த அஜய்குமார், 26 வயது, என்பவரிடம் 1,100 கிராம் கஞ்சா பறிமுதல் செய்யப்பட்டது. அவர் அதே நிறுவனத்தில் பணியாற்றுவதும் தெரியவந்தது. அவரை கைது செய்து கோர்ட்டில் ஆஜர்படுத்திய பின் கிளை சிறையில் அடைத்தனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 பெருந்துறையில் 2 கிலோ கஞ்சாவுடன் எலக்ட்ரீஷியன் கைது\n\n📰 முழு விவரம்:\nபெருந்துறை, மூங்கில்பாளையம் அருகே நேற்று மதியம் ரோந்து சென்ற போலீசார், கையில் பையுடன் நடந்து வந்த சாணார்பாளையத்தைச் சேர்ந்த சுதர்சன், 20 வயது, என்பவரைப் பிடித்தனர். பையில் 2 கிலோ கஞ்சா இருந்தது. விஜயமங்கலம் பகுதியில் விற்பனைக்குக் கொண்டு செல்வதாக அவர் தெரிவித்தார். அவர் கைது செய்யப்பட்டு கஞ்சா பறிமுதல் செய்யப்பட்டது.\nசென்னிமலை யூனியன் ஈங்கூர் அருகே சிப்காட் பகுதியில் கஞ்சா விற்பனை தகவலின்படி நேற்று நடந்த சோதனையில், பீஹார் மாநிலத்தைச் சேர்ந்த அஜய்குமார், 26 வயது, என்பவரிடம் 1,100 கிராம் கஞ்சா பறிமுதல் செய்யப்பட்டது. சிப்காட் நான்காவது கிராஸில் உள்ள நிறுவன விடுதியில் தங்கி அதே நிறுவனத்தில் பணியாற்றுவதும் தெரியவந்தது. அவர் கைது செய்யப்பட்டு கோர்ட்டில் ஆஜர்படுத்தப்பட்டு கிளை சிறையில் அடைக்கப்பட்டார்.\n\nPerundurai ganja seizure 2 kg electrician arrested | Erode news\n📍 பெருந்துறை, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Perundurai #ErodeNews #ஈரோடு",
-   "prompts": "A Tamil Nadu police constable in khaki uniform stands beside a young man in a plain shirt, seen from behind, as a cloth bag is opened on a plain table in a roadside patrol spot near Perundurai in Erode district. Several packets of dry green ganja are spread out on the table, and the bag sits next to them. The setting is a quiet village road edge with a few two-wheelers parked at the side, a row of low tiled houses, and palm trees in the background. Two more police in khaki stand nearby, seen from the back at a distance. The light is bright afternoon daylight with soft shadows, and the scene is shot at eye level with a 35 mm lens, wide enough to show the road and houses around the table. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a seized cloth bag and several packets of dry green ganja arranged on a metal police table, with a khaki-sleeved hand resting near them in an industrial estate setting in Chennimalai, Erode district. Behind the table, a blurred view of a factory shed with a corrugated roof and a worker's hostel building with a few plastic water drums stacked outside. The packets look like small bundles of about one kilogram in total, and the bag is open, showing the dry leaves inside. Afternoon daylight falls across the table, the background is softly out of focus, and the shot is taken at slightly high eye level with a 35 mm lens focused on the contraband. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electrician-has-2-kg-of-cannabis-seized/4389986",
-   "published": "2026-11-30T06:25:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The reel_script says the police patrol was 'near Moongilpalayam' and the article says the patrol was in Perundurai near Moongilpalayam, so the place is slightly altered but roughly consistent; however, the reel_script describes the second case as occurring 'near Engur' in a different location context, which is consistent with the article.; fact-check: The reel_script's second case says Chennimalai police conducted the search 'near Engur' in the Sipcot area, which matches the article, but the reel_script omits that the accused (Ajay Kumar) was arrested, which is an important fact of the article.; fact-check: The slide 'சென்னிமலை சம்பவம்' line says 'பிடிபட்டார்' (was caught) while the article describes the search and seizure; the arrest result is only mentioned in the last line, so the wording is acceptable.; fact-check: The reel_script states Sudharsan's arrest and that ganja was seized, but the reel_script's first line 'பெருந்துறை அருகே 2 கிலோ கஞ்சாவுடன் ஒருவர் கைது செய்யப்பட்டார்' merges the headline fact with the second case, mixing two facts into one sentence in the caption's opening line.",
+   "reel_script": "ஈரோடு கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது. ஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே உள்ள பச்சியப்பா சந்து பகுதியில் விஸ்வநாதன் வீட்டின் ஹாலில் உள்ள மின் ஒயரில் தீப்பிடித்தது. மின் கசிவு காரணமாக இந்தத் தீ விபத்து நடந்தது. அப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்குத் தகவல் தெரிவித்தனர். அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர். தீயணைப்புத் துறையினர் அங்கு சென்று தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பிச் சென்றனர். இதேபோல், ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது. மாட்டால் எழுந்து வர முடியவில்லை. தகவலின்படி சென்ற ஈரோடு தீயணைப்பு நிலைய வீரர்கள் ஒரு மணி நேரம் போராடி பசு மாட்டை உயிருடன் மீட்டனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔥 கருங்கல்பாளையத்தில் வீட்டில் மின் கசிவால் தீ விபத்து\n\n📰 முழு விவரம்:\nஈரோடு கருங்கல்பாளையம், காந்தி சிலை அருகே பச்சியப்பா சந்து பகுதியில் உள்ள விஸ்வநாதன் வீட்டின் ஹாலில் மின் ஒயரில் தீப்பிடித்தது. மின் கசிவு காரணமாக இந்தத் தீ விபத்து ஏற்பட்டது.\nஅப்பகுதியினர் ஈரோடு தீயணைப்பு துறைக்குத் தகவல் தெரிவித்தனர். அங்கிருந்தவர்கள் விரைந்து செயல்பட்டு தீயை அணைத்தனர். தீயணைப்புத் துறையினர் தீ முழுமையாக அணைக்கப்பட்டதை உறுதி செய்த பின் திரும்பினர்.\n\n🐄 ஈரோடு 46 புதூர் கருக்கம்பாளையத்தைச் சேர்ந்த குமாருக்குச் சொந்தமான பசு மாடு 2 அடி ஆழ கழிவுநீர் கால்வாயில் விழுந்தது. ஈரோடு தீயணைப்பு நிலைய வீரர்கள் ஒரு மணி நேரம் போராடி பசு மாட்டை உயிருடன் மீட்டனர்.\n\n📍 இடம்: கருங்கல்பாளையம், ஈரோடு\n🗓️ நாள்: நேற்று மாலை\n\nErode house fire short circuit, cow rescued | Erode news\n📍 கருங்கல்பாளையம், ஈரோடு | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Karungalpalayam #ErodeNews #ஈரோடு",
+   "prompts": "A Erode fire service firefighter in uniform hauls a cow out of a shallow concrete sewage canal in Karungalpalayam, Erode, with a red fire tender parked on the narrow road behind him. The place is a narrow residential lane near the Gandhi statue in Karungalpalayam, lined with old concrete houses with tiled roofs, electric poles and overhead wires, and a dusty roadside drain. Two or three local men in shirts and veshti stand at a distance on the edge of the road, watching, seen from behind and slightly blurred. The cow is wet and muddy, its legs still pressed against the concrete edge of the canal, and a firefighter's rope or harness is looped around its body. It is early evening with soft fading daylight and a warm sky, no rain. Camera: eye level, slightly high, 35 mm lens, wide enough to show the lane, the drain, the fire tender and the houses. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an exposed electrical wire and a blackened junction box on the wall of a house hall in Karungalpalayam, Erode, where a short circuit caused a fire. The black scorch marks spread across the plaster and the cut ends of copper wires hang from a switch board near the ceiling, with a few loose wires dangling and a charred patch on the wall. In the background, out of focus, two local residents in shirts and a fire service man in khaki uniform stand in the doorway of the hall, seen from behind. The room is dim with light from a single doorway in the evening, a cement floor and a plastic chair visible, with no readable signs or labels. Camera: close-up at eye level, 35 mm, shallow depth of field, showing the damaged wiring and wall clearly. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/fire-breaks-out-at-house-in-erode/4389994",
+   "published": "2026-11-30T06:30:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The article gives no district name for Karungalpalayam; the draft's headline and slides_spec 'loc' say it is in Erode, which the article supports, so this is fine. However, the reel_script says the house was in 'ஈரோடு கருங்கல்பாளையம்' and the caption says it was in 'கருங்கல்பாளையத்தில' — consistent with article.; fact-check: The reel_script's first sentence 'வீட்டில் மின் கசிவால் தீ விபத்து ஏற்பட்டது' attributes the fire to a short circuit, which the article states, so no problem there.; fact-check: The caption's 🗓️ line says 'நேற்று மாலை' (yesterday evening), but the article says the fire happened 'நேற்று மாலை' only for the house fire; the cow rescue has no time given, and the caption and reel_script place the cow rescue under the same timing context without the article stating it, which is an invented timing link.; fact-check: The caption's English line 'Erode house fire short circuit, cow rescued | Erode news' is an English tag not in the article, which is a non-footer addition inside the caption body rather than an allowed footer element.",
    "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 4 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/b1dac15416d6b75a.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/77397175dd95bf8e.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/a2a673967beaeaf0.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261130/beb79fd22d1886cb.jpg"
    ]
   }
  ]
