@@ -3,97 +3,261 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/நீதிமன்ற-மின்-மோட்டரை-திருடிய-3-போ்-கைது",
-  "candidate filter: collected=1",
-  "to write: 1 Erode district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Erode; time left 79 min",
+  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/சென்னிமலை-அருகே-கஞ்சா-பறிமுதல்-ஒருவா்-கைது",
+  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/செம்மண்-கடத்திய-டிப்பா்-லாரி-பறிமுதல்",
+  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/உள்ளாட்சி-அமைப்புகளுக்கு-போதிய-நிதி-ஒதுக்கக்-கோரிஅந்தியூரில்-மாா்க்சிஸ்ட்-கம்யூனிஸ்ட்-கட்சி-ஆா்ப்பாட்டம்",
+  "candidate filter: collected=3",
+  "to write: 3 Erode district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Erode; time left 79 min",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero",
   "try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
-  "filed: 1 Erode district stories (target 1), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "filed: 3 Erode district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/openai/gpt-oss-120b (5s)",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/openai/gpt-oss-120b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "நீதிமன்ற மின் மோட்டரை திருடிய 3 பேர் ஈரோட்டில் கைது",
-   "english_headline": "Three men arrested for stealing court's electric motor in Erode",
+   "tamil_headline": "அந்தியூர் அருகே அனுமதியின்றி செம்மண் கடத்திய டிப்பர் லாரி பறிமுதல்",
+   "english_headline": "Tipper lorry seized near Anthiyur for illegally smuggling red soil; driver fled",
    "category": "Crime & Safety",
-   "location": "Erode city, Erode district",
+   "location": "Ka. Mettur, Anthiyur, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கைது",
-    "loc": "ஈரோடு மாநகர்",
-    "hl1": "ஈரோடு நீதிமன்ற மின் மோட்டார் திருட்டு",
-    "hl2": "3 பேர் கைது",
+    "cat": "செம்மண் கடத்தல்",
+    "loc": "அந்தியூர்",
+    "hl1": "அந்தியூர் அருகே செம்மண் லாரி பறிமுதல்",
+    "hl2": "ஓட்டுநர் தப்பியோட்டம்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டார் திருட்டு",
-       "திங்கள்கிழமை மாலை வேனில் பொருட்கள் எடுத்தனர்",
-       "காவலாளி சரவணன் சத்தம் போட்டு பிடித்தார்"
+       "அனுமதியின்றி <b>3 யூனிட்</b> செம்மண் கடத்திய டிப்பர் லாரி பறிமுதல்",
+       "ஞாயிற்றுக்கிழமை இரவு வாகனத் தணிக்கையில் பிடிபட்டது",
+       "ஓட்டுநர் ராஜா (44 வயது) லாரியில் இருந்து இறங்கித் தப்பினார்"
       ]
      },
      {
-      "title": "யார் கைது?",
+      "title": "எங்கே?",
       "lines": [
-       "சக்திவேல் (30 வயது), கந்தன் (47 வயது), கிரி (26 வயது)",
-       "3 பேரும் போலீசாரால் கைது செய்யப்பட்டனர்",
-       "ஈரோடு வடக்கு காவல் நிலையத்தில் ஒப்படைப்பு"
+       "அந்தியூரை அடுத்த க.மேட்டூரில் கடத்தல் நடந்ததாகத் தகவல்",
+       "மைக்கேல்பாளையம் செல்லும் சாலையில் சோதனை",
+       "அந்தியூர் வட்டாட்சியர் தலைமையில் வருவாய்த் துறையினர்"
       ]
      },
      {
-      "title": "மேலும் விவரம்",
+      "title": "அடுத்து என்ன?",
       "lines": [
-       "2 ஹெச்.பி. மின் மோட்டார் திருடப்பட்டது",
-       "நீதிமன்றத்தில் வழக்கு விசாரணைக்கு வந்தபோது திருட்டு",
-       "போலீசார் விசாரணை தொடர்கிறது"
+       "லாரி பறிமுதல் செய்யப்பட்டது",
+       "தப்பியோடிய ஓட்டுநர் ராஜாவை போலீசார் தேடி வருகின்றனர்",
+       "அந்தியூர் போலீசார் புகாரின்பேரில் வழக்கு நடவடிக்கை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஈரோடு நீதிமன்ற வளாகத்தில் மின் மோட்டாரைத் திருடிய 3 பேர் போலீசாரால் கைது செய்யப்பட்டனர். திங்கள்கிழமை மாலை, நீதிமன்றத்தின் வெளிப்புற கதவு முன்பாக வேன் ஒன்று நின்றது. அதில் 2 ஹெச்.பி மின் மோட்டார், தண்ணீர் தொட்டி இரும்பு மூடி, இரும்பு சுத்தி, கம்பி ஆகியவற்றை 3 பேர் எடுத்து வைத்துக்கொண்டிருந்தனர். இதைப் பார்த்த காவலாளி சரவணன் சத்தம் போட்டார். நீதிமன்ற அலுவலக உதவியாளர்கள் கோபிநாத், பரத் ஆகியோரின் உதவியுடன் 3 பேரையும் பிடித்து, வேன் மற்றும் திருடப்பட்ட பொருட்களுடன் ஈரோடு வடக்கு காவல் நிலையத்தில் ஒப்படைத்தார். விசாரணையில் சக்திவேல் (30 வயது), கந்தன் (47 வயது), கிரி (26 வயது) ஆகிய 3 பேரும் கைது செய்யப்பட்டனர். ஒரு வழக்கு விசாரணைக்காக நீதிமன்றத்துக்கு வந்தபோது, மோட்டார் அறையில் யாரும் இல்லை என்பதை அறிந்து திருடியதை 3 பேரும் ஒப்புக்கொண்டனர். போலீசார் விசாரணை தொடர்கிறது. மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஈரோடு நீதிமன்ற மின் மோட்டாரைத் திருடிய 3 பேர் கைது\n\n📰 முழு விவரம்:\nஈரோடு சம்பத் நகர் ஒருங்கிணைந்த மாவட்ட நீதிமன்ற வளாகத்தில் நின்ற வேனில், நீதிமன்றத்துக்கு சொந்தமான 2 ஹெச்.பி. மின் மோட்டார் உள்ளிட்ட பொருட்களை 3 பேர் எடுத்து வைத்துக்கொண்டிருந்தனர்.\nகாவலாளி சரவணன் சத்தம் போட்டு, நீதிமன்ற அலுவலக உதவியாளர்களான கோபிநாத், பரத் ஆகியோரின் உதவியுடன் 3 பேரையும் பிடித்தார்.\nவேன், திருடப்பட்ட பொருட்களுடன் ஈரோடு வடக்கு காவல் நிலையத்தில் ஒப்படைக்கப்பட்டது.\nவிசாரணையில் சக்திவேல் (30 வயது), கந்தன் (47 வயது), கிரி (26 வயது) ஆகிய 3 பேரும் கைது செய்யப்பட்டனர்.\n\n👮 நடவடிக்கை: 3 பேர் கைது; போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n\nErode court electric motor theft, 3 arrested | Erode news\n📍 ஈரோடு மாநகர், ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு #Crime",
-   "prompts": "A police team in khaki uniforms handcuffs three men as they are led away from the front of the Erode Integrated District Court, the court’s large wooden doors visible behind them. The scene is set on the paved forecourt just outside the court building, near the Karunkalpaayam‑Krishnamurthi Garden area, with the court’s stone façade and a modest parking strip. From behind, three officers stand shoulder‑to‑shoulder, while the three suspects, in plain civilian clothes, are turned slightly away, their heads lowered. A white Maruti Ami van is parked to the side, its rear doors open, revealing two HP electric motors, an iron lid, an iron sheet and a coil of wire piled on the ground. It is Monday evening in daylight, clear sky. The shot is taken at eye level with a 35 mm lens, wide enough to capture the court entrance, the van and the arrest action. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view focuses on the seized items laid on the ground beside the Maruti Ami van: two compact HP electric motors with metal housings, a heavy iron lid that once covered a water tank, a flat iron sheet and a coil of copper‑covered wire. The police officers’ gloved hands are visible, gently placing the motors onto a wooden crate, while the van’s open tailgate frames the objects. The background shows a blurred portion of the court’s exterior wall and the van’s side panel, keeping identities concealed. The scene occurs in the same Monday evening light, with soft shadows. The camera is positioned slightly above eye level, using a 35 mm lens to capture the details of the stolen equipment while maintaining a wide context of the van and court façade. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/நீதிமன்ற-மின்-மோட்டரை-திருடிய-3-போ்-கைது",
-   "published": "2026-11-30T20:06:26.514Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: POCSO news: a person is named (சரவணன், சக்திவேல், கந்தன், கிரி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்; caption misses facts of the article (put every one in 📰 முழு விவரம்): 31 ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); கருங்கல்பாளையம் ('நீதிமன்றத்துக்கு சொந்தமான மின் மோட்டரை திருடிய 3 பேரை போலீஸா'); 4 ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); ஆப்பக்கூடல் ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ'); சித்தோடு ('இதைப் பாா்த்து சரவணன் சத்தம் போட்டாா்..சத்தம் கேட்டு வந்த நீ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
+   "reel_script": "அந்தியூர் அருகே அனுமதியின்றி செம்மண் கடத்திய டிப்பர் லாரி பறிமுதல் செய்யப்பட்டது. ஈரோடு மாவட்டம் அந்தியூரை அடுத்த க மேட்டூரில் செம்மண் கடத்தப்படுவதாகத் தகவல் கிடைத்தது. அதன்பேரில் அந்தியூர் வட்டாட்சியர் சக்திவேல் தலைமையிலான வருவாய்த் துறையினர் ஞாயிற்றுக்கிழமை இரவு வாகனத் தணிக்கையில் ஈடுபட்டனர். மைக்கேல்பாளையம் செல்லும் சாலையில் டிப்பர் லாரியை நிறுத்தி சோதனை செய்தபோது, 3 யூனிட் செம்மண் கடத்தப்படுவது தெரியவந்தது. லாரி ஓட்டுநர் அந்தியூர் ஸ்வீப்பர் காலனியைச் சேர்ந்த பழனி மகன் ராஜா, 44 வயது. அதிகாரிகளின் விசாரணையின்போது, ஓட்டுநர் ராஜா லாரியில் இருந்து இறங்கித் தப்பியோடினார். இதுகுறித்த புகாரின்பேரில் லாரி பறிமுதல் செய்யப்பட்டது. தப்பியோடிய ஓட்டுநர் ராஜாவை அந்தியூர் போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அந்தியூர் அருகே அனுமதியின்றி செம்மண் கடத்திய டிப்பர் லாரி பறிமுதல்\n\n📰 முழு விவரம்:\nஅந்தியூரை அடுத்த க.மேட்டூரில் அனுமதியின்றி செம்மண் கடத்தப்படுவதாகத் தகவல் கிடைத்தது. அந்தியூர் வட்டாட்சியர் சக்திவேல் தலைமையில் வருவாய்த் துறையினர் ஞாயிற்றுக்கிழமை இரவு மைக்கேல்பாளையம் சாலையில் வாகனத் தணிக்கை நடத்தினர். சோதனையில் டிப்பர் லாரியில் 3 யூனிட் செம்மண் கடத்தப்பட்டது தெரியவந்தது. லாரி ஓட்டுநர் ராஜா (44 வயது) விசாரணையின்போது லாரியில் இருந்து இறங்கித் தப்பியோடினார். புகாரின்பேரில் லாரி பறிமுதல் செய்யப்பட்டது; ஓட்டுநர் ராஜாவை அந்தியூர் போலீசார் தேடி வருகின்றனர்.\n\n📍 இடம்: க.மேட்டூர், அந்தியூர், ஈரோடு மாவட்டம்\n👮 நடவடிக்கை: லாரி பறிமுதல்; ஓட்டுநரைத் தேடும் பணி நடைபெறுகிறது\n\nAnthiyur red soil smuggling lorry seized | Erode news\n📍 அந்தியூர், ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Anthiyur #ErodeNews #ஈரோடு",
+   "prompts": "A tipper lorry loaded with red soil stands stopped on a rural road at night at Ka. Mettur near Anthiyur, Erode district, while officials check it. The place is a narrow village road lined with dry scrub, farmland and a few small houses, with the faint silhouette of hills in the background. Two or three officials in plain shirts and trousers, and a police constable in khaki, stand at a distance beside the lorry, seen from behind, with a second group of onlookers further back. The lorry is a large tipper truck with its dump bed piled with reddish-brown soil, and the driver's cabin door is left open with no one inside. Night time, lit only by the headlamps of the lorry and a dim street light, with a dark sky above. Camera at eye level, 35 mm lens, wide enough to show the road, the lorry and the open farmland around it. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the heaped red soil filling the open bed of a tipper lorry at night, with the sandy reddish-brown earth piled high and spilling over the sides of the metal body. Hands of a revenue officer in a plain shirt, seen from behind and slightly blurred, rest on the edge of the bed while a torch beam lights the soil. Behind the lorry the road edge is visible with dry grass and dust. The soil shows clear texture, clumps and loose grains, with faint dust in the headlight glow. Night time, lit by a torch and the lorry's headlamps, dark background. Camera close and slightly low, 50 mm lens, focused on the soil pile with the road softly blurred behind. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/செம்மண்-கடத்திய-டிப்பா்-லாரி-பறிமுதல்",
+   "published": "2026-11-30T20:38:57.952Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796072522/erode360/j5ufvtxq8uzdtqujxsuq.jpg",
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796072527/erode360/pxarpgcv1eaephttebot.jpg"
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079752/erode360/v7ei2xkurcaqe5di16ux.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079755/erode360/ziqcarpcrog6lhsrx1tr.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "பெருந்துறை சிப்காட் பகுதியில் கஞ்சா பறிமுதல்: ஒருவர் கைது",
+   "english_headline": "Cannabis seized at Perundurai SIPCOT area; one man arrested",
+   "category": "Crime & Safety",
+   "location": "Perundurai SIPCOT area, Erode district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கஞ்சா பறிமுதல்",
+    "loc": "பெருந்துறை சிப்காட்",
+    "hl1": "பெருந்துறை சிப்காட்: கஞ்சா ஒருவர் கைது",
+    "hl2": "சுமார் 1.100 கிலோ கஞ்சா",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "பெருந்துறை சிப்காட் பகுதியில் கஞ்சா விற்பனை",
+       "ஞாயிற்றுக்கிழமை மாலை சென்னிமலை போலீசார் சோதனை",
+       "வடமாநிலத்தைச் சேர்ந்த ஒருவர் பிடிபட்டார்"
+      ]
+     },
+     {
+      "title": "எவ்வளவு கஞ்சா?",
+      "lines": [
+       "சுமார் <b>1.100 கிலோ</b> கஞ்சா கைப்பற்றப்பட்டது",
+       "கஞ்சாவின் மதிப்பு <b>ரூ.50 ஆயிரம்</b>",
+       "பிகார் மாநிலம், போஜ்பூரைச் சேர்ந்த அஜய்குமார் (26 வயது)"
+      ]
+     },
+     {
+      "title": "என்ன நடவடிக்கை?",
+      "lines": [
+       "அஜய்குமார் சிப்காட் பைப் கம்பெனியில் வேலை செய்தவர்",
+       "சென்னிமலை போலீசார் அவரைக் கைது செய்தனர்",
+       "நீதிமன்றத்தில் ஆஜர்படுத்திய பின் பெருந்துறை கிளை சிறையில்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "🚨 பெருந்துறை சிப்காட் பகுதியில் சுமார் 1.100 கிலோ கஞ்சா பறிமுதல் செய்யப்பட்டு, ஒருவர் கைது செய்யப்பட்டுள்ளார். ஈரோடு மாவட்டம், பெருந்துறை சிப்காட் பகுதியில் கஞ்சா விற்பதாகக் கிடைத்த தகவலின் பேரில், ஞாயிற்றுக்கிழமை மாலை சென்னிமலை போலீசார் சோதனை மேற்கொண்டனர். சந்தேகத்தின் பேரில் வடமாநிலத்தைச் சேர்ந்த ஒருவரை பிடித்து விசாரித்ததில், அவரிடம் சுமார் 1.100 கிலோ கஞ்சா இருப்பது தெரியவந்தது. விசாரணையில், அவர் பிகார் மாநிலம், போஜ்பூரைச் சேர்ந்த அஜய்குமார் (26 வயது) என்பது தெரியவந்தது. அவர் சிப்காட்டிலுள்ள ஒரு பைப் கம்பெனியில் வேலை செய்து வந்துள்ளார். கைப்பற்றப்பட்ட கஞ்சாவின் மதிப்பு ரூ.50 ஆயிரம். சென்னிமலை போலீசார் அஜய்குமாரைக் கைது செய்தனர். நீதிமன்றத்தில் ஆஜர்படுத்திய பின், பெருந்துறை கிளை சிறையில் அடைத்தனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 பெருந்துறை சிப்காட் பகுதியில் கஞ்சா விற்பனை: ஒருவர் கைது\n\n📰 முழு விவரம்:\nபெருந்துறை சிப்காட் பகுதியில் கஞ்சா விற்பதாகக் கிடைத்த தகவலின் பேரில், ஞாயிற்றுக்கிழமை மாலை சென்னிமலை போலீசார் சோதனை மேற்கொண்டனர். சந்தேகத்தின் பேரில் பிடிக்கப்பட்ட வடமாநிலத்தைச் சேர்ந்தவரிடம் சுமார் 1.100 கிலோ கஞ்சா இருந்தது. விசாரணையில் அவர் பிகார் மாநிலம், போஜ்பூரைச் சேர்ந்த அஜய்குமார் (26 வயது) என்பது தெரியவந்தது. சிப்காட்டிலுள்ள ஒரு பைப் கம்பெனியில் அவர் வேலை செய்து வந்துள்ளார். கைப்பற்றப்பட்ட கஞ்சாவின் மதிப்பு ரூ.50 ஆயிரம். அஜய்குமார் கைது செய்யப்பட்டு, நீதிமன்றத்தில் ஆஜர்படுத்திய பின், பெருந்துறை கிளை சிறையில் அடைக்கப்பட்டார்.\n\n📍 இடம்: பெருந்துறை சிப்காட் பகுதி, ஈரோடு மாவட்டம்\n🗓️ நாள்: ஞாயிற்றுக்கிழமை (நவம்பர் 29, 2026)\n🕘 நேரம்: மாலை\n👮 நடவடிக்கை: சென்னிமலை போலீசார் கைது செய்து சிறையில் அடைத்தனர்\n\nPerundurai SIPCOT cannabis seized, one arrested | Erode news\n📍 பெருந்துறை சிப்காட், ஈரோடு | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Perundurai #ErodeNews #ஈரோடு",
+   "prompts": "Two khaki-uniformed Tamil Nadu police constables stand beside a young North Indian migrant worker in a plain shirt on a dusty roadside in the SIPCOT industrial area of Perundurai, Erode district, late Sunday evening. The worker's hands are held behind his back, and his head is slightly lowered. Around them are low industrial sheds, compound walls and a few parked two-wheelers, with the glow of street lights just starting. Behind the group, a factory shed of a pipe manufacturing unit stands with its shutters partly open and workers seen far away and blurred. The officers are tense and focused as they walk him toward a white police jeep parked at the kerb. Dusk light, warm and dim, with sodium street lamps. Shot at eye level from about 15 metres, 35 mm, wide enough to show the industrial estate road and the factory buildings, with the faces of the people turned away or blurred. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a plastic-wrapped heap of dried cannabis packets, dark green and brown, piled on a bare metal table or a police-station wooden desk in the Chennimalai police station. Beside the seized ganja, a grey weighing scale and a stack of pale papers sit on the table, and a khaki uniform sleeve is visible at the edge of the frame. The lighting is harsh and overhead, with the background softly out of focus. No faces, no readable text or labels on the packets. Shot at slightly high angle, 35 mm macro-style, shallow depth of field, showing the seized quantity clearly. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/சென்னிமலை-அருகே-கஞ்சா-பறிமுதல்-ஒருவா்-கைது",
+   "published": "2026-11-30T21:09:59.800Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079764/erode360/bouxtungeevebfjnwxqa.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079768/erode360/v7wzy36coz8cy6tgt94b.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "அந்தியூரில் உள்ளாட்சி நிதி கோரி மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சி ஆர்ப்பாட்டம்",
+   "english_headline": "CPI(M) protest in Anthiyur demands adequate funds for local bodies' development works",
+   "category": "Civic Issues",
+   "location": "Anthiyur town, Erode district",
+   "importance": "Medium",
+   "scope": "",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "ஆர்ப்பாட்டம்",
+    "loc": "அந்தியூர்",
+    "hl1": "அந்தியூரில் நிதி கோரி ஆர்ப்பாட்டம்",
+    "hl2": "உள்ளாட்சி",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "அந்தியூர் பேரூராட்சி அலுவலகம் முன்பு ஆர்ப்பாட்டம்",
+       "மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சி சார்பில் திங்கள்கிழமை",
+       "3ஆவது வார்டு கவுன்சிலர் எஸ்.கீதா தலைமை வகித்தார்"
+      ]
+     },
+     {
+      "title": "முக்கியக்",
+      "lines": [
+       "வார்டு மேம்பாட்டுப் பணிகளுக்கு போதிய நிதி ஒதுக்க வேண்டும்",
+       "சுத்தமான குடிநீர் வழங்கி அம்ரூத் திட்டத்தை செயல்படுத்த",
+       "பழுதடைந்த தெருவிளக்குகளை மாற்ற வேண்டும்"
+      ]
+     },
+     {
+      "title": "பிற கோரிக்கைகள்",
+      "lines": [
+       "வடிகால், குடிநீர்க் குழாய் பணிக்குத் தோண்டிய குழிகளை மூட",
+       "ஒப்பந்தத் தூய்மைப் பணியாளர்களைப் பணி நிரந்தரம் செய்ய",
+       "மீனவர் மாரியம்மன் கோயில் தெரு கான்கிரீட் சாலைப் பணியை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அந்தியூரில் உள்ளாட்சி வளர்ச்சிப் பணிகளுக்கு போதிய நிதி ஒதுக்கக் கோரி ஆர்ப்பாட்டம் நடைபெற்றது. மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சி சார்பில் திங்கள்கிழமை அந்தியூர் பேரூராட்சி அலுவலகம் முன்பு இந்த ஆர்ப்பாட்டம் நடைபெற்றது. 3ஆவது வார்டு கவுன்சிலர் எஸ் கீதா தலைமை வகித்தார். தமிழகம் முழுவதும் உள்ள மாநகராட்சிகள், நகராட்சிகள் மற்றும் பேரூராட்சிகளின் வார்டு மேம்பாட்டுப் பணிகளுக்கு போதிய நிதி ஒதுக்க வேண்டும் என்று வலியுறுத்தப்பட்டது. அந்தியூர் பேரூராட்சிப் பகுதியில் சுத்தமான குடிநீர் விநியோகத்தை உறுதி செய்ய வேண்டும். கிடப்பில் போடப்பட்ட அம்ரூத் திட்டத்தை செயல்படுத்த வேண்டும். அனைத்து வார்டுகளிலும் முறையான வடிகால் அமைத்து, சாலைகளைப் புதுப்பிக்க வேண்டும். பழுதடைந்த தெருவிளக்குகளை மாற்ற வேண்டும். ஒப்பந்தத் தூய்மைப் பணியாளர்களைப் பணி நிரந்தரம் செய்து, அரசு நிர்ணயித்த ஊதியம் வழங்க வேண்டும். மீனவர் மாரியம்மன் கோயில் தெருவில் கான்கிரீட் சாலைப் பணியை முழுமையாக முடிக்க வேண்டும். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ அந்தியூரில் உள்ளாட்சி நிதி கோரி ஆர்ப்பாட்டம்\n\n📰 முழு விவரம்:\nஉள்ளாட்சி அமைப்புகளின் வளர்ச்சிப் பணிகளுக்கு போதிய நிதி ஒதுக்கக் கோரி அந்தியூரில் மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சி சார்பில் திங்கள்கிழமை ஆர்ப்பாட்டம் நடைபெற்றது. அந்தியூர் பேரூராட்சி அலுவலகம் முன்பு நடைபெற்ற இந்த ஆர்ப்பாட்டத்துக்கு 3ஆவது வார்டு கவுன்சிலர் எஸ்.கீதா தலைமை வகித்தார்.\n📍 இடம்: அந்தியூர் பேரூராட்சி அலுவலகம் முன்பு\n👥 பங்கேற்றோர்: தீண்டாமை ஒழிப்பு முன்னணி மாவட்டச் செயலாளர் ஏ.கே.பழனிசாமி, செயற்குழு உறுப்பினர் ஆர்.விஜயராகவன் உள்பட பலர்\n📋 கோரிக்கைகள்: தமிழகம் முழுவதும் வார்டு மேம்பாட்டுப் பணிகளுக்கு போதிய நிதி ஒதுக்குதல், சுத்தமான குடிநீர் விநியோகம், கிடப்பில் போடப்பட்ட அம்ரூத் திட்டத்தை செயல்படுத்துதல், வடிகால் அமைத்து சாலைகளைப் புதுப்பித்தல், பழுதடைந்த தெருவிளக்குகளை மாற்றுதல், ஒப்பந்தத் தூய்மைப் பணியாளர்களைப் பணி நிரந்தரம் செய்து அரசு ஊதியம் வழங்குதல், மீனவர் மாரியம்மன் கோயில் தெரு கான்கிரீட் சாலைப் பணியை முடித்தல்.\n\nAnthiyur CPI(M) protest for local body funds | Erode news\n📍 அந்தியூர், ஈரோடு மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Anthiyur #ErodeNews #ஈரோடு",
+   "prompts": "A crowd of CPI(M) party cadres and supporters stands in front of the Anthiyur town panchayat office in Anthiyur town, Erode district, raising red party flags and placards demanding development funds for local bodies. Seen from behind and from a distance, the protesters are mostly men in shirts and veshti and some women in cotton sarees, standing in a loose group on the road outside the single-storey panchayat office building with its plain concrete facade and a line of two-wheelers parked at the kerb. A ward councillor in a saree stands at the front of the group, slightly raised, appearing to lead the slogans, while other participants hold placards with no legible text. It is daylight, with a clear sky and warm bright light falling on the road and the building. Taken at eye level from across the road with a 35 mm lens, wide enough to show the office gate, the protest crowd and the street. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a damaged roadside drain in Anthiyur town, Erode district, with a half-open concrete drain cover broken at one edge and a dug pit beside it left open with loose soil heaped on the pavement edge. Cracked old concrete slabs lie scattered near a patch of uneven tar road, and a rusted iron pipe end protrudes from the pit, showing an unfinished pipeline work. In the far background, slightly out of focus, a broken street light pole stands by the roadside and a few protesters' feet and placards are visible at the edge of the frame. It is daylight with soft overcast light that shows the cracks and the dust clearly. Taken at low angle with a 35 mm lens, close enough to show the damaged drain and the dug pit as the main subject. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Nov/30/உள்ளாட்சி-அமைப்புகளுக்கு-போதிய-நிதி-ஒதுக்கக்-கோரிஅந்தியூரில்-மாா்க்சிஸ்ட்-கம்யூனிஸ்ட்-கட்சி-ஆா்ப்பாட்டம்",
+   "published": "2026-11-30T21:15:38.321Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079790/erode360/rxunltzap8psfaesqery.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796079794/erode360/oczjbu11uty2nj2et3lk.jpg"
    ]
   }
  ]
