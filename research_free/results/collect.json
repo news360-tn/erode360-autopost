@@ -3,106 +3,114 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/appeal-to-seal-fl2-bar-building/4390347",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/man-sentenced-to-3-years-in-prison-for-killing-worker/4390639",
   "candidate filter: collected=1",
   "to write: 1 Erode district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Erode; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/appeal-to-sea",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
   "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "switching away from gemini/gemini-3-flash-preview for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (5s)",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "நம்பியூரில் மதுக்கூடம்: சீல் வைக்க மக்கள் மனு",
-   "english_headline": "Residents of Polavapalayam in Nambiyur petition Erode collector to seal FL2 bar building under construction",
-   "category": "Civic Issues",
-   "location": "Polavapalayam, Kongu Nagar area, Nambiyur taluk, Erode district",
+   "tamil_headline": "கோபி: மொபைல்போன் தகராறில் தொழிலாளியை கொன்ற நண்பருக்கு 3 ஆண்டு சிறை",
+   "english_headline": "Gobichettipalayam: friend jailed 3 years for killing worker in mobile phone dispute",
+   "category": "Crime & Safety",
+   "location": "Emmampoondi, Gobichettipalayam, Erode district",
    "importance": "Medium",
-   "scope": "",
+   "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மக்கள் மனு",
-    "loc": "நம்பியூர், பொலவபாளையம்",
-    "hl1": "நம்பியூரில் சீல் கோரிக்கை",
-    "hl2": "200க்கும் மேற்பட்ட",
+    "cat": "நீதிமன்றத் தீர்ப்பு",
+    "loc": "எம்மாம்பூண்டி, கோபி",
+    "hl1": "கோபியில் தொழிலாளியை நண்பருக்கு சிறை",
+    "hl2": "3 ஆண்டு சிறை, ரூ.3,000",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "பொலவபாளையம், கொங்கு நகரில் மதுக்கூடம் கட்டுமானம் நடக்கிறது",
-       "பஞ்சாயத்திடம் முறையான அனுமதி பெறவில்லை என மக்கள்",
-       "மக்கள் ஆட்சேபனையை மீறி கட்டப்படுவதாக புகார்"
+       "மொபைல்போன் எடுத்தது தொடர்பான தகராறில் கொலை",
+       "கருப்புசாமி, <b>32</b> வயது; கோபி அருகே எம்மாம்பூண்டி",
+       "இருவரும் நண்பர்கள்"
       ]
      },
      {
-      "title": "யார் மனு?",
+      "title": "எப்படி நடந்தது?",
       "lines": [
-       "கொங்கு நகர் பகுதி மக்கள் நலச்சங்கம் சார்பில் மனு",
-       "சங்கத் தலைவர் பிரபாகரன் தலைமையில் மனு வழங்கப்பட்டது",
-       "ஈரோடு கலெக்டர் கந்தசாமியிடம் மனு அளிக்கப்பட்டது"
+       "2023 அக்டோபர் <b>24</b>ல் மொபைல்போன் எடுக்கப்பட்டது",
+       "எம்மாம்பூண்டி பஸ் ஸ்டாப்பில் வாய் தகராறு, கைகலப்பு",
+       "சந்திரன், <b>23</b> வயது, கருப்புசாமியை தாக்கினார்"
       ]
      },
      {
-      "title": "மக்களின் கோரிக்கை",
+      "title": "தீர்ப்பு",
       "lines": [
-       "<b>200க்கும் மேற்பட்ட</b> குடும்பங்கள் வசிக்கின்றனர்",
-       "மதுக்கூடத்துக்கு உரிமம் வழங்கக்கூடாது",
-       "கட்டடத்தை மூடி சீல் வைக்க வேண்டும்"
-      ]
-     },
-     {
-      "title": "ஏன் கவலை?",
-      "lines": [
-       "மக்களின் அமைதி பாதிக்கப்படும் என அச்சம்",
-       "பெண்கள், குழந்தைகள் பாதுகாப்பு பாதிக்கும்",
-       "நம்பியூரில் உள்ள மதுக்கூடத்தால் ஏற்கனவே பிரச்சனை"
+       "கருப்புசாமி மருத்துவமனைக்கு செல்லாமல் வீடு திரும்பினார்",
+       "மறுநாள் காலை உயிரிழந்தார்",
+       "சந்திரனுக்கு <b>3 ஆண்டு</b> சிறை, <b>ரூ.3,000</b> அபராதம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "நம்பியூர் தாலுகா பொலவபாளையம் கொங்கு நகரில் மதுக்கூடம் கட்டப்படுவதற்கு எதிராக மக்கள் மனு அளித்துள்ளனர். கொங்கு நகர் பகுதியில் தனியார் மதுபான விடுதி, எப் எல்2 மதுக்கூடம் அமைக்கும் கட்டுமானப் பணி நடைபெறுகிறது. மாவட்ட நிர்வாகத்திடம் புகார் அளித்தும், பஞ்சாயத்திடம் முறையான அனுமதி பெறாமல் கட்டப்படுவதாக மக்கள் குற்றம் சாட்டுகின்றனர். கொங்கு நகர் மக்கள் நலச்சங்கம் சார்பில், பிரபாகரன் தலைமையில் ஈரோடு கலெக்டர் கந்தசாமியிடம் மனு வழங்கப்பட்டது. இப்பகுதியில் 200க்கும் மேற்பட்ட குடும்பங்கள் வசிக்கின்றனர். மதுக்கூடம் வந்தால் மக்களின் அமைதியும், பெண்கள், குழந்தைகளின் பாதுகாப்பும் பாதிக்கப்படும் என மக்கள் அச்சம் தெரிவித்துள்ளனர். இந்த மதுக்கூடத்துக்கு உரிமம் வழங்கக்கூடாது என்றும், கட்டடத்தை மூடி சீல் வைக்க வேண்டும் என்றும் மனுவில் கோரியுள்ளனர். நம்பியூரில் ஏற்கனவே இயங்கும் மதுக்கூடம் 24 மணி நேரமும் செயல்படுவதாகவும், பொதுவெளியில் குடிப்பதால் வயல்வெளிகள், வாய்க்கால்களில் பாட்டில்கள் வீசப்படுவதாகவும் மக்கள் கூறுகின்றனர். இதனால் விவசாயிகள் முதல் பொதுமக்கள் வரை பாதிக்கப்படுகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 நம்பியூரில் மதுக்கூடத்துக்கு சீல் வைக்க மக்கள் மனு\n\n📰 முழு விவரம்:\nநம்பியூர் தாலுகா பொலவபாளையம், கொங்கு நகர் பகுதியில் தனியார் எப்.எல்.2 மதுக்கூடம் அமைக்கும் கட்டுமானப் பணி நடைபெறுகிறது. மாவட்ட நிர்வாகத்திடம் புகார் அளித்தும், பஞ்சாயத்திடம் முறையான அனுமதி பெறாமல் மக்களின் ஆட்சேபனையை மீறி கட்டப்படுவதாக மக்கள் குற்றம் சாட்டுகின்றனர். இப்பகுதியில் 200க்கும் மேற்பட்ட குடும்பங்கள் வசிக்கின்றனர். மதுக்கூடம் வந்தால் மக்களின் அமைதி, பெண்கள், குழந்தைகளின் பாதுகாப்பு பாதிக்கப்படும் என அச்சம் தெரிவித்துள்ளனர். இதனால் உரிமம் வழங்கக்கூடாது, கட்டடத்தை மூடி சீல் வைக்க வேண்டும் என்று மக்கள் நலச்சங்கம் சார்பில் ஈரோடு கலெக்டர் கந்தசாமியிடம் மனு வழங்கப்பட்டது.\n📍 இடம்: பொலவபாளையம், கொங்கு நகர், நம்பியூர் தாலுகா\n🗓️ நாள்: நவம்பர் 30, 2026\n👥 மனு அளித்தவர்: கொங்கு நகர் பகுதி மக்கள் நலச்சங்கம், தலைவர் பிரபாகரன் தலைமையில்\nஏற்கனவே நம்பியூரில் இயங்கும் மதுக்கூடம் 24 மணி நேரம் செயல்படுவதால், பொதுவெளியில் குடித்துவிட்டு பாட்டில்களை வயல்வெளி, வாய்க்கால்களில் வீசுவதாக மக்கள் கூறுகின்றனர். இதனால் விவசாயிகள் முதல் பொதுமக்கள் வரை பாதிக்கப்படுகின்றனர்.\n\nNambiyur residents petition to seal FL2 bar building | Erode news\n📍 நம்பியூர், ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Nambiyur #ErodeNews #ஈரோடு",
-   "prompts": "A small group of residents, seen from behind, hand a folded folder to a khaki‑clad collector standing at the entrance of a modest government office; the scene unfolds on a quiet lane in Polavapalayam’s Kongu Nagar residential area, where rows of modest houses line the street and a half‑erected bar building with scaffolding looms nearby; the residents wear simple shirts and sarees, the collector holds a pen, and a few onlookers stand a short distance away; visible objects include the petition folder, the steel scaffolding and concrete pillars of the under‑construction bar, and a few parked two‑wheelers at the roadside; daylight is bright, clear sky, with no rain; shot from eye level with a 35 mm lens, wide enough to capture the office doorway, the construction site and the gathering. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view of a concrete pillar at the under‑construction FL2 bar, wrapped tightly with a bright red sealing tape that suggests a demand for closure; the background shows the skeletal frame of the building – steel beams, wooden planks and a tarpaulin‑covered roof – set against the typical Erode residential backdrop of tiled houses; no people are in focus, only a faint silhouette of a resident’s hand holding the tape’s end, hinting at community action; the only objects are the sealing tape, the pillar and the construction materials; daylight illuminates the scene, casting soft shadows, with clear weather; captured from a slightly elevated angle using a 35 mm lens to emphasize the tape and the unfinished structure. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/appeal-to-seal-fl2-bar-building/4390347",
-   "published": "2026-11-30T18:44:53+05:30",
+   "reel_script": "கோபியில் மொபைல்போன் தகராறில் தொழிலாளியை கொன்ற நண்பருக்கு மூன்றாண்டு சிறை தண்டனை விதிக்கப்பட்டது. எம்மாம்பூண்டியைச் சேர்ந்த 32 வயதான கருப்புசாமி திருப்பூரில் ஒரு பின்னலாடை நிறுவனத்தில் வேலை செய்தார். அதே பகுதியைச் சேர்ந்த 23 வயதான சந்திரன் அவருடைய நண்பர். 2023 அக்டோபர் 24ஆம் தேதி கருப்புசாமியின் மொபைல்போனை அவருக்குத் தெரியாமல் சந்திரன் எடுத்துச் சென்றார். எம்மாம்பூண்டி பேருந்து நிறுத்தத்தில் இருவரும் சந்தித்தபோது மொபைல்போன் குறித்து கருப்புசாமி கேட்டார். வாய்த் தகராறு கைகலப்பாக மாறியது. ஆத்திரமடைந்த சந்திரன் கருப்புசாமியை சரமாரியாகத் தாக்கிவிட்டுச் சென்றார். காயமடைந்த கருப்புசாமி மருத்துவமனைக்குச் செல்லாமல் வீட்டுக்குச் சென்றார். மறுநாள் காலை அவர் உயிரிழந்தார். வரப்பாளையம் போலீசார் சந்திரனைக் கைது செய்து சிறையில் அடைத்தனர். கோபி மூன்றாவது கூடுதல் அமர்வு நீதிமன்றத்தில் நீதிபதி ராமச்சந்திரன் தீர்ப்பளித்தார். சந்திரனுக்கு மூன்றாண்டுகள் சிறை தண்டனையும் 3,000 ரூபாய் அபராதமும் விதிக்கப்பட்டது. மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ கோபியில் மொபைல்போன் தகராறில் கொலை: நண்பருக்கு 3 ஆண்டு சிறை\n\n📰 முழு விவரம்:\nகோபியை அடுத்த எம்மாம்பூண்டியைச் சேர்ந்த கருப்புசாமி (32 வயது), திருப்பூரில் ஒரு பின்னலாடை நிறுவனத்தில் வேலை செய்தார். அதே பகுதியைச் சேர்ந்த சந்திரன் (23 வயது), அவருடைய நண்பர். 2023 அக்டோபர் 24ஆம் தேதி கருப்புசாமியின் மொபைல்போனை அவருக்குத் தெரியாமல் சந்திரன் எடுத்துச் சென்றார்.\nஎம்மாம்பூண்டி பேருந்து நிறுத்தத்தில் மொபைல்போன் குறித்து கேட்டபோது வாய்த் தகராறு கைகலப்பாக மாறியது. ஆத்திரமடைந்த சந்திரன் கருப்புசாமியை சரமாரியாகத் தாக்கினார்.\nகாயமடைந்த கருப்புசாமி மருத்துவமனைக்குச் செல்லாமல் வீட்டுக்குச் சென்றார். மறுநாள் காலை அவர் உயிரிழந்தார்.\nவரப்பாளையம் போலீசார் சந்திரனைக் கைது செய்து சிறையில் அடைத்தனர்.\nகோபி மூன்றாவது கூடுதல் அமர்வு நீதிமன்றத்தில் நீதிபதி ராமச்சந்திரன் தீர்ப்பளித்தார். சந்திரனுக்கு மூன்றாண்டுகள் சிறை, 3,000 ரூபாய் அபராதம் விதிக்கப்பட்டது.\n\nGobichettipalayam friend jailed 3 years for killing worker | Erode news\n📍 எம்மாம்பூண்டி, கோபி, ஈரோடு மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Gobichettipalayam #ErodeNews #ஈரோடு",
+   "prompts": "A judge in the Gobichettipalayam Third Additional Sessions Court passes a three-year jail sentence to a 23-year-old man for killing a worker over a mobile phone dispute. The scene is inside a government court hall in Erode district, with wooden benches and official furniture. The defendant, a young man in simple civilian clothes, stands behind a police officer in khaki uniform, seen from the back. Another police officer stands guard nearby. The judge sits at the elevated bench, partially visible. No readable text or names are shown. The atmosphere is formal and tense. Daylight filters through high windows, illuminating the courtroom. The camera is at eye level, 35 mm, wide enough to show the defendant, police, and part of the judge’s bench, emphasizing the legal outcome of the crime. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden court bench with a stack of legal files and a gavel, symbolizing the sentencing of the 23-year-old man for the fatal mobile phone dispute in Gobichettipalayam. The files are plain, with no readable text or labels. A police officer in khaki stands in the background, slightly blurred, facing away from the camera. The lighting is bright indoor daylight. The camera is slightly high, 35 mm, focusing on the objects that represent the legal judgment. This detail shot avoids showing faces or specific names, highlighting the official nature of the three-year jail sentence and fine imposed by the court. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/man-sentenced-to-3-years-in-prison-for-killing-worker/4390639",
+   "published": "2026-11-30T21:37:07+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796054507/erode360/dfii5b2tcaqvofozcmvu.jpg",
-    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796054511/erode360/kqumowphlgdvoawrfffv.jpg"
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796058542/erode360/xz7sft2umgxiwkjksuz1.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796058546/erode360/icaej6flhur7qxzmqi3q.jpg"
    ]
   }
  ]
