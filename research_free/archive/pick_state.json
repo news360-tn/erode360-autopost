@@ -12,7 +12,8 @@
    "score": 2.0,
    "power_cut": false,
    "listed_at": "2026-11-30T00:27:44.387869+05:30",
-   "picked_at": "2026-11-30T16:30:24.466913+05:30"
+   "picked_at": "2026-11-30T16:30:24.466913+05:30",
+   "posted": true
   },
   "C42fa189": {
    "id": "C42fa189",
@@ -38,7 +39,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-11-30T08:38:10.116784+05:30",
-   "picked_at": "2026-11-30T16:30:24.466912+05:30"
+   "picked_at": "2026-11-30T16:30:24.466912+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "C968a903": {
    "id": "C968a903",
@@ -52,7 +54,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-11-30T16:27:48.718453+05:30",
-   "picked_at": "2026-11-30T16:30:24.466910+05:30"
+   "picked_at": "2026-11-30T16:30:24.466910+05:30",
+   "refused": "not filed: not Erode district news (the story's first lines name another place and no Erode place)"
   }
  },
  "rounds": {
@@ -727,7 +730,11 @@
     "C66de3e5",
     "C968a903",
     "Cadef423"
-   ]
+   ],
+   "refused": {
+    "Cadef423": "not filed: duplicate after write",
+    "C968a903": "not filed: not Erode district news (the story's first lines name another place and no Erode place)"
+   }
   }
  },
  "retry": {},
