@@ -1,7 +1,43 @@
-03:12:26 hold lifted: RN-6 - not grounded: location 'பகுதி' is not in the article - the location IS in the article (checked again)
-03:12:35 hold lifted: RN-44 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-03:12:36 hold lifted: RN-134 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-03:12:36 hold lifted: RN-142 - not grounded: place word 'நகர்' is not in the article - the location IS in the article (checked again)
-03:12:36 hold lifted: RN-142 - not grounded: location 'நகர்' is not in the article - the location IS in the article (checked again)
-03:12:39 hold lifted: RN-190 - not grounded: location 'நகர்' is not in the article - the location IS in the article (checked again)
-03:12:48 0 held news to fix: []
+17:46:58 hold lifted: RN-6 - not grounded: location 'பகுதி' is not in the article - the location IS in the article (checked again)
+17:47:07 hold lifted: RN-44 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+17:47:10 hold lifted: RN-134 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+17:47:10 hold lifted: RN-142 - not grounded: place word 'நகர்' is not in the article - the location IS in the article (checked again)
+17:47:10 hold lifted: RN-142 - not grounded: location 'நகர்' is not in the article - the location IS in the article (checked again)
+17:47:13 hold lifted: RN-190 - not grounded: location 'நகர்' is not in the article - the location IS in the article (checked again)
+17:47:24 1 held news to fix: ['RN-420']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (42s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (6s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Draft claims that a ₹1 lakh robbery occurred in both colleges (headline, reel_script first sentence, slides hl2) but article states only the dental college had the money stolen
+  Reel script omits that tables, chairs and cabinets were also damaged in the dental college as reported in the article
+proofread rejected (2 problems)
+  fact-check: Draft claims that a ₹1 lakh robbery occurred in both colleges (headline, reel_script first sentence, slides hl2) but article states only the dental college had the money stolen
+  fact-check: Reel script omits that tables, chairs and cabinets were also damaged in the dental college as reported in the article
+17:48:24 RN-420 FIXED - posts with the corrected text: ஈரோடு பெருந்துறை சாலையில் 2 கல்லூரிகளில் துணிகரத் திருட்டு: ரூ.1 லட்சம் கொள்ளை
