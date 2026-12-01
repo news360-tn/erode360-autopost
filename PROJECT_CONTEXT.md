@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-29 | `fd37195` | Safe first: Facebook 8 news a day an hour apart on the six limited pages (urgent news spaced too, owner news first); YouTube never above 10 uploads in a rolling 24 hours on the capped channels, no wasted tries after a refusal, the real reason for a 403 |
-| 2026-11-29 | `d02c57e` | stories shared / Instagram pause |
-| 2026-11-29 | `a53b25c` | stories shared / Instagram pause |
-| 2026-11-29 | `e8b7b9e` | pick: written and posted |
-| 2026-11-29 | `e5c4b5d` | stories shared / Instagram pause |
-| 2026-11-29 | `f3c923f` | stories shared / Instagram pause |
-| 2026-11-29 | `fba7a99` | stories shared / Instagram pause |
-| 2026-11-29 | `f8d8c3a` | stories shared / Instagram pause |
-| 2026-11-29 | `f803edb` | facebook RN-372 |
-| 2026-11-29 | `823c378` | posted RN-372 |
-| 2026-11-29 | `e719eb4` | stories shared / Instagram pause |
-| 2026-11-29 | `82ff968` | pick: picked news saved |
-| 2026-11-29 | `c1d20ad` | stories shared / Instagram pause |
-| 2026-11-29 | `bff780c` | pick: picked news saved |
-| 2026-11-29 | `919d836` | pick: list sent |
-| 2026-11-29 | `bbb8324` | Facebook news caption names its source (owner 29 Nov): it ended with the stray heading line and named no source on every news - the short text took the heading instead of the Source line |
-| 2026-11-29 | `1f96ac2` | stories shared / Instagram pause |
-| 2026-11-29 | `755990c` | stories shared / Instagram pause |
-| 2026-11-29 | `e7caec0` | stories shared / Instagram pause |
-| 2026-11-29 | `7edbc34` | stories shared / Instagram pause |
-| 2026-11-29 | `5861e1d` | stories shared / Instagram pause |
-| 2026-11-29 | `e2995c0` | stories shared / Instagram pause |
-| 2026-11-29 | `50e8ebb` | stories shared / Instagram pause |
-| 2026-11-29 | `5a77a4b` | stories shared / Instagram pause |
-| 2026-11-29 | `ec9121f` | stories shared / Instagram pause |
-| 2026-11-29 | `82347ca` | stories shared / Instagram pause |
-| 2026-11-29 | `0965c86` | stories shared / Instagram pause |
-| 2026-11-29 | `65cd319` | stories shared / Instagram pause |
-| 2026-11-29 | `5729d00` | stories shared / Instagram pause |
-| 2026-11-29 | `bff5547` | stories shared / Instagram pause |
+| 2026-12-01 | `01fdf51` | chore: remove unused trial scripts and old test outputs |
+| 2026-12-01 | `0b8d29d` | chore: remove trial, test-only and sample workflows |
+| 2026-12-01 | `57927ba` | stories shared / Instagram pause |
+| 2026-12-01 | `3ed7bad` | stories shared / Instagram pause |
+| 2026-12-01 | `c59773b` | stories shared / Instagram pause |
+| 2026-12-01 | `43074df` | stories shared / Instagram pause |
+| 2026-12-01 | `5878f78` | stories shared / Instagram pause |
+| 2026-12-01 | `6840606` | stories shared / Instagram pause |
+| 2026-12-01 | `2d85fbf` | facebook RN-428 |
+| 2026-12-01 | `9ab69ca` | posted RN-428 |
+| 2026-12-01 | `833c80a` | stories shared / Instagram pause |
+| 2026-12-01 | `a7f1203` | pick: picked news saved |
+| 2026-12-01 | `53a9b0d` | pick: picked news saved |
+| 2026-12-01 | `95f039b` | pick: list sent |
+| 2026-12-01 | `fd885dd` | stories shared / Instagram pause |
+| 2026-12-01 | `530c5a4` | stories shared / Instagram pause |
+| 2026-12-01 | `b361f95` | stories shared / Instagram pause |
+| 2026-12-01 | `4ffd23f` | stories shared / Instagram pause |
+| 2026-12-01 | `eec4021` | stories shared / Instagram pause |
+| 2026-12-01 | `d3a3008` | stories shared / Instagram pause |
+| 2026-12-01 | `cd76b7b` | stories shared / Instagram pause |
+| 2026-12-01 | `763963c` | stories shared / Instagram pause |
+| 2026-12-01 | `6866b18` | stories shared / Instagram pause |
+| 2026-12-01 | `cde10f6` | stories shared / Instagram pause |
+| 2026-12-01 | `bff46d1` | stories shared / Instagram pause |
+| 2026-12-01 | `5b894a8` | stories shared / Instagram pause |
+| 2026-12-01 | `ebaca37` | stories shared / Instagram pause |
+| 2026-12-01 | `fc53a2b` | stories shared / Instagram pause |
+| 2026-12-01 | `e2e0ede` | stories shared / Instagram pause |
+| 2026-12-01 | `25b23e8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
