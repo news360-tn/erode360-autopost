@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-01 | `7e981d0` | Facebook: no fixed 24 h wait after a Meta block - Meta's own time, else re-check in 15 min; a blocked news waits and posts when Facebook allows again |
+| 2026-12-01 | `bdb499d` | stories shared / Instagram pause |
+| 2026-12-01 | `cc7bc69` | stories shared / Instagram pause |
 | 2026-12-01 | `4b0fdde` | Pause YouTube auto-upload (Google Cloud YouTube project restricted); Instagram and Facebook unchanged |
 | 2026-12-01 | `5c8610f` | stories shared / Instagram pause |
 | 2026-12-01 | `cba8036` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-01 | `cd4192b` | stories shared / Instagram pause |
 | 2026-12-01 | `e5b3600` | stories shared / Instagram pause |
 | 2026-12-01 | `75c873f` | stories shared / Instagram pause |
-| 2026-12-01 | `de67267` | stories shared / Instagram pause |
-| 2026-12-01 | `e419cf1` | stories shared / Instagram pause |
-| 2026-12-01 | `8999056` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
