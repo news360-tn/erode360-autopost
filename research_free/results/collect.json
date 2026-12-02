@@ -4,18 +4,102 @@
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/aids-awareness-human-chain/4391824",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/perundurai-sipcot-pollution-protest-committee-petition/4391832",
-  "candidate filter: collected=2",
-  "to write: 2 Erode district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 30 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Erode; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Erode district stories (target 2), reels only",
+  "candidate filter: collected=1",
+  "to write: 1 Erode district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Erode; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "ok groq/qwen/qwen3.8-27b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "ஈரோட்டில் எய்ட்ஸ் விழிப்புணர்வு மனித சங்கிலி",
+   "english_headline": "Erode holds human chain and awareness pledge on World AIDS Day",
+   "category": "Health",
+   "location": "Erode town, Erode district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சுகாதார விழிப்புணர்வு",
+    "loc": "ஈரோடு",
+    "hl1": "ஈரோட்டில் எய்ட்ஸ் விழிப்புணர்வு",
+    "hl2": "மனித சங்கிலி நடந்தது",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "உலக எய்ட்ஸ் தினத்தையொட்டி விழிப்புணர்வு நிகழ்ச்சி",
+       "உறுதிமொழி, மனித சங்கிலி, கையெழுத்து இயக்கம் நடைபெற்றது",
+       "ஈரோட்டில் நடந்தது"
+      ]
+     },
+     {
+      "title": "யார் பங்கேற்றனர்?",
+      "lines": [
+       "கலெக்டர் கந்தசாமி உறுதிமொழி ஏற்று மனித சங்கிலியை துவக்கி",
+       "மாவட்ட சுகாதார அலுவலர் அருணா உட்பட பலர் பங்கேற்றனர்",
+       "விழிப்புணர்வு துண்டு பிரசுரங்கள் வழங்கப்பட்டன"
+      ]
+     },
+     {
+      "title": "பரிசுகள்",
+      "lines": [
+       "பள்ளி அளவில் வினாடி வினா போட்டி நடைபெற்றது",
+       "கல்லூரி மாணவர்களுக்கான மாரத்தான் போட்டியும் நடைபெற்றது",
+       "வென்றோருக்கு பரிசு, பாராட்டு சான்று வழங்கப்பட்டது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஈரோட்டில் உலக எய்ட்ஸ் தினத்தையொட்டி விழிப்புணர்வு மனித சங்கிலி நடைபெற்றது. ஈரோடு மாவட்ட எய்ட்ஸ் தடுப்பு மற்றும் கட்டுப்பாடு அலகு சார்பில் இந்த நிகழ்ச்சி நடத்தப்பட்டது. கலெக்டர் கந்தசாமி விழிப்புணர்வு பதாகையில் கையெழுத்திட்டார். அவர் உறுதிமொழியை ஏற்று மனித சங்கிலியைத் துவக்கி வைத்தார். எய்ட்ஸ், எச் ஐ வி இல்லாத சமூகம் மற்றும் குடும்பத்தை உருவாக்க உறுதிமொழி ஏற்கப்பட்டது. பங்கேற்றோர் விழிப்புணர்வு துண்டு பிரசுரங்களை வழங்கினர். பள்ளி அளவில் நடந்த விழிப்புணர்வு வினாடி வினா போட்டியில் வென்றோருக்குப் பரிசு வழங்கப்பட்டது. கல்லூரி மாணவ, மாணவியருக்கான மாரத்தான் போட்டியில் வென்றோருக்கும் பாராட்டு சான்று வழங்கப்பட்டது. மாவட்ட சுகாதார அலுவலர் அருணா, துணை இயக்குனர் (காசநோய்) ரமேஷ்பாபு, மாவட்ட குருதி மாற்று அலுவலர் சரண்யா உட்பட பலர் பங்கேற்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎗️ ஈரோட்டில் எய்ட்ஸ் விழிப்புணர்வு மனித சங்கிலி\n\n📰 முழு விவரம்:\nஉலக எய்ட்ஸ் தினத்தையொட்டி, ஈரோடு மாவட்ட எய்ட்ஸ் தடுப்பு மற்றும் கட்டுப்பாடு அலகு சார்பில் விழிப்புணர்வு உறுதிமொழி, மனித சங்கிலி, கையெழுத்து இயக்கம் ஈரோட்டில் நடைபெற்றது. கலெக்டர் கந்தசாமி பதாகையில் கையெழுத்திட்டு, உறுதிமொழியை ஏற்று மனித சங்கிலியைத் துவக்கி வைத்தார். எய்ட்ஸ், எச்.ஐ.வி. இல்லாத சமூகம், குடும்பத்தை உருவாக்க உறுதிமொழி ஏற்கப்பட்டது. பள்ளி அளவிலான வினாடி வினா, கல்லூரி மாணவ, மாணவியருக்கான மாரத்தான் போட்டிகளில் வென்றோருக்குப் பரிசு, பாராட்டு சான்று வழங்கப்பட்டது. மாவட்ட சுகாதார அலுவலர் அருணா, துணை இயக்குனர் (காசநோய்) ரமேஷ்பாபு, மாவட்ட குருதி மாற்று அலுவலர் சரண்யா உட்பட பலர் பங்கேற்றனர்.\n\nErode World AIDS Day awareness human chain | Erode news\n📍 ஈரோடு, ஈரோடு மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ஈரோடு #ErodeNews #ஈரோடு",
+   "prompts": "A long human chain of people in Erode town forms a continuous line on a paved public ground. The main subject is the collective action of hundreds of participants holding hands to create a living barrier, symbolizing unity against AIDS. The place is an open area in Erode city, likely near a government office or school ground, with concrete flooring and surrounding buildings visible in the background. People include the Collector, health officials, and a large crowd of college students and citizens; they are seen from behind or at a distance, wearing formal shirts and trousers, sarees, or casual clothes. No specific vehicles are in the immediate foreground, but the focus is on the human formation. The scene is set in daylight with clear visibility. The camera is positioned at a slightly high eye level, using a 35 mm lens to capture the full length of the chain and the scale of the gathering, ensuring no individual faces are clearly recognizable. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a large awareness pledge banner being signed by officials and volunteers in Erode town. The main subject is the act of signing the pledge, with several hands holding pens and marking the paper surface. The place is the same public ground in Erode, with the banner held upright by a few individuals. People include the Collector and health officers, seen from the side or behind, wearing formal attire. Objects include the large banner, pens, and stacks of awareness pamphlets held by volunteers nearby. The scene is illuminated by natural daylight. The camera is at eye level, focusing tightly on the hands and the banner to emphasize the commitment, while keeping the background slightly blurred to avoid showing any readable text or specific faces, highlighting the communal effort in the health campaign. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/aids-awareness-human-chain/4391824",
+   "published": "2026-12-02T07:52:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796238174/erode360/n0mkb8mmavzcabftejf0.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796238178/erode360/zqcpe0uercyn7snrdxt0.jpg"
+   ]
+  }
+ ]
 }
