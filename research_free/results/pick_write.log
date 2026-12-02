@@ -1,207 +1,162 @@
-writing [N]: மாலில் அமர்ந்திருந்த காதல் ஜோடியிடம் அத்துமீறல்: போக்குவரத்த
+writing [N]: ஒன்றரை வயது குழந்தையின் உயிரைக் காக்க 160 கி.மீ. தூரத்திற்கு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: க.பாளையம் மாரியம்மன் கோவிலில் பொங்கல் விழா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: தனியார் வேளாண் கல்லூரி மாணவியர் செயல்விளக்கம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (32s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (41s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: location 'வழித்தடம்' is not in the article
+  hl1 (the first headline on screen) must name the place 'ஈரோடு வழித்தடம்', e.g. 'ஈரோடு வழித்தடம்: ...' or 'ஈரோடு வழித்தடம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (39s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (23s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: அரசு மாதிரி பள்ளியில் வழிகாட்டி ஆலோசனை
-writing [N]: புத்தகப்பை இல்லாத நாள்; மாணவர்கள் உற்சாகம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
+ok gemini/gemini-3.6-flash (24s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says Mānvizhi explained how to prepare for competitive exams (போட்டி தேர்வுகளுக்கு எப்படித் தயாராக வேண்டும்) — the article says she explained preparing for competitive exams, which is consistent, but the reel_script says Mānvizhi 'described' this as a separate step; no problem here. However, the slides_spec line 'பெண் குழந்தைகளுக்கு கல்வி அழுத்தம்' is ungrammatical/meaningless Tamil and does not match the article's 'பெண் குழந்தைகளுக்கு கற்பிப்போம்' awareness theme.
-  The slides_spec 'மிஷன் சக்தி திட்டம் விழிப்புணர்வு' and 'hl2: பிளஸ் 2 மாணவர்களுக்கு உதவி' imply the guidance was aid/help, an unsupported claim not stated in the article.
-  The reel_script states the Mission Shakti awareness event was held under the 'Social Welfare Department' and the caption says the educational awareness event is for 'பெண் குழந்தைகளுக்கு கல்வி' — the article only names the slogan 'பெண் குழந்தைகளை காப்போம், பெண் குழந்தைகளுக்கு கற்பிப்போம்', so 'கல்வி' framing is an embellishment.
-  The reel_script omits the detail that the Mission Shakti awareness event is held in the same school, while the caption and reel_script both leave out that the event was part of the school's programme (minor).
-attempt 1 groq/qwen/qwen3.8-27b: 4 problems
-  fact-check: The reel_script says Mānvizhi explained how to prepare for competitive exams (போட்டி தேர்வுகளுக்கு எப்படித் தயாராக வேண்டும்) — the article says she explained preparing for competitive exams, which is consistent, but the reel_script says Mānvizhi 'described' this as a separate step; no problem here. However, the slides_spec line 'பெண் குழந்தைகளுக்கு கல்வி அழுத்தம்' is ungrammatical/meaningless Tamil and does not match the article's 'பெண் குழந்தைகளுக்கு கற்பிப்போம்' awareness theme.
-  fact-check: The slides_spec 'மிஷன் சக்தி திட்டம் விழிப்புணர்வு' and 'hl2: பிளஸ் 2 மாணவர்களுக்கு உதவி' imply the guidance was aid/help, an unsupported claim not stated in the article.
-  fact-check: The reel_script states the Mission Shakti awareness event was held under the 'Social Welfare Department' and the caption says the educational awareness event is for 'பெண் குழந்தைகளுக்கு கல்வி' — the article only names the slogan 'பெண் குழந்தைகளை காப்போம், பெண் குழந்தைகளுக்கு கற்பிப்போம்', so 'கல்வி' framing is an embellishment.
-  fact-check: The reel_script omits the detail that the Mission Shakti awareness event is held in the same school, while the caption and reel_script both leave out that the event was part of the school's programme (minor).
+ok gemini/gemini-3.6-flash (27s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (20s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 2 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (24s)
+factcheck by gemini/gemini-3.6-flash: 1 problems
+  Slide headline 1 states 'ஈரோட்டில் 160 கி.மீ' (160 km in Erode), but the total 160 km route was from Salem to Coimbatore (passing through Erode).
+attempt 2 gemini/gemini-3.6-flash: 1 problems
+  fact-check: Slide headline 1 states 'ஈரோட்டில் 160 கி.மீ' (160 km in Erode), but the total 160 km route was from Salem to Coimbatore (passing through Erode).
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 10 min
+ok gemini/gemini-3.5-flash (30s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (5s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+proofread by gemini/gemini-3.5-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (10s)
+attempt 3 gemini/gemini-3-flash-preview: 4 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: location 'சேலம்' is not in the article
+  hl1 (the first headline on screen) must name the place 'சேலம் - கோவை', e.g. 'சேலம் - கோவை: ...' or 'சேலம் - கோவை-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (8s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok gemini/gemini-3.5-flash (37s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 19 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (8s)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  Reel script and slides say the couple was 'sitting' and the policeman approached them while the article says he went to the mall and approached the couple; minor wording, but the draft's claim 'விசாரணை செய்வது போல்' is supported. Main issue: the caption describes the mall as being in Anna Salai, which the article supports, so no mismatch there.
-  The slide headline 'மதுபோதையில் நடந்ததால்' implies the suspension was caused by drunkenness, while the article only says the investigation confirmed he acted under the influence of alcohol; the causal link is not stated in the article.
-  The reel_script omits the key fact that the investigation confirmed the misconduct, which is present but the caption and reel do not state that the suspension is an interim (பணியிடை நீக்கம்) pending action; this is consistent with the article, so this point is not a problem.
-  The caption's English line 'Chennai traffic policeman suspended for drunk misconduct at mall' is an added claim not in the article's wording, but it is consistent with the article's content.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: Reel script and slides say the couple was 'sitting' and the policeman approached them while the article says he went to the mall and approached the couple; minor wording, but the draft's claim 'விசாரணை செய்வது போல்' is supported. Main issue: the caption describes the mall as being in Anna Salai, which the article supports, so no mismatch there.
-  fact-check: The slide headline 'மதுபோதையில் நடந்ததால்' implies the suspension was caused by drunkenness, while the article only says the investigation confirmed he acted under the influence of alcohol; the causal link is not stated in the article.
-  fact-check: The reel_script omits the key fact that the investigation confirmed the misconduct, which is present but the caption and reel do not state that the suspension is an interim (பணியிடை நீக்கம்) pending action; this is consistent with the article, so this point is not a problem.
-  fact-check: The caption's English line 'Chennai traffic policeman suspended for drunk misconduct at mall' is an added claim not in the article's wording, but it is consistent with the article's content.
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the bagless day was held in Erode government schools, but the article says the 'Magizhvudan Munnerudhu' scheme applied to government schools from classes 1 to Plus 2 generally and is not limited to Erode; the claim 'ஈரோட்டில் அரசுப் பள்ளி' is a slight narrowing, but the article does say most schools in Erode district took part, which is fine. (Minor: headline/reel say Erode schools specifically.)
-  The slides_spec slide 'நிதியுதவிப்' says the event took place in aided schools and that 'பெரும்பாலான பள்ளிகளில் தனித்திறன் வெளிப்பட்டது' is attributed generally, which is acceptable, but the slide title 'நிதியுதவிப்' is an incomplete/ungrammatical Tamil phrase with no clear meaning.
-  The reel_script describes the scheme as aiming to develop leadership and learning interest and says students 'வந்து மகிழ்ந்தனர்' at the aided schools; the article only says aided-school students forgot their bags and showed talents, not that the leadership and learning-interest goals are a separate claim, so the sentence merging the scheme's goals with the day's events mixes two facts.
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the bagless day was held in Erode government schools, but the article says the 'Magizhvudan Munnerudhu' scheme applied to government schools from classes 1 to Plus 2 generally and is not limited to Erode; the claim 'ஈரோட்டில் அரசுப் பள்ளி' is a slight narrowing, but the article does say most schools in Erode district took part, which is fine. (Minor: headline/reel say Erode schools specifically.)
-  fact-check: The slides_spec slide 'நிதியுதவிப்' says the event took place in aided schools and that 'பெரும்பாலான பள்ளிகளில் தனித்திறன் வெளிப்பட்டது' is attributed generally, which is acceptable, but the slide title 'நிதியுதவிப்' is an incomplete/ungrammatical Tamil phrase with no clear meaning.
-  fact-check: The reel_script describes the scheme as aiming to develop leadership and learning interest and says students 'வந்து மகிழ்ந்தனர்' at the aided schools; the article only says aided-school students forgot their bags and showed talents, not that the leadership and learning-interest goals are a separate claim, so the sentence merging the scheme's goals with the day's events mixes two facts.
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: location 'சேலம்' is not in the article
+  hl1 (the first headline on screen) must name the place 'சேலம் - கோவை வழி', e.g. 'சேலம் - கோவை வழி: ...' or 'சேலம் - கோவை வழி-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: location 'சேலம்' is not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  not grounded: location 'சேலம்' is not in the article
+  hl1 (the first headline on screen) must name the place 'சேலம் - கோவை', e.g. 'சேலம் - கோவை: ...' or 'சேலம் - கோவை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the Mission Shakthi awareness event was held at the same school ('அதே பள்ளியில்') with the higher-education session; the article does not state the awareness event was held in that exact session, though it is in the same school, so this is acceptable; however the slide and caption state the Mission Shakthi event was held under the social welfare department, which matches the article.
-  The reel_script says the awareness event's theme was the content 'என்பதே அதன் கருத்தாகும்' and also the caption says 'என்ற விழிப்புணர்வு நிகழ்ச்சியும்' — these are consistent with the article.
-  Slide 'யார் பேசினார்கள்?' lists the headmaster as 'தலைமை வகித்தார்' (presided) rather than speaking, and the slide title misdescribes the roles; minor wording issue, not a factual error.
-  The reel_script states the district chief education officer 'பங்கேற்றார்' and explained topics, but the article says she also 'விளக்கினார்' only about higher education and job/competitive exam preparation; the draft matches this.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the Mission Shakthi awareness event was held at the same school ('அதே பள்ளியில்') with the higher-education session; the article does not state the awareness event was held in that exact session, though it is in the same school, so this is acceptable; however the slide and caption state the Mission Shakthi event was held under the social welfare department, which matches the article.
-  fact-check: The reel_script says the awareness event's theme was the content 'என்பதே அதன் கருத்தாகும்' and also the caption says 'என்ற விழிப்புணர்வு நிகழ்ச்சியும்' — these are consistent with the article.
-  fact-check: Slide 'யார் பேசினார்கள்?' lists the headmaster as 'தலைமை வகித்தார்' (presided) rather than speaking, and the slide title misdescribes the roles; minor wording issue, not a factual error.
-  fact-check: The reel_script states the district chief education officer 'பங்கேற்றார்' and explained topics, but the article says she also 'விளக்கினார்' only about higher education and job/competitive exam preparation; the draft matches this.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the police officer was 'suspended' and calls him 'a 35-year-old constable', but the article only gives his age as 35 in the name line; the description of him as a constable matches, so no issue there—however, the reel_script and caption omit that the couple's complaint was filed with senior police officials in the same way, which is included; the actual issue: the slides_spec says the couple complained about being 'avadhooṟaga pesi' (defamatory talk) toward the woman, which matches the article, but the slides_spec line 'அவதூறாகப் பேசியதாக புகார் அளிக்கப்பட்டது' says a complaint was made about defamatory talk, which is consistent with the article.
-  The reel_script states the officer went to the mall 'yesterday (Tuesday)' and then says the Deputy Commissioner issued the order 'today (Wednesday)'; the article supports both dates, so no conflict here.
-  The reel_script says the officer approached the couple 'in a drunken state' and that he 'behaved indecently toward the woman' — the article says he spoke defamatorily about the woman and behaved in an improper manner; the Tamil phrase 'தகாத முறையில் நடந்துகொண்டார்' is accurate, but the reel_script merges two separate facts (defamatory speech and improper conduct) into one sentence, which the rules flag as mixing facts.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the police officer was 'suspended' and calls him 'a 35-year-old constable', but the article only gives his age as 35 in the name line; the description of him as a constable matches, so no issue there—however, the reel_script and caption omit that the couple's complaint was filed with senior police officials in the same way, which is included; the actual issue: the slides_spec says the couple complained about being 'avadhooṟaga pesi' (defamatory talk) toward the woman, which matches the article, but the slides_spec line 'அவதூறாகப் பேசியதாக புகார் அளிக்கப்பட்டது' says a complaint was made about defamatory talk, which is consistent with the article.
-  fact-check: The reel_script states the officer went to the mall 'yesterday (Tuesday)' and then says the Deputy Commissioner issued the order 'today (Wednesday)'; the article supports both dates, so no conflict here.
-  fact-check: The reel_script says the officer approached the couple 'in a drunken state' and that he 'behaved indecently toward the woman' — the article says he spoke defamatorily about the woman and behaved in an improper manner; the Tamil phrase 'தகாத முறையில் நடந்துகொண்டார்' is accurate, but the reel_script merges two separate facts (defamatory speech and improper conduct) into one sentence, which the rules flag as mixing facts.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says 'அரசுப் பள்ளி மாணவர்கள்' (government school students) in the opening, but the article also covers aided (நிதியுதவி) schools; the framing narrows the scope, though the later sentence does mention aided schools
-  reel_script says the event was held 'ஒன்று முதல் பிளஸ் 2 வரை' and the article's first paragraph describes the scheme as introduced; the draft states the day was observed under the scheme, which matches, but 'இந்த நாள் கடைபிடிக்கப்பட்டது' is fine—no problem here
-  slides_spec slide 4 title 'நிதியுதவிப்' is an incomplete/ungrammatical heading that does not form a clear Tamil phrase
-  slides_spec slide 2 lists 'பாடல், நடனம், நடிப்பு' under 'என்ன நிகழ்வுகள்?' and slide 1 says students participated 'தனித்திறனை வெளிப்படுத்த வாய்ப்பு', which is consistent; however reel_script says 'பள்ளிகள் இறுதி செய்து நடத்தின' while the article attributes that to the schools as well, so no problem there
-  reel_script omits that the scheme is a state-level initiative across Tamil Nadu (தமிழகத்தில்), an important fact of the article's scope that is missing
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says 'அரசுப் பள்ளி மாணவர்கள்' (government school students) in the opening, but the article also covers aided (நிதியுதவி) schools; the framing narrows the scope, though the later sentence does mention aided schools
-  fact-check: reel_script says the event was held 'ஒன்று முதல் பிளஸ் 2 வரை' and the article's first paragraph describes the scheme as introduced; the draft states the day was observed under the scheme, which matches, but 'இந்த நாள் கடைபிடிக்கப்பட்டது' is fine—no problem here
-  fact-check: slides_spec slide 4 title 'நிதியுதவிப்' is an incomplete/ungrammatical heading that does not form a clear Tamil phrase
-  fact-check: slides_spec slide 2 lists 'பாடல், நடனம், நடிப்பு' under 'என்ன நிகழ்வுகள்?' and slide 1 says students participated 'தனித்திறனை வெளிப்படுத்த வாய்ப்பு', which is consistent; however reel_script says 'பள்ளிகள் இறுதி செய்து நடத்தின' while the article attributes that to the schools as well, so no problem there
-  fact-check: reel_script omits that the scheme is a state-level initiative across Tamil Nadu (தமிழகத்தில்), an important fact of the article's scope that is missing
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The slides_spec 'எப்போது?' slide states the date as '2 டிசம்பர்' (2 December), which is not in the article; the article only says 'நேற்று (செவ்வாய்க்கிழமை)' with no calendar date.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The slides_spec 'எப்போது?' slide states the date as '2 டிசம்பர்' (2 December), which is not in the article; the article only says 'நேற்று (செவ்வாய்க்கிழமை)' with no calendar date.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'ஈரோடு' and the news itself, e.g. 'ஈரோடு-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Higher-education guidance session and gi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1307","first":"RN-454"}
+ok groq/openai/gpt-oss-120b (4s)
+real photo used (1191x533, sharpness 88.4, The photograph shows agritech college students in uniform pl): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439184020261202083249.jpg?im=R
+real photo not this news (The photograph shows a Taekwondo match/demonstration, which does not match the n): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_43917452026120206292
+real photo not this news (The image depicts a group photograph at Perunthalaivar Kamaraj Krishi Vigyan Ken): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_43915642026120121545
+real photos used for 'Agritech college students demonstrate pa' (Dinamalar)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1434","first":"RN-457"}
 posting job started at once
-real photo: vision check resting (free quota busy)
+real photo not this news (The photograph shows people standing at attention wearing badges at a formal cer): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_4391796.jpg?im=Resiz
+real photo too small to be presentable (112x199): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_4391768.jpg?im=Resiz
+image match: False The image is an AI-generated illustration rather than a real photograph of the Karungalpalayam Mariamman temple or event
+image match: False The photo is an AI-generated image displaying generic festival elements with anatomical and structural artifacts, rather
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Traffic constable suspended in Chennai f'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1307","first":"RN-455"}
-real photo: vision check resting (free quota busy)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Book-bag-free day in Erode schools: stud'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1308","first":"RN-456"}
+images made: 2 for 'Pongal and Maavilakku festival celebrate'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1436","first":"RN-458"}
+real photo used (1192x667, sharpness 71.5, The image consists of real photographs documenting the ambul): https://img-cdn.publive.online/fit-in/1200x675/polimer-news/media/media_files/2026/12/02/v
+real photo skipped (photo uploaded 2026-04-22 (older than the news)): https://static-cdn.publive.online/polimer-news/media/media_files/2026/04/22/apple-2026-04-
+real photo skipped (photo uploaded 2026-03-09 (older than the news)): https://static-cdn.publive.online/polimer-news/media/media_files/2026/03/09/live-tv-1-2026
+real photos used for '15+ ambulance drivers and police create ' (Polimer News)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1436","first":"RN-459"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/traffic-policeman-suspended-for-trespassing-on-a-couple-sitting-in-a-mall
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/mentoring-in-government-model-school/4391823
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/a-day-without-a-book-students-cheer/4391825
+manual link added: https://www.polimernews.com/districtnews/160-km-ambulance-journey-to-save-a-15-year-old-childs-life-15-ambulance-drivers-and-police-join-hands-to-clear-the-way-in-just-2-hours-12859207
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/demonstration-by-private-agricultural-college-students/4391840
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/pongal-celebrations-at-mariamman-temple-palayam/4391820
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/traffic-policema
-auto images: 1 of 1 stories ({'pollinations': 2})
+try (N) manual=True: https://www.polimernews.com/districtnews/160-km-ambulance-jo
+real photo from the source (Dinamalar) for 'Agritech college students demonstrate pa'
+auto images: 1 of 1 stories ({})
 posting job started at once
-auto images: 1 of 1 stories ({'pollinations': 4})
-auto images: 1 of 1 stories ({'pollinations': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+real photo from the source (Polimer News) for '15+ ambulance drivers and police create '
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min
 filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
