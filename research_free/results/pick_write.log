@@ -1,6 +1,17 @@
-writing [N]: சத்துணவு ஊழியா்கள் ஆா்ப்பாட்டம்
+writing [N]: தோட்டத்தில் பாம்பு தீண்டி பெண் சாவு
+writing [N]: ஈரோட்டில் பட்டு நூற்பு அலகு அமைக்க திட்டம்
+writing [N]: விடுமுறையுடன் அரசு விழாவாக நடத்துங்கள்’ பொல்லான் பிறந்த நாள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,214 +22,156 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: வட்டார அளவிலான உணவுத் திருவிழா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing 
-writing [N]: கால பைரவாஷ்டமி விழா கோலாகலம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 10 min
-ok gemini/gemini-3-flash-preview (17s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 75 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 56 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 250 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 500 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 200, ('இளம்புழு வளர்ப்பு மையங்கள் அமைத்தல், 400, 200, 120 முனைகள் க'); 120 ('இளம்புழு வளர்ப்பு மையங்கள் அமைத்தல், 400, 200, 120 முனைகள் க')
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing 
+    "message": "This model is currently experiencing high d
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok groq/openai/gpt-oss-120b (6s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Reel script uses non‑standard phrasing like “1 கோடியே 50 லட்சம்” and “1 கோடியே 10 லட்சம்” which is ungrammatical/unclear Tamil
+  Reel script omits several important scheme details mentioned in the article (silkworm rearing centres, automated spinning units with 400/200/120 spindles and 10‑beam multi‑spindle units, and the provision of medicine supplies)
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Reel script uses non‑standard phrasing like “1 கோடியே 50 லட்சம்” and “1 கோடியே 10 லட்சம்” which is ungrammatical/unclear Tamil
+  fact-check: Reel script omits several important scheme details mentioned in the article (silkworm rearing centres, automated spinning units with 400/200/120 spindles and 10‑beam multi‑spindle units, and the provision of medicine supplies)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 37500, 56250
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 56 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 250 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 500 ('பட்டுப்புழு வளர்ப்பு தளவாடங்கள் வாங்க இரண்டு ஏக்கருக்கு, 75 '); 200, ('இளம்புழு வளர்ப்பு மையங்கள் அமைத்தல், 400, 200, 120 முனைகள் க'); 120 ('இளம்புழு வளர்ப்பு மையங்கள் அமைத்தல், 400, 200, 120 முனைகள் க')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 51 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'அவல் பூந்துறை', e.g. 'அவல் பூந்துறை: ...' or 'அவல் பூந்துறை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('தீரன் சின்னமலை நினைவு நாளான ஆடி – 18 அன்று அரசு விழாவுடன், ஈ')
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (5s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption says the protest was held in Nambiyur as well as Gobi, but the article's Nambiyur section is only about a protest and does not say the protest was held in Gobi as the headline states; the article's main location is Gobi with Nambiyur as a second protest location, which is consistent, so no issue here.
-  The caption's 'நாள்: செவ்வாய்க்கிழமை' and reel script's 'செவ்வாய்க்கிழமை' are consistent with the article.
-  The reel_script states that 'Nambiyur' protest had 50-க்கும் மேற்பட்டோர் participants; the article says 50-க்கும் மேற்பட்டோர் participated in the Nambiyur protest, which matches.
-  The slides_spec 'ஒன்றியத் தலைவர் ஈஸ்வரி' appears on the 'எங்கே?' slide under the heading 'எங்கே?' — location slide mixes the leader role with location, which is a mixing of two facts in one slide line.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption says the protest was held in Nambiyur as well as Gobi, but the article's Nambiyur section is only about a protest and does not say the protest was held in Gobi as the headline states; the article's main location is Gobi with Nambiyur as a second protest location, which is consistent, so no issue here.
-  fact-check: The caption's 'நாள்: செவ்வாய்க்கிழமை' and reel script's 'செவ்வாய்க்கிழமை' are consistent with the article.
-  fact-check: The reel_script states that 'Nambiyur' protest had 50-க்கும் மேற்பட்டோர் participants; the article says 50-க்கும் மேற்பட்டோர் participated in the Nambiyur protest, which matches.
-  fact-check: The slides_spec 'ஒன்றியத் தலைவர் ஈஸ்வரி' appears on the 'எங்கே?' slide under the heading 'எங்கே?' — location slide mixes the leader role with location, which is a mixing of two facts in one slide line.
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the woman was bitten after stepping on the snake, and that she died on the 30th; the draft's reel_script and slides say 'சிகிச்சை பலனின்றி' (died despite treatment), which is an added cause/detail not in the article.
+  The article does not say the woman was an 'ஒரு பெண்' bitten while 'மாட்டுக்கு புல் புடுங்கிக்கொண்டிருந்தார்' in the same way — the article says she was pulling grass for the cow in the morning; this is consistent, but the reel_script adds 'சிகிச்சை பலனின்றி' which is not in the article.
+  The caption adds the date '28 டிசம்பர் 2026' and '30 டிசம்பர் 2026' as the month and year; the article only gives the day numbers (28th and 30th) with no month or year, so the month and year are invented details.
+  The caption's 'முழு விவரம்' section states the age and details as 'செங்கோட்டையன் மனைவி ராஜாமணி, 56 வயது' which is accurate, but the caption also claims the couple had a family dispute 'திருமணமாகி ஓராண்டில்' which matches the article; no issue there.
+  The reel_script says the woman was taken to hospital 'உடனே' and that she 'உயிரிழந்தார்' after treatment; the article says she was taken to hospital and died on the 30th, with no mention of the treatment outcome being failed treatment, so the phrase is an added claim.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the woman was bitten after stepping on the snake, and that she died on the 30th; the draft's reel_script and slides say 'சிகிச்சை பலனின்றி' (died despite treatment), which is an added cause/detail not in the article.
+  fact-check: The article does not say the woman was an 'ஒரு பெண்' bitten while 'மாட்டுக்கு புல் புடுங்கிக்கொண்டிருந்தார்' in the same way — the article says she was pulling grass for the cow in the morning; this is consistent, but the reel_script adds 'சிகிச்சை பலனின்றி' which is not in the article.
+  fact-check: The caption adds the date '28 டிசம்பர் 2026' and '30 டிசம்பர் 2026' as the month and year; the article only gives the day numbers (28th and 30th) with no month or year, so the month and year are invented details.
+  fact-check: The caption's 'முழு விவரம்' section states the age and details as 'செங்கோட்டையன் மனைவி ராஜாமணி, 56 வயது' which is accurate, but the caption also claims the couple had a family dispute 'திருமணமாகி ஓராண்டில்' which matches the article; no issue there.
+  fact-check: The reel_script says the woman was taken to hospital 'உடனே' and that she 'உயிரிழந்தார்' after treatment; the article says she was taken to hospital and died on the 30th, with no mention of the treatment outcome being failed treatment, so the phrase is an added claim.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1271. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'அவல்பூந்துறையில் பாம்பு தீண்டி பெண் உயிரிழப்பு' -> 'அவல்பூந்துறையில் பாம்பு பெண் உயிரிழப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1271. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok groq/qwen/qwen3.8-27b (1s)
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  Slide 'யார் தலைமை?' line 3 states the protest was held by 'சத்துணவு ஊழியர்கள் சங்கம்' under the heading covering both protests, which is supported, but slide 1 line 3 'நம்பியூர் ஊராட்சி ஒன்றிய அலுவலகம் முன்பாகவும்' is fine; however the slide_spec 'லோக்' fields are acceptable — no further issue there.
-  Slide 3 line 3 says 'நம்பியூரில் 50-க்கும் மேற்பட்டோர் கலந்துகொண்டனர்' with <b> HTML tags inside the text, which is a formatting artifact rather than a fact problem but makes the line malformed for display.
-  The reel_script omits the fact that the Gobi protest's participants shouted slogans in the article only generically; no major fact is missing, but the reel_script states '50-க்கும் மேற்பட்டோர்' attended the Nambiyur protest only, which matches the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 'யார் தலைமை?' line 3 states the protest was held by 'சத்துணவு ஊழியர்கள் சங்கம்' under the heading covering both protests, which is supported, but slide 1 line 3 'நம்பியூர் ஊராட்சி ஒன்றிய அலுவலகம் முன்பாகவும்' is fine; however the slide_spec 'லோக்' fields are acceptable — no further issue there.
-  fact-check: Slide 3 line 3 says 'நம்பியூரில் 50-க்கும் மேற்பட்டோர் கலந்துகொண்டனர்' with <b> HTML tags inside the text, which is a formatting artifact rather than a fact problem but makes the line malformed for display.
-  fact-check: The reel_script omits the fact that the Gobi protest's participants shouted slogans in the article only generically; no major fact is missing, but the reel_script states '50-க்கும் மேற்பட்டோர்' attended the Nambiyur protest only, which matches the article.
-hl1 shortened at a natural break: 'கோபி, நம்பியூரில் சத்துணவு ஊழியர்கள் போராட்டம்' -> 'கோபி, நம்பியூரில் ஊழியர்கள் போராட்டம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  slides_spec 'எங்கே, எப்போது?' slide says the Nambiyur protest was held at the Nambiyur union office, which is correct, but the slide 'யார் தலைமை?' line 3 wrongly places the 50-க்கும் மேற்பட்டோர் attendance under Nambiyur only, while the article's 50+ figure is for the Nambiyur protest — this matches, so no issue there; however the reel_script wrongly states the Nambiyur protest was held 'அதற்கு மாவட்டத் தலைவர் தனுஷ்கோடி' correctly, and the reel_script omits that the Gobi protest was led by ஈஸ்வரி in the same 'ஒன்றியத் தலைவர' sense — no real gap; the reel_script says 'பங்கேற்றவர்கள் பல்வேறு கோரிக்கைகளை முன்வைத்து கோஷமிட்டனர்' which is acceptable
-  slides_spec line 'இதுஉள்ளிட்ட' is a typo: missing space between 'இது' and 'உள்ளிட்ட', an ungrammatical/garbled word
-  caption and reel_script state the protest happened on 'செவ்வாய்க்கிழமை (டிசம்பர் 1)' — the date 'டிசம்பர் 1' is not in the article, an invented date detail
-proofread rejected (3 problems)
-  fact-check: slides_spec 'எங்கே, எப்போது?' slide says the Nambiyur protest was held at the Nambiyur union office, which is correct, but the slide 'யார் தலைமை?' line 3 wrongly places the 50-க்கும் மேற்பட்டோர் attendance under Nambiyur only, while the article's 50+ figure is for the Nambiyur protest — this matches, so no issue there; however the reel_script wrongly states the Nambiyur protest was held 'அதற்கு மாவட்டத் தலைவர் தனுஷ்கோடி' correctly, and the reel_script omits that the Gobi protest was led by ஈஸ்வரி in the same 'ஒன்றியத் தலைவர' sense — no real gap; the reel_script says 'பங்கேற்றவர்கள் பல்வேறு கோரிக்கைகளை முன்வைத்து கோஷமிட்டனர்' which is acceptable
-  fact-check: slides_spec line 'இதுஉள்ளிட்ட' is a typo: missing space between 'இது' and 'உள்ளிட்ட', an ungrammatical/garbled word
-  fact-check: caption and reel_script state the protest happened on 'செவ்வாய்க்கிழமை (டிசம்பர் 1)' — the date 'டிசம்பர் 1' is not in the article, an invented date detail
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok gemini/gemini-3-flash-preview (11s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The reel_script and slides say 'நேற்று இரவு' (last night) for the Chennimalai Kailasanathar temple yagam, which matches the article, but the caption adds a specific date 'டிசம்பர் 1 (நேற்று இரவு)' that is not stated in the article.
-  The reel_script claims the Subramanya Swami temple on the hill had 'சிறப்பு யாகம் மற்றும் அபிஷேகம்' for Kala Bhairavar, which matches the article, but the slides claim 'மலை மீது வழிபாடு' and the caption says the hill temple had 'மகா யாகம்', which the article attributes only to the Kailasanathar temple, not to the hill temple.
-  The reel_script says 'பவானி காவேரி வீதியில் உள்ள காசி விஸ்வநாதர் கோவிலிலும் யாகம் மற்றும் பூஜைகள் களைகட்டின' and the slides say 'யாகம்', while the article only mentions special worship, puja and yagam generally for that temple; this is acceptable, but the reel_script says Avalpoondurai devotees 'திரண்டு வழிபாடு நடத்தினர்' while the article says thousands attended, which is consistent.
-  The reel_script adds an unsupported claim that 'மாவட்டத்தின் பல்வேறு பகுதிகளில் உள்ள பைரவர் சன்னதிகளில் சிறப்பு அலங்காரங்கள் செய்யப்பட்டிருந்தன' (special decorations at Bhairava shrines across the district), which is not in the article.
-  The reel_script adds an unsupported claim that 'விழாவையொட்டி கோவில்களில் பக்தர்களுக்குப் பிரசாதம் வழங்கப்பட்டது' (prasadam was distributed to devotees), which is not in the article.
-  The slides claim Sathyamangalam Bhavaniswarar temple had 'வழிபாடு' and Anthiyur temple had 'சிறப்பு பூஜை', while the article says both had special worship, puja and yagam; the slides mention 'யாகம்' only for Bhavani Kasi Viswanathar, which is a minor mismatch in attribution.
-attempt 1 gemini/gemini-3-flash-preview: 6 problems
-  fact-check: The reel_script and slides say 'நேற்று இரவு' (last night) for the Chennimalai Kailasanathar temple yagam, which matches the article, but the caption adds a specific date 'டிசம்பர் 1 (நேற்று இரவு)' that is not stated in the article.
-  fact-check: The reel_script claims the Subramanya Swami temple on the hill had 'சிறப்பு யாகம் மற்றும் அபிஷேகம்' for Kala Bhairavar, which matches the article, but the slides claim 'மலை மீது வழிபாடு' and the caption says the hill temple had 'மகா யாகம்', which the article attributes only to the Kailasanathar temple, not to the hill temple.
-  fact-check: The reel_script says 'பவானி காவேரி வீதியில் உள்ள காசி விஸ்வநாதர் கோவிலிலும் யாகம் மற்றும் பூஜைகள் களைகட்டின' and the slides say 'யாகம்', while the article only mentions special worship, puja and yagam generally for that temple; this is acceptable, but the reel_script says Avalpoondurai devotees 'திரண்டு வழிபாடு நடத்தினர்' while the article says thousands attended, which is consistent.
-  fact-check: The reel_script adds an unsupported claim that 'மாவட்டத்தின் பல்வேறு பகுதிகளில் உள்ள பைரவர் சன்னதிகளில் சிறப்பு அலங்காரங்கள் செய்யப்பட்டிருந்தன' (special decorations at Bhairava shrines across the district), which is not in the article.
-  fact-check: The reel_script adds an unsupported claim that 'விழாவையொட்டி கோவில்களில் பக்தர்களுக்குப் பிரசாதம் வழங்கப்பட்டது' (prasadam was distributed to devotees), which is not in the article.
-  fact-check: The slides claim Sathyamangalam Bhavaniswarar temple had 'வழிபாடு' and Anthiyur temple had 'சிறப்பு பூஜை', while the article says both had special worship, puja and yagam; the slides mention 'யாகம்' only for Bhavani Kasi Viswanathar, which is a minor mismatch in attribution.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script and caption say the Chennimalai Kailasanathar and Subramaniya Swamy temple rituals were 'மகா யாகம்' with the Subramaniya temple also getting 'அபிஷேகம்'; the article mentions abhishekam only as part of a different line? (Article: Subramaniya temple had 'சிறப்பு யாகம், அபிஷேகம்' — this matches, so no issue there)
-  reel_script says the Kasi Viswanathar temple at Bhavani had 'வழிபாடு, பூஜை, யாகம்', but the article places 'வழிபாடு, பூஜை, யாகம்' under the Avalpoondurai Bhairavar temple sentence collectively; the reel_script attributes it specifically to Bhavani Kasi Viswanathar, which is a misattribution of the group of temples
-  caption says the Kasi Viswanathar and Avalpoondurai temples had 'சிறப்பு வழிபாடு, பூஜை, யாகம்' collectively, which is acceptable, but the reel_script's sentence 'பவானி காவேரி வீதியில் உள்ள காசி விஸ்வநாதர் கோவிலிலும் வழிபாடு, பூஜை, யாகம் நடைபெற்றது' is a separate-sentence attribution not stated in the article
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script and caption say the Chennimalai Kailasanathar and Subramaniya Swamy temple rituals were 'மகா யாகம்' with the Subramaniya temple also getting 'அபிஷேகம்'; the article mentions abhishekam only as part of a different line? (Article: Subramaniya temple had 'சிறப்பு யாகம், அபிஷேகம்' — this matches, so no issue there)
-  fact-check: reel_script says the Kasi Viswanathar temple at Bhavani had 'வழிபாடு, பூஜை, யாகம்', but the article places 'வழிபாடு, பூஜை, யாகம்' under the Avalpoondurai Bhairavar temple sentence collectively; the reel_script attributes it specifically to Bhavani Kasi Viswanathar, which is a misattribution of the group of temples
-  fact-check: caption says the Kasi Viswanathar and Avalpoondurai temples had 'சிறப்பு வழிபாடு, பூஜை, யாகம்' collectively, which is acceptable, but the reel_script's sentence 'பவானி காவேரி வீதியில் உள்ள காசி விஸ்வநாதர் கோவிலிலும் வழிபாடு, பூஜை, யாகம் நடைபெற்றது' is a separate-sentence attribution not stated in the article
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the Kala Bhairava Ashtami festival was held at Chennimalai and other temples, but the draft's slides_spec loc field gives 'Chennimalai, Erode district'. The district is not stated in the article.
-  The article says the Subramaniya Swami temple on Chennimalai hill had a special yagam and abhishekam for Kala Bhairava, but the draft's caption and reel_script say the abhishekam was at the Subramaniya Swami temple, which matches; however the slides_spec 'hl2' and 'slides' sections mention 'சுப்ரமணிய சுவாமி' while the article says 'சுப்ரமணிய சுவாவி' (typo in source), which is an acceptable correction and not a fact change.
-  The reel_script states 'சென்னிமலை கைலாசநாதர் கோவிலில் மகா யாகமும் சிறப்பு பூஜையும்' and the caption repeats the same, but the article says 'மகா யாகம் மற்றும் சிறப்பு பூஜை', which matches; no issue here.
-  The caption and reel_script say the festival took place 'நேற்றிரவு' (last night) for the Chennimalai Kailasanathar temple, which is in the article; however the Subramaniya temple event is not explicitly dated to last night, so the reel_script's placement is a minor extrapolation.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the Kala Bhairava Ashtami festival was held at Chennimalai and other temples, but the draft's slides_spec loc field gives 'Chennimalai, Erode district'. The district is not stated in the article.
-  fact-check: The article says the Subramaniya Swami temple on Chennimalai hill had a special yagam and abhishekam for Kala Bhairava, but the draft's caption and reel_script say the abhishekam was at the Subramaniya Swami temple, which matches; however the slides_spec 'hl2' and 'slides' sections mention 'சுப்ரமணிய சுவாமி' while the article says 'சுப்ரமணிய சுவாவி' (typo in source), which is an acceptable correction and not a fact change.
-  fact-check: The reel_script states 'சென்னிமலை கைலாசநாதர் கோவிலில் மகா யாகமும் சிறப்பு பூஜையும்' and the caption repeats the same, but the article says 'மகா யாகம் மற்றும் சிறப்பு பூஜை', which matches; no issue here.
-  fact-check: The caption and reel_script say the festival took place 'நேற்றிரவு' (last night) for the Chennimalai Kailasanathar temple, which is in the article; however the Subramaniya temple event is not explicitly dated to last night, so the reel_script's placement is a minor extrapolation.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1171. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Block-level food festival held in T.N.Pa'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1635","first":"RN-460"}
+images made: 2 for 'Woman dies after snakebite in Erode farm'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1919","first":"RN-463"}
 posting job started at once
 real photo: vision check resting (free quota busy)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Kala Bhairava Ashtami special worship an'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1635","first":"RN-461"}
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Petition seeks government holiday and st'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1921","first":"RN-464"}
 real photo: vision check resting (free quota busy)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 65 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Noon-meal workers protest in Gobichettip'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1637","first":"RN-462"}
+images made: 2 for 'Silk yarn spinning unit planned at Sitho'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1921","first":"RN-465"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kaala-bhairavashtami-festival-kolakalam/4391837
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/01/சத்துணவு-ஊழியா்கள்-ஆா்ப்பாட்டம்-8
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/01/வட்டார-அளவிலான-உணவுத்-திருவிழா
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/make-it-a-government-function-with-a-holiday-appeal-on-pollan-s-birthday/4392253
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/woman-dies-after-being-bitten-by-snake-in-garden/4392256
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/plan-to-set-up-silk-crafting-unit-at-erode/4392254
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/plan-to-set-u
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/woman-dies-af
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/make-it-a-gov
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
