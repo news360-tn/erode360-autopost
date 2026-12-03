@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-02 | `b9dbfa8` | chore: remove unused torchaudio stub and stale copied docs |
-| 2026-12-02 | `bbf3435` | stories shared / Instagram pause |
-| 2026-12-02 | `7ecabab` | stories shared / Instagram pause |
-| 2026-12-02 | `1f6c68a` | stories shared / Instagram pause |
-| 2026-12-02 | `42b691b` | stories shared / Instagram pause |
-| 2026-12-02 | `b048af8` | stories shared / Instagram pause |
-| 2026-12-02 | `7211cfc` | stories shared / Instagram pause |
-| 2026-12-02 | `44a4cb8` | stories shared / Instagram pause |
-| 2026-12-02 | `e9c1674` | stories shared / Instagram pause |
-| 2026-12-02 | `3340095` | stories shared / Instagram pause |
-| 2026-12-02 | `fb7d7b4` | stories shared / Instagram pause |
-| 2026-12-02 | `aa2db58` | stories shared / Instagram pause |
-| 2026-12-02 | `f75dee5` | goldrate posted |
-| 2026-12-02 | `073f2d9` | stories shared / Instagram pause |
-| 2026-12-02 | `6d2e155` | stories shared / Instagram pause |
-| 2026-12-02 | `08d01f7` | pick: written and posted |
-| 2026-12-02 | `f635b87` | facebook RN-446 |
-| 2026-12-02 | `425c210` | posted RN-446 |
-| 2026-12-02 | `1e8e5ea` | stories shared / Instagram pause |
-| 2026-12-02 | `6789769` | stories shared / Instagram pause |
-| 2026-12-02 | `44b9fd6` | stories shared / Instagram pause |
-| 2026-12-02 | `eb2e63c` | stories shared / Instagram pause |
-| 2026-12-02 | `4182523` | facebook RN-445 |
-| 2026-12-02 | `e67ef95` | posted RN-445 |
-| 2026-12-02 | `d58c541` | stories shared / Instagram pause |
-| 2026-12-02 | `14e0243` | pick: picked news saved |
-| 2026-12-02 | `f83b491` | pick: picked news saved |
-| 2026-12-02 | `1172eda` | pick: list sent |
-| 2026-12-02 | `776af0a` | stories shared / Instagram pause |
-| 2026-12-02 | `d43eb6a` | stories shared / Instagram pause |
+| 2026-12-03 | `c572c28` | News: drop News18 (not working); normal posts also 13:00-16:00 IST; Facebook news cap 8 -> 12 on the six pages |
+| 2026-12-03 | `b9cce97` | facebook RN-489 |
+| 2026-12-03 | `99e36d4` | posted RN-489 |
+| 2026-12-03 | `9fd941f` | stories shared / Instagram pause |
+| 2026-12-03 | `986e9a1` | stories shared / Instagram pause |
+| 2026-12-03 | `8ad23dd` | stories shared / Instagram pause |
+| 2026-12-03 | `38b7242` | stories shared / Instagram pause |
+| 2026-12-03 | `469b2a0` | stories shared / Instagram pause |
+| 2026-12-03 | `f900d3d` | stories shared / Instagram pause |
+| 2026-12-03 | `2c7e1a3` | stories shared / Instagram pause |
+| 2026-12-03 | `ce618c9` | stories shared / Instagram pause |
+| 2026-12-03 | `a21f2ae` | stories shared / Instagram pause |
+| 2026-12-03 | `994f807` | stories shared / Instagram pause |
+| 2026-12-03 | `35d18c4` | pick: written and posted |
+| 2026-12-03 | `5e9875f` | facebook RN-488 |
+| 2026-12-03 | `7b34d4b` | posted RN-488 |
+| 2026-12-03 | `516678c` | stories shared / Instagram pause |
+| 2026-12-03 | `fabffd5` | stories shared / Instagram pause |
+| 2026-12-03 | `454f853` | stories shared / Instagram pause |
+| 2026-12-03 | `06e9335` | stories shared / Instagram pause |
+| 2026-12-03 | `4b95f65` | pick: picked news saved |
+| 2026-12-03 | `ba5890a` | pick: picked news saved |
+| 2026-12-03 | `2c1a43e` | pick: list sent |
+| 2026-12-03 | `66aa5f4` | stories shared / Instagram pause |
+| 2026-12-03 | `a3e9410` | pick: written and posted |
+| 2026-12-03 | `8b4f3f9` | facebook RN-486 |
+| 2026-12-03 | `eb9319d` | posted RN-486 |
+| 2026-12-03 | `9aa8acf` | stories shared / Instagram pause |
+| 2026-12-03 | `c3f6e66` | stories shared / Instagram pause |
+| 2026-12-03 | `ef19a81` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
