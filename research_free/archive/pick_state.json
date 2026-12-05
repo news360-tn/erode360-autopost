@@ -213,7 +213,8 @@
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-05T12:29:44.360878+05:30"
+   "picked_at": "2026-12-05T12:29:44.360878+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "C9a99dd7": {
    "id": "C9a99dd7",
@@ -227,7 +228,8 @@
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-05T12:29:44.360883+05:30"
+   "picked_at": "2026-12-05T12:29:44.360883+05:30",
+   "refused": "not filed: bad draft: 'scenes'"
   },
   "Cc42da62": {
    "id": "Cc42da62",
@@ -240,7 +242,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
-   "picked_at": "2026-12-05T12:29:44.360885+05:30"
+   "picked_at": "2026-12-05T12:29:44.360885+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "C46c326f": {
    "id": "C46c326f",
@@ -1390,7 +1393,12 @@
     "C9a99dd7",
     "Cbde20a4",
     "Cc42da62"
-   ]
+   ],
+   "refused": {
+    "Cc42da62": "not filed: all free models failed: no usable answer from the models",
+    "C9a99dd7": "not filed: bad draft: 'scenes'",
+    "Cbde20a4": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {
