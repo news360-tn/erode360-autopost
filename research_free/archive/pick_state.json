@@ -191,7 +191,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T06:50:38.406819+05:30"
   },
   "Cbc0a3d2": {
    "id": "Cbc0a3d2",
@@ -204,7 +205,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T06:50:38.406821+05:30"
   },
   "C3b4d8ae": {
    "id": "C3b4d8ae",
@@ -216,7 +218,8 @@
    "category": "குற்றம்",
    "score": 11.0,
    "power_cut": false,
-   "listed_at": "2026-12-05T06:28:42.309445+05:30"
+   "listed_at": "2026-12-05T06:28:42.309445+05:30",
+   "picked_at": "2026-12-05T06:50:38.406823+05:30"
   },
   "Cbde20a4": {
    "id": "Cbde20a4",
@@ -1261,8 +1264,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-05T07:49:42.111520+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 29 by insights",
+    "ids": [
+     "Cca79bb5",
+     "Cbc0a3d2",
+     "C3b4d8ae"
+    ],
+    "at": "2026-12-05T06:50:38.406808+05:30"
+   },
+   "written": [
+    "C3b4d8ae",
+    "Cbc0a3d2",
+    "Cca79bb5"
+   ]
   }
  },
  "retry": {
