@@ -4,8 +4,8 @@
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/labourer-sentenced-to-life-imprisonment-for-murder/4395059",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/4-people-selling-alcohol-and-tobacco-arrested/4395066",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/two-sri-lankan-tamils-in-the-gangster-act-arrested/4395073",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/200-drugs-seized-from-drug-peddler/4395074",
   "candidate filter: collected=3",
   "to write: 3 Erode district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -14,27 +14,26 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
   "NOT filed (N) இலங்கை தமிழர் இருவர் குண்டர் சட்டத்தில் கைது: all free models failed: no usable answer from the models",
+  "NOT filed (N) 200 போதை மாத்திரை வாலிபரிடம் பறிமுதல்: all free models failed: no usable answer from the models",
   "NOT filed (N) கொலை வழக்கில் தொழிலாளிக்கு ஆயுள் தண்டனை விதிப்பு: all free models failed: no usable answer from the models",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
-  "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min",
-  "filed: 1 Erode district stories (target 3), reels only",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min",
+  "filed: 0 Erode district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":2}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -43,87 +42,18 @@
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok gemini/gemini-3.5-flash (14s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
  ],
- "stories": [
-  {
-   "tamil_headline": "புதுச்சத்திரத்தில் லாரி மோதி 18 வயது இளைஞர் பலி: பொதுமக்கள் சாலை மறியல்",
-   "english_headline": "18-year-old youth dies in bike-lorry collision near Puduchatram; public stage road blockade demanding driver's arrest",
-   "category": "Roads & Transport",
-   "location": "Puduchatram, Namakkal district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Erode 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "விபத்து செய்தி",
-    "loc": "புதுச்சத்திரம்",
-    "hl1": "புதுச்சத்திரத்தில் லாரி மோதி இளைஞர் பலி",
-    "hl2": "பொதுமக்கள் சாலை மறியல்",
-    "slides": [
-     {
-      "title": "விபத்து விவரம்",
-      "lines": [
-       "<b>புதுச்சத்திரம்</b> அகரம் பகுதியில் விபத்து",
-       "<b>18 வயது</b> இளைஞர் சம்பவ இடத்திலேயே உயிரிழப்பு",
-       "லாரி பின்னோக்கி வந்தபோது டூவீலர் மோதியது"
-      ]
-     },
-     {
-      "title": "மறியல் போராட்டம்",
-      "lines": [
-       "<b>புதுச்சத்திரம்</b> காவல் நிலையம் முன் மறியல்",
-       "லாரி ஓட்டுநரைக் கைது செய்ய வலியுறுத்தல்",
-       "லாரியை நிரந்தரமாக பறிமுதல் செய்ய கோரிக்கை"
-      ]
-     },
-     {
-      "title": "போக்குவரத்து",
-      "lines": [
-       "புதுச்சத்திரம் - நாமக்கல் சாலையில் <b>1 மணி நேரம்</b> பாதிப்பு",
-       "போலீசார் வழக்குப்பதிவு செய்து விசாரணை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "புதுச்சத்திரம் அருகே லாரி மீது இருசக்கர வாகனம் மோதி 18 வயது இளைஞர் உயிரிழந்த சம்பவத்தைக் கண்டித்து பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். ஓலப்பாளையத்தைச் சேர்ந்த 18 வயது இளைஞர் அகரம் பகுதியில் இருந்து இருசக்கர வாகனத்தில் சென்று கொண்டிருந்தார். அப்போது வீட்டின் முன் இருந்து லாரியை பின்னோக்கி இயக்கியபோது இருசக்கர வாகனம் லாரியின் பின்புறம் மோதியது. இதில் தலையில் பலத்த காயமடைந்த 18 வயது இளைஞர் சம்பவ இடத்திலேயே உயிரிழந்தார். புதுச்சத்திரம் போலீசார் லாரி மற்றும் லாரி ஓட்டுநரை காவல் நிலையத்திற்கு அழைத்துச் சென்றனர். இதற்கிடையே உயிரிழப்புக்கு காரணமான லாரி ஓட்டுநரை உடனடியாக கைது செய்ய பொதுமக்கள் வலியுறுத்தினர். விபத்தை ஏற்படுத்திய லாரியை நிரந்தரமாக பறிமுதல் செய்யக்கோரி புதுச்சத்திரம் காவல் நிலையம் முன் பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். இதனால் புதுச்சத்திரம் முதல் நாமக்கல் வரையிலான சாலையில் 1 மணி நேரம் போக்குவரத்து பாதிக்கப்பட்டது. இந்தச் சம்பவம் குறித்து புதுச்சத்திரம் போலீசார் தொடர்ந்து விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 புதுச்சத்திரம் அருகே லாரி மோதி 18 வயது இளைஞர் பலி: பொதுமக்கள் சாலை மறியலால் 1 மணி நேரம் போக்குவரத்து பாதிப்பு\n\n📰 முழு விவரம்:\nபுதுச்சத்திரம் அடுத்த தத்தாத்திரிபுரம் அகரம் பகுதியில் வீட்டின் முன்னிருந்து லாரியை பின்னோக்கி இயக்கியபோது, 18 வயது இளைஞர் ஓட்டிவந்த இருசக்கர வாகனம் லாரியின் பின்புறம் மோதியது. இதில் தலையில் பலத்த காயமடைந்த 18 வயது இளைஞர் சம்பவ இடத்திலேயே உயிரிழந்தார். இதையடுத்து புதுச்சத்திரம் போலீசார் லாரி மற்றும் லாரி ஓட்டுநரை காவல் நிலையத்திற்கு அழைத்துச் சென்றனர்.\n\nஇந்நிலையில் லாரி ஓட்டுநரை உடனடியாக கைது செய்ய வேண்டும் என்றும், விபத்தை ஏற்படுத்திய லாரியை நிரந்தரமாக பறிமுதல் செய்ய வேண்டும் என்றும் வலியுறுத்தி புதுச்சத்திரம் காவல் நிலையம் முன் பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். இதனால் புதுச்சத்திரம் - நாமக்கல் சாலையில் 1 மணி நேரம் போக்குவரத்து பாதிக்கப்பட்டது. சம்பவம் குறித்து புதுச்சத்திரம் போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n\n📍 இடம்: புதுச்சத்திரம், நாமக்கல் மாவட்டம்\n🗓️ நாள்: 05 டிசம்பர் 2026\n👮 நடவடிக்கை: புதுச்சத்திரம் போலீசார் விசாரணை\n\nஅவசர தேவைகளுக்கும் தகவல்களுக்கும் Share செய்யுங்கள்.\n\nPuduchatram Rasipuram accident road blockade news | Namakkal news\n📍 Puduchatram, Namakkal district | 05 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Puduchatram #Rasipuram #ErodeNews #ஈரோடு",
-   "prompts": "A wide photo of a rural Tamil Nadu highway stretch near Puduchatram police station, local residents gathered near the roadside in discussion, a parked commercial lorry inside the police compound in the background, daytime sunlight, trees along the single-lane asphalt road, clear sky, realistic eye-level view. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a state highway section on the Puduchatram to Namakkal road with police barricades placed to manage slowed traffic, vehicles stopped in a single line along the road, bright afternoon natural light, soft blurred countryside background, sharp details, no text, no logos, no faces. Photorealistic press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/4-people-selling-alcohol-and-tobacco-arrested/4395066",
-   "published": "2026-12-05T05:29:00+05:30",
-   "verification": "DRAFT (gemini/gemini-3.5-flash + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('இந்நிலையில், ஓலப்பாளையத்தை சேர்ந்தவர் முத்து, 18, அகரம் பகுத'); 30 ('இந்நிலையில், ஓலப்பாளையத்தை சேர்ந்தவர் முத்து, 18, அகரம் பகுத')",
-   "note": "free-model draft gemini/gemini-3.5-flash + proofread groq/qwen/qwen3.8-27b, 1 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261205/82fa20e5df9739f7.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261205/d343b8ea34ec0728.jpg"
-   ]
-  }
- ]
+ "stories": []
 }
