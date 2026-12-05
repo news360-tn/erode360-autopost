@@ -192,7 +192,8 @@
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-05T08:30:00.495047+05:30"
+   "picked_at": "2026-12-05T08:30:00.495047+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "Cbc0a3d2": {
    "id": "Cbc0a3d2",
@@ -206,7 +207,8 @@
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-05T08:30:00.495051+05:30"
+   "picked_at": "2026-12-05T08:30:00.495051+05:30",
+   "refused": "not filed: not Erode district news (the story's first lines name another place and no Erode place)"
   },
   "C3b4d8ae": {
    "id": "C3b4d8ae",
@@ -220,7 +222,8 @@
    "power_cut": false,
    "listed_at": "2026-12-05T06:28:42.309445+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-05T08:30:00.495054+05:30"
+   "picked_at": "2026-12-05T08:30:00.495054+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "Cbde20a4": {
    "id": "Cbde20a4",
@@ -1319,7 +1322,12 @@
     "C3b4d8ae",
     "Cbc0a3d2",
     "Cca79bb5"
-   ]
+   ],
+   "refused": {
+    "C3b4d8ae": "not filed: all free models failed: no usable answer from the models",
+    "Cbc0a3d2": "not filed: not Erode district news (the story's first lines name another place and no Erode place)",
+    "Cca79bb5": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {
