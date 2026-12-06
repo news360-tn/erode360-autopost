@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-05 | `77441d5` | Improve image prompts with city look and named places |
-| 2026-12-05 | `f5b45ab` | stories shared / Instagram pause |
-| 2026-12-05 | `2d86ab2` | stories shared / Instagram pause |
-| 2026-12-05 | `50a672c` | stories shared / Instagram pause |
-| 2026-12-05 | `90a8e24` | stories shared / Instagram pause |
-| 2026-12-05 | `37c1d31` | Sheet status Expired for news older than 24 h (Apps Script expire action) |
-| 2026-12-05 | `7346bdb` | stories shared / Instagram pause |
-| 2026-12-05 | `49c34d5` | stories shared / Instagram pause |
-| 2026-12-05 | `7b51fec` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
-| 2026-12-05 | `73a4e64` | stories shared / Instagram pause |
-| 2026-12-05 | `f95e99a` | stories shared / Instagram pause |
-| 2026-12-05 | `109ed6e` | stories shared / Instagram pause |
-| 2026-12-05 | `40f0f8b` | stories shared / Instagram pause |
-| 2026-12-05 | `2021819` | stories shared / Instagram pause |
-| 2026-12-05 | `c06ea34` | stories shared / Instagram pause |
-| 2026-12-05 | `c590492` | stories shared / Instagram pause |
-| 2026-12-05 | `2bf4964` | stories shared / Instagram pause |
-| 2026-12-05 | `b0a6cca` | stories shared / Instagram pause |
-| 2026-12-05 | `2e331f3` | stories shared / Instagram pause |
-| 2026-12-05 | `1cbd40f` | stories shared / Instagram pause |
-| 2026-12-05 | `b382d1f` | stories shared / Instagram pause |
-| 2026-12-05 | `0d91501` | collect switch: start |
-| 2026-12-05 | `7952433` | stories shared / Instagram pause |
-| 2026-12-05 | `5a0a05b` | stories shared / Instagram pause |
-| 2026-12-05 | `b9e629c` | stories shared / Instagram pause |
-| 2026-12-05 | `3acfcbc` | stories shared / Instagram pause |
-| 2026-12-05 | `acbc22b` | Old news is never posted: filed more than 24 h ago is expired on Instagram, Facebook and YouTube |
-| 2026-12-05 | `5f3f61d` | stories shared / Instagram pause |
-| 2026-12-05 | `072cfc3` | stories shared / Instagram pause |
-| 2026-12-05 | `0490e20` | stories shared / Instagram pause |
+| 2026-12-06 | `fb68bec` | Use one hashtag rule on Instagram, Facebook and YouTube |
+| 2026-12-06 | `4774691` | stories shared / Instagram pause |
+| 2026-12-06 | `b0e1b46` | stories shared / Instagram pause |
+| 2026-12-06 | `13227cf` | stories shared / Instagram pause |
+| 2026-12-06 | `48200f8` | autofix: corrected held news |
+| 2026-12-06 | `7b886ba` | goldrate posted |
+| 2026-12-06 | `6e2829d` | stories shared / Instagram pause |
+| 2026-12-06 | `4d058fd` | stories shared / Instagram pause |
+| 2026-12-06 | `bb79f79` | stories shared / Instagram pause |
+| 2026-12-06 | `760c2e5` | stories shared / Instagram pause |
+| 2026-12-06 | `6721e2a` | stories shared / Instagram pause |
+| 2026-12-06 | `e4e88ef` | stories shared / Instagram pause |
+| 2026-12-06 | `da3c913` | pick: written and posted |
+| 2026-12-06 | `e6173e5` | pick: picked news saved |
+| 2026-12-06 | `8c7d24c` | pick: picked news saved |
+| 2026-12-06 | `286895c` | pick: list sent |
+| 2026-12-06 | `66c954d` | facebook RN-525 |
+| 2026-12-06 | `0546535` | posted RN-525 |
+| 2026-12-06 | `ee7a10c` | pick: written and posted |
+| 2026-12-06 | `0ab3daf` | stories shared / Instagram pause |
+| 2026-12-06 | `3f43bf1` | pick: picked news saved |
+| 2026-12-06 | `052d01e` | pick: picked news saved |
+| 2026-12-06 | `5a2892e` | pick: list sent |
+| 2026-12-06 | `892e586` | stories shared / Instagram pause |
+| 2026-12-06 | `1001689` | stories shared / Instagram pause |
+| 2026-12-06 | `fb3c88a` | stories shared / Instagram pause |
+| 2026-12-06 | `30feeba` | stories shared / Instagram pause |
+| 2026-12-06 | `cd6b3c0` | stories shared / Instagram pause |
+| 2026-12-06 | `023f09a` | stories shared / Instagram pause |
+| 2026-12-06 | `6c7f37a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
