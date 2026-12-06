@@ -165,7 +165,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-06T06:26:00.067455+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-06T10:28:40.848749+05:30"
   },
   "Cafe809a": {
    "id": "Cafe809a",
@@ -361,7 +362,8 @@
    "score": 9.0,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-06T08:34:53.518155+05:30"
+   "listed_at": "2026-12-06T08:34:53.518155+05:30",
+   "picked_at": "2026-12-06T10:28:40.848753+05:30"
   },
   "C23e42c6": {
    "id": "C23e42c6",
@@ -428,7 +430,8 @@
    "category": "விபத்து",
    "score": 10.93,
    "power_cut": false,
-   "listed_at": "2026-12-06T10:27:24.880379+05:30"
+   "listed_at": "2026-12-06T10:27:24.880379+05:30",
+   "picked_at": "2026-12-06T10:28:40.848745+05:30"
   },
   "C367f268": {
    "id": "C367f268",
@@ -1440,8 +1443,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-06T11:27:24.880379+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 27 by insights",
+    "ids": [
+     "C7b24c5e",
+     "C8c2532e",
+     "Cd003116"
+    ],
+    "at": "2026-12-06T10:28:40.848727+05:30"
+   },
+   "written": [
+    "C7b24c5e",
+    "C8c2532e",
+    "Cd003116"
+   ]
   }
  },
  "retry": {
