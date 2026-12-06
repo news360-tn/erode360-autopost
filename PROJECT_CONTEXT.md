@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `c7ad105` | Use 3 pictures per reel on every page |
+| 2026-12-06 | `5785cc7` | pick: picked news saved |
+| 2026-12-06 | `c877725` | pick: picked news saved |
+| 2026-12-06 | `cbc9344` | pick: list sent |
+| 2026-12-06 | `99dab30` | stories shared / Instagram pause |
+| 2026-12-06 | `1ebff32` | stories shared / Instagram pause |
 | 2026-12-06 | `fb68bec` | Use one hashtag rule on Instagram, Facebook and YouTube |
 | 2026-12-06 | `4774691` | stories shared / Instagram pause |
 | 2026-12-06 | `b0e1b46` | stories shared / Instagram pause |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `052d01e` | pick: picked news saved |
 | 2026-12-06 | `5a2892e` | pick: list sent |
 | 2026-12-06 | `892e586` | stories shared / Instagram pause |
-| 2026-12-06 | `1001689` | stories shared / Instagram pause |
-| 2026-12-06 | `fb3c88a` | stories shared / Instagram pause |
-| 2026-12-06 | `30feeba` | stories shared / Instagram pause |
-| 2026-12-06 | `cd6b3c0` | stories shared / Instagram pause |
-| 2026-12-06 | `023f09a` | stories shared / Instagram pause |
-| 2026-12-06 | `6c7f37a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
