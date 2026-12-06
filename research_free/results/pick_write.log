@@ -1,12 +1,12 @@
-writing [N]: வேகத்தடையால் சாலையில் ஆபத்து
-writing [N]: கலைத்திறன் மாணவர்களுடன் காபி வித் கலெக்டர் நிகழ்ச்சி
+writing [N]: கீழ்பவானி முறைநீர் பாசன நிர்வாகிகள் கூட்டம்
+writing [N]: காலிங்கராயன் பாசனத்தில் முதல் போக நெல் சாகுபடி உழவுப்பணி துவ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: ஜெயலலிதா நினைவு தினம் அனுசரிப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,217 +17,132 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (21s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  slides_spec.loc 'நாமக்கல் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (20s)
+ok gemini/gemini-3-flash-preview (14s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3-flash-preview (18s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 400 ('அதே வார்டு எம்.ஜி.ஆர்., சாலையில் 25; திருவான்மியூர் பேருந்து'); 40 ('இங்குள்ள 40 அடி சாலையை ஆக்கிரமித்து, கடைகளை விரிவாக்கம் செய்')
+ok gemini/gemini-3.6-flash (18s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (22s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (24s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok gemini/gemini-3-flash-preview (18s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (3s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Reel script states Paskar is the 'Namakkal District Secretary' (நாமக்கல் மாவட்டச் செயலாளர்), but the article identifies him as 'Namakkal District, A.D.M.K. Secretary and former M.L.A.' (நாமக்கல் மாவட்ட, அ.தி.மு.க., செயலாளரும், முன்னாள் எம்.எல்.ஏ.,வுமான பாஸ்கர்). While close, the draft omits the party affiliation in the title which is standard, but more critically, the article says the procession went to M.G.R. statue in Mohanur, then to Manapalli. The draft says 'procession... to M.G.R statue' which is correct, but the slide spec for Mohanur says 'Procession under District Secretary Paskar' which is fine. However, the reel script says 'M.G.R statue' (singular) after the procession, which matches the article's first stop. The main issue is the missing 'former M.L.A.' title for Paskar in the reel script, though usually titles are flexible. Let's look closer. The article says Paskar is 'Namakkal District, A.D.M.K. Secretary'. The draft says 'Namakkal District Secretary'. This is acceptable shorthand. 
-
-Wait, looking at the Reel Script: 'நாமக்கல் மாவட்டச் செயலாளர் பாஸ்கர் தலைமையில் நிர்வாகிகள் மௌன ஊர்வலமாகச் சென்று எம் ஜி ஆர் சிலைக்கு மாலை அணிவித்தனர்.' (Under the leadership of Namakkal District Secretary Paskar, executives went in a silent procession and paid respects to the M.G.R. statue.) The article says: 'Mohanur East Union... paid respects to Jayalalithaa photo... Continued, went in silent procession, paid respects to former Chief Minister M.G.R. statue.' This is accurate.
-
-Let's check the Slide Spec. Slide 2 Title: 'Rasipuram'. Lines: 'Tiruchengode silent procession took place'. Tiruchengode is a different location from Rasipuram. The article lists Tiruchengode as a separate bullet point from Rasipuram. Mixing Tiruchengode into the Rasipuram slide is a factual error/mixing of locations.
-
-Let's check the Caption. It mentions 'December 5'. The article does not specify the date. The prompt says 'The posting date is today's date, not a claim from the article.' However, the caption explicitly states 'நேற்று (டிசம்பர் 5)' (Yesterday (December 5)). If today is not December 6, this is a hallucinated date. Even if today is Dec 6, the article doesn't say it was Dec 5. But usually, 'yesterday' is relative. The prompt says 'posting date is today's date'. It doesn't give me today's date. However, adding a specific date like 'December 5' that is not in the article is a risk. But the bigger issue is the Slide Spec mixing locations.
-
-Also, in the Reel Script: 'மணப்பள்ளி பஞ்சாயத்து மேலப்பேட்டப்பாளையத்தில் உள்ள சிலைகளுக்கும் மரியாதை செய்யப்பட்டது.' (Respects were also paid to the statues in Manapalli Panchayat Melappettapalayam). Article: 'Manapalli Panch., Melappettapalayam... M.G.R., Jayalalithaa statues'. This is accurate.
-
-The Slide Spec Slide 2 includes 'Tiruchengode silent procession' under the title 'Rasipuram'. This is a clear mixing of two different events/locations into one slide.
-
-Also, the Reel Script says 'M.G.R. statue' (singular) for the first stop in Mohanur. Article says 'M.G.R. statue'. Correct.
-
-One more check: The article says 'Mohanur East Union'. The draft says 'Mohanur East Union'. Correct.
-
-The Slide Spec Slide 1 says 'Mohanur Bus Stand'. Article says 'Mohanur Bus Stand party office'. Correct.
-
-The Slide Spec Slide 2 mixes Rasipuram and Tiruchengode. This is a problem.
-
-The Caption includes 'December 5'. The article does not mention the date. While 'yesterday' is used in the article for Rasipuram, the specific date 'December 5' is not in the text. If the current date is not Dec 6, this is wrong. If it is, it's an inference. But usually, fact-checkers flag specific dates not in the source. However, the prompt says 'posting date is today's date'. It doesn't say I know today's date. But 'December 5' is a specific claim. If the article doesn't say it, it's an invented detail or unverified. I will flag the date as not in the article.
-
-Actually, the most glaring error is the Slide Spec mixing Tiruchengode into the Rasipuram slide.
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  fact-check: Reel script states Paskar is the 'Namakkal District Secretary' (நாமக்கல் மாவட்டச் செயலாளர்), but the article identifies him as 'Namakkal District, A.D.M.K. Secretary and former M.L.A.' (நாமக்கல் மாவட்ட, அ.தி.மு.க., செயலாளரும், முன்னாள் எம்.எல்.ஏ.,வுமான பாஸ்கர்). While close, the draft omits the party affiliation in the title which is standard, but more critically, the article says the procession went to M.G.R. statue in Mohanur, then to Manapalli. The draft says 'procession... to M.G.R statue' which is correct, but the slide spec for Mohanur says 'Procession under District Secretary Paskar' which is fine. However, the reel script says 'M.G.R statue' (singular) after the procession, which matches the article's first stop. The main issue is the missing 'former M.L.A.' title for Paskar in the reel script, though usually titles are flexible. Let's look closer. The article says Paskar is 'Namakkal District, A.D.M.K. Secretary'. The draft says 'Namakkal District Secretary'. This is acceptable shorthand. 
-
-Wait, looking at the Reel Script: 'நாமக்கல் மாவட்டச் செயலாளர் பாஸ்கர் தலைமையில் நிர்வாகிகள் மௌன ஊர்வலமாகச் சென்று எம் ஜி ஆர் சிலைக்கு மாலை அணிவித்தனர்.' (Under the leadership of Namakkal District Secretary Paskar, executives went in a silent procession and paid respects to the M.G.R. statue.) The article says: 'Mohanur East Union... paid respects to Jayalalithaa photo... Continued, went in silent procession, paid respects to former Chief Minister M.G.R. statue.' This is accurate.
-
-Let's check the Slide Spec. Slide 2 Title: 'Rasipuram'. Lines: 'Tiruchengode silent procession took place'. Tiruchengode is a different location from Rasipuram. The article lists Tiruchengode as a separate bullet point from Rasipuram. Mixing Tiruchengode into the Rasipuram slide is a factual error/mixing of locations.
-
-Let's check the Caption. It mentions 'December 5'. The article does not specify the date. The prompt says 'The posting date is today's date, not a claim from the article.' However, the caption explicitly states 'நேற்று (டிசம்பர் 5)' (Yesterday (December 5)). If today is not December 6, this is a hallucinated date. Even if today is Dec 6, the article doesn't say it was Dec 5. But usually, 'yesterday' is relative. The prompt says 'posting date is today's date'. It doesn't give me today's date. However, adding a specific date like 'December 5' that is not in the article is a risk. But the bigger issue is the Slide Spec mixing locations.
-
-Also, in the Reel Script: 'மணப்பள்ளி பஞ்சாயத்து மேலப்பேட்டப்பாளையத்தில் உள்ள சிலைகளுக்கும் மரியாதை செய்யப்பட்டது.' (Respects were also paid to the statues in Manapalli Panchayat Melappettapalayam). Article: 'Manapalli Panch., Melappettapalayam... M.G.R., Jayalalithaa statues'. This is accurate.
-
-The Slide Spec Slide 2 includes 'Tiruchengode silent procession' under the title 'Rasipuram'. This is a clear mixing of two different events/locations into one slide.
-
-Also, the Reel Script says 'M.G.R. statue' (singular) for the first stop in Mohanur. Article says 'M.G.R. statue'. Correct.
-
-One more check: The article says 'Mohanur East Union'. The draft says 'Mohanur East Union'. Correct.
-
-The Slide Spec Slide 1 says 'Mohanur Bus Stand'. Article says 'Mohanur Bus Stand party office'. Correct.
-
-The Slide Spec Slide 2 mixes Rasipuram and Tiruchengode. This is a problem.
-
-The Caption includes 'December 5'. The article does not mention the date. While 'yesterday' is used in the article for Rasipuram, the specific date 'December 5' is not in the text. If the current date is not Dec 6, this is wrong. If it is, it's an inference. But usually, fact-checkers flag specific dates not in the source. However, the prompt says 'posting date is today's date'. It doesn't say I know today's date. But 'December 5' is a specific claim. If the article doesn't say it, it's an invented detail or unverified. I will flag the date as not in the article.
-
-Actually, the most glaring error is the Slide Spec mixing Tiruchengode into the Rasipuram slide.
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-1
-ok gemini/gemini-3-flash-preview (36s)
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (31s)
 factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The detail in Slide 3 about strict action if encroachment continues is an invented detail not mentioned in the article.
-  The caption mixes the removal of Pattinapakkam shops and the fine for Alandur shops into a single sentence, incorrectly implying the fine applied to both.
-  The draft fails to mention the important detail that the removal of shops in Parrys was only a token or namesake action (பெயரளவிற்கு) and that most encroachments remained.
-attempt 2 gemini/gemini-3-flash-preview: 3 problems
-  fact-check: The detail in Slide 3 about strict action if encroachment continues is an invented detail not mentioned in the article.
-  fact-check: The caption mixes the removal of Pattinapakkam shops and the fine for Alandur shops into a single sentence, incorrectly implying the fine applied to both.
-  fact-check: The draft fails to mention the important detail that the removal of shops in Parrys was only a token or namesake action (பெயரளவிற்கு) and that most encroachments remained.
+  The draft omits the news about the start of plowing for the first crop in Kalingarayan irrigation mentioned at the beginning of the article.
+  The draft attributes the request to the general public and local residents, whereas the article specifies that only motorists (வாகன ஓட்டிகள்) made the request.
+  The reel script adds the word 'immediately' (உடனடியாக) to the request for a speed breaker, which is not mentioned in the article.
+attempt 1 gemini/gemini-3.6-flash: 3 problems
+  fact-check: The draft omits the news about the start of plowing for the first crop in Kalingarayan irrigation mentioned at the beginning of the article.
+  fact-check: The draft attributes the request to the general public and local residents, whereas the article specifies that only motorists (வாகன ஓட்டிகள்) made the request.
+  fact-check: The reel script adds the word 'immediately' (உடனடியாக) to the request for a speed breaker, which is not mentioned in the article.
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (37s)
+factcheck by gemini/gemini-3-flash-preview: 3 problems
+  The article headline 'மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்' (Reciting Kural in Kindergarten) is an important fact missing from the reel_script.
+  The draft claims the 'Namakkal-30' festival is for the 30th anniversary of the district's formation, which is an invented detail not mentioned in the article.
+  The draft states that 30+ offices have been functioning for 30 years, but the article only mentions the building's entrance/office has been there for 30 years.
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The article headline 'மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்' (Reciting Kural in Kindergarten) is an important fact missing from the reel_script.
+  fact-check: The draft claims the 'Namakkal-30' festival is for the 30th anniversary of the district's formation, which is an invented detail not mentioned in the article.
+  fact-check: The draft states that 30+ offices have been functioning for 30 years, but the article only mentions the building's entrance/office has been there for 30 years.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/openai/gpt-oss-120b (2s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 120 ('வேளச்சேரி – தரமணி சாலை, 120 அடி அகலம் உடையது.')
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  hl1 is 60 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  reel_script states the shops were removed 'yesterday' (நேற்று), but the article states the action was taken 'today' (இன்று).
-  reel_script omits the specific locations of MGR Road and Thiruvanmiyur Bus Stand/East Coast Road mentioned in the article, which are significant details of the removal action.
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script states the shops were removed 'yesterday' (நேற்று), but the article states the action was taken 'today' (இன்று).
-  fact-check: reel_script omits the specific locations of MGR Road and Thiruvanmiyur Bus Stand/East Coast Road mentioned in the article, which are significant details of the removal action.
+factcheck by groq/qwen/qwen3.8-27b: 3 problems
+  Missing important fact: The article title and context specify the location is 'Kalilingarayan Bagan' (காலிங்கராயன் பாசனத்தில்), which is completely omitted from the headline, reel script, and caption.
+  Invented detail: The caption footer contains the English text 'Gorakkattur speed breaker demand near Gobichettipalayam | Erode news', but the article only mentions 'Gobi' (கோபி) and does not mention 'Gobichettipalayam' or 'Erode' explicitly in the body text provided.
+  Ungrammatical/Confusing phrasing: In the reel_script, the sentence 'சம்பந்தப்பட்ட பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகம் இதில் நடவடிக்கை எடுக்க வேண்டும் என்று கோரப்படுகிறது' is awkwardly constructed and mixes the passive voice with the active demand in a way that is not standard Tamil journalism style, though the main issue is the missing location context.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Missing important fact: The article title and context specify the location is 'Kalilingarayan Bagan' (காலிங்கராயன் பாசனத்தில்), which is completely omitted from the headline, reel script, and caption.
+  fact-check: Invented detail: The caption footer contains the English text 'Gorakkattur speed breaker demand near Gobichettipalayam | Erode news', but the article only mentions 'Gobi' (கோபி) and does not mention 'Gobichettipalayam' or 'Erode' explicitly in the body text provided.
+  fact-check: Ungrammatical/Confusing phrasing: In the reel_script, the sentence 'சம்பந்தப்பட்ட பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகம் இதில் நடவடிக்கை எடுக்க வேண்டும் என்று கோரப்படுகிறது' is awkwardly constructed and mixes the passive voice with the active demand in a way that is not standard Tamil journalism style, though the main issue is the missing location context.
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இதனால் டில்லிக்கும், சென்னைக்கும், கடந்த 3ல், 50க்கும் மேற்ப')
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (0s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
 factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  reel_script: The phrase 'முன்னாள் சட்டமன்ற உறுப்பினர்வுமான' is ungrammatical (incorrect suffix usage).
-  reel_script: Missing the name of the leader (Senthilasekaran) who presided over the event in Kolli Hills, Kuzhivalavu village, which is a specific detail in the article.
+  Slide 1 line 3 states the office has been functioning for 30 years ('அலுவலகம் 30 ஆண்டுகளாக செயல்படுகிறது'), whereas the article states the emblem was affixed for 30 years ('கடந்த, 30 ஆண்டுகளாக செல்படும் இந்த அலுவலக நுழைவாயில் மேற்புறத்தில் பதிக்கப்பட்டிருந்த...'). The draft conflates the duration of the emblem's presence with the duration of the office's operation.
+  Slide 3 line 2 is an incomplete sentence fragment ('அகற்றப்பட்ட தமிழக அரசு கோபுர முத்திரையை மீண்டும் அதே') which lacks a verb and clear meaning in this context.
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script: The phrase 'முன்னாள் சட்டமன்ற உறுப்பினர்வுமான' is ungrammatical (incorrect suffix usage).
-  fact-check: reel_script: Missing the name of the leader (Senthilasekaran) who presided over the event in Kolli Hills, Kuzhivalavu village, which is a specific detail in the article.
+  fact-check: Slide 1 line 3 states the office has been functioning for 30 years ('அலுவலகம் 30 ஆண்டுகளாக செயல்படுகிறது'), whereas the article states the emblem was affixed for 30 years ('கடந்த, 30 ஆண்டுகளாக செல்படும் இந்த அலுவலக நுழைவாயில் மேற்புறத்தில் பதிக்கப்பட்டிருந்த...'). The draft conflates the duration of the emblem's presence with the duration of the office's operation.
+  fact-check: Slide 3 line 2 is an incomplete sentence fragment ('அகற்றப்பட்ட தமிழக அரசு கோபுர முத்திரையை மீண்டும் அதே') which lacks a verb and clear meaning in this context.
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('இங்குள்ள 40 அடி சாலையை ஆக்கிரமித்து, கடைகளை விரிவாக்கம் செய்')
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'புதுடில்லி', e.g. 'புதுடில்லி: ...' or 'புதுடில்லி-இல் ...' - viewers share news of their own area
-ok groq/qwen/qwen3.8-27b (4s)
+ok groq/qwen/qwen3.8-27b (3s)
 proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1115. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+hl1 shortened at a natural break: 'நாமக்கல் கலெக்டர் அலுவலக முத்திரை மீண்டும் பதிக்க கோரிக்கை' -> 'நாமக்கல் கலெக்டர் அலுவலக பதிக்க கோரிக்கை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  Headline and reel_script state as fact that the central government granted approval (மத்திய அரசு அனுமதி வழங்கியது), while the article only reports Delhi officials' claims via unnamed sources, with no official confirmation.
-  Reel_script says 'முதல்வர் விஜய் நார்வே பயணத்துக்கு மத்திய அரசின் அனுமதி கிடைத்துள்ளது' as a definite fact, though the article says it is 'reportedly' granted per Delhi talk.
-  Reel_script says 'டில்லியில் நேரடித் தொடர்பு இல்லாததால்' (because there was no direct contact in Delhi), which is a cause the article does not state explicitly; the article only says the party had no MP and its Delhi representative could do nothing.
-  Caption says 'கடந்த 3ஆம் தேதி' (on the 3rd), a date that the article does not attach to the calls in a way that clearly matches; the article says 'கடந்த 3ல்' which is the same, but the caption places it inside a sentence about Delhi-Chennai calls without the source's hedging of 'தகவல்'.
-  Reel_script says 'தமிழக அரசு சிரமப்பட்டதாக' and 'வெளியுறவு அமைச்சகம் அனுமதி வழங்கியது' merged into one flow implying the ministry officially approved, while the article only says approval was reportedly given after the son's help.
-  Reel_script omits the key fact that the article attributes the successful approval to a BJP senior leader's son's help (it is included), but omits that the event involves Navaneetham Pillai receiving the Nobel Peace Prize as a central point of the trip context; more importantly the reel_script fails to mention that Vijay is also the Tamil Nadu chief minister's party leader and that ministers Anand and Aadhav Arjuna were anxious.
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: Headline and reel_script state as fact that the central government granted approval (மத்திய அரசு அனுமதி வழங்கியது), while the article only reports Delhi officials' claims via unnamed sources, with no official confirmation.
-  fact-check: Reel_script says 'முதல்வர் விஜய் நார்வே பயணத்துக்கு மத்திய அரசின் அனுமதி கிடைத்துள்ளது' as a definite fact, though the article says it is 'reportedly' granted per Delhi talk.
-  fact-check: Reel_script says 'டில்லியில் நேரடித் தொடர்பு இல்லாததால்' (because there was no direct contact in Delhi), which is a cause the article does not state explicitly; the article only says the party had no MP and its Delhi representative could do nothing.
-  fact-check: Caption says 'கடந்த 3ஆம் தேதி' (on the 3rd), a date that the article does not attach to the calls in a way that clearly matches; the article says 'கடந்த 3ல்' which is the same, but the caption places it inside a sentence about Delhi-Chennai calls without the source's hedging of 'தகவல்'.
-  fact-check: Reel_script says 'தமிழக அரசு சிரமப்பட்டதாக' and 'வெளியுறவு அமைச்சகம் அனுமதி வழங்கியது' merged into one flow implying the ministry officially approved, while the article only says approval was reportedly given after the son's help.
-  fact-check: Reel_script omits the key fact that the article attributes the successful approval to a BJP senior leader's son's help (it is included), but omits that the event involves Navaneetham Pillai receiving the Nobel Peace Prize as a central point of the trip context; more importantly the reel_script fails to mention that Vijay is also the Tamil Nadu chief minister's party leader and that ministers Anand and Aadhav Arjuna were anxious.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1835. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok groq/qwen/qwen3.8-27b (1s)
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 962, Requested 269. Please try again in 13.86s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Centre grants Chief Minister Vijay permi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1631","first":"RN-531"}
+images made: 2 for 'Motorists demand speed breaker at sharp '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1836","first":"RN-532"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/danger-on-the-road/4395912
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/jayalalithaas-death-anniversary-observed/4395913
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/coffee-with-collectors-programme-with-artistic-students/4395896
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/presentation-of-kural-in-kindergarten/4395918
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/first-paddy-cultivation-in-kalingarayan-irrigation-begins/4395895
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/meeting-of-water-supply-and-sewerage-board/4395899
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -235,11 +150,11 @@ candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) ஜெயலலிதா நினைவு தினம் அனுசரிப்பு: not Erode district news (the story's first lines name another place and no Erode place)
+NOT filed (N) கீழ்பவானி முறைநீர் பாசன நிர்வாகிகள் கூட்டம்: not Erode district news (the story's first lines name another place and no Erode place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) வேகத்தடையால் சாலையில் ஆபத்து: not Erode district news (the story's first lines name another place and no Erode place)
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 76 min
+NOT filed (N) மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்: not Erode district news (the story's first lines name another place and no Erode place)
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 77 min
 filed: 1 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
