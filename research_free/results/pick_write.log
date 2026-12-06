@@ -1,12 +1,12 @@
-writing [N]: கீழ்பவானி முறைநீர் பாசன நிர்வாகிகள் கூட்டம்
-writing [N]: காலிங்கராயன் பாசனத்தில் முதல் போக நெல் சாகுபடி உழவுப்பணி துவ
+writing [N]: அருங்காட்சியகத்தில் ஓலைச்சுவடி மின்னுருவாக்கம்
+writing [N]: வைகுண்ட ஏகாதசி விழா வரும் 10ம் தேதி துவக்கம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மது பழக்கத்தால் 2 பேர் விபரீத முடிவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,132 +17,120 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (14s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (18s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (24s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (18s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3-flash-preview (31s)
-factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The draft omits the news about the start of plowing for the first crop in Kalingarayan irrigation mentioned at the beginning of the article.
-  The draft attributes the request to the general public and local residents, whereas the article specifies that only motorists (வாகன ஓட்டிகள்) made the request.
-  The reel script adds the word 'immediately' (உடனடியாக) to the request for a speed breaker, which is not mentioned in the article.
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  fact-check: The draft omits the news about the start of plowing for the first crop in Kalingarayan irrigation mentioned at the beginning of the article.
-  fact-check: The draft attributes the request to the general public and local residents, whereas the article specifies that only motorists (வாகன ஓட்டிகள்) made the request.
-  fact-check: The reel script adds the word 'immediately' (உடனடியாக) to the request for a speed breaker, which is not mentioned in the article.
 ok groq/openai/gpt-oss-120b (6s)
-proofread rejected (3 problems)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
   missing key: reel_script
   missing key: caption
   missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (37s)
-factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The article headline 'மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்' (Reciting Kural in Kindergarten) is an important fact missing from the reel_script.
-  The draft claims the 'Namakkal-30' festival is for the 30th anniversary of the district's formation, which is an invented detail not mentioned in the article.
-  The draft states that 30+ offices have been functioning for 30 years, but the article only mentions the building's entrance/office has been there for 30 years.
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  fact-check: The article headline 'மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்' (Reciting Kural in Kindergarten) is an important fact missing from the reel_script.
-  fact-check: The draft claims the 'Namakkal-30' festival is for the 30th anniversary of the district's formation, which is an invented detail not mentioned in the article.
-  fact-check: The draft states that 30+ offices have been functioning for 30 years, but the article only mentions the building's entrance/office has been there for 30 years.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-ok groq/openai/gpt-oss-120b (2s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3.6-flash (12s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script claims 'தொடர் விபத்துகள்' (continuous accidents) are occurring, but the article only states that there is a 'risk' (அபாயம்) of accidents due to speed, not that accidents have already happened continuously.
+  reel_script and slides_spec refer to 'ஊராட்சி நிர்வாகம்' (Panchayat administration), whereas the article specifically mentions 'பஞ்., அல்லது நெடுஞ்சாலைத்துறை' (likely Panchayat Union or Road Department); while close, the draft adds 'ஊராட்சி' which is a specific local body not explicitly named in the source text, and more importantly, the article says 'பஞ்.' which could be Panchayat Union, not just Panchayat. However, the most significant error is the 'continuous accidents' claim. Another minor point: The article says 'பஞ்.,' which is an abbreviation, likely for Panchayat Union (பஞ்சாயத்து ஒன்றியம்) or Panchayat. The draft uses 'ஊராட்சி'. This is a slight deviation but acceptable in local news context unless strict. The main error is the invented fact about accidents happening.
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  fact-check: reel_script claims 'தொடர் விபத்துகள்' (continuous accidents) are occurring, but the article only states that there is a 'risk' (அபாயம்) of accidents due to speed, not that accidents have already happened continuously.
+  fact-check: reel_script and slides_spec refer to 'ஊராட்சி நிர்வாகம்' (Panchayat administration), whereas the article specifically mentions 'பஞ்., அல்லது நெடுஞ்சாலைத்துறை' (likely Panchayat Union or Road Department); while close, the draft adds 'ஊராட்சி' which is a specific local body not explicitly named in the source text, and more importantly, the article says 'பஞ்.' which could be Panchayat Union, not just Panchayat. However, the most significant error is the 'continuous accidents' claim. Another minor point: The article says 'பஞ்.,' which is an abbreviation, likely for Panchayat Union (பஞ்சாயத்து ஒன்றியம்) or Panchayat. The draft uses 'ஊராட்சி'. This is a slight deviation but acceptable in local news context unless strict. The main error is the invented fact about accidents happening.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.6-flash (21s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   hl1 is 60 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Missing important fact: The article title and context specify the location is 'Kalilingarayan Bagan' (காலிங்கராயன் பாசனத்தில்), which is completely omitted from the headline, reel script, and caption.
-  Invented detail: The caption footer contains the English text 'Gorakkattur speed breaker demand near Gobichettipalayam | Erode news', but the article only mentions 'Gobi' (கோபி) and does not mention 'Gobichettipalayam' or 'Erode' explicitly in the body text provided.
-  Ungrammatical/Confusing phrasing: In the reel_script, the sentence 'சம்பந்தப்பட்ட பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகம் இதில் நடவடிக்கை எடுக்க வேண்டும் என்று கோரப்படுகிறது' is awkwardly constructed and mixes the passive voice with the active demand in a way that is not standard Tamil journalism style, though the main issue is the missing location context.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Missing important fact: The article title and context specify the location is 'Kalilingarayan Bagan' (காலிங்கராயன் பாசனத்தில்), which is completely omitted from the headline, reel script, and caption.
-  fact-check: Invented detail: The caption footer contains the English text 'Gorakkattur speed breaker demand near Gobichettipalayam | Erode news', but the article only mentions 'Gobi' (கோபி) and does not mention 'Gobichettipalayam' or 'Erode' explicitly in the body text provided.
-  fact-check: Ungrammatical/Confusing phrasing: In the reel_script, the sentence 'சம்பந்தப்பட்ட பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகம் இதில் நடவடிக்கை எடுக்க வேண்டும் என்று கோரப்படுகிறது' is awkwardly constructed and mixes the passive voice with the active demand in a way that is not standard Tamil journalism style, though the main issue is the missing location context.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  Slide 1 line 3 states the office has been functioning for 30 years ('அலுவலகம் 30 ஆண்டுகளாக செயல்படுகிறது'), whereas the article states the emblem was affixed for 30 years ('கடந்த, 30 ஆண்டுகளாக செல்படும் இந்த அலுவலக நுழைவாயில் மேற்புறத்தில் பதிக்கப்பட்டிருந்த...'). The draft conflates the duration of the emblem's presence with the duration of the office's operation.
-  Slide 3 line 2 is an incomplete sentence fragment ('அகற்றப்பட்ட தமிழக அரசு கோபுர முத்திரையை மீண்டும் அதே') which lacks a verb and clear meaning in this context.
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Slide 1 line 3 states the office has been functioning for 30 years ('அலுவலகம் 30 ஆண்டுகளாக செயல்படுகிறது'), whereas the article states the emblem was affixed for 30 years ('கடந்த, 30 ஆண்டுகளாக செல்படும் இந்த அலுவலக நுழைவாயில் மேற்புறத்தில் பதிக்கப்பட்டிருந்த...'). The draft conflates the duration of the emblem's presence with the duration of the office's operation.
-  fact-check: Slide 3 line 2 is an incomplete sentence fragment ('அகற்றப்பட்ட தமிழக அரசு கோபுர முத்திரையை மீண்டும் அதே') which lacks a verb and clear meaning in this context.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (9s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slides must have 3 or 4 items
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says 'குஞ்சரமடை, நல்லாம்பட்டி உள்ளிட்ட ஊர்களுக்கு செல்லும் வாகனங்கள் பாதிக்கப்படுகின்றன' (vehicles going to Kunjaramadai and Nallampatti are affected), which the article does not say; the article only states many vehicles travel toward those villages via Gorakkattur.
+  The slides_spec line 'குஞ்சரமடை, நல்லாம்பட்டி செல்லும் வாகனங்கள் பாதிப்பு' similarly invents that vehicles to those villages are harmed, a claim not in the article.
+  The caption states the danger is greater 'அதிகாலை மற்றும் இரவு நேரங்களில்' as an interpretation; the article says the accident risk exists at those times, which is consistent, but the caption also adds the word 'அதிகமாக' (greatly), an embellishment not stated in the article.
+proofread rejected (3 problems)
+  fact-check: The reel_script says 'குஞ்சரமடை, நல்லாம்பட்டி உள்ளிட்ட ஊர்களுக்கு செல்லும் வாகனங்கள் பாதிக்கப்படுகின்றன' (vehicles going to Kunjaramadai and Nallampatti are affected), which the article does not say; the article only states many vehicles travel toward those villages via Gorakkattur.
+  fact-check: The slides_spec line 'குஞ்சரமடை, நல்லாம்பட்டி செல்லும் வாகனங்கள் பாதிப்பு' similarly invents that vehicles to those villages are harmed, a claim not in the article.
+  fact-check: The caption states the danger is greater 'அதிகாலை மற்றும் இரவு நேரங்களில்' as an interpretation; the article says the accident risk exists at those times, which is consistent, but the caption also adds the word 'அதிகமாக' (greatly), an embellishment not stated in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+proofread by groq/qwen/qwen3.8-27b: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
 ok groq/qwen/qwen3.8-27b (3s)
 proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-hl1 shortened at a natural break: 'நாமக்கல் கலெக்டர் அலுவலக முத்திரை மீண்டும் பதிக்க கோரிக்கை' -> 'நாமக்கல் கலெக்டர் அலுவலக பதிக்க கோரிக்கை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 962, Requested 269. Please try again in 13.86s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Motorists demand speed breaker at sharp '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1836","first":"RN-532"}
-posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/presentation-of-kural-in-kindergarten/4395918
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/first-paddy-cultivation-in-kalingarayan-irrigation-begins/4395895
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/meeting-of-water-supply-and-sewerage-board/4395899
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/vaikuntha-ekadashi-festival-to-begin-on-10th/4395898
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electrolysis-in-the-museum/4395901
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/2-die-of-alcoholism/4395908
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -150,12 +138,11 @@ candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) கீழ்பவானி முறைநீர் பாசன நிர்வாகிகள் கூட்டம்: not Erode district news (the story's first lines name another place and no Erode place)
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-NOT filed (N) மழலையர் பள்ளியில் குறள் ஒப்புவித்தல்: not Erode district news (the story's first lines name another place and no Erode place)
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 77 min
-filed: 1 Erode district stories (target 3), reels only
+NOT filed (N) அருங்காட்சியகத்தில் ஓலைச்சுவடி மின்னுருவாக்கம்: duplicate after write
+NOT filed (N) மது பழக்கத்தால் 2 பேர் விபரீத முடிவு: not Erode district news (the story's first lines name another place and no Erode place)
+NOT filed (N) வைகுண்ட ஏகாதசி விழா வரும் 10ம் தேதி துவக்கம்: not Erode district news (the story's first lines name another place and no Erode place)
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 78 min
+filed: 0 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 1
+stories: 0
