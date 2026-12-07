@@ -3,19 +3,107 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/marriage-priyankagandhi-son-industrialist-daughter",
-  "manual link added: https://www.dailythanthi.com/news/india/danapur-ernakulam-special-train-via-salem-erode",
-  "candidate filter: collected=2",
-  "to write: 2 Erode district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 30 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Erode; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Erode district stories (target 2), reels only",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-viluppuram/2-boys-rescued-from-villupuram-after-they-left-for-chennai-angry-with-their-parents/4397294",
+  "candidate filter: collected=1",
+  "to write: 1 Erode district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Erode; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-vilu",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "பெற்றோரிடம் கோபித்து சென்னை புறப்பட்ட 2 சிறுவர்கள் விழுப்புரத்தில் மீட்பு",
+   "english_headline": "Two 13-year-old boys who left home for Chennai after quarrelling with parents rescued at Villupuram",
+   "category": "Crime & Safety",
+   "location": "Villupuram, Villupuram district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சிறுவர்கள் மீட்பு",
+    "loc": "விழுப்புரம்",
+    "hl1": "விழுப்புரத்தில் 2 சிறுவர்கள் மீட்பு",
+    "hl2": "சென்னை செல்ல ரயிலில் பயணம்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கோவில்பட்டி பகுதியைச் சேர்ந்த 2 சிறுவர்கள் வீட்டைவிட்டு",
+       "<b>13 வயது</b> சிறுவர்கள், <b>8ம் வகுப்பு</b> மாணவர்கள்",
+       "பெற்றோரிடம் கோபித்துக் கொண்டு <b>டிச. 6</b> அன்று வெளியேறினர்"
+      ]
+     },
+     {
+      "title": "எப்படி",
+      "lines": [
+       "கோவில்பட்டி போலீசில் பெற்றோர் புகார் அளித்தனர்",
+       "ஒரு சிறுவரின் மொபைல் எண்ணை போலீசார் கண்காணித்தனர்",
+       "ரயில் விருத்தாசலம் தாண்டி செல்வது தெரியவந்தது"
+      ]
+     },
+     {
+      "title": "மீட்பு",
+      "lines": [
+       "<b>டிச. 7</b> அதிகாலை <b>3 மணிக்கு</b> விழுப்புரம் ரயில்",
+       "ரயில்வே தலைமை காவலர் அய்யனார் இருவரையும் மீட்டார்",
+       "குழந்தைகள் நல குழுமத்திடம் ஒப்படைக்கப்பட்டனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "விழுப்புரத்தில் பெற்றோரிடம் கோபித்துக்கொண்டு சென்னை சென்ற 2 சிறுவர்கள் ரயில்வே போலீசாரால் மீட்கப்பட்டனர். தூத்துக்குடி மாவட்டம் கோவில்பட்டி பகுதியைச் சேர்ந்த 13 வயது சிறுவர்கள் இருவரும் தனியார் பள்ளியில் 8ம் வகுப்பு படித்து வருகின்றனர். டிசம்பர் 6ஆம் தேதி இருவரும் வீட்டைவிட்டு வெளியேறினர். பெற்றோர் கோவில்பட்டி போலீசில் புகார் அளித்தனர். சிறுவர்கள் கன்னியாகுமரி அதிவிரைவு ரயிலில் சென்னைக்குச் சென்றனர். அவர்களில் ஒருவரின் கைபேசி எண்ணை போலீசார் கண்காணித்தனர். ரயில் விருத்தாசலத்தைத் தாண்டிச் செல்வது தெரியவந்தது. திருச்சி ரயில்வே போலீசார் விழுப்புரம் ரயில்வே போலீசாருக்குத் தகவல் அனுப்பினர். டிசம்பர் 7ஆம் தேதி அதிகாலை 3 மணிக்கு விழுப்புரம் ரயில் நிலையத்தில் ரயில்வே தலைமைக் காவலர் அய்யனார் இருவரையும் மீட்டார். பின்னர் குழந்தைகள் நல குழுமப் பணியாளர் உதயராஜிடம் ஒப்படைக்கப்பட்டனர். இருவரும் பாதுகாப்பாக உள்ளனர் என்பது பெற்றோருக்குத் தெரிவிக்கப்பட்டது. பெற்றோர் வரவழைக்கப்பட்டு, சிறுவர்களை எச்சரித்து அனுப்பி வைக்கப்பட்டனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 விழுப்புரத்தில் ரயிலில் சென்னை சென்ற 2 சிறுவர்கள் மீட்பு\n\n📰 முழு விவரம்:\nதூத்துக்குடி மாவட்டம், கோவில்பட்டி பகுதியைச் சேர்ந்த 13 வயது சிறுவர்கள் 2 பேர் தனியார் பள்ளியில் 8ம் வகுப்பு படித்து வருகின்றனர்.\nடிசம்பர் 6 அன்று பெற்றோரிடம் கோபித்துக்கொண்டு இருவரும் வீட்டைவிட்டு வெளியேறினர். பெற்றோர் கோவில்பட்டி போலீசில் புகார் அளித்தனர்.\nசிறுவர்கள் கன்னியாகுமரி அதிவிரைவு ரயிலில் சென்னைக்குச் சென்றனர். அவர்களில் ஒருவரின் கைபேசி எண்ணை போலீசார் கண்காணித்ததில், ரயில் விருத்தாசலம் தாண்டிப் பயணிப்பது தெரியவந்தது.\nகோவில்பட்டி போலீசார் திருச்சி ரயில்வே போலீசுக்குத் தகவல் தெரிவித்தனர். திருச்சி ரயில்வே போலீசார் விழுப்புரம் ரயில்வே போலீசாருக்குத் தகவல் அனுப்பி, சிறுவர்களின் புகைப்படங்களையும் அனுப்பி வைத்தனர்.\nடிசம்பர் 7 அதிகாலை 3 மணிக்கு விழுப்புரம் ரயில் நிலையம் 1வது பிளாட்பாரத்திற்கு வந்த கன்னியாகுமரி அதிவிரைவு ரயிலில் ரயில்வே தலைமை காவலர் அய்யனார் இருவரையும் மீட்டார்.\nசிறுவர்கள் குழந்தைகள் நல குழுமப் பணியாளர் உதயராஜிடம் ஒப்படைக்கப்பட்டனர். இருவரும் பாதுகாப்பாக உள்ளனர் என்பது பெற்றோருக்குத் தெரிவிக்கப்பட்டது. பெற்றோர் வரவழைக்கப்பட்டு, சிறுவர்களை எச்சரித்து அனுப்பி வைக்கப்பட்டனர்.\n\nTwo boys who ran away to Chennai rescued at Villupuram railway station | Erode news\n📍 விழுப்புரம், விழுப்புரம் மாவட்டம் | 7 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Villupuram #ErodeNews #ஈரோடு",
+   "prompts": "A railway head constable in khaki uniform escorts two young schoolboys, seen from behind, off a lit passenger coach of the Kanyakumari-Chennai express at Villupuram railway station's first platform in the pre-dawn darkness around 3 am. The boys, about 13 years old, wear plain school-style shirts and carry small school bags, one hand holding a mobile phone. The platform is lit by yellow overhead lamps, with a long train of blue-and-white coaches standing beside it and a few railway staff in khaki waiting at a distance. Cold winter night air, no rain. Taken at eye level from a short distance on the platform, 35 mm, wide enough to show the platform signage pillars and the train. Vivid, colourful, eye-catching Tamil Nadu news photograph from Erode city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a school bag and a mobile phone held in a boy's hand on a railway platform at night, with the edge of a train coach and a khaki-uniformed railway police sleeve blurred in the background. The bag strap is slung over the shoulder, and the phone screen is dark. Behind them a platform lamp post glows yellow against the pre-dawn sky, and the cold December night is visible in the dim light. Shallow depth of field, eye level, 35 mm. Vivid, colourful, eye-catching Tamil Nadu news photograph from Erode city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-viluppuram/2-boys-rescued-from-villupuram-after-they-left-for-chennai-angry-with-their-parents/4397294",
+   "published": "2026-12-07T22:24:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796670075/erode360/walnhk6zduqq6ogh6yjn.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796670078/erode360/ggiddzlojhvjkt8bsd7d.jpg"
+   ]
+  }
+ ]
 }
