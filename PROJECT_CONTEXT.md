@@ -87,6 +87,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-07 | `2c6b86d` | YouTube: a page whose Google login is refused for good is switched off (no retries) until new keys; Tirupur off |
+| 2026-12-07 | `fc77ed0` | stories shared / Instagram pause |
+| 2026-12-07 | `4c9b3c0` | stories shared / Instagram pause |
+| 2026-12-07 | `8c63997` | stories shared / Instagram pause |
+| 2026-12-07 | `4e1061b` | stories shared / Instagram pause |
+| 2026-12-07 | `4d94302` | stories shared / Instagram pause |
+| 2026-12-07 | `6f02a70` | stories shared / Instagram pause |
+| 2026-12-07 | `948a069` | stories shared / Instagram pause |
+| 2026-12-07 | `2136138` | stories shared / Instagram pause |
+| 2026-12-07 | `219d4d4` | pick: written and posted |
+| 2026-12-07 | `ddc50ab` | pick: picked news saved |
+| 2026-12-07 | `e27c242` | pick: picked news saved |
+| 2026-12-07 | `c829177` | pick: list sent |
 | 2026-12-07 | `ad417e0` | stories shared / Instagram pause |
 | 2026-12-07 | `ff9193d` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
 | 2026-12-07 | `6494602` | stories shared / Instagram pause |
@@ -104,17 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-07 | `331c75e` | pick: picked news saved |
 | 2026-12-07 | `4272118` | pick: list sent |
 | 2026-12-07 | `62dcdde` | pick: written and posted |
-| 2026-12-07 | `125209a` | facebook RN-563 |
-| 2026-12-07 | `64e8c3a` | posted RN-563 |
-| 2026-12-07 | `fc607fd` | stories shared / Instagram pause |
-| 2026-12-07 | `03957ed` | stories shared / Instagram pause |
-| 2026-12-07 | `48a86c9` | stories shared / Instagram pause |
-| 2026-12-07 | `c85732d` | facebook RN-562 |
-| 2026-12-07 | `fc828c5` | posted RN-562 |
-| 2026-12-07 | `6e67cf6` | stories shared / Instagram pause |
-| 2026-12-07 | `94a6d10` | stories shared / Instagram pause |
-| 2026-12-07 | `5353dbf` | stories shared / Instagram pause |
-| 2026-12-07 | `3143870` | pick: picked news saved |
-| 2026-12-07 | `baf5b7b` | pick: picked news saved |
-| 2026-12-07 | `90e0f69` | pick: list sent |
 <!-- recent-changes:end -->
