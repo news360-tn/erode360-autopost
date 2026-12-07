@@ -1,6 +1,14 @@
-writing [N]: தடுப்பணையில் மிதந்த ஆட்டின் உடல்
+writing [N]: Erode Mu*der | பைக்கில் சென்ற 3 பேரை வெ*ட்டி வீசிய கும்பல் -
+writing [N]: ஈரோட்டில் பைக்கில் சென்ற இளைஞர் வெட்டிக் கொலை, 2 பேர் படுகாய
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,12 +19,11 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: கணவர் மாயம்: மனைவி புகார்
-writing [N]: தொழிலாளி விபரீத முடிவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -31,151 +38,112 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (3s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: ஓடத்துறை குளத்தில் நீர் நிரப்ப கோரிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (2s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 48 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok gemini/gemini-3-flash-preview (10s)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,750 ('இரு குளத்திலும் 1,750 மீட்டர் தொலைவுக்கு, மரக்கன்றுகள் நடுவத')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The slides_spec line 'துர்நாற்றம் வீசுவதாகப் பொதுமக்கள் புகார்' (residents complain of foul smell) is not in the article; the article does not mention a bad smell or complaints about it.
-  The reel_script says 'சடலம் அழுகுவதால்' (because the carcass is rotting), which is an invented detail; the article only says the carcass floated and posed a risk of disease spread.
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: The slides_spec line 'துர்நாற்றம் வீசுவதாகப் பொதுமக்கள் புகார்' (residents complain of foul smell) is not in the article; the article does not mention a bad smell or complaints about it.
-  fact-check: The reel_script says 'சடலம் அழுகுவதால்' (because the carcass is rotting), which is an invented detail; the article only says the carcass floated and posed a risk of disease spread.
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the wife and husband had a 'வாக்குவாதம்' (argument) that led to the poison drinking, which is consistent; however, the reel_script states Ganesan was 'உடனடியாக' (immediately) admitted, which the article does not say.
-  The reel_script says 'சிகிச்சையில் இருந்தபோது' (while under treatment) he died, whereas the article only says he was admitted and died; the detail that he died during treatment is an added framing not stated in the article.
-  The tamil_headline and reel_script describe the wife as having refused the key, and the caption says 'கணவர் விபரீத முடிவு' with the headline 'மனைவியுடன் வாக்குவாதம்', but the article does not say the argument was with the wife specifically beyond the key refusal; the headline's 'மனைவியுடன் வாக்குவாதம்' is supported, so this point is minor.
-  The caption's English line 'wife refused bike key' and the Tamil lines are accurate; no issue there.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the wife and husband had a 'வாக்குவாதம்' (argument) that led to the poison drinking, which is consistent; however, the reel_script states Ganesan was 'உடனடியாக' (immediately) admitted, which the article does not say.
-  fact-check: The reel_script says 'சிகிச்சையில் இருந்தபோது' (while under treatment) he died, whereas the article only says he was admitted and died; the detail that he died during treatment is an added framing not stated in the article.
-  fact-check: The tamil_headline and reel_script describe the wife as having refused the key, and the caption says 'கணவர் விபரீத முடிவு' with the headline 'மனைவியுடன் வாக்குவாதம்', but the article does not say the argument was with the wife specifically beyond the key refusal; the headline's 'மனைவியுடன் வாக்குவாதம்' is supported, so this point is minor.
-  fact-check: The caption's English line 'wife refused bike key' and the Tamil lines are accurate; no issue there.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  slides must have 3 or 4 items
-  reel_script has 53 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption must contain the exact follow line
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Reel script and caption say the 2 lakh (2 லட்சம்) people depend on the tank for drinking water, which matches the article, but the slide says 'ஒரு லட்சம்' (one lakh) people in the warning sentence — the reel_script and caption give one lakh for the drinking-water impact while the article states 2 lakh for the 20 villages; the two figures are mixed up.
+  The slides_spec line 'கசிவுநீர் வருவது நின்றது' states the seepage stopped as a settled fact, while the article only says the farmers report that seepage no longer comes due to the concrete floor (a cause mixed with the claim), and the reel_script says it 'நின்றுவிட்டது' as fact; the article attributes this to farmers' statement.
+  The reel_script says the demand is for water to be filled 'தண்ணீர் நிரப்பித் தர' via the emergency shutter, but the sentence 'இல்லையென்றால் ஒரு லட்சம் மக்களின் குடிநீர் ஆதாரம் பாதிக்கப்படும் என எச்சரித்துள்ளனர்' is placed after the Kavaripalayam sentence without clearly linking the two; the line about the 12 check dams and the Odaiyil release is somewhat garbled in meaning and mixes the shutter and the dams into one sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Reel script and caption say the 2 lakh (2 லட்சம்) people depend on the tank for drinking water, which matches the article, but the slide says 'ஒரு லட்சம்' (one lakh) people in the warning sentence — the reel_script and caption give one lakh for the drinking-water impact while the article states 2 lakh for the 20 villages; the two figures are mixed up.
+  fact-check: The slides_spec line 'கசிவுநீர் வருவது நின்றது' states the seepage stopped as a settled fact, while the article only says the farmers report that seepage no longer comes due to the concrete floor (a cause mixed with the claim), and the reel_script says it 'நின்றுவிட்டது' as fact; the article attributes this to farmers' statement.
+  fact-check: The reel_script says the demand is for water to be filled 'தண்ணீர் நிரப்பித் தர' via the emergency shutter, but the sentence 'இல்லையென்றால் ஒரு லட்சம் மக்களின் குடிநீர் ஆதாரம் பாதிக்கப்படும் என எச்சரித்துள்ளனர்' is placed after the Kavaripalayam sentence without clearly linking the two; the line about the 12 check dams and the Odaiyil release is somewhat garbled in meaning and mixes the shutter and the dams into one sentence.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 46 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft says the husband is 'வீடு திரும்பவில்லை' and the article says he did not return; this matches. However, the draft's reel_script and slides say 'ஒரு வாரமாக' (for a week) as the duration of disappearance, while the article only says he went to Coimbatore a week ago and has not returned since; this is a reasonable reading. No clear factual error found in the claims about place, numbers, roles, or the police complaint.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft says the husband is 'வீடு திரும்பவில்லை' and the article says he did not return; this matches. However, the draft's reel_script and slides say 'ஒரு வாரமாக' (for a week) as the duration of disappearance, while the article only says he went to Coimbatore a week ago and has not returned since; this is a reasonable reading. No clear factual error found in the claims about place, numbers, roles, or the police complaint.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the worker drank the sanitary powder mixed in liquid, but the draft's reel_script says he mixed and drank it after the argument, which matches; however the draft's caption/reel says the argument was between husband and wife, which the article implies but does not state explicitly as a dispute between both, so this is a minor embellishment.
-  The draft says he died 'during treatment' (சிகிச்சையின்போது உயிரிழந்தார்), but the article only says he died after being admitted to the Sathyamangalam government hospital; the timing detail is an addition.
-  The draft's slide says the police 'registered a case' (வழக்குப் பதிவு செய்து), which is not stated in the article; the article only says police are investigating.
-  The draft's reel_script and slides say the worker 'drank sanitary powder' as a 'suicide incident' category ('தற்கொலை சம்பவம்'); the article describes the act as a 'விபரீத முடிவு' (rash/drastic decision) and does not explicitly label it a suicide, so the category is an interpretation not stated in the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the worker drank the sanitary powder mixed in liquid, but the draft's reel_script says he mixed and drank it after the argument, which matches; however the draft's caption/reel says the argument was between husband and wife, which the article implies but does not state explicitly as a dispute between both, so this is a minor embellishment.
-  fact-check: The draft says he died 'during treatment' (சிகிச்சையின்போது உயிரிழந்தார்), but the article only says he died after being admitted to the Sathyamangalam government hospital; the timing detail is an addition.
-  fact-check: The draft's slide says the police 'registered a case' (வழக்குப் பதிவு செய்து), which is not stated in the article; the article only says police are investigating.
-  fact-check: The draft's reel_script and slides say the worker 'drank sanitary powder' as a 'suicide incident' category ('தற்கொலை சம்பவம்'); the article describes the act as a 'விபரீத முடிவு' (rash/drastic decision) and does not explicitly label it a suicide, so the category is an interpretation not stated in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 43 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Husband missing from Bhavani for a week '
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0844","first":"RN-546"}
-posting job started at once
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 53 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 48 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,750 ('இரு குளத்திலும் 1,750 மீட்டர் தொலைவுக்கு, மரக்கன்றுகள் நடுவத')
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Goat carcass found floating in Kathiramp'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0844","first":"RN-547"}
-real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for 'Youth hacked to death near Erode Solar, '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1030","first":"RN-549"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+posting job started at once
+ok anthropic/claude-haiku-5-5
+real photo: vision check resting (free quota busy)
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Sathyamangalam: Daily-wage labourer dies'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0845","first":"RN-548"}
+image match: True The photo depicts a rusty emergency shutter mechanism located over a water canal, matching the subject of the news story
+images made: 2 for 'Odathurai lake farmers demand water fill'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-1031","first":"RN-550"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/worker-disaster/4396697
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/husband-missing-wife-complains/4396700
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-body-of-a-goat-floating-in-a-barrage/4396702
+manual link added: https://tamil.oneindia.com/news/erode/erode-shocker-young-man-hacked-to-death-by-eight-member-gang-over-previous-enmity-851459.html
+manual link added: https://www.thanthitv.com/news/breaking/gang-hacks-three-people-traveling-on-a-motorbike-victims-die-on-the-spot-in-agony
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/demand-for-filling-of-water-in-odadhatra-pond/4396709
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.thanthitv.com/news/breaking/gang-hacks-three-peo
+try (N) manual=True: https://tamil.oneindia.com/news/erode/erode-shocker-young-ma
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Erode district stories (target 3), reels only
+NOT filed (N) Erode Mu*der | பைக்கில் சென்ற 3 பேரை வெ*ட்டி வீசிய: duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
