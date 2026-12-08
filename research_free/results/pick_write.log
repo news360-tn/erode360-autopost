@@ -1,6 +1,15 @@
-writing [N]: ஈரோடு ஜவுளி வாரச் சந்தையில் விற்பனை அதிகரிப்பு
+writing [N]: கொடுமுடியில் ரூ.83.83 லட்சத்துக்கு 
+தேங்காய், கொப்பரை ஏலம்
+writing [N]: சவண்டப்பூா் பவானி ஆற்றில் முதலை நடமாட்டம்: பொதுமக்கள் பாதுகா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,70 +20,174 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (9s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 2 problems
-  Caption footer mentions “weekly textile sales surge” and refers to “Erode Gani market”, which is not in the article (the article is about Javali market, not textiles)
-  Reel script omits the important fact that traders from local districts (Erode, Tiruppur, Namakkal, Coimbatore, Salem, Karur) also set up shops at the market
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: Caption footer mentions “weekly textile sales surge” and refers to “Erode Gani market”, which is not in the article (the article is about Javali market, not textiles)
-  fact-check: Reel script omits the important fact that traders from local districts (Erode, Tiruppur, Namakkal, Coimbatore, Salem, Karur) also set up shops at the market
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: ஈரோடு பள்ளி மாணவரின் உடல் உறுப்புகள் தானம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 91 words; need 94-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 400 ('கோபி அருகேயுள்ள சவண்டப்பூா் பவானி ஆற்றில் முதலை நடமாட்டம் உள')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has numbers without their meaning (206, 460, 221); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (5s)
-proofread rejected (4 problems)
-  slide 3 line 3 longer than 60 characters
-  sentence 1 (one-line story) has 23 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption must contain the exact follow line
-  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (3s)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  tamil_headline says '5 பேருக்கு வாழ்வு' (saves 5 people), but the article never states how many people received organs; the number is invented
+  reel_script omits that the kidneys went to a private hospital in Coimbatore, merging facts loosely; more importantly, the reel_script states the small intestine went to a Chennai private hospital, which matches, but the reel_script lists the heart, kidneys, eyes, skin and bone under Coimbatore private hospital without the article's split, so the reel_script is accurate only in part
+  reel_script says 'உறுப்புகளைத் தானம் செய்த அபிநந்தனின் குடும்பத்தினருக்கு அவர் நன்றி தெரிவித்தார்' which is accurate, but the caption/reel 'வாழ்வு' claim in the headline is an unsupported outcome
+  slides_spec hl2 'உயிர் கொடுத்த குடும்பம்' and the slide title 'தானம் செய்த' are acceptable, but slide 1 line 'தலையில் பலத்த காயம்; கே.எம்.சி.எச். மருத்துவமனையில் சிகிச்சை' omits that the accident happened while riding a two-wheeler, which is an important fact of the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: tamil_headline says '5 பேருக்கு வாழ்வு' (saves 5 people), but the article never states how many people received organs; the number is invented
+  fact-check: reel_script omits that the kidneys went to a private hospital in Coimbatore, merging facts loosely; more importantly, the reel_script states the small intestine went to a Chennai private hospital, which matches, but the reel_script lists the heart, kidneys, eyes, skin and bone under Coimbatore private hospital without the article's split, so the reel_script is accurate only in part
+  fact-check: reel_script says 'உறுப்புகளைத் தானம் செய்த அபிநந்தனின் குடும்பத்தினருக்கு அவர் நன்றி தெரிவித்தார்' which is accurate, but the caption/reel 'வாழ்வு' claim in the headline is an unsupported outcome
+  fact-check: slides_spec hl2 'உயிர் கொடுத்த குடும்பம்' and the slide title 'தானம் செய்த' are acceptable, but slide 1 line 'தலையில் பலத்த காயம்; கே.எம்.சி.எச். மருத்துவமனையில் சிகிச்சை' omits that the accident happened while riding a two-wheeler, which is an important fact of the article
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has numbers without their meaning (206, 460, 221); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 1378221, 188206, 6817460
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 41 ('கொடுமுடி ஒழுங்குமுறை விற்பனைக் கூடத்தில் ரூ.83.83 லட்சத்துக்'); 76 ('கொடுமுடி ஒழுங்குமுறை விற்பனைக் கூடத்தில் ரூ.83.83 லட்சத்துக்'); 1 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 88 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 206 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 150 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2008. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has numbers without their meaning (,88,206, ,17,460, ,78,221); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 1378221, 188206, 6817460, 8383887
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 88 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 206 ('விற்பனைத் தொகை ரூ.1 லட்சத்து 88 ஆயிரத்து 206..இதேபோல, 48,357'); 68 ('விற்பனைத் தொகை ரூ.68 லட்சத்து 17 ஆயிரத்து 460..7,575 கிலோ எள'); 17 ('விற்பனைத் தொகை ரூ.68 லட்சத்து 17 ஆயிரத்து 460..7,575 கிலோ எள'); 460 ('விற்பனைத் தொகை ரூ.68 லட்சத்து 17 ஆயிரத்து 460..7,575 கிலோ எள')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1861. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the crocodile 'was found' in the river and 'people came and saw' it, but the article says the women saw it and then the villagers came to look; the sequence of who saw it is slightly altered (minor).
+  reel_script says the crocodile 'was seen again' by villagers, which is roughly consistent, but reel_script says the officials 'confirmed the crocodile movement' while the article says they confirmed it and are monitoring it - acceptable.
+  slides_spec 'என்ன நடந்தது?' says women were 'washing clothes' and then the line is cut off ('துணி') - the sentence is incomplete and unclear.
+  slides_spec 'மக்களுக்கு' slide says '400-க்கும் மேற்பட்ட குடும்பங்கள் உள்ள சவண்டப்பூர் மக்கள்' as an instruction line, which is not a clear message and mixes the village population fact with the advisory.
+  caption instructs residents not to 'come to the river area' (ஆற்றுப் பகுதிக்கு வர வேண்டாம), which goes beyond the article's advice against bathing or washing clothes in the river; reel_script and caption do not match on this point.
+  reel_script omits the detail that the officials are monitoring the crocodile by loudspeaker advisory to the public - the loudspeaker advisory is included, so this is fine; however the reel_script does not mention that the women were washing at the Mariamman temple ghat as a group of 'சில பெண்கள்' accurately - no issue.
+proofread rejected (6 problems)
+  fact-check: reel_script says the crocodile 'was found' in the river and 'people came and saw' it, but the article says the women saw it and then the villagers came to look; the sequence of who saw it is slightly altered (minor).
+  fact-check: reel_script says the crocodile 'was seen again' by villagers, which is roughly consistent, but reel_script says the officials 'confirmed the crocodile movement' while the article says they confirmed it and are monitoring it - acceptable.
+  fact-check: slides_spec 'என்ன நடந்தது?' says women were 'washing clothes' and then the line is cut off ('துணி') - the sentence is incomplete and unclear.
+  fact-check: slides_spec 'மக்களுக்கு' slide says '400-க்கும் மேற்பட்ட குடும்பங்கள் உள்ள சவண்டப்பூர் மக்கள்' as an instruction line, which is not a clear message and mixes the village population fact with the advisory.
+  fact-check: caption instructs residents not to 'come to the river area' (ஆற்றுப் பகுதிக்கு வர வேண்டாம), which goes beyond the article's advice against bathing or washing clothes in the river; reel_script and caption do not match on this point.
+  fact-check: reel_script omits the detail that the officials are monitoring the crocodile by loudspeaker advisory to the public - the loudspeaker advisory is included, so this is fine; however the reel_script does not mention that the women were washing at the Mariamman temple ghat as a group of 'சில பெண்கள்' accurately - no issue.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Erode textile weekly market sees sales r'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0231","first":"RN-595"}
+images made: 2 for 'Erode school student Abinandhan's organs'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0432","first":"RN-596"}
 posting job started at once
+real photo skipped (photo uploaded 2026-10-02 (older than the news)): https://media.dinamani.com/dinamani/2026-10-02/dpx2crx9/2cmp5_0210chn_111_7.jpg
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Crocodile sighted in Bhavani river at Sa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0432","first":"RN-597"}
+real photo skipped (photo uploaded 2026-10-03 (older than the news)): https://media.dinamani.com/dinamani/2026-10-03/przeg2pk/farmers_shocked_by_rs_10_per_kg_re
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. Your other requests in progress are using the rest of your balance. Wait for them to finish, or send fewer at once. Complete 
+imagegen: black-forest-labs/flux.1-schnell 404: {"status":404,"title":"Not Found","detail":"Function id '105fe02c-924b-4dfa-9797-92d89c3936ad' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8B
+imagegen: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8Bqp8'
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 56 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Kodumudi regulated market: coconut and c'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0432","first":"RN-598"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/08/ஈரோடு-ஜவுளி-வாரச்-சந்தையில்-விற்பனை-அதிகரிப்பு
-candidate filter: collected=1
-to write: 1 Erode district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Erode; time left 79 min
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/08/கொடுமுடியில்-ரூ8383-லட்சத்துக்கு-தேங்காய்-கொப்பரை-ஏலம்
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/erode-school-student-donates-body-organs/4398212
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/08/சவண்டப்பூா்-பவானி-ஆற்றில்-முதலை-நடமாட்டம்-பொதுமக்கள்-பாதுகாப்பாக-இருக்க-அறிவுறுத்தல்
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'pollinations': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
-filed: 1 Erode district stories (target 1), reels only
+auto images: 1 of 1 stories ({'pollinations': 4})
+auto images: 1 of 1 stories ({'pollinations': 5, 'fal-ai/flux/schnell': 1})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
