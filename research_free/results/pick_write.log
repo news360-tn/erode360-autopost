@@ -1,23 +1,31 @@
-writing [N]: கொமராயனூரில் நாளை மக்கள் தொடர்பு முகாம்
-writing [N]: பொது வழிதடத்தில் ஆக்கிரமிப்பு அகற்ற இந்து முன்னணி முறையீடு
+writing [N]: தமிழ் வளர்ச்சி துறை சார்பில் போட்டி பள்ளி, கல்லூரி மாணவருக்க
+writing [N]: குறைதீர் கூட்டத்தில் 263 மனுக்கள் ஏற்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: ஈரோட்டில் எலைட் பள்ளியில் உறைவிட வகுப்புகள் துவக்கம்
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
+    "message": "You exceeded your current quota, please chefail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
     "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+
 dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
@@ -29,41 +37,61 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-writing [N]: கொளப்பலூர் வாரச்சந்தையில் பூட்டிய கழிப்பிடத்தால் அவதி
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  reel_script has numbers without their meaning (1, 10,000, 7,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  hl1 is 61 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 49 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('கொமராயனூரில் நாளை மக்கள் தொடர்பு முகாம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('கொமராயனூரில் நாளை மக்கள் தொடர்பு முகாம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('கொமராயனூரில் நாளை மக்கள் தொடர்பு முகாம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  tamil_headline talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  reel_script writes ages as newspaper shorthand (ரூபாய், 7,, ரூபாய், 5,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue meta_article: headline talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
@@ -71,101 +99,80 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and slides_spec say the toilets are 'locked' for all of the market's facilities; the article only says two of the three toilets for each gender are locked and one is open per gender, which is roughly consistent, but the slides_spec line 'ஒன்றை மட்டும் திறந்து வைத்துள்ளனர்' is fine; however the reel_script claims the switch box problem leaves 'வியாபாரிகள்' (traders) unable to charge the electronic weighing machine, which matches the article, so no error there.
-  The reel_script states the toilets are locked and people 'கடும் அவதிக்கு ஆளாகியுள்ளனர்' (severely suffering), an intensifier not in the article, which only says 'அவதியுறுகின்றனர்'.
-  The reel_script says the town panchayat president is named 'அன்பரசியிடம்' and the slides say 'டவுன் பஞ்சாயத்து தலைவர் அன்பரசி', consistent with the article, so no error there; but the reel_script omits that the toilets are reopened only in the evening when the market is held, which it does include, so this is not missing.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and slides_spec say the toilets are 'locked' for all of the market's facilities; the article only says two of the three toilets for each gender are locked and one is open per gender, which is roughly consistent, but the slides_spec line 'ஒன்றை மட்டும் திறந்து வைத்துள்ளனர்' is fine; however the reel_script claims the switch box problem leaves 'வியாபாரிகள்' (traders) unable to charge the electronic weighing machine, which matches the article, so no error there.
-  fact-check: The reel_script states the toilets are locked and people 'கடும் அவதிக்கு ஆளாகியுள்ளனர்' (severely suffering), an intensifier not in the article, which only says 'அவதியுறுகின்றனர்'.
-  fact-check: The reel_script says the town panchayat president is named 'அன்பரசியிடம்' and the slides say 'டவுன் பஞ்சாயத்து தலைவர் அன்பரசி', consistent with the article, so no error there; but the reel_script omits that the toilets are reopened only in the evening when the market is held, which it does include, so this is not missing.
-ok gemini/gemini-3-flash-preview (41s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அய்யன்காடு செல்வதற்கு, 2 கி.மீ., சுற்றி சென்ற நிலையில், அப்ப'); 26 ('அய்யன்காடு செல்வதற்கு, 2 கி.மீ., சுற்றி சென்ற நிலையில், அப்ப')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  reel_script writes ages as newspaper shorthand (ரூபாய், 7,, ரூபாய், 5,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says the toilets (கழிப்பிடங்கள்) are locked in general, but the article says only two of the three toilets per gender are locked and one is open — the draft's first sentence overgeneralizes this.
-  reel_script says the switch box is 'உயரமான இடத்தில் உள்ளது' and that vendors cannot charge the electronic weighing machine, which matches the article, but the article attributes the difficulty to the people (மக்கள்/வியாபாரிகள்) generally — minor wording only.
-  reel_script quotes the chairperson's name as 'அன்பரசி' with the title 'தலைவர்', which matches the article; however the reel says the chairperson said children would 'தொடுவார்கள்' (touch), whereas the article says 'தொட்டு விடுவார்கள்' — same meaning, acceptable.
-  reel_script says the toilets 'திறக்கப்படும்' (will be opened) in the evening without the article's qualifier that this is the reason given for the closure; the sentence structure in the reel_script combines the chairperson's reasons for the switch box and the toilet timing into separate sentences but omits that the switch box height explanation is the reason for the children's concern — the cause-effect link is unclear.
-  slides_spec line 'சுவிட்ச் பாக்ஸ் உயரம் குறைவாக இருந்தால் குழந்தைகள்' is an incomplete sentence that does not convey a clear meaning on its own, and it mixes the chairperson's reasoning about the switch box with the vendors' hardship slide.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says the toilets (கழிப்பிடங்கள்) are locked in general, but the article says only two of the three toilets per gender are locked and one is open — the draft's first sentence overgeneralizes this.
-  fact-check: reel_script says the switch box is 'உயரமான இடத்தில் உள்ளது' and that vendors cannot charge the electronic weighing machine, which matches the article, but the article attributes the difficulty to the people (மக்கள்/வியாபாரிகள்) generally — minor wording only.
-  fact-check: reel_script quotes the chairperson's name as 'அன்பரசி' with the title 'தலைவர்', which matches the article; however the reel says the chairperson said children would 'தொடுவார்கள்' (touch), whereas the article says 'தொட்டு விடுவார்கள்' — same meaning, acceptable.
-  fact-check: reel_script says the toilets 'திறக்கப்படும்' (will be opened) in the evening without the article's qualifier that this is the reason given for the closure; the sentence structure in the reel_script combines the chairperson's reasons for the switch box and the toilet timing into separate sentences but omits that the switch box height explanation is the reason for the children's concern — the cause-effect link is unclear.
-  fact-check: slides_spec line 'சுவிட்ச் பாக்ஸ் உயரம் குறைவாக இருந்தால் குழந்தைகள்' is an incomplete sentence that does not convey a clear meaning on its own, and it mixes the chairperson's reasoning about the switch box with the vendors' hardship slide.
-ok groq/qwen/qwen3.8-27b (3s)
-real photo: no picture on the source page -> AI pictures
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10,000 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); 7,500 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); 5,000 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); கோபி ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய')
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'People's contact camp at Komarayanur sch'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1140","first":"RN-578"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says the vendors (வியாபாரிகள்) cannot charge the electronic weighing machine, but the article says the people/users (அவதியுறுகின்றனர், no specific group named) — the article does not specify vendors, so this group is an added detail
-  reel_script and slides say the market's toilets are locked, but the article says 'two of three' per gender are locked; reel_script says 'ஒவ்வொரு பிரிவிலும் இரண்டு கழிப்பிடங்கள் பூட்டப்பட்டுள்ளன' which matches, but the tamil_headline and slides_spec 'இரண்டு கழிப்பிடங்கள் பூட்டு' is fine; no error there
-  reel_script says the president's name is 'அன்பரசியிடம்' — matches article; however the reel_script states the chairperson said children would touch the switch box, and the phrase 'குழந்தைகள் தொடுவார்கள்' in slides_spec is ungrammatical/changes meaning from 'தொட்டு விடுவார்கள்' (could touch) to 'will touch' — the meaning is altered
-  reel_script describes 'மேலும் செய்திகளுக்கு' closing line — allowed, not a problem
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says the vendors (வியாபாரிகள்) cannot charge the electronic weighing machine, but the article says the people/users (அவதியுறுகின்றனர், no specific group named) — the article does not specify vendors, so this group is an added detail
-  fact-check: reel_script and slides say the market's toilets are locked, but the article says 'two of three' per gender are locked; reel_script says 'ஒவ்வொரு பிரிவிலும் இரண்டு கழிப்பிடங்கள் பூட்டப்பட்டுள்ளன' which matches, but the tamil_headline and slides_spec 'இரண்டு கழிப்பிடங்கள் பூட்டு' is fine; no error there
-  fact-check: reel_script says the president's name is 'அன்பரசியிடம்' — matches article; however the reel_script states the chairperson said children would touch the switch box, and the phrase 'குழந்தைகள் தொடுவார்கள்' in slides_spec is ungrammatical/changes meaning from 'தொட்டு விடுவார்கள்' (could touch) to 'will touch' — the meaning is altered
-  fact-check: reel_script describes 'மேலும் செய்திகளுக்கு' closing line — allowed, not a problem
-hl1 shortened at a natural break: 'கொளப்பலூர் சந்தையில் கழிப்பிடம் பூட்டியிருப்பதால் மக்கள் அவதி' -> 'கொளப்பலூர் சந்தையில் மக்கள் அவதி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10,000 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); 7,500 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); 5,000 ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய'); கோபி ('போதை பொருள் ஒழிப்பு விழிப்புணர்வு நடவடிக்கையில் சிறப்பாக செய')
+  The reel_script says the 9th-grade residential classes are on December 10 and 11 (டிசம்பர் 10, 11), but the article only says '10, 11' with no month; the month 'December' is an invented detail.
+  The caption repeats the same invented date 'டிசம்பர் 10, 11' for the 9th-grade classes, which is not stated in the article.
+  The reel_script opening sentence claims residential classes 'தொடங்கியுள்ளன' (have started) for 160 students, merging the two groups (8th and 9th grade, 160 each) into one total of 160 rather than stating they are separate groups.
+  The reel_script states 'எட்டாம் வகுப்பு மாணவர்கள் 160 பேருக்கு' and 'ஒன்பதாம் வகுப்பு மாணவர்கள் 160 பேருக்கு' which is consistent, but the opening sentence mixes these into a single '160 மாணவர்களுக்கு' claim that differs from the article's two separate groups of 160 each.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the 9th-grade residential classes are on December 10 and 11 (டிசம்பர் 10, 11), but the article only says '10, 11' with no month; the month 'December' is an invented detail.
+  fact-check: The caption repeats the same invented date 'டிசம்பர் 10, 11' for the 9th-grade classes, which is not stated in the article.
+  fact-check: The reel_script opening sentence claims residential classes 'தொடங்கியுள்ளன' (have started) for 160 students, merging the two groups (8th and 9th grade, 160 each) into one total of 160 rather than stating they are separate groups.
+  fact-check: The reel_script states 'எட்டாம் வகுப்பு மாணவர்கள் 160 பேருக்கு' and 'ஒன்பதாம் வகுப்பு மாணவர்கள் 160 பேருக்கு' which is consistent, but the opening sentence mixes these into a single '160 மாணவர்களுக்கு' claim that differs from the article's two separate groups of 160 each.
 ok anthropic/claude-haiku-5-5
 real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Erode: Residents suffer at Kolapalur wee'
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'கவுந்தப்பாடியில் பொது வழித்தடம் ஆக்கிரமிப்பு' -> 'கவுந்தப்பாடியில் வழித்தடம் ஆக்கிரமிப்பு'
+  reel_script has numbers without their meaning (10); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1140","first":"RN-579"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Erode district-level poetry, essay and s'
 ok anthropic/claude-haiku-5-5
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1323","first":"RN-581"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the petitions were 'முன்வைக்கப்பட்டன' (submitted/presented), but the article says the 263 petitions were accepted (ஏற்கப்பட்டன); the draft's wording about the list of requests is not a misstatement of the number, but the reel_script omits that the article only says the petitions covered those requests.
+  The reel_script says Manimegalai and Mohan both received the appointment order 'இருவருக்கும்' correctly, but it is listed in the article as a surveying-department draftsman job; the draft's reel_script omits the 'வரைவாளர்' job detail is present, so no issue there.
+  The slides_spec 'சிறப்பு' slide says Mohan won gold in 'இலங்கை பந்து எறிதல் போட்டி' and Manimegalai is a 'சிறந்த ஆசிரியர் விருது பெற்றவர்' — consistent with the article; however the reel_script omits that the appointment orders were for a draftsman (வரைவாளர்) job in the land survey department, which is an important fact of the article that is missing from the slides/reel summary of the appointment.
+  The reel_script states that Manimegalai's award was given by 'முதல்வர் விஜய்', matching the article, but the reel_script and caption do not mention that the award was for working with intellectually disabled children, a detail present in the article (minor omission).
+proofread rejected (4 problems)
+  fact-check: The reel_script says the petitions were 'முன்வைக்கப்பட்டன' (submitted/presented), but the article says the 263 petitions were accepted (ஏற்கப்பட்டன); the draft's wording about the list of requests is not a misstatement of the number, but the reel_script omits that the article only says the petitions covered those requests.
+  fact-check: The reel_script says Manimegalai and Mohan both received the appointment order 'இருவருக்கும்' correctly, but it is listed in the article as a surveying-department draftsman job; the draft's reel_script omits the 'வரைவாளர்' job detail is present, so no issue there.
+  fact-check: The slides_spec 'சிறப்பு' slide says Mohan won gold in 'இலங்கை பந்து எறிதல் போட்டி' and Manimegalai is a 'சிறந்த ஆசிரியர் விருது பெற்றவர்' — consistent with the article; however the reel_script omits that the appointment orders were for a draftsman (வரைவாளர்) job in the land survey department, which is an important fact of the article that is missing from the slides/reel summary of the appointment.
+  fact-check: The reel_script states that Manimegalai's award was given by 'முதல்வர் விஜய்', matching the article, but the reel_script and caption do not mention that the award was for working with intellectually disabled children, a detail present in the article (minor omission).
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+images made: 2 for 'Residential classes begin at Elite schoo'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1323","first":"RN-582"}
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Hindu Munnani petitions Erode Collector '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1140","first":"RN-580"}
+images made: 2 for '263 petitions accepted at Erode collecto'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1323","first":"RN-583"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tomorrow-mass-communication-camp-at-komarayanur/4397553
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/locked-toilet-at-kolappal-weekly-market/4397565
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/hindu-front-appeals-to-remove-encroachment-on-public-route/4397551
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/263-petitions-admitted-in-grievance-redressal-meeting/4397556
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tamil-development-department-invites-competitive-school-college-student/4397548
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/residential-classes-begin-at-elite-school-in-erode/4397561
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
