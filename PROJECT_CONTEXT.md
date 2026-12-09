@@ -87,6 +87,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `493d50a` | Stop Facebook for the daily rasipalan and gold rate |
+| 2026-12-09 | `ef47912` | stories shared / Instagram pause |
+| 2026-12-09 | `fd7ea1c` | stories shared / Instagram pause |
+| 2026-12-09 | `4d603dd` | stories shared / Instagram pause |
+| 2026-12-09 | `e9015cc` | stories shared / Instagram pause |
+| 2026-12-09 | `0d4672e` | stories shared / Instagram pause |
+| 2026-12-09 | `aeac291` | stories shared / Instagram pause |
+| 2026-12-09 | `c31475d` | stories shared / Instagram pause |
+| 2026-12-09 | `489d288` | stories shared / Instagram pause |
+| 2026-12-09 | `7fede82` | stories shared / Instagram pause |
+| 2026-12-09 | `bfaf719` | stories shared / Instagram pause |
+| 2026-12-09 | `b5c1c9b` | stories shared / Instagram pause |
+| 2026-12-09 | `374a1f2` | stories shared / Instagram pause |
+| 2026-12-09 | `6763a84` | stories shared / Instagram pause |
+| 2026-12-09 | `c1592cb` | stories shared / Instagram pause |
+| 2026-12-09 | `79a2599` | stories shared / Instagram pause |
+| 2026-12-09 | `217dac5` | stories shared / Instagram pause |
+| 2026-12-09 | `89a77ca` | stories shared / Instagram pause |
+| 2026-12-09 | `051c3e0` | stories shared / Instagram pause |
+| 2026-12-09 | `bc0c6b8` | stories shared / Instagram pause |
 | 2026-12-09 | `151a679` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
 | 2026-12-09 | `9167227` | stories shared / Instagram pause |
 | 2026-12-09 | `e1f82be` | stories shared / Instagram pause |
@@ -97,24 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `95497ee` | stories shared / Instagram pause |
 | 2026-12-09 | `9c67611` | stories shared / Instagram pause |
 | 2026-12-09 | `74b9a4d` | pick: written and posted |
-| 2026-12-09 | `c6ad202` | pick: picked news saved |
-| 2026-12-09 | `a0dcbf1` | pick: picked news saved |
-| 2026-12-09 | `45ee3d0` | pick: list sent |
-| 2026-12-09 | `093e605` | stories shared / Instagram pause |
-| 2026-12-09 | `61ab69a` | Remove the temporary history-reel check job (owner: do not delete the old reels) |
-| 2026-12-09 | `5a17ca8` | stories shared / Instagram pause |
-| 2026-12-09 | `12db52b` | temporary: check the old history reels before deleting them (branch only, never merged) |
-| 2026-12-09 | `da8a888` | stories shared / Instagram pause |
-| 2026-12-09 | `ec6ddc1` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
-| 2026-12-09 | `5769e7a` | stories shared / Instagram pause |
-| 2026-12-09 | `e7ffd97` | facebook RN-603 |
-| 2026-12-09 | `d495152` | posted RN-603 |
-| 2026-12-09 | `1fe9445` | stories shared / Instagram pause |
-| 2026-12-09 | `5f5082d` | stories shared / Instagram pause |
-| 2026-12-09 | `5d46ea9` | stories shared / Instagram pause |
-| 2026-12-09 | `0d80031` | facebook RN-607 |
-| 2026-12-09 | `b6e50e0` | posted RN-607 |
-| 2026-12-09 | `9e19cf4` | stories shared / Instagram pause |
-| 2026-12-09 | `3248d58` | stories shared / Instagram pause |
-| 2026-12-09 | `0532e18` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
