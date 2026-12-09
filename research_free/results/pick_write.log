@@ -1,6 +1,6 @@
-writing [N]: மக்கள்தொகை கணக்கெடுப்பு பயிற்சி வகுப்பு
+writing [N]: சிறுமியை கடத்தி பலாத்காரம்: வாலிபருக்கு ‘20 ஆண்டு’
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,57 +11,29 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: ஈரோடுக்கு பஸ்கள் இயக்கம் கர்நாடகாவில் வரவேற்பு
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption says the bus runs from Pandalur, but the article says it runs from Koodalur (Pandalur is the region/location in the article, so the headline and reel framing are loosely consistent, but the caption's 'பந்தலூர் வழியாக' is not stated in the article)
-  The reel_script says the bus is 'தமிழக அரசு பஸ்' running 'பந்தலூர் வழியாக ஈரோடுக்கு' — the article's route is Koodalur to Erode via Kundalpet and Chamarajanagar, with no mention of Pandalur as a route point
-  The reel_script attributes the welcome to 'கர்நாடகா காவல் படை கட்சி' as if it were a police force party, which is an odd and unclear phrasing; the article says the welcome was given on behalf of the Karnataka police force party (கட்சி), so the wording mixes an entity into a confusing sentence
-  The caption says the welcome was given 'இதற்கு வரவேற்பு அளிக்கப்பட்டது' and the caption's 'தாலுகா தலைவர் அப்துல் மாலிக்' quote is paraphrased as if he spoke about the bus being made permanent, which is accurate, but the caption omits the other officials (செயலாளர் முபாரக், நிர்வாகிகள்) — not an error, but the reel_script's statement that Abdul Malik 'welcomed and spoke' is fine
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption says the bus runs from Pandalur, but the article says it runs from Koodalur (Pandalur is the region/location in the article, so the headline and reel framing are loosely consistent, but the caption's 'பந்தலூர் வழியாக' is not stated in the article)
-  fact-check: The reel_script says the bus is 'தமிழக அரசு பஸ்' running 'பந்தலூர் வழியாக ஈரோடுக்கு' — the article's route is Koodalur to Erode via Kundalpet and Chamarajanagar, with no mention of Pandalur as a route point
-  fact-check: The reel_script attributes the welcome to 'கர்நாடகா காவல் படை கட்சி' as if it were a police force party, which is an odd and unclear phrasing; the article says the welcome was given on behalf of the Karnataka police force party (கட்சி), so the wording mixes an entity into a confusing sentence
-  fact-check: The caption says the welcome was given 'இதற்கு வரவேற்பு அளிக்கப்பட்டது' and the caption's 'தாலுகா தலைவர் அப்துல் மாலிக்' quote is paraphrased as if he spoke about the bus being made permanent, which is accurate, but the caption omits the other officials (செயலாளர் முபாரக், நிர்வாகிகள்) — not an error, but the reel_script's statement that Abdul Malik 'welcomed and spoke' is fine
-ok anthropic/claude-haiku-5-5
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (5s)
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('நீதிபதி சொர்ண குமார் விசாரித்து, விக்னேஷுக்கு, 20 ஆண்டு சிறை')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
 claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
@@ -72,53 +44,29 @@ gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemin
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Three-day training for population census'
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-2229","first":"RN-621"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the bus runs from Koodalur to the Erode area (ஈரோடு பகுதிக்கு), but the reel_script and slides describe it as running to Erode itself; this is a minor shift but the draft also says 'ஈரோடுக்கு' which is acceptable, so the main issue is the caption's date line: 'டிசம்பர் 9, 2026' adds a year not stated in the article
-  The reel_script says 'கர்நாடகா காவல் படை கட்சி' as the organizer, but the article only says the reception was given by 'கர்நாடகா காவல் படை கட்சி சார்பில' which is the same; however the reel_script omits that the bus is 'தமிழக அரசு' in the caption-related phrasing only partially, which is acceptable
-  The reel_script says the bus runs 'காலை மற்றும் மாலையில்' and the slides say 'தற்காலிகமாக இயக்கம்', which are supported; no invented facts found in the script beyond the article content
-  The slides say 'வியாபாரிகள் தினமும் கூடலூர், ஊட்டி செல்கின்றனர்' and the reel_script says the same, but the article says traders go to Koodalur and Ooty from Gundlupet, while people travel from Koodalur/Pandalur to Mysuru/Bengaluru, so the sentence 'மக்கள் சென்று வருகின்றனர்' mixes the two groups of travelers in one sentence in the reel_script
-proofread rejected (4 problems)
-  fact-check: The article says the bus runs from Koodalur to the Erode area (ஈரோடு பகுதிக்கு), but the reel_script and slides describe it as running to Erode itself; this is a minor shift but the draft also says 'ஈரோடுக்கு' which is acceptable, so the main issue is the caption's date line: 'டிசம்பர் 9, 2026' adds a year not stated in the article
-  fact-check: The reel_script says 'கர்நாடகா காவல் படை கட்சி' as the organizer, but the article only says the reception was given by 'கர்நாடகா காவல் படை கட்சி சார்பில' which is the same; however the reel_script omits that the bus is 'தமிழக அரசு' in the caption-related phrasing only partially, which is acceptable
-  fact-check: The reel_script says the bus runs 'காலை மற்றும் மாலையில்' and the slides say 'தற்காலிகமாக இயக்கம்', which are supported; no invented facts found in the script beyond the article content
-  fact-check: The slides say 'வியாபாரிகள் தினமும் கூடலூர், ஊட்டி செல்கின்றனர்' and the reel_script says the same, but the article says traders go to Koodalur and Ooty from Gundlupet, while people travel from Koodalur/Pandalur to Mysuru/Bengaluru, so the sentence 'மக்கள் சென்று வருகின்றனர்' mixes the two groups of travelers in one sentence in the reel_script
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Man gets 20 years in jail for abducting '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0030","first":"RN-623"}
 posting job started at once
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 55 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tamil Nadu govt bus to Erode runs tempor'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-2229","first":"RN-622"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-nilgiris/erode-bus-service-welcomed-in-karnataka/4398759
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/census-training-course/4398457
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-nilg
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/kidnapping-and-rape-of-a-girl-youth-20-years-old/4399209
+candidate filter: collected=1
+to write: 1 Erode district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/kidnapping-an
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 2), reels only
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
+filed: 1 Erode district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
