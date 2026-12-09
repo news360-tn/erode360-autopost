@@ -87,6 +87,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `ec6ddc1` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
+| 2026-12-09 | `5769e7a` | stories shared / Instagram pause |
+| 2026-12-09 | `e7ffd97` | facebook RN-603 |
+| 2026-12-09 | `d495152` | posted RN-603 |
+| 2026-12-09 | `1fe9445` | stories shared / Instagram pause |
+| 2026-12-09 | `5f5082d` | stories shared / Instagram pause |
+| 2026-12-09 | `5d46ea9` | stories shared / Instagram pause |
+| 2026-12-09 | `0d80031` | facebook RN-607 |
+| 2026-12-09 | `b6e50e0` | posted RN-607 |
+| 2026-12-09 | `9e19cf4` | stories shared / Instagram pause |
+| 2026-12-09 | `3248d58` | stories shared / Instagram pause |
+| 2026-12-09 | `0532e18` | stories shared / Instagram pause |
 | 2026-12-09 | `350564d` | Use AI pictures only: the source article's photo step is off |
 | 2026-12-09 | `1e09810` | stories shared / Instagram pause |
 | 2026-12-09 | `7ece0e5` | facebook RN-610 |
@@ -105,16 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `adc69bf` | stories shared / Instagram pause |
 | 2026-12-09 | `ed91fe4` | stories shared / Instagram pause |
 | 2026-12-09 | `dc03403` | stories shared / Instagram pause |
-| 2026-12-09 | `2aa823f` | pick: written and posted |
-| 2026-12-09 | `1dea0d1` | facebook RN-617 |
-| 2026-12-09 | `f55c2ae` | posted RN-617 |
-| 2026-12-09 | `eca706f` | stories shared / Instagram pause |
-| 2026-12-09 | `6f36f91` | stories shared / Instagram pause |
-| 2026-12-09 | `5c165b6` | stories shared / Instagram pause |
-| 2026-12-09 | `2ab37e7` | stories shared / Instagram pause |
-| 2026-12-09 | `331d789` | stories shared / Instagram pause |
-| 2026-12-09 | `7e7b815` | stories shared / Instagram pause |
-| 2026-12-09 | `7f57a84` | facebook RN-618 |
-| 2026-12-09 | `10b33a2` | posted RN-618 |
-| 2026-12-09 | `f8dbb25` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
