@@ -1,127 +1,16 @@
-writing [N]: ஜனவரியில் கட்சி… பெருந்துறையில் போட்டி?
-அதிரடிக்குத் தயாராகு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-writing [N]: கோவில் வளாகத்தில் இறந்து கிடந்த பறவையால் அச்சம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption's date line '🗓️ நாள்: 9 டிசம்பர் 2026 (நேற்று)' states a specific date and 'நேற்று' (yesterday) that do not appear in the article; the article only says 'நேற்று' without giving a date.
-  The reel_script and caption say the bird was 'not removed yesterday' (நேற்று அகற்றவில்லை / நேற்று அகற்றாததால), but the article says the bird was lying there yesterday and was not removed for over 4 hours; the timing is presented inconsistently and partly invented.
-  The reel_script says the bird was lying in the 'Erode Kottai' temple entrance area, but the article's location is Erode Kottai (Erode fort), so 'ஈரோடு கோட்டையில் கோவில் நுழைவு வாயிலில்' is acceptable; however the reel_script's claim that the devotees 'முகம் சுழித்தனர்' is attributed as the reason for the bird not being removed yesterday, which mixes two facts into one sentence.
-  The slides_spec line 'பக்தர்கள் கோரிக்கை' includes 'உடனடியாக அகற்றி சுத்தம் செய்ய வேண்டும்' (should be removed and cleaned immediately), which is a demand not stated in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption's date line '🗓️ நாள்: 9 டிசம்பர் 2026 (நேற்று)' states a specific date and 'நேற்று' (yesterday) that do not appear in the article; the article only says 'நேற்று' without giving a date.
-  fact-check: The reel_script and caption say the bird was 'not removed yesterday' (நேற்று அகற்றவில்லை / நேற்று அகற்றாததால), but the article says the bird was lying there yesterday and was not removed for over 4 hours; the timing is presented inconsistently and partly invented.
-  fact-check: The reel_script says the bird was lying in the 'Erode Kottai' temple entrance area, but the article's location is Erode Kottai (Erode fort), so 'ஈரோடு கோட்டையில் கோவில் நுழைவு வாயிலில்' is acceptable; however the reel_script's claim that the devotees 'முகம் சுழித்தனர்' is attributed as the reason for the bird not being removed yesterday, which mixes two facts into one sentence.
-  fact-check: The slides_spec line 'பக்தர்கள் கோரிக்கை' includes 'உடனடியாக அகற்றி சுத்தம் செய்ய வேண்டும்' (should be removed and cleaned immediately), which is a demand not stated in the article.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 93 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1385. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok groq/qwen/qwen3.8-27b (2s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Slide 1, line 2 contains a grammatical error/typo: 'நடத்தி வருகிறார' is missing the final letter 'ர்' (should be 'வருகிறார்').
-  Slide 2, line 1 is an incomplete sentence fragment: '50 லட்சம் உறுப்பினர்கள் சேர்ந்த பிறகே கட்சி தொடங்குவேன் என' lacks the main verb (e.g., 'அறிவித்தார்') to form a complete thought.
-  Slide 3, line 1 is an incomplete sentence fragment: 'பெருந்துறை இடைத்தேர்தலில் நேரடியாகப் போட்டியிட நிர்வாகிகள்' lacks the main verb (e.g., 'வலியுறுத்தினர்').
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 1, line 2 contains a grammatical error/typo: 'நடத்தி வருகிறார' is missing the final letter 'ர்' (should be 'வருகிறார்').
-  fact-check: Slide 2, line 1 is an incomplete sentence fragment: '50 லட்சம் உறுப்பினர்கள் சேர்ந்த பிறகே கட்சி தொடங்குவேன் என' lacks the main verb (e.g., 'அறிவித்தார்') to form a complete thought.
-  fact-check: Slide 3, line 1 is an incomplete sentence fragment: 'பெருந்துறை இடைத்தேர்தலில் நேரடியாகப் போட்டியிட நிர்வாகிகள்' lacks the main verb (e.g., 'வலியுறுத்தினர்').
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1385. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 66 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 66 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Dead bird left at Erode Kottai temple en'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2029","first":"RN-652"}
-posting job started at once
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 66 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 66 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Annamalai may contest Perundurai bypoll;'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2030","first":"RN-653"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bird-found-dead-in-temple-premises/4399341
-manual link added: https://www.puthiyathalaimurai.com/tamilnadu/party-in-january-poll-battle-in-perundurai-annamalai-gears-up-for-a-big-move
+manual link added: https://www.thanthitv.com/news/tamilnadu/erode-police-child-parents-sell-their-37-day-old-infant-a-chilling-crime
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/in-erode-district-622-cases-of-dengue-fever-have-been-reported-in-the-current-year/4399342
 candidate filter: collected=2
 to write: 2 Erode district candidates (max 2 stories)
 round: top 2 of 2 candidates
-daily maximum 30: 29 written today - this round writes at most 1
-candidates waiting: 2 Erode; time left 79 min
-try (N) manual=True: https://www.puthiyathalaimurai.com/tamilnadu/party-in-januar
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 2), reels only
+daily cap: 31 stories already written today (cap 30) - only main / important news is written now
+archive round: priority scan only (urgent local news, if any)
+candidates waiting: 0 Erode; time left 79 min
+candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
+filed: 0 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+stories: 0
