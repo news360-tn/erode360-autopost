@@ -87,6 +87,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `524ddab` | Posting hours from the per-page time study: 12:00-14:00 urgent only, per-page best blocks |
+| 2026-12-10 | `84682da` | autofix: corrected held news |
+| 2026-12-10 | `3d879e3` | stories shared / Instagram pause |
+| 2026-12-10 | `63aeeb6` | stories shared / Instagram pause |
+| 2026-12-10 | `e9cc4ff` | stories shared / Instagram pause |
+| 2026-12-10 | `3b6d110` | top5 posted |
+| 2026-12-10 | `52d4b62` | stories shared / Instagram pause |
+| 2026-12-10 | `d63173e` | stories shared / Instagram pause |
+| 2026-12-10 | `5d880dc` | stories shared / Instagram pause |
+| 2026-12-10 | `b58f350` | stories shared / Instagram pause |
+| 2026-12-10 | `9ae46f9` | facebook RN-652 |
+| 2026-12-10 | `2e30972` | posted RN-652 |
+| 2026-12-10 | `a204948` | stories shared / Instagram pause |
 | 2026-12-10 | `8876b6a` | Daily top 5: read each reel's cover from Instagram (it never posted on 6 pages) |
 | 2026-12-10 | `606d63a` | pick: picked news saved |
 | 2026-12-10 | `b22bba4` | pick: picked news saved |
@@ -104,17 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `e70d621` | stories shared / Instagram pause |
 | 2026-12-10 | `d2c6518` | stories shared / Instagram pause |
 | 2026-12-10 | `c9444e7` | stories shared / Instagram pause |
-| 2026-12-10 | `c9f89ef` | stories shared / Instagram pause |
-| 2026-12-10 | `aed7233` | facebook RN-649 |
-| 2026-12-10 | `f8b5b46` | posted RN-649 |
-| 2026-12-10 | `432983a` | stories shared / Instagram pause |
-| 2026-12-10 | `b0f2589` | stories shared / Instagram pause |
-| 2026-12-10 | `1796976` | stories shared / Instagram pause |
-| 2026-12-10 | `2b7ce34` | stories shared / Instagram pause |
-| 2026-12-10 | `a8925e1` | facebook RN-651 |
-| 2026-12-10 | `4ad4d4a` | posted RN-651 |
-| 2026-12-10 | `fd65712` | stories shared / Instagram pause |
-| 2026-12-10 | `2dea875` | pick: picked news saved |
-| 2026-12-10 | `4f61b3e` | pick: picked news saved |
-| 2026-12-10 | `94c744d` | pick: list sent |
 <!-- recent-changes:end -->
