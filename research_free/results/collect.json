@@ -4,18 +4,111 @@
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added: https://www.thanthitv.com/news/tamilnadu/erode-police-child-parents-sell-their-37-day-old-infant-a-chilling-crime",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/in-erode-district-622-cases-of-dengue-fever-have-been-reported-in-the-current-year/4399342",
-  "candidate filter: collected=2",
-  "to write: 2 Erode district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 31 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Erode; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Erode district stories (target 2), reels only",
+  "candidate filter: collected=1",
+  "to write: 1 Erode district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Erode; time left 79 min",
+  "try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/erode-police-child-",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (17s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (18s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "ஈரோட்டில் அதிர்ச்சி: 37 நாள் பச்சிளம் குழந்தையை விற்ற பெற்றோர்",
+   "english_headline": "Shocking crime in Erode: Parents sell their 37-day-old infant",
+   "category": "Crime & Safety",
+   "location": "Erode city, Erode district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குற்றச் செய்தி",
+    "loc": "ஈரோடு",
+    "hl1": "ஈரோட்டில் பச்சிளம் குழந்தை விற்பனை",
+    "hl2": "37 நாள் குழந்தையை விற்ற",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "ஈரோட்டில் <b>37 நாள்</b> பச்சிளம் குழந்தை விற்பனை",
+       "பெற்றோர்களே குழந்தையை விற்ற அதிர்ச்சிச் சம்பவம்",
+       "ஈரோடு பகுதியில் பெரும் பரபரப்பு"
+      ]
+     },
+     {
+      "title": "முக்கிய விவரம்",
+      "lines": [
+       "பிறந்து <b>37 நாட்களே</b> ஆன பச்சிளம் குழந்தை",
+       "குழந்தையை விற்றதாகப் பெற்றோர் மீது புகார்",
+       "போலீசார் தீவிர விசாரணை"
+      ]
+     },
+     {
+      "title": "நடவடிக்கை",
+      "lines": [
+       "சம்பவம் குறித்துப் போலீசார் வழக்குப்பதிவு",
+       "குற்றவாளிகள் மீது கடும் நடவடிக்கை எடுக்கப்படும்",
+       "குழந்தையை மீட்க அதிகாரிகள் முயற்சி"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஈரோட்டில் 37 நாள் பச்சிளம் குழந்தையை பெற்றோர்களே விற்ற அதிர்ச்சிச் சம்பவம் நடந்துள்ளது. ஈரோடு மாவட்டத்தில் பிறந்து 37 நாட்களே ஆன பச்சிளம் குழந்தையை அதன் பெற்றோர்களே விற்பனை செய்துள்ளனர். இந்தத் திகில் சம்பவம் அந்தப் பகுதியில் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது. இது குறித்துத் தகவல் அறிந்த போலீசார் உடனடியாக விசாரணையைத் தொடங்கினர். குழந்தையை யாரிடம் விற்றார்கள் மற்றும் எதற்காக விற்றார்கள் என்பது குறித்து அதிகாரிகள் தீவிரமாக விசாரித்து வருகின்றனர். பச்சிளம் குழந்தையை விற்பனை செய்வது சட்டப்படி பெரும் குற்றமாகும். இந்தச் சம்பவத்தில் தொடர்புடையவர்கள் மீது கடும் நடவடிக்கை எடுக்கப்படும் என எதிர்பார்க்கப்படுகிறது. போலீசார் குழந்தையை மீட்கும் பணிகளில் ஈடுபட்டுள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஈரோட்டில் அதிர்ச்சி: 37 நாள் பச்சிளம் குழந்தையை விற்ற பெற்றோர்!\n\n📰 முழு விவரம்:\nஈரோடு மாவட்டத்தில் 37 நாட்களே ஆன பச்சிளம் குழந்தையை அதன் பெற்றோர்களே விற்பனை செய்துள்ள அதிர்ச்சித் தகவல் வெளியாகியுள்ளது. இந்தத் திகில் சம்பவம் குறித்துப் போலீசார் தீவிர விசாரணை நடத்தி வருகின்றனர். குழந்தையை யாரிடம் விற்றார்கள் மற்றும் எதற்காக இந்தச் செயலில் ஈடுபட்டார்கள் என்பது குறித்து அதிகாரிகள் விசாரணை மேற்கொண்டுள்ளனர். பச்சிளம் குழந்தையை விற்பனை செய்வது சட்டப்படி தண்டனைக்குரிய குற்றமாகும். இதில் தொடர்புடையவர்கள் மீது கடும் நடவடிக்கை எடுக்கப்படும் எனத் தெரிகிறது.\n\n📍 இடம்: ஈரோடு\n👶 வயது: 37 நாள் பச்சிளம் குழந்தை\n👮 நடவடிக்கை: போலீசார் தீவிர விசாரணை\n\nErode infant selling case parents arrested | Erode news\n📍 Erode city, Erode | 11 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #CrimeNews #ஈரோடு",
+   "prompts": "A mother and father hand over a swaddled 37‑day‑old infant to an unseen buyer, the act of selling the baby captured from behind. The scene is set on a typical residential street in Erode city, with modest houses, a low concrete wall and a narrow footpath that characterises the neighbourhood. Two parents, both in plain khaki‑coloured clothing, stand side‑by‑side, their backs to the camera, while the infant is cradled in a white cloth held between them; the buyer is out of frame, only a hand reaching forward is visible. No vehicles are present, and daylight illuminates the street, suggesting a clear weather condition. The camera is at eye level, using a 35 mm lens, framing the street enough to show the houses and the exchange clearly. Vivid, colourful, eye-catching Tamil Nadu news photograph from Erode city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the swaddled infant lying in a white cloth on a small wooden tray, the only object that reveals the shocking transaction. The tray rests on the steps of a typical Erode house, with the stone‑cobbled floor and a faded paint‑splattered wall visible in the background, confirming the residential setting. The infant’s tiny feet and bundled body are the focal point, while the parents’ hands are blurred in the periphery, indicating they have just handed it over. Daylight streams from a nearby window, casting soft shadows, and the camera is positioned slightly high, using a 35 mm lens to capture the detail of the cloth and tray without showing any faces. Vivid, colourful, eye-catching Tamil Nadu news photograph from Erode city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.thanthitv.com/news/tamilnadu/erode-police-child-parents-sell-their-37-day-old-infant-a-chilling-crime",
+   "published": "",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: not grounded: only 37% of the words come from the article (e.g. அதிர்ச்சிச், நடந்துள்ளது, மாவட்டத்தில், பிறந்து, நாட்களே); use the article's own words and facts",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796929306/erode360/zjkfmtwrzhbxgwi0kgyb.jpg",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1796929310/erode360/atfelhho3qm8efoh21rd.jpg"
+   ]
+  }
+ ]
 }
