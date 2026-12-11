@@ -1,11 +1,27 @@
-writing [N]: மூதாட்டி கொலை பேரன் கைது
+writing [N]: இந்து முன்னணி நிர்வாகிகள் கோவில் இ.ஓ., மீது புகார்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: குடியிருப்பு ஒதுக்கீடு ஆணை வழங்கல்
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: மனை பட்டா கேட்டு தாசில்தாரிடம் மனு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -16,62 +32,158 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (6s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Slide 1 first bullet misstates the murder location as Odauthurai/Nanjakavundampalayam, while the article says the grandmother was found dead inside the house near Kawundappadi
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Slide 1 first bullet misstates the murder location as Odauthurai/Nanjakavundampalayam, while the article says the grandmother was found dead inside the house near Kawundappadi
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 2 problems
-  Reel script sentence "இதில் அவர் உயிரிழந்தது தெரியவந்தது." is unclear/grammatically awkward in Tamil
-  Slide 2 line "அன்றும் இருவருக்கும் வாக்குவாதம் ஏற்பட்டது" is ungrammatical Tamil
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Reel script sentence "இதில் அவர் உயிரிழந்தது தெரியவந்தது." is unclear/grammatically awkward in Tamil
-  fact-check: Slide 2 line "அன்றும் இருவருக்கும் வாக்குவாதம் ஏற்பட்டது" is ungrammatical Tamil
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1405. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script claims 'officers have not announced any decision yet' (அதிகாரிகள் இதுவரை எந்த முடிவையும் அறிவிக்கவில்லை), which is not mentioned in the article.
+  slides_spec slide 3 claims 'officers have not announced any decision yet' (அதிகாரிகள் இதுகுறித்து தற்போது முடிவு எதுவும் அறிவிக்கவில்லை), which is not mentioned in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script claims 'officers have not announced any decision yet' (அதிகாரிகள் இதுவரை எந்த முடிவையும் அறிவிக்கவில்லை), which is not mentioned in the article.
+  fact-check: slides_spec slide 3 claims 'officers have not announced any decision yet' (அதிகாரிகள் இதுகுறித்து தற்போது முடிவு எதுவும் அறிவிக்கவில்லை), which is not mentioned in the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slides must have 3 or 4 items
+  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 56 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has numbers without their meaning (336); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 56 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  reel_script says 'ஈரோட்டில் 60 குடியிருப்புகளுக்கான வீட்டுச் சாவி வழங்கும் நிகழ்ச்சி' and headline frames it as Erode-wide; the article's event concerns the 60 Pudhumai Colony flats specifically (location not clearly stated as Erode-wide, minor)
+  reel_script says 'சட்டமன்ற உறுப்பினர்க்கள்' — misspelled word, not a grammatical Tamil form (should be உறுப்பினர்கள்)
+  reel_script says 'வருவாய் கோட்டாட்சியர் முத்துசாமி' — the article says ஆர்.டி.ஓ. (Revenue Divisional Officer), which matches, but the sentence list omits that the event was a 'மறு ஒதுக்கீடு' (re-allotment) of the flats, and the reel_script states 'மறு ஒதுக்கீடு ஆணை வழங்கப்பட்டது' attached to the 60 flats, which is consistent; no problem there
+  reel_script omits the key fact that the 404 existing residents of Pudhumai Colony already received allotments, while stating it in a way that conflates 'ஏற்கனவே ஒதுக்கீடு' with 'வீடு', which is acceptable; however reel_script says the 60 flats were built 'புதுமை காலனியில் உள்ள 464 குடியிருப்புகளில் 404 பேருக்கு ஏற்கனவே ஒதுக்கீடு வழங்கப்பட்டுவிட்டது' which mixes two facts into one sentence about allotment and built counts
+  slides_spec hl2 'புதுமை காலனியில் 60' is an incomplete/ungrammatical Tamil phrase with no clear meaning
+  slides_spec lines 'எம்.எல்.ஏ. ஆனந்த் மோகன், சண்முகன்' omit that they are the MLAs of Erode West and Modakkurichi, dropping the constituency info present in the article
+  caption states 'ஈரோடு வீட்டு வசதி வாரிய பிரிவு அலுவலகத்தில் நிகழ்ச்சி நடைபெற்றது' and the English caption line 'Erode 60 flats keys handed over' is not a problem, but the reel_script omits the Erode West/Modakkurichi MLA constituency details that appear in the caption
+claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: reel_script says 'ஈரோட்டில் 60 குடியிருப்புகளுக்கான வீட்டுச் சாவி வழங்கும் நிகழ்ச்சி' and headline frames it as Erode-wide; the article's event concerns the 60 Pudhumai Colony flats specifically (location not clearly stated as Erode-wide, minor)
+  fact-check: reel_script says 'சட்டமன்ற உறுப்பினர்க்கள்' — misspelled word, not a grammatical Tamil form (should be உறுப்பினர்கள்)
+  fact-check: reel_script says 'வருவாய் கோட்டாட்சியர் முத்துசாமி' — the article says ஆர்.டி.ஓ. (Revenue Divisional Officer), which matches, but the sentence list omits that the event was a 'மறு ஒதுக்கீடு' (re-allotment) of the flats, and the reel_script states 'மறு ஒதுக்கீடு ஆணை வழங்கப்பட்டது' attached to the 60 flats, which is consistent; no problem there
+  fact-check: reel_script omits the key fact that the 404 existing residents of Pudhumai Colony already received allotments, while stating it in a way that conflates 'ஏற்கனவே ஒதுக்கீடு' with 'வீடு', which is acceptable; however reel_script says the 60 flats were built 'புதுமை காலனியில் உள்ள 464 குடியிருப்புகளில் 404 பேருக்கு ஏற்கனவே ஒதுக்கீடு வழங்கப்பட்டுவிட்டது' which mixes two facts into one sentence about allotment and built counts
+  fact-check: slides_spec hl2 'புதுமை காலனியில் 60' is an incomplete/ungrammatical Tamil phrase with no clear meaning
+  fact-check: slides_spec lines 'எம்.எல்.ஏ. ஆனந்த் மோகன், சண்முகன்' omit that they are the MLAs of Erode West and Modakkurichi, dropping the constituency info present in the article
+  fact-check: caption states 'ஈரோடு வீட்டு வசதி வாரிய பிரிவு அலுவலகத்தில் நிகழ்ச்சி நடைபெற்றது' and the English caption line 'Erode 60 flats keys handed over' is not a problem, but the reel_script omits the Erode West/Modakkurichi MLA constituency details that appear in the caption
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the complaint was filed by Hindu Munnani members 'against the temple executive officer' — the article says the petition was about the officer, which matches; however the reel_script says the officer 'posted a view' in the WhatsApp group, while the article says he 'posted' the statements — this is consistent. Problem: the reel_script states the officer posted 'a view' (ஒரு கருத்தை) and the article describes specific statements; the phrase 'திருப்பரங்குன்றத்தில் தீபம் ஏற்றப்பட்ட இடம் தீபத்தூண் இல்லை' is presented as the officer's posted claim, which is accurate per the complaint, but the reel_script omits that these are allegations in a petition, presenting them as established facts.
+  The reel_script's sentence 'இதற்குக் காரணம், கோவில் செயல் அலுவலர்...' ('the reason for this is...') misstates the cause: the article does not say the petition was caused by the WhatsApp post in the sense of a stated cause; it is a complaint about the post, so the causal framing is a mild embellishment.
+  The slides_spec line 'சத்தியமங்கலம் கோவில் அதிகாரி மீது புகார்' and 'இந்து முன்னணி மனு' are fine, but slide 1 line 'மனு நேற்று அளிக்கப்பட்டது' is consistent; no invented facts found there.
+  The reel_script's closing phrase is excluded from checking, but the reel_script attributes the claims to 'மனுவில்' appropriately throughout.
+proofread rejected (4 problems)
+  fact-check: The reel_script says the complaint was filed by Hindu Munnani members 'against the temple executive officer' — the article says the petition was about the officer, which matches; however the reel_script says the officer 'posted a view' in the WhatsApp group, while the article says he 'posted' the statements — this is consistent. Problem: the reel_script states the officer posted 'a view' (ஒரு கருத்தை) and the article describes specific statements; the phrase 'திருப்பரங்குன்றத்தில் தீபம் ஏற்றப்பட்ட இடம் தீபத்தூண் இல்லை' is presented as the officer's posted claim, which is accurate per the complaint, but the reel_script omits that these are allegations in a petition, presenting them as established facts.
+  fact-check: The reel_script's sentence 'இதற்குக் காரணம், கோவில் செயல் அலுவலர்...' ('the reason for this is...') misstates the cause: the article does not say the petition was caused by the WhatsApp post in the sense of a stated cause; it is a complaint about the post, so the causal framing is a mild embellishment.
+  fact-check: The slides_spec line 'சத்தியமங்கலம் கோவில் அதிகாரி மீது புகார்' and 'இந்து முன்னணி மனு' are fine, but slide 1 line 'மனு நேற்று அளிக்கப்பட்டது' is consistent; no invented facts found there.
+  fact-check: The reel_script's closing phrase is excluded from checking, but the reel_script attributes the claims to 'மனுவில்' appropriately throughout.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (2 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (336); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1501. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Grandmother, 76, killed by grandson near'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0238","first":"RN-686"}
+images made: 2 for 'Hindu Munnani complains against Sathyama'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0437","first":"RN-687"}
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for '60 flats in Pudhumai Colony, Erode, allo'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0437","first":"RN-688"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+carousel news: one wide picture made for '200+ families in Annanagar, Orichery pan'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0437","first":"RN-689"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/grandson-of-the-elderly-murderer-arrested/4401184
-candidate filter: collected=1
-to write: 1 Erode district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/grandson-of-t
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/hindu-front-office-bearers-file-complaint-against-temple-eo/4400292
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/petition-to-tahsildar-for-land-patta/4400295
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/issue-of-residence-allotment-order/4400297
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
-filed: 1 Erode district stories (target 1), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+carousel news (low-interest): wide picture for '200+ families in Annanagar, Orichery pan'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":1,"updated":2} 
+stories: 3
