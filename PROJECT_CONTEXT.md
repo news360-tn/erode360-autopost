@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `b4daee2` | Facebook limit: a repeated limit doubles the pause up to 24 h; the power-cut log says what MyEB gave |
+| 2026-12-11 | `a914901` | stories shared / Instagram pause |
 | 2026-12-11 | `26f2031` | Power-cut sources: News18 galleries back (only while readable), Daily Thanthi / Maalaimalar / Hindu Tamil, MyEB as a signal |
 | 2026-12-11 | `d790d16` | Bug sweep: daily-cap waits are not 'not posted', stuck 'Awaiting images' news expires once |
 | 2026-12-11 | `53414e4` | Source links: district guard by link and place, one post per source + event, Source line always, summary pages marked, aggregators refused |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `e3aaaf3` | stories shared / Instagram pause |
 | 2026-12-11 | `81eb611` | stories shared / Instagram pause |
 | 2026-12-11 | `ba3d188` | stories shared / Instagram pause |
-| 2026-12-11 | `4ca423f` | stories shared / Instagram pause |
-| 2026-12-11 | `213294f` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
