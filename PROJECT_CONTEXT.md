@@ -87,6 +87,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `4e8fcce` | Reels: small 'AI Illustration' label on AI-made news pictures |
+| 2026-12-11 | `366aa7a` | stories shared / Instagram pause |
+| 2026-12-11 | `0449a72` | stories shared / Instagram pause |
+| 2026-12-11 | `0e51f49` | powercut: notices written |
+| 2026-12-11 | `051dcdb` | stories shared / Instagram pause |
+| 2026-12-11 | `5ce771d` | stories shared / Instagram pause |
+| 2026-12-11 | `c62039d` | stories shared / Instagram pause |
 | 2026-12-11 | `e8ef874` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
 | 2026-12-11 | `5c284ee` | stories shared / Instagram pause |
 | 2026-12-11 | `7f6e6e4` | stories shared / Instagram pause |
@@ -110,11 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `ee47575` | stories shared / Instagram pause |
 | 2026-12-11 | `5ad1146` | stories shared / Instagram pause |
 | 2026-12-11 | `7c61a33` | stories shared / Instagram pause |
-| 2026-12-11 | `ed8cfe1` | stories shared / Instagram pause |
-| 2026-12-11 | `e5e5963` | pick: written and posted |
-| 2026-12-11 | `e30152f` | facebook RN-680 |
-| 2026-12-11 | `c0e21d7` | posted RN-680 |
-| 2026-12-11 | `2eb846c` | stories shared / Instagram pause |
-| 2026-12-11 | `137dd91` | autofix: corrected held news |
-| 2026-12-11 | `b289517` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
