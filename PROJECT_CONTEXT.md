@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `e8ef874` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
+| 2026-12-11 | `5c284ee` | stories shared / Instagram pause |
+| 2026-12-11 | `7f6e6e4` | stories shared / Instagram pause |
+| 2026-12-11 | `ac16a71` | stories shared / Instagram pause |
+| 2026-12-11 | `69451f4` | stories shared / Instagram pause |
+| 2026-12-11 | `f4f97aa` | stories shared / Instagram pause |
 | 2026-12-11 | `44679a9` | Timer test: read post.yml as text (the GitHub test machine has no yaml module) |
 | 2026-12-11 | `e2ccf19` | stories shared / Instagram pause |
 | 2026-12-11 | `b873a5d` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `2eb846c` | stories shared / Instagram pause |
 | 2026-12-11 | `137dd91` | autofix: corrected held news |
 | 2026-12-11 | `b289517` | stories shared / Instagram pause |
-| 2026-12-11 | `f33aa9d` | powercut: notices written |
-| 2026-12-11 | `da13074` | stories shared / Instagram pause |
-| 2026-12-11 | `12c1f66` | stories shared / Instagram pause |
-| 2026-12-11 | `7c07804` | stories shared / Instagram pause |
-| 2026-12-11 | `fffc0d7` | stories shared / Instagram pause |
-| 2026-12-11 | `e117b6a` | facebook RN-679 |
 <!-- recent-changes:end -->
