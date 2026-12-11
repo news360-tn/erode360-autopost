@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `8f340d8` | Carousel news: keep only the prompt of its one wide picture so the bridge queues it |
+| 2026-12-11 | `f65e86c` | stories shared / Instagram pause |
 | 2026-12-11 | `4e8fcce` | Reels: small 'AI Illustration' label on AI-made news pictures |
 | 2026-12-11 | `366aa7a` | stories shared / Instagram pause |
 | 2026-12-11 | `0449a72` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `5022c6e` | pick: picked news saved |
 | 2026-12-11 | `5488288` | pick: list sent |
 | 2026-12-11 | `ee47575` | stories shared / Instagram pause |
-| 2026-12-11 | `5ad1146` | stories shared / Instagram pause |
-| 2026-12-11 | `7c61a33` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
