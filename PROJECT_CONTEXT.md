@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `53414e4` | Source links: district guard by link and place, one post per source + event, Source line always, summary pages marked, aggregators refused |
+| 2026-12-11 | `2d74940` | stories shared / Instagram pause |
 | 2026-12-11 | `a07e938` | Power cuts: read the cut day right, judge duplicates by day + areas, count writer failures, daily report |
 | 2026-12-11 | `5af07a3` | stories shared / Instagram pause |
 | 2026-12-11 | `d898dc4` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `213294f` | stories shared / Instagram pause |
 | 2026-12-11 | `d9f524c` | stories shared / Instagram pause |
 | 2026-12-11 | `9382384` | stories shared / Instagram pause |
-| 2026-12-11 | `6f98d04` | stories shared / Instagram pause |
-| 2026-12-11 | `237d9a2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
