@@ -3,19 +3,106 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/hindu-front-office-bearers-file-complaint-against-temple-eo/4400292",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/petition-to-tahsildar-for-land-patta/4400295",
-  "candidate filter: collected=2",
-  "to write: 2 Erode district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 31 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Erode; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Erode district stories (target 2), reels only",
+  "manual link added: https://www.dinamalar.com/news/business-general-news/reduced-rainfall-will-reduce-turmeric-production-by-10-lakh-bags-erode-traders-forecast/4401152",
+  "candidate filter: collected=1",
+  "to write: 1 Erode district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Erode; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/business-general-news/reduced",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Erode district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "மழை குறைவால் மஞ்சள் உற்பத்தி 10 லட்சம் மூட்டைகள் குறையும்: வணிகர்கள் கணிப்பு",
+   "english_headline": "Less rain may cut turmeric harvest by over 10 lakh bags in 2027, Erode traders predict",
+   "category": "Business & Prices",
+   "location": "Erode city, Erode district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மஞ்சள் விலை",
+    "loc": "ஈரோடு",
+    "hl1": "ஈரோடு: மஞ்சள் அறுவடை குறையும் வாய்ப்பு",
+    "hl2": "10 லட்சம் மூட்டைகள் வரை",
+    "slides": [
+     {
+      "title": "ஏன் குறைகிறது?",
+      "lines": [
+       "நாட்டில் போதிய மழையின்மை",
+       "நடப்பாண்டு சாகுபடி பரப்பு 30 சதவீதத்திற்கு மேல் குறைவு",
+       "கடும் வெயிலும் காரணம்"
+      ]
+     },
+     {
+      "title": "ஈரோடு நிலவரம்",
+      "lines": [
+       "கடந்தாண்டு <b>11,900 ஏக்கர்</b> சாகுபடி",
+       "நடப்பாண்டு <b>9,800 ஏக்கர்</b> ஆகச் சரிவு",
+       "வணிகர்கள் சங்கச் செயலர் சத்தியமூர்த்தி தகவல்"
+      ]
+     },
+     {
+      "title": "விலை என்ன ஆகும்?",
+      "lines": [
+       "2027ல் <b>10 லட்சம் மூட்டைகளுக்கு மேல்</b> அறுவடை குறையும்",
+       "வரத்து குறைவால் குவிண்டால் ரூ.17,500 முதல் ரூ.24,000 வரை",
+       "இறக்குமதி வந்தால் தேவை ஈடுசெய்யப்படும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஈரோடு மஞ்சள் விலை உயரலாம். 2027ஆம் ஆண்டில் மஞ்சள் அறுவடை 10 லட்சம் மூட்டைகளுக்கு மேல் குறையும் என்று ஈரோடு வணிகர்கள் கணித்துள்ளனர். நாட்டில் போதிய மழையின்மை மற்றும் சாகுபடி குறைவே இதற்குக் காரணம். நடப்பாண்டு கடும் வெயிலால் மஞ்சள் சாகுபடி பரப்பு 30 சதவீதத்திற்கு மேல் குறைந்துள்ளது. ஈரோடு மாவட்டத்தில் கடந்தாண்டு 11,900 ஏக்கராக இருந்த சாகுபடி, நடப்பாண்டு 9,800 ஏக்கராகச் சரிந்துள்ளது. ஈரோடு மஞ்சள் வணிகர்கள் மற்றும் கிடங்கு உரிமையாளர்கள் சங்கச் செயலர் சத்தியமூர்த்தி இந்தத் தகவலைத் தெரிவித்தார். மைசூரு, தர்மபுரி, சேலம் பகுதிகளிலிருந்தும், பிப்ரவரி இறுதி முதல் ஜூன் வரை ஈரோடு மாவட்டத்திலிருந்தும் புதிய மஞ்சள் வரும். வரத்து குறைவால் வரும் சீசனில் குவிண்டால் விலை ரூ.17,500 முதல் ரூ.24,000 வரை உயர வாய்ப்புள்ளது. மியான்மர், வியட்நாம், இந்தோனேஷியாவிலிருந்து 10 லட்சம் மூட்டைகள் இறக்குமதி ஆனால் தேவையை ஈடுசெய்யலாம். இறக்குமதி முழு அளவில் வராவிட்டால் விலை மேலும் உயரும். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 ஈரோட்டில் மஞ்சள் விலை உயரும் வாய்ப்பு: 2027ல் அறுவடை குறையும்\n\n📰 முழு விவரம்:\nநாட்டில் போதிய மழையின்மை, கடும் வெயிலால் நடப்பாண்டு மஞ்சள் சாகுபடி பரப்பு 30 சதவீதத்திற்கு மேல் குறைந்துள்ளது.\nஈரோடு மாவட்டத்தில் கடந்தாண்டு 11,900 ஏக்கராக இருந்த சாகுபடி, நடப்பாண்டு 9,800 ஏக்கராகச் சரிந்துள்ளது.\nஈரோடு மஞ்சள் வணிகர்கள் மற்றும் கிடங்கு உரிமையாளர்கள் சங்கச் செயலர் சத்தியமூர்த்தி, 2027ல் நாட்டளவில் 10 லட்சம் மூட்டைகளுக்கு மேல் மஞ்சள் அறுவடை குறையும் என்று கணித்துள்ளார்.\n🌱 மைசூரு, தர்மபுரி, சேலம் பகுதிகளிலிருந்தும், பிப்ரவரி இறுதி முதல் ஜூன் வரை ஈரோடு மாவட்டத்திலிருந்தும் புதிய மஞ்சள் வரத்து வரும்.\n📦 ஆண்டுக்கு 80 லட்சம் முதல் 90 லட்சம் மூட்டை மஞ்சள் தேவைப்படுகிறது (60 கிலோ மூட்டை அடிப்படையில்).\n🚢 மியான்மர், வியட்நாம், இந்தோனேஷியாவிலிருந்து 10 லட்சம் மூட்டைகள் இறக்குமதியாகி தேவையை ஈடுசெய்யலாம்.\n💰 வரத்து குறைவால் வரும் சீசனில் குவிண்டால் விலை ரூ.17,500 முதல் ரூ.24,000 வரை உயர வாய்ப்பு.\n\nErode turmeric prices may rise as harvest falls | Erode news\n📍 ஈரோடு | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Erode #ஈரோடு #ErodeNews",
+   "prompts": "Workers in a Erode turmeric wholesale warehouse stack dry yellow turmeric in 60 kg gunny bags, piling them in tall rows that fill the storehouse floor. Sacks are heaped near an open shutter, with a weighing scale and a traders' ledger on a wooden table near the entrance. A few traders in cotton shirts and veshtis stand at a distance with their backs to the camera, inspecting the bags. Turmeric fingers spill from a torn sack onto the concrete floor, their bright orange-yellow colour standing out against the dim godown interior. Daylight comes through the shutter and high vents, giving a warm, dry-season feel. Camera at eye level, 35 mm, wide enough to show the rows of bags and the warehouse space. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a pile of freshly dried turmeric fingers heaped on a gunny sack beside a weighing scale, showing the rough brown skin and bright orange-yellow interior of the rhizomes. Several 60 kg bags are stacked behind, slightly out of focus, marking the scale of the stock. A worker's hand in a faded shirt sleeve rests on the edge of the sack at the far edge of the frame, with no face visible. Warm natural daylight from a warehouse opening lights the scene. Camera slightly high, 35 mm, focused on the turmeric texture and the scale to suggest a shrinking harvest. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/business-general-news/reduced-rainfall-will-reduce-turmeric-production-by-10-lakh-bags-erode-traders-forecast/4401152",
+   "published": "2026-12-11T23:08:47+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('நாட்டில் ஆண்டுக்கு 3.05 லட்சம் முதல் 3.33 லட்சம் ஹெக்டேரில் '); 05 ('நாட்டில் ஆண்டுக்கு 3.05 லட்சம் முதல் 3.33 லட்சம் ஹெக்டேரில் '); 33 ('நாட்டில் ஆண்டுக்கு 3.05 லட்சம் முதல் 3.33 லட்சம் ஹெக்டேரில் '); 70 ('தமிழகம், கர்நாடகா, மஹாராஷ்டிராவில் சாகுபடி குறைந்துள்ளதால், ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1797016077/erode360/eblgyrll8czcyd1kxjoe.jpg#ai",
+    "https://res.cloudinary.com/yj4ze0kq/image/upload/v1797016088/erode360/j55ewaa2hj6bpvdwkzh6.jpg#ai"
+   ]
+  }
+ ]
 }
