@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-11 | `c13b6bd` | pick: picked news saved |
-| 2026-12-11 | `8f93d88` | GitHub safety: posting runs started by the Apps Script timer never wait on a GitHub machine |
-| 2026-12-11 | `b43070c` | pick: picked news saved |
-| 2026-12-11 | `a27334b` | pick: list sent |
-| 2026-12-11 | `95b0816` | stories shared / Instagram pause |
-| 2026-12-11 | `da689ee` | stories shared / Instagram pause |
-| 2026-12-11 | `aae76a8` | stories shared / Instagram pause |
-| 2026-12-11 | `15f34f1` | facebook RN-670 |
-| 2026-12-11 | `cc57dd9` | posted RN-670 |
-| 2026-12-11 | `d46ae86` | stories shared / Instagram pause |
-| 2026-12-11 | `7729e4d` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
-| 2026-12-11 | `e070862` | stories shared / Instagram pause |
-| 2026-12-11 | `ece59ff` | stories shared / Instagram pause |
-| 2026-12-11 | `f212dd5` | powercut: notices written |
-| 2026-12-11 | `e96c773` | Realistic news pictures and two writer rules from Kovai Minnal |
-| 2026-12-11 | `cb793ce` | pick: written and posted |
-| 2026-12-11 | `50e9e6e` | stories shared / Instagram pause |
-| 2026-12-11 | `eaab29b` | facebook RN-672 |
-| 2026-12-11 | `352e0de` | posted RN-672 |
-| 2026-12-11 | `e90ca5a` | Kovai Minnal's growth strategies on every page (owner 11 Dec): learning engine, one power cut = one reel, dates with நாளை |
-| 2026-12-11 | `5b96a75` | stories shared / Instagram pause |
-| 2026-12-11 | `bcb3c48` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
-| 2026-12-11 | `1d7a0b3` | stories shared / Instagram pause |
-| 2026-12-11 | `ba0525f` | stories shared / Instagram pause |
-| 2026-12-11 | `e3c0887` | autofix: corrected held news |
-| 2026-12-11 | `50298b8` | pick: picked news saved |
-| 2026-12-11 | `139a9e2` | stories shared / Instagram pause |
-| 2026-12-11 | `20b9288` | stories shared / Instagram pause |
-| 2026-12-11 | `14cfbcf` | pick: picked news saved |
-| 2026-12-11 | `ad0e17c` | pick: list sent |
+| 2026-12-11 | `b873a5d` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
+| 2026-12-11 | `2e1b6ca` | stories shared / Instagram pause |
+| 2026-12-11 | `20b8e3d` | stories shared / Instagram pause |
+| 2026-12-11 | `c0a235e` | powercut: notices written |
+| 2026-12-11 | `0619d62` | pick: written and posted |
+| 2026-12-11 | `5c2b2c6` | stories shared / Instagram pause |
+| 2026-12-11 | `664ed29` | facebook RN-682 |
+| 2026-12-11 | `2891c20` | posted RN-682 |
+| 2026-12-11 | `1b2d41a` | stories shared / Instagram pause |
+| 2026-12-11 | `921b441` | pick: picked news saved |
+| 2026-12-11 | `5022c6e` | pick: picked news saved |
+| 2026-12-11 | `5488288` | pick: list sent |
+| 2026-12-11 | `ee47575` | stories shared / Instagram pause |
+| 2026-12-11 | `5ad1146` | stories shared / Instagram pause |
+| 2026-12-11 | `7c61a33` | stories shared / Instagram pause |
+| 2026-12-11 | `ed8cfe1` | stories shared / Instagram pause |
+| 2026-12-11 | `e5e5963` | pick: written and posted |
+| 2026-12-11 | `e30152f` | facebook RN-680 |
+| 2026-12-11 | `c0e21d7` | posted RN-680 |
+| 2026-12-11 | `2eb846c` | stories shared / Instagram pause |
+| 2026-12-11 | `137dd91` | autofix: corrected held news |
+| 2026-12-11 | `b289517` | stories shared / Instagram pause |
+| 2026-12-11 | `f33aa9d` | powercut: notices written |
+| 2026-12-11 | `da13074` | stories shared / Instagram pause |
+| 2026-12-11 | `12c1f66` | stories shared / Instagram pause |
+| 2026-12-11 | `7c07804` | stories shared / Instagram pause |
+| 2026-12-11 | `fffc0d7` | stories shared / Instagram pause |
+| 2026-12-11 | `e117b6a` | facebook RN-679 |
+| 2026-12-11 | `90ab13d` | posted RN-679 |
+| 2026-12-11 | `91cceb6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
