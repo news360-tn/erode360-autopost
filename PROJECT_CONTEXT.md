@@ -87,6 +87,20 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `bcb3c48` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
+| 2026-12-11 | `1d7a0b3` | stories shared / Instagram pause |
+| 2026-12-11 | `ba0525f` | stories shared / Instagram pause |
+| 2026-12-11 | `e3c0887` | autofix: corrected held news |
+| 2026-12-11 | `50298b8` | pick: picked news saved |
+| 2026-12-11 | `139a9e2` | stories shared / Instagram pause |
+| 2026-12-11 | `20b9288` | stories shared / Instagram pause |
+| 2026-12-11 | `14cfbcf` | pick: picked news saved |
+| 2026-12-11 | `ad0e17c` | pick: list sent |
+| 2026-12-11 | `a35cc1e` | stories shared / Instagram pause |
+| 2026-12-11 | `504868f` | pick: written and posted |
+| 2026-12-11 | `ebbef9f` | stories shared / Instagram pause |
+| 2026-12-11 | `f3101e1` | facebook RN-671 |
+| 2026-12-11 | `4a90b59` | posted RN-671 |
 | 2026-12-11 | `10c6684` | facebook RN-669 |
 | 2026-12-11 | `2656282` | posted RN-669 |
 | 2026-12-11 | `e33b8a1` | Power-cut reels: animated advertise-with-us banner on every page |
@@ -103,18 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `7a1bab3` | stories shared / Instagram pause |
 | 2026-12-11 | `b052ddd` | stories shared / Instagram pause |
 | 2026-12-11 | `deaf72c` | stories shared / Instagram pause |
-| 2026-12-11 | `7fdd53f` | stories shared / Instagram pause |
-| 2026-12-11 | `462cd08` | stories shared / Instagram pause |
-| 2026-12-11 | `131f8bd` | stories shared / Instagram pause |
-| 2026-12-11 | `dcf5df9` | stories shared / Instagram pause |
-| 2026-12-11 | `b8cef10` | stories shared / Instagram pause |
-| 2026-12-11 | `840e0b2` | stories shared / Instagram pause |
-| 2026-12-11 | `2555d82` | stories shared / Instagram pause |
-| 2026-12-11 | `15c41ee` | facebook RN-667 |
-| 2026-12-11 | `49fb5ae` | posted RN-667 |
-| 2026-12-11 | `42bfb48` | stories shared / Instagram pause |
-| 2026-12-11 | `1780458` | stories shared / Instagram pause |
-| 2026-12-11 | `4359ca0` | stories shared / Instagram pause |
-| 2026-12-11 | `53377e9` | stories shared / Instagram pause |
-| 2026-12-11 | `87c44c7` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
