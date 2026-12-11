@@ -1,6 +1,13 @@
-writing [N]: ஈரோடு மாவட்ட அணைகளின் நீர்மட்ட நிலவரம்
+writing [N]: கஞ்சா சாக்லேட் விற்றவர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: அதிகாலையில் பஸ் இயக்க கோரிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,152 +18,104 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: கூட்டுறவு சங்கங்களின் மாநில பதிவாளர் ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: ஊழியர் குறைதீர் கூட்டம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has numbers without their meaning (948); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says 'இரண்டு மகளிர் குழுக்கள்' (two women's groups) which matches the article's 'இரு மகளிர் குழு'; no issue there. However, the reel_script omits the article's mention of the regional co-registrar and other senior officials' attendance details like சிந்தாமணி managing director, which is minor; the more significant issue: the reel_script states the loans and 'Rs 58 lakh' were given to 'காஞ்சிகோவில் கூட்டுறவு சங்கத்தில்' – the article does not specify that all 58 lakh loans were given at Kanchikoil society, though the article's loan sentence follows the Kanchikoil inspection context, so this is acceptable.
-  slides_spec hl2 and the 'கடன் வழங்கல்' slide state 'மொத்தம் ரூ.58 லட்சம்' as a total for 2 women's groups and 10 other beneficiaries, consistent with the article; no problem.
-  reel_script says the co-registrar 'கந்தராஜா' and additional registrar 'குமார்' attended the review meeting; article says they participated — consistent.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says 'இரண்டு மகளிர் குழுக்கள்' (two women's groups) which matches the article's 'இரு மகளிர் குழு'; no issue there. However, the reel_script omits the article's mention of the regional co-registrar and other senior officials' attendance details like சிந்தாமணி managing director, which is minor; the more significant issue: the reel_script states the loans and 'Rs 58 lakh' were given to 'காஞ்சிகோவில் கூட்டுறவு சங்கத்தில்' – the article does not specify that all 58 lakh loans were given at Kanchikoil society, though the article's loan sentence follows the Kanchikoil inspection context, so this is acceptable.
-  fact-check: slides_spec hl2 and the 'கடன் வழங்கல்' slide state 'மொத்தம் ரூ.58 லட்சம்' as a total for 2 women's groups and 10 other beneficiaries, consistent with the article; no problem.
-  fact-check: reel_script says the co-registrar 'கந்தராஜா' and additional registrar 'குமார்' attended the review meeting; article says they participated — consistent.
-ok gemini/gemini-3-flash-preview (16s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('அணைக்கு வினாடிக்கு 579 கன அடி வீதம் தண்ணீர் வந்து கொண்டிருக்'); 50 ('அணைக்கு வினாடிக்கு 579 கன அடி வீதம் தண்ணீர் வந்து கொண்டிருக்'); 500 ('அணைக்கு வினாடிக்கு 579 கன அடி வீதம் தண்ணீர் வந்து கொண்டிருக்'); 35 ('மொத்தம் பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி '); 45 ('மொத்தம் பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி '); 14 ('மொத்தம் பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி ')
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற'); 47 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற'); 105 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற')
-ok groq/qwen/qwen3.8-27b (2s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Slide 4 mixes two distinct facts into one line: 'மண்டல இணை பதிவாளர் கந்தராஜா பங்கேற்பு' (attendance) and 'மங்களம் பொருள் விற்பனை அதிகரிப்பு ஆலோசனை' (consultation on sales) are separate events/actions in the article, but the slide line implies they are a single item or conflates the attendee list with the consultation topic.
-  The reel_script states 'இரு மகளிர் குழுக்களுக்கும், 10 பிற பயனாளிகளுக்கும்... கடன் வழங்கப்பட்டது' which implies the 58 lakhs was distributed specifically to these two groups (2 women's groups + 10 others). The article states 'இரு மகளிர் குழு, 10 பிற பயனாளிகளுக்கு, 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன், பயிர் கடன் வழங்கப்பட்டது.' While close, the draft's phrasing in the script and caption slightly misattributes the total amount strictly to the sum of these specific beneficiaries in a way that might exclude the 'other loans' mentioned in the article's context, but more critically, the slide 'கடன் வழங்கல்' lists '2 மகளிர் குழுக்களுக்கு கடன்' and '10 பிற பயனாளிகளுக்கு பயிர் கடன்' as separate lines summing to 58 lakhs. The article says 'மகளிர் குழு கடன், பயிர் கடன்' were given to 'இரு மகளிர் குழு, 10 பிற பயனாளிகள்'. It does not explicitly state that the 58 lakhs is the *total* of just these two categories, nor does it specify that the 10 others received *only* crop loans (the article says 'மகளிர் குழு கடன், பயிர் கடன்' were given to the group of 2 women's groups and 10 others). The draft's slide implies a specific breakdown (Women's groups got Women's loans, Others got Crop loans) which is an interpretation not explicitly supported by the text 'மகளிர் குழு கடன், பயிர் கடன் வழங்கப்பட்டது' (both types were given to the combined group).
-  More significantly, the slide 'கடன் வழங்கல்' line 2 says '<b>10</b> பிற பயனாளிகளுக்கு பயிர் கடன்' (Crop loan to 10 other beneficiaries). The article says 'மகளிர் குழு கடன், பயிர் கடன்' (Women's group loan, Crop loan) were given to 'இரு மகளிர் குழு, 10 பிற பயனாளிகள்'. It does not specify that the 10 others received *only* crop loans or that the 2 groups received *only* women's loans. It lists the types of loans given to the collective group. The draft's specific assignment of loan types to specific sub-groups in the slide is an invented detail/interpretation not in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 4 mixes two distinct facts into one line: 'மண்டல இணை பதிவாளர் கந்தராஜா பங்கேற்பு' (attendance) and 'மங்களம் பொருள் விற்பனை அதிகரிப்பு ஆலோசனை' (consultation on sales) are separate events/actions in the article, but the slide line implies they are a single item or conflates the attendee list with the consultation topic.
-  fact-check: The reel_script states 'இரு மகளிர் குழுக்களுக்கும், 10 பிற பயனாளிகளுக்கும்... கடன் வழங்கப்பட்டது' which implies the 58 lakhs was distributed specifically to these two groups (2 women's groups + 10 others). The article states 'இரு மகளிர் குழு, 10 பிற பயனாளிகளுக்கு, 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன், பயிர் கடன் வழங்கப்பட்டது.' While close, the draft's phrasing in the script and caption slightly misattributes the total amount strictly to the sum of these specific beneficiaries in a way that might exclude the 'other loans' mentioned in the article's context, but more critically, the slide 'கடன் வழங்கல்' lists '2 மகளிர் குழுக்களுக்கு கடன்' and '10 பிற பயனாளிகளுக்கு பயிர் கடன்' as separate lines summing to 58 lakhs. The article says 'மகளிர் குழு கடன், பயிர் கடன்' were given to 'இரு மகளிர் குழு, 10 பிற பயனாளிகள்'. It does not explicitly state that the 58 lakhs is the *total* of just these two categories, nor does it specify that the 10 others received *only* crop loans (the article says 'மகளிர் குழு கடன், பயிர் கடன்' were given to the group of 2 women's groups and 10 others). The draft's slide implies a specific breakdown (Women's groups got Women's loans, Others got Crop loans) which is an interpretation not explicitly supported by the text 'மகளிர் குழு கடன், பயிர் கடன் வழங்கப்பட்டது' (both types were given to the combined group).
-  fact-check: More significantly, the slide 'கடன் வழங்கல்' line 2 says '<b>10</b> பிற பயனாளிகளுக்கு பயிர் கடன்' (Crop loan to 10 other beneficiaries). The article says 'மகளிர் குழு கடன், பயிர் கடன்' (Women's group loan, Crop loan) were given to 'இரு மகளிர் குழு, 10 பிற பயனாளிகள்'. It does not specify that the 10 others received *only* crop loans or that the 2 groups received *only* women's loans. It lists the types of loans given to the collective group. The draft's specific assignment of loan types to specific sub-groups in the slide is an invented detail/interpretation not in the article.
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slide 2 line 1 is cut off mid-phrase ('ோபால் சந்திரா மாலிக்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('து கோபால் சந்திரா மாலிக்') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  The draft specifies the date as 'December 16' (டிசம்பர் 16) in the headline, reel script, and caption, but the article only states '16th date' (16ம் தேதி) without mentioning the month.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft specifies the date as 'December 16' (டிசம்பர் 16) in the headline, reel script, and caption, but the article only states '16th date' (16ம் தேதி) without mentioning the month.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (2s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
 claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slide 2 line 1 is cut off mid-phrase ('ோபால் சந்திரா மாலிக்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('்த கோபால் சந்திரா மாலிக்') - rewrite so it does not happen again
+ok groq/qwen/qwen3.8-27b (2s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says 'இரண்டு மகளிர் குழுக்கள் மற்றும் 10 பிற பயனாளிகளுக்கு, மொத்தம் 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன் மற்றும் பயிர் கடன்' — the article says the 58 lakh was for women's group loans and crop loans to 2 groups and 10 other beneficiaries, but the draft's 'and' pairing and 'மகளிர் குழு கடன் மற்றும் பயிர் கடன்' merges loan types not clearly stated as a single total; slides_spec line 'மொத்தம் 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன்' names only women's group loans, contradicting the article's combined crop and women's group loan wording
-  slides_spec says 'துணை பதிவாளர்கள், சிந்தாமணி நிர்வாக இயக்குனர் உட்பட பலர்' — article names Chinthamani's role as 'மேலாண்மை இயக்குனர்' (management director), while the draft renders it as 'நிர்வாக இயக்குனர்' (executive director), a role change not in the article
-  reel_script says 'இதர கடன்கள் பற்றியும் கேட்டறிந்தார்' and the caption lists 'இதர கடன்கள்' while omitting context; more importantly the reel_script omits the fact that the inspection covered the cooperative clinic and pharmacy as operated by the society in the same sentence structure, which is acceptable, but the reel_script's first sentence leads with the loan total before stating the inspection, mixing two facts into one opening sentence
-  reel_script and caption say the state registrar 'ஆய்வு செய்தார்' of the Kanjikovil society and then the caption claims the loans were given to beneficiaries 'மொத்தம்' — the caption adds 'பயிர் கடன்' to women's group loans in the same sentence as the total, mixing crop and women's group loan types
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says 'இரண்டு மகளிர் குழுக்கள் மற்றும் 10 பிற பயனாளிகளுக்கு, மொத்தம் 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன் மற்றும் பயிர் கடன்' — the article says the 58 lakh was for women's group loans and crop loans to 2 groups and 10 other beneficiaries, but the draft's 'and' pairing and 'மகளிர் குழு கடன் மற்றும் பயிர் கடன்' merges loan types not clearly stated as a single total; slides_spec line 'மொத்தம் 58 லட்சம் ரூபாய் மதிப்பில் மகளிர் குழு கடன்' names only women's group loans, contradicting the article's combined crop and women's group loan wording
-  fact-check: slides_spec says 'துணை பதிவாளர்கள், சிந்தாமணி நிர்வாக இயக்குனர் உட்பட பலர்' — article names Chinthamani's role as 'மேலாண்மை இயக்குனர்' (management director), while the draft renders it as 'நிர்வாக இயக்குனர்' (executive director), a role change not in the article
-  fact-check: reel_script says 'இதர கடன்கள் பற்றியும் கேட்டறிந்தார்' and the caption lists 'இதர கடன்கள்' while omitting context; more importantly the reel_script omits the fact that the inspection covered the cooperative clinic and pharmacy as operated by the society in the same sentence structure, which is acceptable, but the reel_script's first sentence leads with the loan total before stating the inspection, mixing two facts into one opening sentence
-  fact-check: reel_script and caption say the state registrar 'ஆய்வு செய்தார்' of the Kanjikovil society and then the caption claims the loans were given to beneficiaries 'மொத்தம்' — the caption adds 'பயிர் கடன்' to women's group loans in the same sentence as the total, mixing crop and women's group loan types
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-ok groq/qwen/qwen3.8-27b (1s)
+ok groq/qwen/qwen3.8-27b (3s)
+proofread rejected (1 problems)
+  hl1 (the first headline on screen) must name the place 'முத்தம்பாளையம்', e.g. 'முத்தம்பாளையம்: ...' or 'முத்தம்பாளையம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: True The image depicts a female official (State Registrar Latha) and accompanying officers inspecting a large agricultural co
-images made: 1 for 'State Registrar Latha inspects Kanchikoi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1833","first":"RN-681"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Anthiyur: demand to restart early-mornin'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2035","first":"RN-683"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Erode: retired electricity board staff g'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1833","first":"RN-682"}
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 64 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 1 for 'Man arrested for selling ganja chocolate'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-2035","first":"RN-684"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.maalaimalar.com/news/tamilnadu/water-level-status-of-dams-in-erode-district
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/survey-of-the-state-registrar-of-co-operative-societies/4400622
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/grievance-meeting-of-employees/4400310
-candidate filter: collected=3
-to write: 3 Erode district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Erode; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/cannabis-chocolate-seller-arrested/4400623
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/request-to-take-the-bus-early-in-the-morning/4400298
+candidate filter: collected=2
+to write: 2 Erode district candidates (max 2 stories)
+round: top 2 of 2 candidates
+daily maximum 30: 29 written today - this round writes at most 1
+candidates waiting: 2 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/survey-of-the
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/water-level-statu
-NOT filed (N) ஈரோடு மாவட்ட அணைகளின் நீர்மட்ட நிலவரம்: duplicate after write
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
+filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: {"ok":true,"added":2,"updated":0} 
 stories: 2
