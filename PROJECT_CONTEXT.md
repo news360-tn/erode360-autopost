@@ -87,6 +87,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `a9aea7a` | First comment off (owner 12 Dec): no source comment on Instagram or Facebook; the 📰 Source line stays in the caption |
+| 2026-12-12 | `34fdaa5` | stories shared / Instagram pause |
+| 2026-12-12 | `30edb2e` | stories shared / Instagram pause |
+| 2026-12-12 | `6b663e9` | stories shared / Instagram pause |
 | 2026-12-12 | `81fc455` | Missed news (Kovai Minnal comparison, 12 Dec): Claude Haiku always writes when the free models fail (one more try after a transient error / bad JSON; no credit / wrong key stops Claude for the run, logged as an error, news kept for the next round); Groq 413 skips that model 30 min, one more Groq model; writer-busy news offered 4 times (was 2); Dinamalar own-story block read by newsid; a draft that shares no word with its article's headline is not filed; a story the paper filed on our district page is not refused for another place in its first lines |
 | 2026-12-12 | `4d7d394` | stories shared / Instagram pause |
 | 2026-12-12 | `54f114c` | stories shared / Instagram pause |
@@ -113,8 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `5fd08b0` | stories shared / Instagram pause |
 | 2026-12-12 | `828abda` | facebook RN-714 |
 | 2026-12-12 | `77e1ae2` | posted RN-714 |
-| 2026-12-12 | `e29297d` | Daily posted-news summary: sent once a day; the watchdog sends it from 00:40 IST when GitHub has not (11 Dec's came at 3:25 PM) |
-| 2026-12-12 | `d5f9475` | Stop e-mails the owner does not need (12 Dec): no per-news POSTED e-mail, no YouTube details e-mail, no images-needed reminders; the watchdog no longer starts them |
-| 2026-12-12 | `14881e7` | stories shared / Instagram pause |
-| 2026-12-12 | `4458cf4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
