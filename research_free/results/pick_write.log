@@ -1,24 +1,19 @@
-writing [N]: கோபி ஸ்ரீ குமரன் தங்க மாளிகையில் திருமண நகைகளுக்கு பிரத்யேக 
+writing [N]: தென்னை நார் மதிப்பு கூட்டல் குறித்து நாளை இலவச பயிற்சி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: பாரதியின் எழுத்தில் மிளிரும் தமிழ் பற்று தமிழருவி மணியன் பெர
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [N]: ஈரோடு விவசாய திட்டங்களை நிறைவேற்ற பா.ஜ., வலியுறுத்தல்!
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -29,58 +24,90 @@ dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோபி', e.g. 'கோபி: ...' or 'கோபி-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சென்னிமலை ('சென்னிமலை:பெருந்துறை தொகுதி வீ த லீடர்ஸ் அமைப்பு சார்பில், த')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (11s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  reel_script claims the offer is valid until 'tomorrow December 13th' (நாளை டிசம்பர் 13ஆம் தேதி), but the article only states it is valid until the 13th (13-ம் தேதி வரை) without specifying the month or that it is tomorrow.
-  reel_script specifies the location as 'Gobichettipalayam' (கோபிசெட்டிபாளையத்தில்), but the article only mentions 'Gobi' (கோபி) and 'Erode' (ஈரோடு), not explicitly Gobichettipalayam.
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: reel_script claims the offer is valid until 'tomorrow December 13th' (நாளை டிசம்பர் 13ஆம் தேதி), but the article only states it is valid until the 13th (13-ம் தேதி வரை) without specifying the month or that it is tomorrow.
-  fact-check: reel_script specifies the location as 'Gobichettipalayam' (கோபிசெட்டிபாளையத்தில்), but the article only mentions 'Gobi' (கோபி) and 'Erode' (ஈரோடு), not explicitly Gobichettipalayam.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+factcheck by groq/qwen/qwen3.8-27b: 3 problems
+  reel_script states the training is on 'December 13th', but the article only says 'tomorrow' (naalai) without specifying the date.
+  reel_script incorrectly attributes the organizing body to 'Veedha Leaders organization in Chennai Malai' (Chennai Malai), whereas the article specifies it is the 'Perundurai Constituency Veedha Leaders organization' (Perundurai Thoguthi).
+  reel_script contains a grammatical error/typo in the phrase 'ஐ நா வளர்ச்சித் திட்டத்தின் முன்னாள் ஆலோசகருமானவர்' (should be 'ஆலோசகர்' or 'ஆலோசகரானவர்').
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script states the training is on 'December 13th', but the article only says 'tomorrow' (naalai) without specifying the date.
+  fact-check: reel_script incorrectly attributes the organizing body to 'Veedha Leaders organization in Chennai Malai' (Chennai Malai), whereas the article specifies it is the 'Perundurai Constituency Veedha Leaders organization' (Perundurai Thoguthi).
+  fact-check: reel_script contains a grammatical error/typo in the phrase 'ஐ நா வளர்ச்சித் திட்டத்தின் முன்னாள் ஆலோசகருமானவர்' (should be 'ஆலோசகர்' or 'ஆலோசகரானவர்').
 ok groq/qwen/qwen3.8-27b (9s)
-proofread rejected (1 problems)
-  slide 2 line 3 longer than 60 characters
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சென்னிமலை ('சென்னிமலை:பெருந்துறை தொகுதி வீ த லீடர்ஸ் அமைப்பு சார்பில், த')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the Central government is ready to allocate funds but land was not allocated ("நிலம் ஒதுக்கப்படவில்லை"), which the article does not state; the article only says the district administration should allocate land quickly.
+  The draft calls the party "பா.ஜ.க." in the tamil_headline, while the article consistently uses "பா.ஜ."; this is a changed party name, though minor.
+  The reel_script says the proposals were made to the minister 'in the district' in a way that adds 'மாவட்ட பொறுப்பு அமைச்சர்' correctly, but the slides_spec 'கோபி பகுதி விவசாயிகள் கவனத்திற்கு' is an invented call-out not supported by the article.
+  The reel_script's line 'குடிநீர், கால்நடை தேவைக்கு தண்ணீர் திறக்கவும் நடவடிக்கை கோரப்பட்டது' is accurate, but the slides_spec line 'குடிநீர், கால்நடை தேவைக்கு தண்ணீர் திறப்பு கோரிக்கை' under 'அமைச்சர் உறுதி' mixes the demand into the minister's assurance slide, combining two different facts.
+proofread rejected (4 problems)
+  fact-check: The reel_script says the Central government is ready to allocate funds but land was not allocated ("நிலம் ஒதுக்கப்படவில்லை"), which the article does not state; the article only says the district administration should allocate land quickly.
+  fact-check: The draft calls the party "பா.ஜ.க." in the tamil_headline, while the article consistently uses "பா.ஜ."; this is a changed party name, though minor.
+  fact-check: The reel_script says the proposals were made to the minister 'in the district' in a way that adds 'மாவட்ட பொறுப்பு அமைச்சர்' correctly, but the slides_spec 'கோபி பகுதி விவசாயிகள் கவனத்திற்கு' is an invented call-out not supported by the article.
+  fact-check: The reel_script's line 'குடிநீர், கால்நடை தேவைக்கு தண்ணீர் திறக்கவும் நடவடிக்கை கோரப்பட்டது' is accurate, but the slides_spec line 'குடிநீர், கால்நடை தேவைக்கு தண்ணீர் திறப்பு கோரிக்கை' under 'அமைச்சர் உறுதி' mixes the demand into the minister's assurance slide, combining two different facts.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2q1qqe35a67dhqnh6gc8f` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1567. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (4s)
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok groq/qwen/qwen3.8-27b (2s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the training is held in Chennimalai (சென்னிமலை dateline) and the caption says 'சென்னிமலையில் உள்ள பெருந்துறை தொகுதி வீ த லீடர்ஸ் அமைப்பு', which mixes the location: the article places the venue in Perundurai, not Chennimalai, so the caption wording makes the place ambiguous/inconsistent with the article's dateline.
+  The caption says the trainer is 'ஐ.நா. வளர்ச்சித் திட்ட முன்னாள் ஆலோசகர்' and the reel_script says the same; the article says the trainer is 'தென்னை நார் சங்க தலைவர்' and 'ஐ.நா. வளர்ச்சி திட்ட முன்னாள் ஆலோசகர்' which is the same person, so this is consistent, but the caption's 'அரசுத் திட்டம்' and 'வங்கிக் கடன்' are fine; no problem there.
+  The caption's English line 'Free coir value addition training Perundurai tomorrow | Erode news' is not a claim from the article but adds 'Erode news' framing; not a factual error.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the training is held in Chennimalai (சென்னிமலை dateline) and the caption says 'சென்னிமலையில் உள்ள பெருந்துறை தொகுதி வீ த லீடர்ஸ் அமைப்பு', which mixes the location: the article places the venue in Perundurai, not Chennimalai, so the caption wording makes the place ambiguous/inconsistent with the article's dateline.
+  fact-check: The caption says the trainer is 'ஐ.நா. வளர்ச்சித் திட்ட முன்னாள் ஆலோசகர்' and the reel_script says the same; the article says the trainer is 'தென்னை நார் சங்க தலைவர்' and 'ஐ.நா. வளர்ச்சி திட்ட முன்னாள் ஆலோசகர்' which is the same person, so this is consistent, but the caption's 'அரசுத் திட்டம்' and 'வங்கிக் கடன்' are fine; no problem there.
+  fact-check: The caption's English line 'Free coir value addition training Perundurai tomorrow | Erode news' is not a claim from the article but adds 'Erode news' framing; not a factual error.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+ok anthropic/claude-haiku-5-5
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -96,8 +123,8 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 58 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tamizharuvi Maniyan speaks at Bharathi f'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2032","first":"RN-712"}
+images made: 2 for 'Gobi: BJP farmers' wing urges minister t'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2036","first":"RN-714"}
 posting job started at once
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
@@ -107,7 +134,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match: True The photo shows a training session/hall with an audience seated in an Indian context, and coir product samples placed on
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 58 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
@@ -119,16 +146,17 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 58 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Sri Kumaran Gold Mahal in Gobi opens a d'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2032","first":"RN-713"}
+images made: 2 for 'Free training on coir value addition and'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2037","first":"RN-715"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/gopi-sri-kumaran-golden-house-has-a-dedicated-section-for-wedding-jewellery/4401294
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/proud-of-bharathis-brilliant-writing-tamil-bhoothu-thamizharuvi-manian/4401316
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tomorrow-free-training-on-coconut-fibre-value-addition/4401307
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bjp-demands-implementation-of-erode-agricultural-projects/4401616
 candidate filter: collected=2
 to write: 2 Erode district candidates (max 2 stories)
 round: top 2 of 2 candidates
+daily maximum 30: 29 written today - this round writes at most 1
 candidates waiting: 2 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
