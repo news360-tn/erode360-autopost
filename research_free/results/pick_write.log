@@ -1,0 +1,151 @@
+writing [N]: ஈரோட்டில் பாரதியாா் பிறந்த நாள் விழா கொண்டாட்டம்
+writing [N]: அத்தியாவசிய உணவுப் பொருள்கள் இருப்பு வரம்பினை மறுபரிசீலனை செ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (1 problems)
+  hl1 (the first headline on screen) must name the place 'கருங்கல்பாளையம்', e.g. 'கருங்கல்பாளையம்: ...' or 'கருங்கல்பாளையம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 1 problems
+  The reel_script states 'அரிசி விலையைக் கட்டுப்படுத்த அரசு எடுத்த நடவடிக்கையை அவர்கள் வரவேற்றனர்' (They welcomed the government's action to control rice prices). The article states the traders' alliance welcomed the action, but the specific individuals named (V.K. Rajamanickam, Thulasimani) are the ones who submitted the petition. While they are part of the alliance, the draft implies the specific named leaders personally welcomed it in the context of the petition submission, which is a slight conflation, but more importantly, the article says 'தமிழ்நாடு அரசு அத்தியாவசிய உணவுப் பொருளான அரிசி விலையைக் கட்டுப்படுத்த நடவடிக்கை எடுத்ததை வரவேற்கிறோம்' (We welcome the Tamil Nadu government's action...). The draft is acceptable here. 
+
+However, looking closer at the slide spec: Slide 2 title is 'முக்கியக்' which is an incomplete word (likely meant to be 'முக்கியக் கோரிக்கைகள்' or similar). This is a grammatical/meaning error.
+
+Also, in the reel_script: 'அரிசி ஆலை மற்றும் பதப்படுத்துபவர்களுக்கு இடையிலான வகைப்பாட்டை தெளிவுபடுத்த வேண்டும் என அவர்கள் கோரினர்.' The article says 'அரிசி ஆலை உரிமையாளா்களுக்கும், பதப்படுத்துபவா்களுக்கும் இடையிலான வகைப்பாட்டு வேறுபாட்டினை தெளிவுப்படுத்த வேண்டும்'. The draft omits 'உரிமையாளர்கள்' (owners) in the reel script sentence, referring only to 'அரிசி ஆலை' (rice mill) and 'பதப்படுத்துபவர்கள்' (processors). This is a minor omission but acceptable in summary.
+
+Let's re-evaluate the 'welcomed' part. The article says the alliance welcomes the price control action. The draft says 'அவர்கள்' (they - referring to the named leaders) welcomed it. This is factually consistent as they represent the alliance.
+
+Is there a missing important fact? The article mentions 'மாதாந்திர உற்பத்தி திறன் மற்றும் நிறுவப்பட்ட உற்பத்தி திறன் எவ்வாறு கணக்கிடப்படுமா?' (How are monthly production capacity and installed production capacity calculated?). The draft mentions 'நெல், அரிசி இருப்பை எப்படிக் கணக்கிடுவது' (How to calculate paddy and rice stock). It misses the specific question about production capacity calculation. This is a detail, not necessarily a major missing fact like an arrest.
+
+Let's look at the slide title 'முக்கியக்'. It is definitely an error. It is not a complete word or phrase. 'முக்கியக்' is a stem. It should be 'முக்கியக் கோரிக்கைகள்' or 'முக்கிய விஷயங்கள்'. This is a problem.
+
+Another check: The article says 'வணிகள் சங்க கூட்டமைப்பு' (Traders Association Alliance). The draft says 'வணிகர் சங்கக் கூட்டமைப்பு'. This is a standard correction/normalization, not an error.
+
+The article says 'ஈரோடு மாவட்ட அனைத்து தொழில் வணிக சங்கங்களின் கூட்டமைப்பின் தலைவா்'. The draft says 'வணிகர் சங்கக் கூட்டமைப்பின் தலைவர்'. This is a simplification, acceptable.
+
+The main issue is the incomplete title in slides_spec: 'முக்கியக்'.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The reel_script states 'அரிசி விலையைக் கட்டுப்படுத்த அரசு எடுத்த நடவடிக்கையை அவர்கள் வரவேற்றனர்' (They welcomed the government's action to control rice prices). The article states the traders' alliance welcomed the action, but the specific individuals named (V.K. Rajamanickam, Thulasimani) are the ones who submitted the petition. While they are part of the alliance, the draft implies the specific named leaders personally welcomed it in the context of the petition submission, which is a slight conflation, but more importantly, the article says 'தமிழ்நாடு அரசு அத்தியாவசிய உணவுப் பொருளான அரிசி விலையைக் கட்டுப்படுத்த நடவடிக்கை எடுத்ததை வரவேற்கிறோம்' (We welcome the Tamil Nadu government's action...). The draft is acceptable here. 
+
+However, looking closer at the slide spec: Slide 2 title is 'முக்கியக்' which is an incomplete word (likely meant to be 'முக்கியக் கோரிக்கைகள்' or similar). This is a grammatical/meaning error.
+
+Also, in the reel_script: 'அரிசி ஆலை மற்றும் பதப்படுத்துபவர்களுக்கு இடையிலான வகைப்பாட்டை தெளிவுபடுத்த வேண்டும் என அவர்கள் கோரினர்.' The article says 'அரிசி ஆலை உரிமையாளா்களுக்கும், பதப்படுத்துபவா்களுக்கும் இடையிலான வகைப்பாட்டு வேறுபாட்டினை தெளிவுப்படுத்த வேண்டும்'. The draft omits 'உரிமையாளர்கள்' (owners) in the reel script sentence, referring only to 'அரிசி ஆலை' (rice mill) and 'பதப்படுத்துபவர்கள்' (processors). This is a minor omission but acceptable in summary.
+
+Let's re-evaluate the 'welcomed' part. The article says the alliance welcomes the price control action. The draft says 'அவர்கள்' (they - referring to the named leaders) welcomed it. This is factually consistent as they represent the alliance.
+
+Is there a missing important fact? The article mentions 'மாதாந்திர உற்பத்தி திறன் மற்றும் நிறுவப்பட்ட உற்பத்தி திறன் எவ்வாறு கணக்கிடப்படுமா?' (How are monthly production capacity and installed production capacity calculated?). The draft mentions 'நெல், அரிசி இருப்பை எப்படிக் கணக்கிடுவது' (How to calculate paddy and rice stock). It misses the specific question about production capacity calculation. This is a detail, not necessarily a major missing fact like an arrest.
+
+Let's look at the slide title 'முக்கியக்'. It is definitely an error. It is not a complete word or phrase. 'முக்கியக்' is a stem. It should be 'முக்கியக் கோரிக்கைகள்' or 'முக்கிய விஷயங்கள்'. This is a problem.
+
+Another check: The article says 'வணிகள் சங்க கூட்டமைப்பு' (Traders Association Alliance). The draft says 'வணிகர் சங்கக் கூட்டமைப்பு'. This is a standard correction/normalization, not an error.
+
+The article says 'ஈரோடு மாவட்ட அனைத்து தொழில் வணிக சங்கங்களின் கூட்டமைப்பின் தலைவா்'. The draft says 'வணிகர் சங்கக் கூட்டமைப்பின் தலைவர்'. This is a simplification, acceptable.
+
+The main issue is the incomplete title in slides_spec: 'முக்கியக்'.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Mahakavi Bharathiyar's 144th birth anniv'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0638","first":"RN-690"}
+posting job started at once
+ok groq/qwen/qwen3.8-27b (5s)
+proofread rejected (4 problems)
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 2 title longer than 18 characters
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'ஈரோடு', e.g. 'ஈரோடு: ...' or 'ஈரோடு-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Traders seek review of essential food st'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0639","first":"RN-691"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/12/celebration-of-bharathiyars-birth-anniversary-in-erode
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/12/request-to-review-stock-limits-for-essential-food-items
+candidate filter: collected=2
+to write: 2 Erode district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Erode district stories (target 2), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
