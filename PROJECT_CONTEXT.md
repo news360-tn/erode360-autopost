@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `7d3e7f3` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
+| 2026-12-13 | `d95ccd4` | facebook RN-728 |
+| 2026-12-13 | `12f560c` | posted RN-728 |
 | 2026-12-13 | `e3d34d3` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
 | 2026-12-13 | `0018540` | stories shared / Instagram pause |
 | 2026-12-13 | `1240da6` | autofix: corrected held news |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `a1adca4` | stories shared / Instagram pause |
 | 2026-12-13 | `39ff417` | powercut: notices written |
 | 2026-12-13 | `f3ebdce` | stories shared / Instagram pause |
-| 2026-12-13 | `47ce7a1` | stories shared / Instagram pause |
-| 2026-12-13 | `d60a89a` | stories shared / Instagram pause |
-| 2026-12-13 | `07a5de1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
