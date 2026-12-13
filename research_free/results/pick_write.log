@@ -1,169 +1,152 @@
-writing [N]: Temple Elephant | அறநிலையத்துறை சார்பில் நாளை சிறப்பு முகாம்
+writing [N]: ஈரோட்டில் விவசாயத் தோட்டத்துக்குள் புகுந்த புலி: கன்றுக்குட்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: மாநகரில் 12 நாளில் 8 பேருக்கு டெங்கு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (10s)
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (16s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (3s)
-factcheck by groq/openai/gpt-oss-120b: 7 problems
-  Reel script adds that officials give treatment in a hospital, which is not stated in the article
-  Reel script advises residents to prevent water stagnation, a detail not mentioned in the article
-  Slides spec headline misspells the place as “ஈரோட்டில்” instead of “ஈரோடு”
-  Slides spec headline claims “மாநகராட்சி தீவிர நடவடிக்கை”, a claim not present in the article
-  Slide 1 line says “தீவிர சிகிச்சை”, adding “intensive” which the article does not specify
-  Slide 3 line advises to keep water from stagnating, which the article does not mention
-  Caption lists the date as 13 டிசம்பர் 2026, a date not given in the article
-attempt 2 gemini/gemini-3-flash-preview: 7 problems
-  fact-check: Reel script adds that officials give treatment in a hospital, which is not stated in the article
-  fact-check: Reel script advises residents to prevent water stagnation, a detail not mentioned in the article
-  fact-check: Slides spec headline misspells the place as “ஈரோட்டில்” instead of “ஈரோடு”
-  fact-check: Slides spec headline claims “மாநகராட்சி தீவிர நடவடிக்கை”, a claim not present in the article
-  fact-check: Slide 1 line says “தீவிர சிகிச்சை”, adding “intensive” which the article does not specify
-  fact-check: Slide 3 line advises to keep water from stagnating, which the article does not mention
-  fact-check: Caption lists the date as 13 டிசம்பர் 2026, a date not given in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
+writing [N]: மாணவனுக்கு தொல்லை ஆசிரியருக்கு ‘காப்பு’
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  place opening: hl1 starts with the small place 'மாநகரில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே மாநகரில்', 'CITY மாநகரில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+writing [N]: பவானி மசாலா நிர்வாக இயக்குநர் இந்திய தூதரிடம் கலந்துரையாடல்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: voice send line, caption - ஈரோடு மாநகரில் 12 நாளில் 8 பேருக்கு டெங்கு பாதிப்பு
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: a person is named or given with an age in brackets - name NOBODY; say only the role (சிறுமி, மாணவி, உறவினர், இளைஞர்)
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  numbers not found in the article: 7
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('பவானி: ஈரோடு அருகே, அரசு பள்ளி மாணவனுக்கு பாலியல் தொல்லை கொட'); 280, ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 4402100 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 37 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':')
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-20b (2s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
 free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The draft states the camp starts on 'நாளை (டிசம்பர் 14)' – the article gives no date; 'டிசம்பர் 14' is an invented date.
-  The draft says the camp 'ஆண்டுதோறும்' (every year) is held – the article does not say this; invented detail.
-  The draft says 'பவானி ஆற்றங்கரையில் யானைகள் தங்குவதற்கான சிறப்பு ஏற்பாடுகள் செய்யப்பட்டுள்ளன' (special arrangements made for elephants to stay) – not in the article; invented detail.
-  The reel_script says 'Thekkampatti near Mettupalayam' and the caption says 'மேட்டுப்பாளையம் அருகே' – the article says Mettupalayam Thekkampatti, consistent, but the slide says 'ஸ்ரீவில்லிபுத்தூர் கோயில் யானையும் வந்துள்ளது' (a single elephant), whereas the article only says elephants from Srivilliputhur temples came – the singular 'ஒரு யானை' is an unsupported number.
-  The caption says the elephants 'ஏற்கனவே தேக்கம்பட்டிக்கு வந்து சேர்ந்துள்ளன' (already arrived) – consistent with article, but the slide says 'யானைகள் தற்போது தேக்கம்பட்டிக்கு வந்துள்ளன' which is fine; however the reel_script calls it 'யானைகளின் உடல்நலம் மற்றும் புத்துணர்விற்காக' – 'புத்துணர்வு' (rejuvenation) is not stated in the article, which only says 'நலவாழ்வு' (welfare/health camp).
-  The caption's 'புத்துணர்வு முகாம்' headline and English line 'rejuvenation camp' reframe the article's 'நலவாழ்வு முகாம்' (health welfare camp) with an unsupported purpose.
-  The caption's 'மக்கள் கவனத்திற்கு: பவானி ஆற்றங்கரையில் முகாம் நடைபெறுகிறது' is consistent, but the English line 'Erode news' and 'Mettupalayam Thekkampatti' are fine; no major issue there.
-attempt 1 gemini/gemini-3-flash-preview: 7 problems
-  fact-check: The draft states the camp starts on 'நாளை (டிசம்பர் 14)' – the article gives no date; 'டிசம்பர் 14' is an invented date.
-  fact-check: The draft says the camp 'ஆண்டுதோறும்' (every year) is held – the article does not say this; invented detail.
-  fact-check: The draft says 'பவானி ஆற்றங்கரையில் யானைகள் தங்குவதற்கான சிறப்பு ஏற்பாடுகள் செய்யப்பட்டுள்ளன' (special arrangements made for elephants to stay) – not in the article; invented detail.
-  fact-check: The reel_script says 'Thekkampatti near Mettupalayam' and the caption says 'மேட்டுப்பாளையம் அருகே' – the article says Mettupalayam Thekkampatti, consistent, but the slide says 'ஸ்ரீவில்லிபுத்தூர் கோயில் யானையும் வந்துள்ளது' (a single elephant), whereas the article only says elephants from Srivilliputhur temples came – the singular 'ஒரு யானை' is an unsupported number.
-  fact-check: The caption says the elephants 'ஏற்கனவே தேக்கம்பட்டிக்கு வந்து சேர்ந்துள்ளன' (already arrived) – consistent with article, but the slide says 'யானைகள் தற்போது தேக்கம்பட்டிக்கு வந்துள்ளன' which is fine; however the reel_script calls it 'யானைகளின் உடல்நலம் மற்றும் புத்துணர்விற்காக' – 'புத்துணர்வு' (rejuvenation) is not stated in the article, which only says 'நலவாழ்வு' (welfare/health camp).
-  fact-check: The caption's 'புத்துணர்வு முகாம்' headline and English line 'rejuvenation camp' reframe the article's 'நலவாழ்வு முகாம்' (health welfare camp) with an unsupported purpose.
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு: பவானி ஆற்றங்கரையில் முகாம் நடைபெறுகிறது' is consistent, but the English line 'Erode news' and 'Mettupalayam Thekkampatti' are fine; no major issue there.
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the calf was killed in the farm and that the tiger 'attacked the calf in the shed' — the article says the calf was taken from the shed area and found dead at some distance; minor, but the reel_script says the tiger 'came to the shed and attacked the calf' which is roughly consistent. However, the caption's safety notice (keep livestock tied safely) is an invented advisory not in the article.
+  The reel_script adds 'எப்படி நடந்தது' and the slides say 'ஜீர்கள்ளி வனத்துறையினர் சம்பவ இடத்தில் ஆய்வு' — accurate. But the reel_script omits that the tiger came out of the forest range (ஜீர்கள்ளி வனச்சரகம் forest area) — this is a minor omission and not critical.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script says the calf was killed in the farm and that the tiger 'attacked the calf in the shed' — the article says the calf was taken from the shed area and found dead at some distance; minor, but the reel_script says the tiger 'came to the shed and attacked the calf' which is roughly consistent. However, the caption's safety notice (keep livestock tied safely) is an invented advisory not in the article.
+  fact-check: The reel_script adds 'எப்படி நடந்தது' and the slides say 'ஜீர்கள்ளி வனத்துறையினர் சம்பவ இடத்தில் ஆய்வு' — accurate. But the reel_script omits that the tiger came out of the forest range (ஜீர்கள்ளி வனச்சரகம் forest area) — this is a minor omission and not critical.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('பவானி: ஈரோடு அருகே, அரசு பள்ளி மாணவனுக்கு பாலியல் தொல்லை கொட'); 280, ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 4402100 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 37 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  numbers not found in the article: 7
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 280, ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 4402100 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 37 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-ok anthropic/claude-haiku-5-5
-claude answer not JSON (Expecting property name enclosed in double quotes: line 1 column 1066 (char 1065)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 1011, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 18610, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 1934, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='```json\n{"tamil_headline": "மேட்டுப்பாளையத்தில் நாளை யானைகள் சிறப்பு முகாம்: அறநிலையத்துறை ஏற்பாடு", "english_headline": "Special camp for temple elephants to begin tomorrow at Thekkampatti, Mettupala'
-claude rewrite failed: Expecting property name enclosed in double quotes: line 1 column 1066 (char 1065)
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for '8 dengue cases in Erode city in 12 days;'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2039","first":"RN-736"}
-posting job started at once
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The caption's 'நாள்: நாளை (டிசம்பர் 14)' states a specific date (December 14) that does not appear in the article; the article only says 'நாளை' (tomorrow) without a date.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The caption's 'நாள்: நாளை (டிசம்பர் 14)' states a specific date (December 14) that does not appear in the article; the article only says 'நாளை' (tomorrow) without a date.
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - ஈரோடு அருகே மாணவனுக்கு பாலியல் தொல்லை: அரசுப் பள்ளி ஆசிரியர் போக்சோவில் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 4 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - தேக்கம்பட்டியில் கோயில் யானைகளுக்கு சிறப்பு நலவாழ்வு முகாம்: நாளை (டிசம்பர் 14) 
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/allam-2-7b (0s)
-image brief failed, using the writer's image prompt: 'list' object has no attribute 'get'
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - தாளவாடி அருகே தோட்டத்தில் புலி: கன்றுக்குட்டி கடித்துக் கொலை, விவசாயிகள் அச்சம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The article says the meeting took place in Fukuoka city, Japan, but the reel_script says the meeting was held in Japan at the consulate; this is consistent. However, the reel_script and slides say the meeting was 'with the Indian envoy' generally, which is acceptable. Main issue: the caption's footer location tag is not a claim, but the article's dateline is Cuddalore (கடலூர்), while the draft's slides_spec loc is 'பவானி' and the posting context is Erode, which is not supported by the article's location of the Cuddalore chapter.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The article says the meeting took place in Fukuoka city, Japan, but the reel_script says the meeting was held in Japan at the consulate; this is consistent. However, the reel_script and slides say the meeting was 'with the Indian envoy' generally, which is acceptable. Main issue: the caption's footer location tag is not a claim, but the article's dateline is Cuddalore (கடலூர்), while the draft's slides_spec loc is 'பவானி' and the posting context is Erode, which is not supported by the article's location of the Cuddalore chapter.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Tiger enters Thalavadi farm near Erode, '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0038","first":"RN-738"}
+posting job started at once
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - பவானி மசாலா நிர்வாக இயக்குநர் ஜப்பான் தூதரைச் சந்தித்தார்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 1 for 'Special health camp for temple elephants'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2040","first":"RN-737"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Bhavani Masala managing director meets I'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0039","first":"RN-739"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.thanthitv.com/news/politics/temple-elephants-special-camp-to-be-held-tomorrow-by-the-hindu-religious-and-charitable-endowments-department-temple-elephants-arrive-to-participate
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dengue-affects-8-people-in-12-days-in-the-city/4402076
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.thanthitv.com/news/politics/temple-elephants-spe
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/teacher-s-backup-for-student-harassment/4402758
+manual link added: https://www.dailythanthi.com/news/tamilnadu/tiger-enters-a-farm-in-erode-farmers-fearful-after-it-kills-a-calf
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/interaction-with-managing-director-of-bhavani-masala-ambassador-of-india/4402450
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-cudd
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/tiger-enters-a-f
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/teacher-s-bac
+NOT filed (N) மாணவனுக்கு தொல்லை ஆசிரியருக்கு ‘காப்பு’: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Erode district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 2
