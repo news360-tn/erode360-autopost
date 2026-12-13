@@ -87,6 +87,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `9334d87` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
+| 2026-12-13 | `ff6d6b4` | stories shared / Instagram pause |
+| 2026-12-13 | `a75315a` | stories shared / Instagram pause |
+| 2026-12-13 | `87696a6` | stories shared / Instagram pause |
+| 2026-12-13 | `f8b0d1f` | stories shared / Instagram pause |
+| 2026-12-13 | `9372ed3` | stories shared / Instagram pause |
+| 2026-12-13 | `41d7594` | stories shared / Instagram pause |
+| 2026-12-13 | `b13c4fb` | facebook RN-734 |
+| 2026-12-13 | `f9ff34f` | posted RN-734 |
+| 2026-12-13 | `a202f92` | goldrate posted |
+| 2026-12-13 | `9cfc82c` | stories shared / Instagram pause |
+| 2026-12-13 | `19feec0` | pick: written and posted |
+| 2026-12-13 | `25407e0` | pick: picked news saved |
+| 2026-12-13 | `592992b` | powercut: notices written |
+| 2026-12-13 | `d5143f7` | stories shared / Instagram pause |
+| 2026-12-13 | `0f12bf0` | stories shared / Instagram pause |
+| 2026-12-13 | `01f4bc5` | pick: picked news saved |
+| 2026-12-13 | `6e32507` | pick: list sent |
+| 2026-12-13 | `69a7bce` | autofix: corrected held news |
+| 2026-12-13 | `7fda614` | stories shared / Instagram pause |
 | 2026-12-13 | `693da94` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
 | 2026-12-13 | `969079b` | stories shared / Instagram pause |
 | 2026-12-13 | `902c543` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
@@ -97,24 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `a85ddf2` | stories shared / Instagram pause |
 | 2026-12-13 | `c1a8094` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
 | 2026-12-13 | `27bfe9d` | stories shared / Instagram pause |
-| 2026-12-13 | `428191d` | stories shared / Instagram pause |
-| 2026-12-13 | `4865c9a` | stories shared / Instagram pause |
-| 2026-12-13 | `b43df13` | autofix: corrected held news |
-| 2026-12-13 | `da1fbf0` | facebook RN-730 |
-| 2026-12-13 | `339ef6f` | posted RN-730 |
-| 2026-12-13 | `5b0a662` | stories shared / Instagram pause |
-| 2026-12-13 | `dadece2` | stories shared / Instagram pause |
-| 2026-12-13 | `a89b6c5` | powercut: notices written |
-| 2026-12-13 | `7d3e7f3` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
-| 2026-12-13 | `d95ccd4` | facebook RN-728 |
-| 2026-12-13 | `12f560c` | posted RN-728 |
-| 2026-12-13 | `e3d34d3` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
-| 2026-12-13 | `0018540` | stories shared / Instagram pause |
-| 2026-12-13 | `1240da6` | autofix: corrected held news |
-| 2026-12-13 | `9709762` | stories shared / Instagram pause |
-| 2026-12-13 | `3d2b3c2` | stories shared / Instagram pause |
-| 2026-12-13 | `b1289a0` | Review 13 Dec: watchdog starts autofix every 40 min (GitHub ran it 1-2x a day); every due Facebook views check judged together; a news carousel no longer counts toward the 25-reel cap |
-| 2026-12-13 | `e78b4bc` | stories shared / Instagram pause |
-| 2026-12-13 | `5e1d406` | Carousels: up to 2 a day (5-7 news each, 2nd 2-3 h later only with 5+), fresh leftovers roll over; sources in caption with first comment off; a clean duplicate draft replaces its held earlier version (one posts) |
-| 2026-12-13 | `ec6d869` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
