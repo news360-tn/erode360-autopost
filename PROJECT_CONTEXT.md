@@ -87,6 +87,20 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `7a17f70` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
+| 2026-12-13 | `0bd3363` | stories shared / Instagram pause |
+| 2026-12-13 | `6b4a009` | stories shared / Instagram pause |
+| 2026-12-13 | `65634b2` | stories shared / Instagram pause |
+| 2026-12-13 | `5382de8` | stories shared / Instagram pause |
+| 2026-12-13 | `20406f7` | stories shared / Instagram pause |
+| 2026-12-13 | `2727fca` | stories shared / Instagram pause |
+| 2026-12-13 | `32aaa76` | stories shared / Instagram pause |
+| 2026-12-13 | `5b1d59f` | stories shared / Instagram pause |
+| 2026-12-13 | `7dbcca3` | stories shared / Instagram pause |
+| 2026-12-13 | `89997e2` | stories shared / Instagram pause |
+| 2026-12-13 | `8c74fea` | stories shared / Instagram pause |
+| 2026-12-13 | `34e0ca9` | stories shared / Instagram pause |
+| 2026-12-13 | `94f8d9d` | stories shared / Instagram pause |
 | 2026-12-13 | `007e908` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
 | 2026-12-13 | `721aee5` | stories shared / Instagram pause |
 | 2026-12-13 | `bb37818` | stories shared / Instagram pause |
@@ -103,18 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `3ba7239` | stories shared / Instagram pause |
 | 2026-12-13 | `bd6319e` | stories shared / Instagram pause |
 | 2026-12-13 | `5273c1c` | stories shared / Instagram pause |
-| 2026-12-13 | `69ccb70` | powercut: notices written |
-| 2026-12-13 | `4ddcd46` | stories shared / Instagram pause |
-| 2026-12-13 | `f147616` | facebook RN-718 |
-| 2026-12-13 | `0f95a2f` | posted RN-718 |
-| 2026-12-13 | `69663a0` | stories shared / Instagram pause |
-| 2026-12-13 | `fda32ee` | autofix: corrected held news |
-| 2026-12-13 | `892a144` | stories shared / Instagram pause |
-| 2026-12-13 | `5f010e0` | facebook RN-735 |
-| 2026-12-13 | `fe0f10a` | posted RN-735 |
-| 2026-12-13 | `89cf0b3` | stories shared / Instagram pause |
-| 2026-12-13 | `2c7c8da` | stories shared / Instagram pause |
-| 2026-12-13 | `94934ee` | stories shared / Instagram pause |
-| 2026-12-13 | `265a1bf` | powercut: notices written |
-| 2026-12-13 | `b080c58` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
