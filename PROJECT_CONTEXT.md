@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `c1a8094` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
+| 2026-12-13 | `27bfe9d` | stories shared / Instagram pause |
+| 2026-12-13 | `428191d` | stories shared / Instagram pause |
+| 2026-12-13 | `4865c9a` | stories shared / Instagram pause |
+| 2026-12-13 | `b43df13` | autofix: corrected held news |
+| 2026-12-13 | `da1fbf0` | facebook RN-730 |
+| 2026-12-13 | `339ef6f` | posted RN-730 |
+| 2026-12-13 | `5b0a662` | stories shared / Instagram pause |
+| 2026-12-13 | `dadece2` | stories shared / Instagram pause |
+| 2026-12-13 | `a89b6c5` | powercut: notices written |
 | 2026-12-13 | `7d3e7f3` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
 | 2026-12-13 | `d95ccd4` | facebook RN-728 |
 | 2026-12-13 | `12f560c` | posted RN-728 |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `6b24c1b` | stories shared / Instagram pause |
 | 2026-12-13 | `ccf4210` | stories shared / Instagram pause |
 | 2026-12-13 | `7cd6a26` | stories shared / Instagram pause |
-| 2026-12-13 | `7255d3b` | stories shared / Instagram pause |
-| 2026-12-13 | `51541df` | powercut: notices written |
-| 2026-12-13 | `7e24616` | stories shared / Instagram pause |
-| 2026-12-13 | `10cbd97` | stories shared / Instagram pause |
-| 2026-12-13 | `94b8463` | stories shared / Instagram pause |
-| 2026-12-13 | `ce8963a` | stories shared / Instagram pause |
-| 2026-12-13 | `71a6f50` | stories shared / Instagram pause |
-| 2026-12-13 | `a1adca4` | stories shared / Instagram pause |
-| 2026-12-13 | `39ff417` | powercut: notices written |
-| 2026-12-13 | `f3ebdce` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
