@@ -76,8 +76,13 @@ STABLE_DROPS = ("not Erode district", "other district", "state-wide", "already p
                 "published before this window", "shop offer", "not Tamil", "feature", "editorial", "already listed")
 # owner 27 Nov: every AI writer was busy / over its quota (10 news lost on 25-26 Nov) - that is not the news's fault: it is offered
 # again in a later round, at most WRITER_RETRIES times (a real "no" - duplicate, other district, no text - still stays a "no")
-WRITER_BUSY = re.compile(r"all free models failed: no usable answer|no free model answered")
+try:      # owner 13 Dec: sources.json listing pages of a NEIGHBOUR district ("sibling": true) - each link opened once
+    NEIGHBOUR_URLS = {c["url"] for c in json.loads((HERE / "sources.json").read_text(encoding="utf-8")) if c.get("sibling")}
+except Exception:
+    NEIGHBOUR_URLS = set()
+WRITER_BUSY = re.compile(r"all free models failed: no usable answer|no free model answered|bad draft")      # owner 13 Dec: a broken draft (no scenes) is a model failure too
 WRITER_RETRIES = int(os.environ.get("PICK_WRITER_RETRIES", "4") or 0)      # owner 12 Dec: 4 (was 2) - 4-6 Dec the writers were down for hours
+WRITER_RETRIES_MUST = 8      # owner 13 Dec: MUST-topic news - every round of its 24 hours
 _ROUND = {}      # set by cmd_collect for its own candidates() call: {"t_end": the round's time, "seen": the state's link memory}
 
 
@@ -236,6 +241,10 @@ def candidates(log_lines, since=None):
         items += allnews.from_dinamalar_list()
     except Exception as e:
         log_lines.append(f"Dinamalar list failed: {str(e)[:120]}")
+    try:      # owner 13 Dec: our district's news that Dinamalar filed on a neighbour district's page (must name our place)
+        items += allnews.from_dinamalar_siblings()
+    except Exception as e:
+        log_lines.append(f"Dinamalar neighbour lists failed: {str(e)[:120]}")
     try:
         cfgs = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))
         for cfg in cfgs:
@@ -628,6 +637,11 @@ def cmd_collect():
             # owner 27 Nov: a search link refused in an earlier round for a reason that cannot change is not opened again
             reasons["checked in an earlier round"] = reasons.get("checked in an earlier round", 0) + 1
             continue
+        if (it.get("sibling") or it.get("query") in NEIGHBOUR_URLS or it.get("query") == "neighbour district list") \
+                and str(mem.get(pid(it["url"])) or "").split(" ", 1)[-1].startswith(STABLE_DROPS):
+            # owner 13 Dec: a neighbour district's link is opened once - it is either ours (now in the pool) or never ours
+            reasons["neighbour district list - checked before"] = reasons.get("neighbour district list - checked before", 0) + 1
+            continue
         if pid(it["url"]) in power_done:      # owner 1 Nov: a power cut is posted at once by powercut.py - not asked again
             reasons["power cut - posted automatically"] = reasons.get("power cut - posted automatically", 0) + 1
             continue
@@ -745,7 +759,12 @@ def writer_retry(it):
     at most WRITER_RETRIES times. True when it was released (its 'refused' mark and pick time are taken off)."""
     try:
         n = int(it.get("writer_retries") or 0)
-        if not WRITER_BUSY.search(str(it.get("refused") or "")) or n >= WRITER_RETRIES:
+        try:      # owner 13 Dec: a MUST-topic news (most views on this page) is tried in every round while it is fresh (7 lost on Coimbatore in a week)
+            import learned
+            most = WRITER_RETRIES_MUST if learned.is_must(it.get("title") or "") else WRITER_RETRIES
+        except Exception:
+            most = WRITER_RETRIES
+        if not WRITER_BUSY.search(str(it.get("refused") or "")) or n >= most:
             return False
         it["writer_retries"] = n + 1
         it.pop("refused", None)
@@ -814,21 +833,27 @@ def cmd_decide():
         power = [x for x in items if x.get("power_cut")]      # a power cut is always written, on top of the round's count
         rest = [x for x in items if not x.get("power_cut")]
         extra = [x for x in rest[top:] if sc[x["id"]][2] >= EXTRA_WEIGHT][:EXTRA_MAX]      # more news people watch, beyond the count
+        try:      # owner 13 Dec: every news of a MUST topic (most views on this page) is written this round, on top of the count - no leftovers
+            import learned
+            must = [x for x in rest[top:] if x not in extra and learned.is_must(x.get("title") or "")]
+        except Exception as e:
+            log("must topics not read:", str(e)[:120])
+            must = []
         if PICK_ALL:      # owner 22 Nov: every news of today is written (15-35 a day); the writer stops at DAILY_CAP
             extra = []
             pick_ = power + rest
         else:
-            pick_ = power + rest[:top] + extra
+            pick_ = power + rest[:top] + extra + must
         pick_ids = {x["id"] for x in pick_}
         log(f"round {rid} (at least {top}, up to {EXTRA_MAX} more of well-watched topics): {len(items)} news to choose from ({sum(1 for x in items if x.get('leftover'))} from earlier rounds), "
             f"ranked by this page's insights")
         for i, x in enumerate(items, 1):
             s_, t_, w_, how_ = sc[x["id"]]
-            log(f"  {'EXTRA' if x in extra else ('PICK ' if x in pick_ else '     ')} {i:2}. {s_:5.1f} [{t_} {w_:+.2f} {how_}]{' (earlier)' if x.get('leftover') else ''} {x['title'][:60]}")
+            log(f"  {'EXTRA' if x in extra else ('MUST ' if x in must else ('PICK ' if x in pick_ else '     '))} {i:2}. {s_:5.1f} [{t_} {w_:+.2f} {how_}]{' (earlier)' if x.get('leftover') else ''} {x['title'][:60]}")
         chosen = [x["id"] for x in pick_]
         assert len(pick_ids) == len(chosen)
         how = (f"automatic: top {top} of {len(items)} by insights" + (f" + {len(extra)} more well-watched" if extra else "")
-               + (f" + {len(power)} power cut" if power else ""))
+               + (f" + {len(must)} of a must topic" if must else "") + (f" + {len(power)} power cut" if power else ""))
     if chosen is None:
         items = rank([pool[i] for i in rnd["ids"] if i in pool])
         left_out = [(x["title"], auto_ok(x)) for x in items if auto_ok(x)]
