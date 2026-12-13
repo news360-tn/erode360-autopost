@@ -1,2 +1,92 @@
-12:00:27 hold lifted: RN-44 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-12:00:30 0 held news to fix: []
+15:18:19 hold lifted: RN-44 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+15:18:23 2 held news to fix: ['RN-728', 'RN-730']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (47s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): கோபி ('கோபி:கவுந்தப்பாடி அருகே பி.மேட்டுப்பாளையத்தை சேர்ந்தவர் கேசவ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 10 min
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Draft says Keshavan is from Gobi area and lived in P. Mettupalayam; the article says he is from P. Mettupalayam near Gavundapadi, with Gobi only as the dateline (the caption also says he is from Gavundapadi and lives in P. Mettupalayam, mixing the two)
+  Draft gives the incident date as 10 December (டிசம்பர் 10ஆம் தேதி); the article only says 'the 10th' (கடந்த, 10ம் தேதி) with no month stated, so the month is an added detail
+  Draft says the death occurred 'yesterday' (நேற்று) with the caption giving no date for it; the article says he died yesterday in hospital, which is consistent, but the reel script's 'உயிரிழந்தார்' follows 'சிகிச்சை பலனின்றி', an added cause not stated in the article
+  Caption says the 10 December date is the posting-date-like 'நாள்: டிசம்பர் 10, 2026 (காலை)', presenting the incident date with an added year (2026) not in the article
+  Draft says Keshavan 'fell from a coconut tree' (மரத்திலிருந்து விழுந்த) in reel_script and slide 'தென்னை மரத்திலிருந்து' - acceptable, but the tamil_headline and caption say 'கீழே விழுந்த'/'உயிரிழப்பு' while the slides say 'தொழிலாளி உயிரிழப்பு' - consistent; however the reel script's opening sentence about Gobi area is a location error already listed
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Draft says Keshavan is from Gobi area and lived in P. Mettupalayam; the article says he is from P. Mettupalayam near Gavundapadi, with Gobi only as the dateline (the caption also says he is from Gavundapadi and lives in P. Mettupalayam, mixing the two)
+  fact-check: Draft gives the incident date as 10 December (டிசம்பர் 10ஆம் தேதி); the article only says 'the 10th' (கடந்த, 10ம் தேதி) with no month stated, so the month is an added detail
+  fact-check: Draft says the death occurred 'yesterday' (நேற்று) with the caption giving no date for it; the article says he died yesterday in hospital, which is consistent, but the reel script's 'உயிரிழந்தார்' follows 'சிகிச்சை பலனின்றி', an added cause not stated in the article
+  fact-check: Caption says the 10 December date is the posting-date-like 'நாள்: டிசம்பர் 10, 2026 (காலை)', presenting the incident date with an added year (2026) not in the article
+  fact-check: Draft says Keshavan 'fell from a coconut tree' (மரத்திலிருந்து விழுந்த) in reel_script and slide 'தென்னை மரத்திலிருந்து' - acceptable, but the tamil_headline and caption say 'கீழே விழுந்த'/'உயிரிழப்பு' while the slides say 'தொழிலாளி உயிரிழப்பு' - consistent; however the reel script's opening sentence about Gobi area is a location error already listed
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article does not say the worker fell from the tree after the tree was climbed during an accident; it says he fell while trying to pluck coconuts, which matches, but the headline's wording is fine. However, the draft's slides_spec states the age 42 while the reel_script omits it — not a problem. Main issue: the draft describes the victim as 'கூலித் தொழிலாளி' consistent with article, but the tamil_headline and caption attribute the death to 'நேற்று' (yesterday) while the article gives no date for death other than 'நேற்று', which is consistent — no issue there.
+  The caption says '10ம் தேதி காலை' as the time, but the article states the incident occurred on the morning of the 10th; the caption labels it as 'நேரம்' (time), which is a loose but acceptable rendering.
+  The caption's English line 'Gavundapadi coconut tree fall worker dies | Erode news' is an English translation line not present in the article; it is an invented English headline-style text, though it contains no new facts.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article does not say the worker fell from the tree after the tree was climbed during an accident; it says he fell while trying to pluck coconuts, which matches, but the headline's wording is fine. However, the draft's slides_spec states the age 42 while the reel_script omits it — not a problem. Main issue: the draft describes the victim as 'கூலித் தொழிலாளி' consistent with article, but the tamil_headline and caption attribute the death to 'நேற்று' (yesterday) while the article gives no date for death other than 'நேற்று', which is consistent — no issue there.
+  fact-check: The caption says '10ம் தேதி காலை' as the time, but the article states the incident occurred on the morning of the 10th; the caption labels it as 'நேரம்' (time), which is a loose but acceptable rendering.
+  fact-check: The caption's English line 'Gavundapadi coconut tree fall worker dies | Erode news' is an English translation line not present in the article; it is an invented English headline-style text, though it contains no new facts.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கவுந்தப்பாடியில் தேங்காய் பறிக்க விழுந்து பலி' -> 'கவுந்தப்பாடியில் தேங்காய் விழுந்து பலி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+15:22:58 RN-728 FIXED - posts with the corrected text: கவுந்தப்பாடி அருகே தேங்காய் பறிக்கும்போது விழுந்து கூலித் தொழிலாளி உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('இவர் மகள் சோனாலி ஜெயின், 23; ஈரோடு தனியார் பள்ளி ஆசிரியை.')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  slide 3 line 3 is cut off mid-phrase ('ல் போன் சுவிட்ச் ஆப்') - write a complete short phrase
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('இவர் மகள் சோனாலி ஜெயின், 23; ஈரோடு தனியார் பள்ளி ஆசிரியை.')
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('மொபைல் போன் சுவிட்ச் ஆப்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('இவர் மகள் சோனாலி ஜெயின், 23; ஈரோடு தனியார் பள்ளி ஆசிரியை.')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+15:23:25 RN-730 FIXED - posts with the corrected text: கோபியில் கணவர் மாயம்; ஈரோட்டில் ஆசிரியை மாயம்
