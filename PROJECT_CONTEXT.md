@@ -87,6 +87,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `68a2561` | Voice numbers (owner 13 Dec, Tirupur RN-717 'same words heard again and again'): phone / landline / toll-free / 6+ digit codes read digit by digit; clock minutes 'இரண்டு மணி இரண்டு நிமிடம்' (was 'இரண்டு இரண்டு'); two-digit decimals as a number (7.44 -> ஏழு புள்ளி நாற்பத்து நான்கு); a failed voice try never leaves an old line; contact numbers stay in the caption (rules.md + validator) |
+| 2026-12-13 | `2d60286` | stories shared / Instagram pause |
+| 2026-12-13 | `20cc93f` | powercut: notices written |
+| 2026-12-13 | `fb6e74c` | stories shared / Instagram pause |
+| 2026-12-13 | `9716db5` | stories shared / Instagram pause |
+| 2026-12-13 | `2bfba77` | stories shared / Instagram pause |
+| 2026-12-13 | `6932521` | stories shared / Instagram pause |
 | 2026-12-13 | `89972d8` | Captions like Kovai Minnal (owner 13 Dec): news body, English search line, the page's 5 tags from reach.hashtag_profiles (page tag last), then the 📰 Source line; no 🔎 keyword line (hashtag_rule null, keywords false) |
 | 2026-12-13 | `3634013` | goldrate posted |
 | 2026-12-13 | `4ddbb98` | stories shared / Instagram pause |
@@ -110,11 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `ad58706` | stories shared / Instagram pause |
 | 2026-12-13 | `b3badb4` | facebook RN-724 |
 | 2026-12-13 | `3813691` | posted RN-724 |
-| 2026-12-13 | `771adf6` | pick: written and posted |
-| 2026-12-13 | `1acbf99` | pick: picked news saved |
-| 2026-12-13 | `8ea76b6` | stories shared / Instagram pause |
-| 2026-12-13 | `d1eaeca` | pick: picked news saved |
-| 2026-12-13 | `83cf6ea` | pick: list sent |
-| 2026-12-13 | `0dbfcfb` | stories shared / Instagram pause |
-| 2026-12-13 | `e5345ac` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
