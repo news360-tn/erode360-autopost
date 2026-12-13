@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-13 | `cf73538` | Viral news pattern (owner 13 Dec): specific headline (soft check), targeted send line in voice + caption, caption key lines first, save / follow-up lines, 5 tags page-city-topic-area-Tamil, sends per reach in the learning engine |
-| 2026-12-13 | `f0207b3` | stories shared / Instagram pause |
-| 2026-12-13 | `ba74944` | Evening reserve (before 17:00 at most 20 - reserve normal reels; the rest posts 17:00-23:30, reserve from this page's views) + power-cut check at :15 / :45 IST (owner 13 Dec) |
-| 2026-12-13 | `99e1a41` | autofix: corrected held news |
-| 2026-12-13 | `f752a4f` | stories shared / Instagram pause |
-| 2026-12-13 | `fd2af06` | powercut: notices written |
-| 2026-12-13 | `9334d87` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
-| 2026-12-13 | `ff6d6b4` | stories shared / Instagram pause |
-| 2026-12-13 | `a75315a` | stories shared / Instagram pause |
-| 2026-12-13 | `87696a6` | stories shared / Instagram pause |
-| 2026-12-13 | `f8b0d1f` | stories shared / Instagram pause |
-| 2026-12-13 | `9372ed3` | stories shared / Instagram pause |
-| 2026-12-13 | `41d7594` | stories shared / Instagram pause |
-| 2026-12-13 | `b13c4fb` | facebook RN-734 |
-| 2026-12-13 | `f9ff34f` | posted RN-734 |
-| 2026-12-13 | `a202f92` | goldrate posted |
-| 2026-12-13 | `9cfc82c` | stories shared / Instagram pause |
-| 2026-12-13 | `19feec0` | pick: written and posted |
-| 2026-12-13 | `25407e0` | pick: picked news saved |
-| 2026-12-13 | `592992b` | powercut: notices written |
-| 2026-12-13 | `d5143f7` | stories shared / Instagram pause |
-| 2026-12-13 | `0f12bf0` | stories shared / Instagram pause |
-| 2026-12-13 | `01f4bc5` | pick: picked news saved |
-| 2026-12-13 | `6e32507` | pick: list sent |
-| 2026-12-13 | `69a7bce` | autofix: corrected held news |
-| 2026-12-13 | `7fda614` | stories shared / Instagram pause |
-| 2026-12-13 | `693da94` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
-| 2026-12-13 | `969079b` | stories shared / Instagram pause |
-| 2026-12-13 | `902c543` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
-| 2026-12-13 | `c265edd` | stories shared / Instagram pause |
+| 2026-12-13 | `e01b521` | Power cuts (owner 13 Dec, Coimbatore RN-1181): one story per cut day and per district (a notice read substation by substation, built from the notice, no AI text); opening '<district> <main area> பகுதியில் நாளை மின்தடை'; area count, not substations; owner pictures always; cut-day date chip; both days named; never an officer's name; 5 tags; RN-1181 notice as a test fixture |
+| 2026-12-13 | `3ba7239` | stories shared / Instagram pause |
+| 2026-12-13 | `bd6319e` | stories shared / Instagram pause |
+| 2026-12-13 | `5273c1c` | stories shared / Instagram pause |
+| 2026-12-13 | `69ccb70` | powercut: notices written |
+| 2026-12-13 | `4ddcd46` | stories shared / Instagram pause |
+| 2026-12-13 | `f147616` | facebook RN-718 |
+| 2026-12-13 | `0f95a2f` | posted RN-718 |
+| 2026-12-13 | `69663a0` | stories shared / Instagram pause |
+| 2026-12-13 | `fda32ee` | autofix: corrected held news |
+| 2026-12-13 | `892a144` | stories shared / Instagram pause |
+| 2026-12-13 | `5f010e0` | facebook RN-735 |
+| 2026-12-13 | `fe0f10a` | posted RN-735 |
+| 2026-12-13 | `89cf0b3` | stories shared / Instagram pause |
+| 2026-12-13 | `2c7c8da` | stories shared / Instagram pause |
+| 2026-12-13 | `94934ee` | stories shared / Instagram pause |
+| 2026-12-13 | `265a1bf` | powercut: notices written |
+| 2026-12-13 | `b080c58` | stories shared / Instagram pause |
+| 2026-12-13 | `464f16e` | stories shared / Instagram pause |
+| 2026-12-13 | `dd77b67` | powercut: daily report |
+| 2026-12-13 | `07b56c4` | powercut: notices written |
+| 2026-12-13 | `15faf11` | stories shared / Instagram pause |
+| 2026-12-13 | `091fe86` | stories shared / Instagram pause |
+| 2026-12-13 | `451d212` | autofix: corrected held news |
+| 2026-12-13 | `0e97c7b` | facebook RN-737 |
+| 2026-12-13 | `b865582` | posted RN-737 |
+| 2026-12-13 | `9563dcb` | stories shared / Instagram pause |
+| 2026-12-13 | `d63c9f6` | stories shared / Instagram pause |
+| 2026-12-13 | `9cfcb72` | facebook RN-736 |
+| 2026-12-13 | `358a280` | posted RN-736 |
 <!-- recent-changes:end -->
