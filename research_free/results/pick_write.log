@@ -1,4 +1,4 @@
-writing [N]: ஸ்டாரை சரிசெய்த போது தவறி விழுந்த முதியவர் பலி
+writing [N]: ஆந்திரா டு ஈரோடு; விற்பனைக்காக பார்சலில் கடத்தி வரப்பட்ட 15 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -6,17 +6,6 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-writing [N]: பிளீச்சிங் வாட்டரை குடித்த சிறுவன்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -29,103 +18,138 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20125 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20125 tokens, model takes 4096 - not sent
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20901 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20901 tokens, model takes 4096 - not sent
+writing [N]: புனித அமல அன்னை ஆலய தேர்திருவிழா
+writing [N]: கூடுதல் வகுப்பறை அரசு பள்ளியில் திறப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20099 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20099 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the incident happened on December 12 (டிசம்பர் 12ஆம் தேதி), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to publication; no date is given in the article, so this date is an invented detail.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the incident happened on December 12 (டிசம்பர் 12ஆம் தேதி), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to publication; no date is given in the article, so this date is an invented detail.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script leaves out the headline's key number(s) 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 1 line 1 is cut off mid-phrase ('ப்பு மாணவன் தன்வந்த்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase (' வகுப்பு மாணவன் தன்வந்த்') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'கிருஷ்ணம்பாளையம்', e.g. 'கிருஷ்ணம்பாளையம்: ...' or 'கிருஷ்ணம்பாளையம்-இல் ...' - viewers share news of their own area
+  slides must have 3 or 4 items
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article gives the dates only as the 6th, 11th, 12th and 'yesterday' (the festival day), with no month or year; the draft adds 'டிசம்பர்' (December) to every date and fixes the festival day as 13 December, which is not stated in the article.
+  The reel_script and slides_spec state that the church festival chariot procession was on 13 December, but the article says only that the festival took place 'நேற்று' (yesterday) relative to publication, so the exact date is an invented detail.
+  The article says the flag-hoisting (கொடியிறக்க) event will take place 'இன்று' (today) with a Mass led by Fr. Jan Bosco, but the draft states it as 14 December, an invented date.
+  The caption says 'நேற்று (டிசம்பர் 13)' and the reel_script says the festival was on 13 December, which conflicts with the article's relative timing and mixes a stated date with an assumed one.
+  The article says the procession went through 'கடைவீதி' and the route included ப.செ.பார்க and ஸ்டேட் வங்கி ரோடு; the reel_script omits ப.செ.பார்க and ஸ்டேட் வங்கி ரோடு from the route, which is a missing detail, though minor.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article gives the dates only as the 6th, 11th, 12th and 'yesterday' (the festival day), with no month or year; the draft adds 'டிசம்பர்' (December) to every date and fixes the festival day as 13 December, which is not stated in the article.
+  fact-check: The reel_script and slides_spec state that the church festival chariot procession was on 13 December, but the article says only that the festival took place 'நேற்று' (yesterday) relative to publication, so the exact date is an invented detail.
+  fact-check: The article says the flag-hoisting (கொடியிறக்க) event will take place 'இன்று' (today) with a Mass led by Fr. Jan Bosco, but the draft states it as 14 December, an invented date.
+  fact-check: The caption says 'நேற்று (டிசம்பர் 13)' and the reel_script says the festival was on 13 December, which conflicts with the article's relative timing and mixes a stated date with an assumed one.
+  fact-check: The article says the procession went through 'கடைவீதி' and the route included ப.செ.பார்க and ஸ்டேட் வங்கி ரோடு; the reel_script omits ப.செ.பார்க and ஸ்டேட் வங்கி ரோடு from the route, which is a missing detail, though minor.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  reel_script leaves out the headline's key number(s) 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 109 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 750000
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('இதனைத் தொடர்ந்து மூன்று பேர் மீதும் வழக்குப் பதிவு செய்து கை'); 50 ('இதனைத் தொடர்ந்து மூன்று பேர் மீதும் வழக்குப் பதிவு செய்து கை')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2751 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2751 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கொடுமுடி அரசு பள்ளியில் ரூ.60 லட்சத்தில் கூடுதல் வகுப்பறைகள் திறப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 121 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 1 line 2 is cut off mid-phrase ('ப்பு மாணவன் தன்வந்த்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase (' வகுப்பு மாணவன் தன்வந்த்') - rewrite so it does not happen again
+  numbers not found in the article: 750000
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('இதனைத் தொடர்ந்து மூன்று பேர் மீதும் வழக்குப் பதிவு செய்து கை'); 50 ('இதனைத் தொடர்ந்து மூன்று பேர் மீதும் வழக்குப் பதிவு செய்து கை')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3101 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3101 tokens, model takes 4096 - not sent
-viral: voice send line, caption - ஈரோடு: பிளீச்சிங் வாட்டரை குடிநீர் என நினைத்து குடித்த சிறுவன்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3217 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3217 tokens, model takes 4096 - not sent
+viral: caption - ஆந்திராவில் இருந்து ஈரோட்டுக்கு பார்சலில் கடத்திய 15 கிலோ கஞ்சா பறிமுதல்: மூவர் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says the incident happened 'in the Moolapalayam area of the house' (வீட்டின் மூலப்பாளையம் பகுதியில்), which is an invented/garbled location detail; the article only says he was from Moolapalayam Maruthi Nagar
-  The date 'டிசம்பர் 12' is not stated in the article; the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to an unstated publication date, so the date is an invented claim
-  The caption states the date as 'டிசம்பர் 12, 2026 (சனிக்கிழமை)' with a weekday, which is not in the article and is an invented detail
-  The caption's '🗓️ நாள்' line and slides 'டிசம்பர் 12 மதியம் நடந்த சம்பவம்' repeat the unsupported December 12 date
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says the incident happened 'in the Moolapalayam area of the house' (வீட்டின் மூலப்பாளையம் பகுதியில்), which is an invented/garbled location detail; the article only says he was from Moolapalayam Maruthi Nagar
-  fact-check: The date 'டிசம்பர் 12' is not stated in the article; the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to an unstated publication date, so the date is an invented claim
-  fact-check: The caption states the date as 'டிசம்பர் 12, 2026 (சனிக்கிழமை)' with a weekday, which is not in the article and is an invented detail
-  fact-check: The caption's '🗓️ நாள்' line and slides 'டிசம்பர் 12 மதியம் நடந்த சம்பவம்' repeat the unsupported December 12 date
-hl1 shortened at a natural break: 'ஈரோட்டில் ஸ்டார் சரிசெய்தபோது முதியவர் பலி' -> 'ஈரோட்டில் ஸ்டார் முதியவர் பலி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
-viral: caption - ஈரோடு மூலப்பாளையத்தில் ஸ்டார் சரிசெய்தபோது தவறி விழுந்த முதியவர் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Erode: 8-year-old boy drinks bleaching w'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2336","first":"RN-758"}
+images made: 1 for 'Additional classrooms worth Rs.60 lakh o'
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0036","first":"RN-760"}
 posting job started at once
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Reel script states the festival started on December 6 and the chariot festival was on December 13; the article gives only day numbers (6th, 'yesterday') without a month or year, so the month is an invented detail.
+  Reel script and slides say the chariot procession took place on December 13, and the next-day Mass/flag-lowering is on December 14; these exact dates are not stated in the article, which only says 'நேற்று' and 'இன்று' relative to the article date.
+  Reel script omits the Bishop Thomas Aquinas leading the Mass as the festival's main event context only partially, and the caption's Mass attribution is fine, but the reel script says the procession began and returned to the church while omitting the route, which is acceptable; however the caption attributes the 13th-date procession start time as fact not in the article.
+  Caption states the night vow-chariot procession occurred on December 11 and the church-circling chariot procession on December 12; the article gives these days as the 11th and 12th without a month, so the month is an invented detail.
+  Slide 'அடுத்து என்ன?' states 'ஈரோடு ப.செ.பார்க் அருகே ஆலயம்' which is a location detail not tied to the next event, and slide 'திருவிழா எப்போது?' places the church on 'ஸ்டேட் வங்கி சாலையில்' - consistent with article, but the caption omits the Tamil phrase for the procession route.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Reel script states the festival started on December 6 and the chariot festival was on December 13; the article gives only day numbers (6th, 'yesterday') without a month or year, so the month is an invented detail.
+  fact-check: Reel script and slides say the chariot procession took place on December 13, and the next-day Mass/flag-lowering is on December 14; these exact dates are not stated in the article, which only says 'நேற்று' and 'இன்று' relative to the article date.
+  fact-check: Reel script omits the Bishop Thomas Aquinas leading the Mass as the festival's main event context only partially, and the caption's Mass attribution is fine, but the reel script says the procession began and returned to the church while omitting the route, which is acceptable; however the caption attributes the 13th-date procession start time as fact not in the article.
+  fact-check: Caption states the night vow-chariot procession occurred on December 11 and the church-circling chariot procession on December 12; the article gives these days as the 11th and 12th without a month, so the month is an invented detail.
+  fact-check: Slide 'அடுத்து என்ன?' states 'ஈரோடு ப.செ.பார்க் அருகே ஆலயம்' which is a location detail not tied to the next event, and slide 'திருவிழா எப்போது?' places the church on 'ஸ்டேட் வங்கி சாலையில்' - consistent with article, but the caption omits the Tamil phrase for the procession route.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - ஈரோடு ஸ்டேட் வங்கி சாலை புனித அமல அன்னை ஆலய தேர்த்திருவிழா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Elderly man dies after falling while fix'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2336","first":"RN-759"}
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+images made: 2 for '15 kg ganja smuggled by parcel from Andh'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0036","first":"RN-761"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-dies-after-falling-while-fixing-star/4402995
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-boy-who-drank-the-bleaching-water/4402993
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Erode; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/st-amala-mother-temple-election-festival/4403009
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/additional-classroom-opened-in-government-school/4403013
+manual link added: https://www.vikatan.com/crime/erode-police-seized-15-kg-ganja-3-arrested
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.vikatan.com/crime/erode-police-seized-15-kg-ganj
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+NOT filed (N) புனித அமல அன்னை ஆலய தேர்திருவிழா: stale: announcement of a coming event, but its day (14 Dec) has passed
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 79 min
+filed: 2 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 2
