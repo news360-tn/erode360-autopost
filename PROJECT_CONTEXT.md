@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-14 | `750126d` | Rasipalan: built from 02:20, published every morning at 5:00 AM IST |
+| 2026-12-14 | `f20a249` | stories shared / Instagram pause |
+| 2026-12-14 | `82b781b` | stories shared / Instagram pause |
 | 2026-12-14 | `bc348ea` | Power-cut e-mails: true skip reasons, MyEB short town names, clean Dinamalar text, whole brackets in headlines |
 | 2026-12-14 | `1c38ec0` | stories shared / Instagram pause |
 | 2026-12-14 | `b9affb0` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `bedcff0` | stories shared / Instagram pause |
 | 2026-12-14 | `fc5677d` | powercut: notices written |
 | 2026-12-14 | `97b1395` | stories shared / Instagram pause |
-| 2026-12-14 | `c3a7eaf` | stories shared / Instagram pause |
-| 2026-12-14 | `9cf3111` | stories shared / Instagram pause |
-| 2026-12-14 | `893827c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
