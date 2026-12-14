@@ -78,7 +78,8 @@
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-14T12:36:47.566017+05:30"
+   "picked_at": "2026-12-14T12:36:47.566017+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
   },
   "C0ba77ad": {
    "id": "C0ba77ad",
@@ -92,7 +93,8 @@
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-14T12:36:47.566019+05:30"
+   "picked_at": "2026-12-14T12:36:47.566019+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce "
   },
   "Cb4c08e2": {
    "id": "Cb4c08e2",
@@ -106,7 +108,8 @@
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-14T12:36:47.566021+05:30"
+   "picked_at": "2026-12-14T12:36:47.566021+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce "
   },
   "C089f75c": {
    "id": "C089f75c",
@@ -1137,7 +1140,12 @@
     "C0ba77ad",
     "C5b32438",
     "Cb4c08e2"
-   ]
+   ],
+   "refused": {
+    "Cb4c08e2": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce ",
+    "C0ba77ad": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce ",
+    "C5b32438": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
+   }
   }
  },
  "retry": {},
