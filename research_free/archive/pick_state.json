@@ -1,5 +1,5 @@
 {
- "last_end": "2026-12-14T08:33:54.070620+05:30",
+ "last_end": "2026-12-14T12:34:18.282166+05:30",
  "pool": {
   "C6919faf": {
    "id": "C6919faf",
@@ -77,8 +77,7 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "picked_at": "2026-12-14T08:35:40.026846+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
+   "writer_retries": 1
   },
   "C0ba77ad": {
    "id": "C0ba77ad",
@@ -91,8 +90,7 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "picked_at": "2026-12-14T08:35:40.026852+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
+   "writer_retries": 1
   },
   "Cb4c08e2": {
    "id": "Cb4c08e2",
@@ -105,8 +103,7 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "picked_at": "2026-12-14T08:35:40.026856+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce "
+   "writer_retries": 1
   },
   "C089f75c": {
    "id": "C089f75c",
@@ -275,33 +272,21 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30"
+  },
+  "C067af0d": {
+   "id": "C067af0d",
+   "url": "https://www.vikatan.com/crime/erode-police-seized-15-kg-ganja-3-arrested",
+   "title": "ஆந்திரா டு ஈரோடு; விற்பனைக்காக பார்சலில் கடத்தி வரப்பட்ட 15 கிலோ கஞ்சா... சிக்கியது எப்படி?",
+   "summary": "ஆந்திராவில் இருந்து ஈரோடு மாவட்டத்திற்கு பெரிய அளவில் கஞ்சா கடத்தப்படுவதாக ஈரோடு மாவட்ட மதுவிலக்கு போலீஸாருக்கு நேற்று முன்தினம் ரகசிய தகவல் கிடைத்திருக்கிறது.",
+   "source": "விகடன்",
+   "published": "2026-12-14T04:02:41Z",
+   "category": "குற்றம்",
+   "score": 5.0,
+   "power_cut": false,
+   "listed_at": "2026-12-14T12:34:18.282166+05:30"
   }
  },
  "rounds": {
-  "2026-12-12_06": {
-   "window": [
-    "2026-12-12T05:20:17.783119+05:30",
-    "2026-12-12T06:35:40.001488+05:30"
-   ],
-   "ids": [
-    "C25d846a",
-    "C54043ca"
-   ],
-   "sent": false,
-   "deadline": "2026-12-12T07:35:40.001488+05:30",
-   "decided": {
-    "how": "automatic: top 3 of 2 by insights",
-    "ids": [
-     "C25d846a",
-     "C54043ca"
-    ],
-    "at": "2026-12-12T06:37:39.629365+05:30"
-   },
-   "written": [
-    "C25d846a",
-    "C54043ca"
-   ]
-  },
   "2026-12-12_08": {
    "window": [
     "2026-12-12T06:35:40.001488+05:30",
@@ -1104,72 +1089,44 @@
     "C0ba77ad": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":",
     "C5b32438": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
    }
+  },
+  "2026-12-14_12": {
+   "window": [
+    "2026-12-14T08:33:54.070620+05:30",
+    "2026-12-14T12:34:18.282166+05:30"
+   ],
+   "ids": [
+    "C067af0d",
+    "C5b32438",
+    "C0ba77ad",
+    "Cb4c08e2",
+    "C089f75c",
+    "C649b373",
+    "C76ee8c0",
+    "C910c91c",
+    "C22bde2d",
+    "Cc7854a0",
+    "C40fa481",
+    "C856fca0",
+    "Cef470b6",
+    "Ce2493ab",
+    "Cd14505a",
+    "C970987a",
+    "Cfef2e52",
+    "Ca7a35a7",
+    "C5d449f1",
+    "C4747fc6",
+    "C431b138",
+    "C6919faf"
+   ],
+   "sent": false,
+   "deadline": "2026-12-14T13:34:18.282166+05:30",
+   "decided": null,
+   "written": []
   }
  },
  "retry": {},
  "seen": {
-  "G49975458ce": "2026-12-11T22:28 D",
-  "G36caf13501": "2026-12-11T22:28 D",
-  "G8c22d8a351": "2026-12-11T22:28 D",
-  "Gde3e31c5f6": "2026-12-11T22:28 D",
-  "Gea87d4d96a": "2026-12-11T22:28 D",
-  "Ga82dc3a5af": "2026-12-11T22:28 D",
-  "G7dd0c88e67": "2026-12-11T22:28 D",
-  "G6ba5408cb2": "2026-12-11T22:28 D",
-  "Gfa23618d24": "2026-12-11T22:28 D",
-  "Gd132487892": "2026-12-11T22:28 D",
-  "G13b91a27d1": "2026-12-11T22:28 D",
-  "G0cbf5737c4": "2026-12-11T22:28 D",
-  "G3ce6849256": "2026-12-11T22:28 D",
-  "Gf362062a87": "2026-12-11T22:28 D",
-  "Gf7b0085900": "2026-12-11T22:28 D",
-  "G6bd470e658": "2026-12-11T22:28 D",
-  "G4d9d9af582": "2026-12-11T22:28 D",
-  "G79611708e0": "2026-12-11T22:28 D",
-  "C8c56418": "2026-12-11T22:28 already posted",
-  "C91e604a": "2026-12-11T22:28 published before this window",
-  "C55e44d8": "2026-12-11T22:28 not Erode district",
-  "C1f1a2dc": "2026-12-11T22:28 already posted",
-  "Cebbe4d2": "2026-12-11T22:28 not Erode district",
-  "C6be361b": "2026-12-11T22:28 not Erode district",
-  "Ca669323": "2026-12-11T22:28 not Erode district",
-  "Caaf58ce": "2026-12-11T22:28 not Erode district",
-  "Cce5b813": "2026-12-11T22:28 not Erode district",
-  "C637e5ef": "2026-12-11T22:28 not Erode district",
-  "Cabc5f20": "2026-12-11T22:28 not Erode district",
-  "Cb2421f8": "2026-12-11T22:28 not Erode district",
-  "C21c5243": "2026-12-11T22:28 not Erode district",
-  "Cc9a9dba": "2026-12-11T22:28 not Erode district",
-  "Cb38ab1e": "2026-12-11T22:28 not Erode district",
-  "C6652a09": "2026-12-11T22:28 not Erode district",
-  "C8e1335d": "2026-12-11T22:28 not Erode district",
-  "C34366bf": "2026-12-11T22:28 not Erode district",
-  "G59b944fd76": "2026-12-12T00:34 D",
-  "Gfeb2ed58c7": "2026-12-12T00:34 D",
-  "G224de4f65f": "2026-12-12T00:34 D",
-  "G9a0f151188": "2026-12-12T00:34 D",
-  "G33b1cc70b8": "2026-12-12T00:34 D",
-  "G8e3bfc4ce5": "2026-12-12T00:34 D",
-  "G8af35cafd7": "2026-12-12T00:34 D",
-  "G6f08ed1efa": "2026-12-12T00:34 D",
-  "G6688fc9699": "2026-12-12T00:34 D",
-  "G5e919cb69a": "2026-12-12T00:34 D",
-  "Gada163ae8b": "2026-12-12T00:34 D",
-  "Gf58815d2ec": "2026-12-12T00:34 D",
-  "G82365a4cef": "2026-12-12T00:34 D",
-  "G0c36db7ca9": "2026-12-12T00:34 D",
-  "Gd384ccdb7a": "2026-12-12T00:34 D",
-  "Gc4fd4ff0cc": "2026-12-12T00:34 D",
-  "C0fecdee": "2026-12-12T00:34 already posted",
-  "C7851583": "2026-12-12T00:34 not Erode district",
-  "Cd061998": "2026-12-12T00:34 not Erode district",
-  "Ceaf43d7": "2026-12-12T00:34 not Tamil",
-  "C3df8656": "2026-12-12T00:34 not Erode district",
-  "C66f6192": "2026-12-12T00:34 not Erode district",
-  "Cfa08b36": "2026-12-12T00:34 not Erode district",
-  "Cfd1d8fe": "2026-12-12T00:34 not Erode district",
-  "Cea80d60": "2026-12-12T00:34 not Erode district",
-  "Cdd208d2": "2026-12-12T00:34 not Erode district",
   "Gb1ef4f1048": "2026-12-12T02:34 D",
   "G765c974538": "2026-12-12T02:34 D",
   "G738f0c6496": "2026-12-12T02:34 D",
@@ -2286,6 +2243,66 @@
   "Cf523c13": "2026-12-14T08:33 not Erode district",
   "Ccde3520": "2026-12-14T08:33 not Erode district",
   "C4714cbd": "2026-12-14T08:33 not Erode district",
-  "C23cda97": "2026-12-14T08:33 not Erode district"
+  "C23cda97": "2026-12-14T08:33 not Erode district",
+  "G732663c9ef": "2026-12-14T12:34 D",
+  "G12ca9f06a1": "2026-12-14T12:34 D",
+  "Gbe1a742fcd": "2026-12-14T12:34 D",
+  "Gd463b9c21f": "2026-12-14T12:34 D",
+  "G0c3a4fdd3f": "2026-12-14T12:34 D",
+  "Ga80e4da54b": "2026-12-14T12:34 D",
+  "Gcee8522bd7": "2026-12-14T12:34 D",
+  "G70b828d69e": "2026-12-14T12:34 D",
+  "G797b9b1c77": "2026-12-14T12:34 D",
+  "G6604c7b860": "2026-12-14T12:34 D",
+  "Ge712a801de": "2026-12-14T12:34 D",
+  "G060c1d7691": "2026-12-14T12:34 D",
+  "G47d9e2d493": "2026-12-14T12:34 D",
+  "G726fd2af2d": "2026-12-14T12:34 D",
+  "Gda4766ab59": "2026-12-14T12:34 D",
+  "Gb5f20d2bb1": "2026-12-14T12:34 D",
+  "Gd3a4a718ab": "2026-12-14T12:34 D",
+  "G69ef2b668c": "2026-12-14T12:34 D",
+  "Gdd79ed3515": "2026-12-14T12:34 D",
+  "G545b69988b": "2026-12-14T12:34 D",
+  "Ga7974203d1": "2026-12-14T12:34 D",
+  "G673e538eca": "2026-12-14T12:34 D",
+  "G8b79f51bba": "2026-12-14T12:34 D",
+  "G2391570ea8": "2026-12-14T12:34 D",
+  "Gffa27f4f8e": "2026-12-14T12:34 D",
+  "Gcba9ba09b3": "2026-12-14T12:34 D",
+  "Gb197db73c9": "2026-12-14T12:34 D",
+  "G45e5cdff41": "2026-12-14T12:34 D",
+  "G7aaf806ce1": "2026-12-14T12:34 D",
+  "G9ec02b8966": "2026-12-14T12:34 D",
+  "G8b3cc435bb": "2026-12-14T12:34 D",
+  "G657f02753f": "2026-12-14T12:34 D",
+  "G66ba7a7d3d": "2026-12-14T12:34 D",
+  "G3a4f896fd0": "2026-12-14T12:34 D",
+  "G3b95c3f546": "2026-12-14T12:34 D",
+  "Gcd306e175e": "2026-12-14T12:34 D",
+  "G35c75f1072": "2026-12-14T12:34 D",
+  "Ceb8d4d6": "2026-12-14T12:34 already posted",
+  "C35eb51f": "2026-12-14T12:34 already posted",
+  "C91e604a": "2026-12-14T12:34 published before this window",
+  "C6adc8b6": "2026-12-14T12:34 already posted",
+  "Cec74990": "2026-12-14T12:34 already posted",
+  "C46bd710": "2026-12-14T12:34 already listed in an earlier round",
+  "C884915e": "2026-12-14T12:34 only a headline",
+  "C7c4ef05": "2026-12-14T12:34 not Erode district",
+  "C84197dd": "2026-12-14T12:34 only a headline",
+  "C4d0985b": "2026-12-14T12:34 only a headline",
+  "C7c6cecb": "2026-12-14T12:34 not Erode district",
+  "C82c2f68": "2026-12-14T12:34 not Erode district",
+  "Cec0572a": "2026-12-14T12:34 not Erode district",
+  "Ceeffd29": "2026-12-14T12:34 not Erode district",
+  "C33a446f": "2026-12-14T12:34 not Erode district",
+  "C4d9e10d": "2026-12-14T12:34 not Erode district",
+  "C2a75f89": "2026-12-14T12:34 not Erode district",
+  "C2e41e16": "2026-12-14T12:34 not Erode district",
+  "C152c467": "2026-12-14T12:34 not Erode district",
+  "Cfb28b3f": "2026-12-14T12:34 not Erode district",
+  "C683df41": "2026-12-14T12:34 not Erode district",
+  "C64f24d3": "2026-12-14T12:34 not Erode district",
+  "Ce0aae90": "2026-12-14T12:34 not Erode district"
  }
 }
