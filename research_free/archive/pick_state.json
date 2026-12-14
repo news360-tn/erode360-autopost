@@ -77,7 +77,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-14T12:36:47.566017+05:30"
   },
   "C0ba77ad": {
    "id": "C0ba77ad",
@@ -90,7 +91,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-14T12:36:47.566019+05:30"
   },
   "Cb4c08e2": {
    "id": "Cb4c08e2",
@@ -103,7 +105,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:42:17.554371+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-14T12:36:47.566021+05:30"
   },
   "C089f75c": {
    "id": "C089f75c",
@@ -1121,8 +1124,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-14T13:34:18.282166+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 22 by insights",
+    "ids": [
+     "C5b32438",
+     "C0ba77ad",
+     "Cb4c08e2"
+    ],
+    "at": "2026-12-14T12:36:47.566003+05:30"
+   },
+   "written": [
+    "C0ba77ad",
+    "C5b32438",
+    "Cb4c08e2"
+   ]
   }
  },
  "retry": {},
