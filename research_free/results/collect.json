@@ -3,201 +3,184 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.maalaimalar.com/news/tamilnadu/water-levels-in-the-dams-of-erode-district",
-  "manual link added: https://www.maalaimalar.com/news/tamilnadu/wild-boars-enter-maize-field-and-wreak-havoc",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-dies-after-falling-while-fixing-star/4402995",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-boy-who-drank-the-bleaching-water/4402993",
   "candidate filter: collected=2",
   "to write: 2 Erode district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
   "candidates waiting: 2 Erode; time left 79 min",
-  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/wild-boars-enter-",
-  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/water-levels-in-t",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
   "filed: 2 Erode district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~19688 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20125 tokens, model takes 4096 - not sent",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3367 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3082 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3101 tokens, model takes 4096 - not sent",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20237 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3606 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4056 tokens, model takes 4096 - not sent",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2760 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5"
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "திங்களூர் அருகே மக்காச்சோள தோட்டத்தில் காட்டுப்பன்றிகள் அட்டகாசம்",
-   "english_headline": "Wild boars raid maize field in Sujilkarai village near Thingalur, Thalavadi, Erode district",
-   "category": "Weather & Agriculture",
-   "location": "Sujilkarai village, Thingalur panchayat, Thalavadi, Erode district",
+   "tamil_headline": "ஈரோடு: பிளீச்சிங் வாட்டரை குடிநீர் என நினைத்து குடித்த சிறுவன்",
+   "english_headline": "Erode: 8-year-old boy drinks bleaching water thinking it was drinking water, taken to Erode Government Hospital",
+   "category": "Health",
+   "location": "Krishnampalayam, Karungalpalayam, Erode city, Erode district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சுகாதார எச்சரிக்கை",
+    "loc": "கிருஷ்ணம்பாளையம், ஈரோடு",
+    "hl1": "பிளீச்சிங் வாட்டரை குடித்த சிறுவன்",
+    "hl2": "8 வயது மாணவன், அரசு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "ஈரோடு, கிருஷ்ணம்பாளையத்தில் 8 வயது மாணவன் குடித்தான்",
+       "பாத்ரூம் சுத்தம் செய்த <b>பிளீச்சிங் வாட்டரை</b> குடிநீர்",
+       "தொண்டையில் எரிச்சல் ஏற்பட்டதால் துப்பிவிட்டான்"
+      ]
+     },
+     {
+      "title": "எப்படி நடந்தது?",
+      "lines": [
+       "தாத்தா வீட்டில் பாட்டிலில் மீதி வைக்கப்பட்டிருந்தது",
+       "எரிச்சல் தொடர்ந்ததால் பெற்றோரிடம் தெரிவித்தான்",
+       "பெற்றோர் ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு சென்றனர்"
+      ]
+     },
+     {
+      "title": "எச்சரிக்கை",
+      "lines": [
+       "ரசாயனங்களை பாட்டிலில் மாற்றி வைக்க வேண்டாம்",
+       "குடிநீர் பாட்டில்கள் அருகில் சுத்தம் பொருட்களை வைக்காதீர்கள்",
+       "குழந்தைகள் எட்டாத இடத்தில் ரசாயனங்களை வையுங்கள்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஈரோடு கிருஷ்ணம்பாளையத்தில் 8 வயது மாணவன் பிளீச்சிங் வாட்டரை குடித்தான். டிசம்பர் 12ஆம் தேதி தாத்தா வீட்டுக்குச் சென்றிருந்த சிறுவன் இந்தச் சம்பவத்தில் சிக்கினான். பாத்ரூமை சுத்தம் செய்த பிளீச்சிங் வாட்டர் பாட்டிலில் மீதி வைக்கப்பட்டிருந்தது. அதைக் குடிநீர் என நினைத்து அவன் குடித்தான். தொண்டையில் இறங்கும்போதே எரிச்சல் ஏற்பட்டதால் உடனே துப்பிவிட்டான். எரிச்சல் தொடர்ந்ததால் பெற்றோரிடம் தெரிவித்தான். பெற்றோர் அவனை ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு சென்றனர். அங்கு சிகிச்சை அளிக்கப்பட்டது. அந்தப் பகுதியில் வசிக்கும் உங்கள் உறவினர்களுக்கு இதை அனுப்புங்கள். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஈரோடு: பிளீச்சிங் வாட்டரை குடிநீர் என நினைத்து குடித்த 8 வயது மாணவன்\n📍 இடம்: கிருஷ்ணம்பாளையம், கருங்கல்பாளையம், ஈரோடு\n🗓️ நாள்: டிசம்பர் 12, 2026\n💡 ரசாயனப் பொருட்களை குடிநீர் பாட்டில்களில் மாற்றி வைக்க வேண்டாம்; குழந்தைகள் எட்டாத இடத்தில் வையுங்கள்.\n📢 அந்தப் பகுதியில் வசிக்கும் உங்கள் உறவினர்களுக்கு இதை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nஈரோடு கருங்கல்பாளையம் கிருஷ்ணம்பாளையத்தைச் சேர்ந்த 8 வயது மூன்றாம் வகுப்பு மாணவன் தன்வந்த், தனது தாத்தா வீட்டுக்குச் சென்றிருந்தபோது பிளீச்சிங் வாட்டரை குடித்தான். பாத்ரூமை சுத்தம் செய்த பிளீச்சிங் வாட்டர் பாட்டிலில் மீதி வைக்கப்பட்டிருந்தது. அதைக் குடிநீர் என நினைத்து குடித்துள்ளான். தொண்டையில் இறங்கும்போதே எரிச்சல் ஏற்பட்டதால் துப்பிவிட்டான். எரிச்சல் தொடர்ந்ததால் பெற்றோரிடம் தெரிவித்தான். பெற்றோர் ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு சென்றனர். அங்கு சிகிச்சை அளிக்கப்பட்டது.\n\n👶 குடும்பம்: பெற்றோர் உடனிருந்து மருத்துவமனைக்கு அழைத்துச் சென்றனர்\nErode boy drinks bleaching water by mistake | Erode news\n📍 கிருஷ்ணம்பாளையம், ஈரோடு | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Erode #ErodeNews #ஈரோடு",
+   "prompts": "A small boy in a school uniform stands in a bathroom of a traditional Tamil Nadu house in Krishnampalayam, Karungalpalayam, Erode city, where his grandfather's family lives. He is 8 years old and seen from behind, holding a steel tumbler near the bathroom wall. Behind him, an adult with a towel is standing at the door, slightly out of focus. On the floor, a bucket and a scrubbing brush lie beside the tiled wall. Daylight enters through a small window, showing the cement floor, the water tap, and a bathroom with plain tiles. The camera is at eye level, 35 mm, showing the room and the people's posture, calm but concerned in tone. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a plastic bleaching water bottle standing on a cement bathroom ledge beside a steel tumbler, with a scrubbing brush and a bucket in the background. Water droplets are on the tiles and the bottle's cap is off. Daylight from a window lights the scene softly. Seen at slightly high angle, 35 mm, focusing on the bottle and tumbler, with the blurred figure of an adult's legs in the far background. No text or labels visible on the bottle. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-boy-who-drank-the-bleaching-water/4402993",
+   "published": "2026-12-14T06:13:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கிருஷ்ணம்பாளையம்', e.g. 'கிருஷ்ணம்பாளையம்: ...' or 'கிருஷ்ணம்பாளையம்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/ae3e170b579a4476.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/fbf0d3fb2f0a849b.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "ஈரோடு மூலப்பாளையத்தில் ஸ்டார் சரிசெய்தபோது தவறி விழுந்த முதியவர் பலி",
+   "english_headline": "Elderly man dies after falling while fixing Christmas star in Erode's Moolapalayam",
+   "category": "Crime & Safety",
+   "location": "Moolapalayam, Erode city, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "விவசாயம்",
-    "loc": "சுஜில்கரை, திங்களூர்",
-    "hl1": "திங்களூர் காட்டுப்பன்றிகள் அட்டகாசம்",
-    "hl2": "10-க்கும் மேற்பட்ட பன்றிகள்",
+    "cat": "விபத்து",
+    "loc": "மூலப்பாளையம், ஈரோடு",
+    "hl1": "ஈரோட்டில் ஸ்டார் முதியவர் பலி",
+    "hl2": "இரண்டாவது மாடியில் இருந்து",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "சுஜில்கரை கிராமத்தில் நேற்று இரவு சம்பவம்",
-       "10-க்கும் மேற்பட்ட <b>காட்டுப்பன்றிகள்</b> தோட்டத்துக்குள் புகுந்தன",
-       "மக்காச்சோள பயிர்களை முறித்தும் தின்றும் சேதம்"
+       "ஈரோடு மூலப்பாளையம் மாருதி நகரில் சம்பவம்",
+       "வீட்டின் இரண்டாவது மாடியில் தொங்கிய கிறிஸ்துமஸ் ஸ்டார் லைட்",
+       "சேர் மீது ஏறி நின்று சரி செய்தபோது கீழே விழுந்தார்"
       ]
      },
      {
-      "title": "யாருடைய தோட்டம்?",
+      "title": "காயம், மரணம்",
       "lines": [
-       "கெம்பயன் (65 வயது) என்பவரின் மக்காச்சோள தோட்டம்",
-       "தாளவாடி பகுதியில் மானாவாரிப் பயிர்கள் சாகுபடி"
+       "கீழ் தளத்தில் விழுந்ததில் தலையில் <b>பலத்த காயம்</b>",
+       "ஈரோடு அரசு மருத்துவமனைக்கு கொண்டு செல்லும் வழியில்",
+       "உயிரிழந்தவர் 73 வயது ஆரோக்கிய ஞான ஒளிதாஸ்"
       ]
      },
      {
-      "title": "விவசாயிகள்",
+      "title": "போலீஸ் விசாரணை",
       "lines": [
-       "சேதமடைந்த பயிர்களுக்கு உரிய நஷ்டஈடு வேண்டும்",
-       "பன்றிகள் நிலங்களுக்குள் நுழைவதைத் தடுக்க வேண்டும்",
-       "இதற்கு வனத்துறை நடவடிக்கை எடுக்க வேண்டும்"
+       "ஈரோடு தாலுகா போலீசார் விசாரித்து வருகின்றனர்",
+       "உயரமான இடத்தில் வேலை செய்யும்போது பாதுகாப்பாக இருங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "திங்களூர் அருகே சுஜில்கரை கிராமத்தில் காட்டுப்பன்றிகள் மக்காச்சோள தோட்டத்தில் புகுந்து அட்டகாசம் செய்துள்ளன. நேற்று இரவு பத்துக்கும் மேற்பட்ட காட்டுப்பன்றிகள் கெம்பயன் என்பவருக்குச் சொந்தமான மக்காச்சோள தோட்டத்திற்குள் நுழைந்தன. பன்றிகள் மக்காச்சோளப் பயிர்களை முறித்தும் தின்றும் சேதப்படுத்தின. தாளவாடி பகுதியில் தற்போது மானாவாரிப் பயிர்களான மக்காச்சோளமும் ராகியும் சாகுபடி செய்யப்பட்டுள்ளன. இதனால் விவசாயிகள் கவலை அடைந்துள்ளனர். சேதமடைந்த பயிர்களுக்கு வனத்துறையினர் உரிய நஷ்டஈடு வழங்க வேண்டும் என விவசாயிகள் கோரிக்கை வைத்துள்ளனர். விவசாய நிலங்களில் காட்டுப்பன்றிகள் நுழைவதைத் தடுக்க வனத்துறையினர் நடவடிக்கை எடுக்க வேண்டும் என்றும் கேட்டுக்கொண்டுள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🐗 திங்களூர் அருகே மக்காச்சோள தோட்டத்தில் காட்டுப்பன்றிகள் அட்டகாசம்\n\n📰 முழு விவரம்:\nதிங்களூர் ஊராட்சிக்குட்பட்ட சுஜில்கரை கிராமத்தில் நேற்று இரவு, 10-க்கும் மேற்பட்ட காட்டுப்பன்றிகள் கெம்பயன் (65 வயது) என்பவருக்குச் சொந்தமான மக்காச்சோள தோட்டத்திற்குள் புகுந்தன. பன்றிகள் பயிர்களை முறித்தும் தின்றும் சேதப்படுத்தின.\n🌾 தாளவாடி பகுதியில் தற்போது மானாவாரிப் பயிர்களான மக்காச்சோளமும் ராகியும் சாகுபடி செய்யப்பட்டுள்ளன.\n🙏 சேதமடைந்த பயிர்களுக்கு வனத்துறையினர் உரிய நஷ்டஈடு வழங்க வேண்டும் என விவசாயிகள் கோரிக்கை வைத்துள்ளனர்.\n🛡️ காட்டுப்பன்றிகள் விவசாய நிலங்களில் நுழைவதைத் தடுக்க வனத்துறையினர் நடவடிக்கை எடுக்க வேண்டும் என்றும் விவசாயிகள் கேட்டுக்கொண்டுள்ளனர்.\n\nWild boars raid maize field near Thingalur, Thalavadi | Erode news\n📍 சுஜில்கரை, திங்களூர், தாளவாடி | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Thalavadi #விவசாயம் #ErodeNews",
-   "prompts": "Early morning light spills over a rain-fed maize field at the edge of Sujilkarai village in Thalavadi, Erode district, where a group of more than ten wild boars has pushed into the crop during the night. Tall green maize stalks are snapped and flattened in patches, with broken cobs and churned, muddy soil lying across the rows. Two or three farmers stand at the field boundary, seen from behind and far away, one holding a stick, looking over the damage. Beyond the field, a low fence line and a dry-land ragi patch lead toward a dark forest edge with hills rising in the haze. The sky is pale and cool, the grass is wet with dew, and the wild boars are small dark shapes moving through the far rows. Taken at eye level with a 35 mm lens, wide enough to show the whole field, the forest edge and the village beyond. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the maize field in Sujilkarai village, Thalavadi, showing the damage left by a night raid of wild boars. Several broken maize stalks lie bent over the muddy earth, with torn green leaves and half-eaten cobs scattered between the rows, and hoof and snout marks dug into the soil. In the background, a farmer's bare feet and the edge of a cotton cloth are visible, seen from behind and slightly blurred. Early morning daylight comes in low and soft, casting long shadows across the wet ground. The camera sits low to the ground, roughly at stalk height, using a 35 mm lens to keep the destroyed crop sharp in the foreground and the field's dark forest edge softly visible behind. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.maalaimalar.com/news/tamilnadu/wild-boars-enter-maize-field-and-wreak-havoc",
-   "published": "2026-12-14T11:17:36Z",
+   "reel_script": "ஈரோடு மூலப்பாளையத்தில் ஸ்டார் சரிசெய்தபோது தவறி விழுந்த 73 வயது முதியவர் உயிரிழந்தார். ஈரோடு மூலப்பாளையம் மாருதி நகரைச் சேர்ந்த ஆரோக்கிய ஞான ஒளிதாஸ், டிசம்பர் 12ஆம் தேதி மதியம் வீட்டின் இரண்டாவது மாடியில் தொங்கவிடப்பட்டிருந்த கிறிஸ்துமஸ் ஸ்டாரில் விளக்கு எரியாததால், சேர் மீது ஏறி நின்று அதைச் சரிசெய்தார். அப்போது அவர் தவறி கீழ் தளத்தில் விழுந்தார். தலையில் பலத்த காயமடைந்த அவர், ஈரோடு அரசு மருத்துவமனைக்குக் கொண்டு செல்லப்பட்ட வழியிலேயே உயிரிழந்தார். இச்சம்பவம் குறித்து ஈரோடு தாலுகா போலீசார் விசாரணை நடத்தி வருகின்றனர். உயரமான இடங்களில் வேலை செய்யும்போது பாதுகாப்பாக இருங்கள். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஈரோடு மூலப்பாளையத்தில் ஸ்டார் சரிசெய்தபோது தவறி விழுந்த முதியவர் உயிரிழப்பு\n📍 இடம்: மூலப்பாளையம் மாருதி நகர், ஈரோடு\n👮 நடவடிக்கை: ஈரோடு தாலுகா போலீசார் விசாரித்து வருகின்றனர்.\nℹ️ மக்கள் கவனத்திற்கு: உயரமான இடங்களில் வேலை செய்யும்போது சேர், ஏணி போன்றவற்றில் நிற்பதில் கவனமாக இருங்கள்.\n\n📰 முழு விவரம்:\nஈரோடு மூலப்பாளையம் மாருதி நகரைச் சேர்ந்த 73 வயது ஆரோக்கிய ஞான ஒளிதாஸ், டிசம்பர் 12 மதியம் வீட்டின் இரண்டாவது மாடியில் தொங்கவிடப்பட்டிருந்த கிறிஸ்துமஸ் ஸ்டாரில் விளக்கு எரியாததால், சேர் மீது ஏறி நின்று அதைச் சரிசெய்தார்.\nஅப்போது அவர் தவறி கீழ் தளத்தில் விழுந்து தலையில் பலத்த காயமடைந்தார். ஈரோடு அரசு மருத்துவமனைக்குக் கொண்டு செல்லப்பட்ட நிலையில், வழியிலேயே உயிரிழந்தார்.\n\nErode elderly man dies after fall while fixing Christmas star | Erode news\n📍 மூலப்பாளையம், ஈரோடு | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Moolapalayam #ErodeNews #ஈரோடு",
+   "prompts": "A Christmas star hangs from the upper floor of a plain two-storey house on a quiet residential street in Moolapalayam, Erode, with a plastic chair set on the ground below it and a few family members standing at a distance from behind. Erode city houses with concrete walls, iron grilled windows and a narrow tiled lane fill the frame. A small green paint-peeled gate and a parked two-wheeler sit at the edge of the street. Afternoon daylight falls softly on the scene, with no sign of a visible person in danger. Taken at eye level, 35 mm lens, wide enough to show the whole house facade and the street, the mood calm and sombre. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an unlit Christmas star hanging by a thin cord from the balcony railing of a Tamil Nadu-style house in Erode, with a wooden chair placed on the ground nearby as a clue to the fall. The star's strings of small bulbs are dark, the cord slightly tangled. The concrete floor below shows a patch of dried dust and a few scattered plastic items. Soft afternoon light in Erode, a blurred background of the house's lower wall and an iron grill. Shot at a slightly high angle, 35 mm, with shallow depth of field so the star and chair are sharp and the surroundings soft. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-dies-after-falling-while-fixing-star/4402995",
+   "published": "2026-12-14T06:14:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/2e87a2664d5e39a6.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/855f5e09da333e08.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "பவானிசாகர் அணை நீர்மட்டம் 82.18 அடியாக உயர்வு; பாசனத்துக்கு 555 கன அடி நீர் திறப்பு",
-   "english_headline": "Bhavanisagar dam water level rises to 82.18 ft; 555 cusecs released for irrigation",
-   "category": "Weather & Agriculture",
-   "location": "Bhavanisagar, Erode district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Erode 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "அணை நீர்மட்டம்",
-    "loc": "பவானிசாகர்",
-    "hl1": "பவானிசாகர் அணை நீர்மட்டம் உயர்வு",
-    "hl2": "82.18 அடி; 555 கன அடி",
-    "slides": [
-     {
-      "title": "அணை நிலவரம்",
-      "lines": [
-       "பவானிசாகர் அணையின் நீர்மட்டம் <b>82.18 அடி</b>",
-       "அணைக்கு வினாடிக்கு <b>381 கன அடி</b> நீர்வரத்து",
-       "நீலகிரி மலைப் பகுதியில் பெய்த மழையால் வரத்து அதிகம்"
-      ]
-     },
-     {
-      "title": "பாசனத்துக்கு நீர்",
-      "lines": [
-       "பாசனத்துக்காக <b>555 கன அடி</b> நீர் திறப்பு",
-       "கீழ்பவானி வாய்க்காலுக்கு 5 கன அடி",
-       "காளிங்கராயன் வாய்க்காலுக்கு 500 கன அடி"
-      ]
-     },
-     {
-      "title": "குடிநீருக்கு நீர்",
-      "lines": [
-       "குடிநீருக்காக பவானி ஆற்றுக்கு 50 கன அடி நீர்",
-       "<b>2.47 லட்சம்</b> ஏக்கர் விளை நிலங்களுக்கு பாசன வசதி",
-       "ஈரோடு, கரூர், திருப்பூர் மாவட்டங்களுக்கு முக்கிய ஆதாரம்"
-      ]
-     },
-     {
-      "title": "மற்ற அணைகள்",
-      "lines": [
-       "குண்டேரி பள்ளம் அணை: <b>35.45 அடி</b>",
-       "பெரும்பள்ளம் அணை: <b>14.17 அடி</b>",
-       "வரட்டு பள்ளம் அணை: <b>19.69 அடி</b>"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "பவானிசாகர் அணையின் நீர்மட்டம் 82.18 அடியாக உயர்ந்துள்ளது. அணைக்கு வினாடிக்கு 381 கன அடி நீர் வந்து கொண்டிருக்கிறது. நீலகிரி மலைப் பகுதியில் சில நாட்களுக்கு முன்பு பெய்த பலத்த மழையால் பவானி ஆற்றில் நீர்வரத்து அதிகரித்தது. பாசனத்துக்காக 555 கன அடி நீர் திறந்து விடப்பட்டுள்ளது. கீழ்பவானி வாய்க்காலுக்கு 5 கன அடி, காளிங்கராயன் வாய்க்காலுக்கு 500 கன அடி நீர் திறக்கப்பட்டுள்ளது. குடிநீருக்காக பவானி ஆற்றுக்கு 50 கன அடி நீர் விடப்பட்டுள்ளது. மாவட்டத்தின் குண்டேரி பள்ளம், பெரும்பள்ளம், வரட்டு பள்ளம் அணைகளிலும் நீர்மட்டம் உயர்ந்து வருகிறது. விவசாயிகளும் பொதுமக்களும் மகிழ்ச்சி அடைந்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌊 பவானிசாகர் அணை நீர்மட்டம் 82.18 அடியாக உயர்வு\n\n📰 முழு விவரம்:\nபவானிசாகர் அணையின் நீர்மட்டம் இன்று காலை நிலவரப்படி 82.18 அடியாக உயர்ந்துள்ளது. அணைக்கு வினாடிக்கு 381 கன அடி நீர் வந்து கொண்டிருக்கிறது.\nநீலகிரி மலைப் பகுதியில் கடந்த சில நாட்களுக்கு முன்பு பலத்த மழை பெய்ததால் பவானி ஆற்றில் நீர்வரத்து அதிகரித்தது. தற்போது நீர்ப்பிடிப்புப் பகுதியில் பரவலாக மழை பெய்வதால் மீண்டும் நீர்வரத்து அதிகரித்து வருகிறது.\nபவானிசாகர் அணையிலிருந்து பாசனத்துக்காக மொத்தம் 555 கன அடி நீர் திறந்து விடப்பட்டு வருகிறது. இதில் கீழ்பவானி வாய்க்காலுக்கு 5 கன அடி, குடிநீருக்காக பவானி ஆற்றுக்கு 50 கன அடி, காளிங்கராயன் வாய்க்காலுக்கு 500 கன அடி அடங்கும்.\nபவானிசாகர் அணை ஈரோடு, கரூர், திருப்பூர் மாவட்டங்களின் வாழ்வாதாரமாக உள்ளது. இந்த அணை மூலம் 2.47 லட்சம் விளை நிலங்கள் பாசன வசதி பெறுகின்றன. அணையின் மொத்த உயரம் 105 அடி.\nஈரோடு மாவட்டத்தில் உள்ள மற்ற அணைகளிலும் நீர்மட்டம் உயரத் தொடங்கியுள்ளது. குண்டேரி பள்ளம் அணை 35.45 அடி, பெரும்பள்ளம் அணை 14.17 அடி, வரட்டு பள்ளம் அணை 19.69 அடியாக உயர்ந்து வருகிறது.\nமாவட்டத்தின் அணைகளில் நீர்மட்டம் தொடர்ந்து உயர்ந்து வருவதால் விவசாயிகளும் பொதுமக்களும் மகிழ்ச்சி அடைந்துள்ளனர்.\n\nBhavanisagar dam water level rises, 555 cusecs for irrigation | Erode news\n📍 பவானிசாகர், ஈரோடு மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Bhavanisagar #ErodeRain #ஈரோடு",
-   "prompts": "Water flows through the open sluice gates of the Bhavanisagar dam as water is released for irrigation, with the wide reservoir stretching behind under a grey monsoon sky after recent rains in the Nilgiri hills. The dam is a long concrete and earthen structure across the Bhavani river in Erode district, with the green hills of the Nilgiris in the distance and the lake water rising high against the banks. A few farmers stand far off on the dam walkway, seen from behind, dressed in lungis and shirts, looking at the water. The water pours in white foamy streams through the gates into the river below, and a Tamil Nadu Public Works Department maintenance worker in a plain shirt stands near the control house. Shot at eye level in daylight with soft overcast light, 35 mm lens, wide enough to show the full dam and reservoir. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the sluice gates of the Bhavanisagar dam with heavy water rushing out through the open shutters and churning into white spray below, showing the rising water level on the concrete wall marked by the water line. Behind the gates, the grey-green reservoir water sits high, and a few wet concrete steps and iron railings of the control house are visible. Along the edge of the frame a small group of farmers in lungis and shirts stands far back, seen from behind, watching the flow. Soft overcast daylight after rain, damp surfaces reflecting light, shot at eye level with a 35 mm lens to show the gate mechanism and the water pouring through it. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.maalaimalar.com/news/tamilnadu/water-levels-in-the-dams-of-erode-district",
-   "published": "2026-12-14T11:59:31Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: slides_spec adds the unit 'ஏக்கர்' to '2.47 லட்சம் விளை நிலங்கள', which the article does not state (it gives no unit)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/ff4a2c69e6b48d83.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/84fdf277127e02ba.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/3808fc644e223fef.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261214/7f2ad930000a156c.jpg#ai"
    ]
   }
  ]

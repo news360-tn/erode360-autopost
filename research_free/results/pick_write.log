@@ -1,133 +1,130 @@
-writing [N]: மக்காச்சோள தோட்டத்துக்குள் புகுந்து காட்டுப்பன்றிகள் அட்டகாச
-writing [N]: ஈரோடு மாவட்ட அணைகளின் நீர்மட்டம்
+writing [N]: ஸ்டாரை சரிசெய்த போது தவறி விழுந்த முதியவர் பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: பிளீச்சிங் வாட்டரை குடித்த சிறுவன்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~19688 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~19688 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3367 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3367 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The draft's reel_script, slides_spec and caption say the farmer's name is 'கெம்பயன்' (Kempayan) and the caption adds his age (65), which matches the article; no problem there. However, the reel_script says 'அவை மக்காச்சோள பயிர்களை முறித்தும் தின்றும் சேதப்படுத்தின' which is accurate, so no issue found in that sentence.
-  The reel_script states 'சத்தியமங்கலம் அருகே சுஜில்கரை கிராமம்' and the slides say 'தாளவாடி பகுதி, சத்தியமங்கலம் புலிகள் காப்பகம் அருகே' - the article only says Sujilkarai is under Thingaloor panchayat in the Thalavadi area near the Sathyamangalam Tiger Reserve context; 'Sathyamangalam அருகே' as the location of the village is not stated in the article and is an invented location detail (the article never places the village near Sathyamangalam town).
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The draft's reel_script, slides_spec and caption say the farmer's name is 'கெம்பயன்' (Kempayan) and the caption adds his age (65), which matches the article; no problem there. However, the reel_script says 'அவை மக்காச்சோள பயிர்களை முறித்தும் தின்றும் சேதப்படுத்தின' which is accurate, so no issue found in that sentence.
-  fact-check: The reel_script states 'சத்தியமங்கலம் அருகே சுஜில்கரை கிராமம்' and the slides say 'தாளவாடி பகுதி, சத்தியமங்கலம் புலிகள் காப்பகம் அருகே' - the article only says Sujilkarai is under Thingaloor panchayat in the Thalavadi area near the Sathyamangalam Tiger Reserve context; 'Sathyamangalam அருகே' as the location of the village is not stated in the article and is an invented location detail (the article never places the village near Sathyamangalam town).
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20125 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20125 tokens, model takes 4096 - not sent
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the wild boars entered the field 'இன்று' or 'நேற்று இரவு' — the article says the raid happened last night (நேற்று இரவு), which matches; however the draft's slides_spec 'யாருடைய தோட்டம்' and caption describe the farm as Kempayan's maize field, and the article says மக்காச்சோள தோட்டம் so no conflict there.
-  The slides_spec and caption state 'தாளவாடி' as the location of the event, while the article's specific location is திங்களூர் ஊராட்சிக்குட்பட்ட சுஜில்கரை கிராமம்; the article only places Thalavadi as the general surrounding area, so calling the village part of 'தாளவாடி' is an unsupported location detail (the reel_script and headline also say 'தாளவாடியில்' for the field itself).
-  The reel_script states the boars 'புகுந்து பயிர்களை சேதப்படுத்தியுள்ளன' and the caption says 'சேதமடைந்த பயிர்களுக்கு வனத்துறை உரிய நஷ்டஈடு வழங்க வேண்டும்' — accurate, but the draft's slides_spec line 'மானாவாரிப் பயிர்கள் சாகுபடி செய்யப்பட்டுள்ளது' is placed under 'யாருடைய தோட்டம்?' as if it describes the owner's farm, mixing the general regional crop fact with the specific farm fact.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the wild boars entered the field 'இன்று' or 'நேற்று இரவு' — the article says the raid happened last night (நேற்று இரவு), which matches; however the draft's slides_spec 'யாருடைய தோட்டம்' and caption describe the farm as Kempayan's maize field, and the article says மக்காச்சோள தோட்டம் so no conflict there.
-  fact-check: The slides_spec and caption state 'தாளவாடி' as the location of the event, while the article's specific location is திங்களூர் ஊராட்சிக்குட்பட்ட சுஜில்கரை கிராமம்; the article only places Thalavadi as the general surrounding area, so calling the village part of 'தாளவாடி' is an unsupported location detail (the reel_script and headline also say 'தாளவாடியில்' for the field itself).
-  fact-check: The reel_script states the boars 'புகுந்து பயிர்களை சேதப்படுத்தியுள்ளன' and the caption says 'சேதமடைந்த பயிர்களுக்கு வனத்துறை உரிய நஷ்டஈடு வழங்க வேண்டும்' — accurate, but the draft's slides_spec line 'மானாவாரிப் பயிர்கள் சாகுபடி செய்யப்பட்டுள்ளது' is placed under 'யாருடைய தோட்டம்?' as if it describes the owner's farm, mixing the general regional crop fact with the specific farm fact.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திங்களூர் அருகே காட்டுப்பன்றிகள் அட்டகாசம்' -> 'திங்களூர் காட்டுப்பன்றிகள் அட்டகாசம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3082 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3082 tokens, model takes 4096 - not sent
-viral: caption - திங்களூர் அருகே மக்காச்சோள தோட்டத்தில் காட்டுப்பன்றிகள் அட்டகாசம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: True The photo clearly shows a wild boar running near a young maize field with farmers looking on in a rural hilly landscape 
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20237 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20237 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3606 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3606 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The article says 2.47 lakh 'விளை நிலங்கள்' (farmlands) irrigated by Bhavanisagar dam, but the caption says '2.47 லட்சம் ஏக்கர்' (lakh acres), adding the unit 'acres' which is not stated in the article.
-  The caption states the dam's total height is 105 அடி; the article gives this figure, so this is correct, but the caption's use of 'ஏக்கர்' is an invented unit detail as noted above.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article says 2.47 lakh 'விளை நிலங்கள்' (farmlands) irrigated by Bhavanisagar dam, but the caption says '2.47 லட்சம் ஏக்கர்' (lakh acres), adding the unit 'acres' which is not stated in the article.
-  fact-check: The caption states the dam's total height is 105 அடி; the article gives this figure, so this is correct, but the caption's use of 'ஏக்கர்' is an invented unit detail as noted above.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'பவானிசாகர்' and the news itself, e.g. 'பவானிசாகர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற'); 47 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற'); 105 ('பவானிசாகர் அணையில் இருந்து பாசனத்திற்காக 555 கன அடி நீர் திற')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4056 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4056 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Wild boars raid maize field in Sujilkara'
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 1 problems
-  slides_spec adds the unit 'ஏக்கர்' to '2.47 லட்சம் விளை நிலங்கள', which the article does not state (it gives no unit)
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: slides_spec adds the unit 'ஏக்கர்' to '2.47 லட்சம் விளை நிலங்கள', which the article does not state (it gives no unit)
+  The draft states the incident happened on December 12 (டிசம்பர் 12ஆம் தேதி), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to publication; no date is given in the article, so this date is an invented detail.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The draft states the incident happened on December 12 (டிசம்பர் 12ஆம் தேதி), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to publication; no date is given in the article, so this date is an invented detail.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 1 is cut off mid-phrase ('ப்பு மாணவன் தன்வந்த்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' வகுப்பு மாணவன் தன்வந்த்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கிருஷ்ணம்பாளையம்', e.g. 'கிருஷ்ணம்பாளையம்: ...' or 'கிருஷ்ணம்பாளையம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2040","first":"RN-756"}
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - பவானிசாகர் அணை நீர்மட்டம் 82.18 அடியாக உயர்வு; பாசனத்துக்கு 555 கன அடி நீர் திறப
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 2 is cut off mid-phrase ('ப்பு மாணவன் தன்வந்த்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' வகுப்பு மாணவன் தன்வந்த்') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2760 tokens, model takes 4096 - not sent
-posting job started at once
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3101 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3101 tokens, model takes 4096 - not sent
+viral: voice send line, caption - ஈரோடு: பிளீச்சிங் வாட்டரை குடிநீர் என நினைத்து குடித்த சிறுவன்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the incident happened 'in the Moolapalayam area of the house' (வீட்டின் மூலப்பாளையம் பகுதியில்), which is an invented/garbled location detail; the article only says he was from Moolapalayam Maruthi Nagar
+  The date 'டிசம்பர் 12' is not stated in the article; the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to an unstated publication date, so the date is an invented claim
+  The caption states the date as 'டிசம்பர் 12, 2026 (சனிக்கிழமை)' with a weekday, which is not in the article and is an invented detail
+  The caption's '🗓️ நாள்' line and slides 'டிசம்பர் 12 மதியம் நடந்த சம்பவம்' repeat the unsupported December 12 date
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the incident happened 'in the Moolapalayam area of the house' (வீட்டின் மூலப்பாளையம் பகுதியில்), which is an invented/garbled location detail; the article only says he was from Moolapalayam Maruthi Nagar
+  fact-check: The date 'டிசம்பர் 12' is not stated in the article; the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to an unstated publication date, so the date is an invented claim
+  fact-check: The caption states the date as 'டிசம்பர் 12, 2026 (சனிக்கிழமை)' with a weekday, which is not in the article and is an invented detail
+  fact-check: The caption's '🗓️ நாள்' line and slides 'டிசம்பர் 12 மதியம் நடந்த சம்பவம்' repeat the unsupported December 12 date
+hl1 shortened at a natural break: 'ஈரோட்டில் ஸ்டார் சரிசெய்தபோது முதியவர் பலி' -> 'ஈரோட்டில் ஸ்டார் முதியவர் பலி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
+viral: caption - ஈரோடு மூலப்பாளையத்தில் ஸ்டார் சரிசெய்தபோது தவறி விழுந்த முதியவர் பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Bhavanisagar dam water level rises to 82'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2040","first":"RN-757"}
+images made: 2 for 'Erode: 8-year-old boy drinks bleaching w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2336","first":"RN-758"}
+posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Elderly man dies after falling while fix'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2336","first":"RN-759"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.maalaimalar.com/news/tamilnadu/water-levels-in-the-dams-of-erode-district
-manual link added: https://www.maalaimalar.com/news/tamilnadu/wild-boars-enter-maize-field-and-wreak-havoc
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-dies-after-falling-while-fixing-star/4402995
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-boy-who-drank-the-bleaching-water/4402993
 candidate filter: collected=2
 to write: 2 Erode district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Erode; time left 79 min
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/wild-boars-enter-
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/water-levels-in-t
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
 filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
