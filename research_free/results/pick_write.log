@@ -1,4 +1,4 @@
-writing [N]: சென்னிமலையில் தொடர் பைக் திருட்டால் எம்.எல்.ஏ., அதிர்ச்சி போ
+writing [N]: தி.மு.க.,வினர் ஆர்ப்பாட்டம்; மாஜி அமைச்சர் கொதிப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -6,11 +6,22 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: முகாமுக்கு செல்லும் யானைகளுக்கு பழம், பசுந்தீவனம் வழங்கல்
+writing [N]: கடன் தொல்லையால் மாயம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -18,198 +29,45 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-writing [N]: ஓவர் லோடுடன் பறக்கும் டிப்பர் லாரிகள் விபத்து நடந்தால் சமாதா
-writing [N]: பவானிசாகர் வனப்பகுதியில் யானை தாக்கி தொழிலாளி பலி
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('புன்செய்புளியம்பட்டி:நீலகிரி மாவட்டம் தெங்குமரஹாடா பஞ்.,க்கு'); புளியம்பட்டி ('புன்செய்புளியம்பட்டி:நீலகிரி மாவட்டம் தெங்குமரஹாடா பஞ்.,க்கு')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('சென்னிமலையில் தொடர் பைக் திருட்டால் எம்.எல்.ஏ., அதிர்ச்சி போலீஸ் ஸ்டேஷனுக்கு சென்று நடவடிக்கை எடுக்க கோரிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('சென்னிமலையில் தொடர் பைக் திருட்டால் எம்.எல்.ஏ., அதிர்ச்சி போலீஸ் ஸ்டேஷனுக்கு சென்று நடவடிக்கை எடுக்க கோரிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): புளியம்பட்டி ('புன்செய்புளியம்பட்டி:நீலகிரி மாவட்டம் தெங்குமரஹாடா பஞ்.,க்கு')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('சென்னிமலையில் தொடர் பைக் திருட்டால் எம்.எல்.ஏ., அதிர்ச்சி போலீஸ் ஸ்டேஷனுக்கு சென்று நடவடிக்கை எடுக்க கோரிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - சென்னிமலையில் தொடர் பைக் திருட்டு: எம்.எல்.ஏ. போலீசில் நடவடிக்கை கோரினார்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('புன்செய்புளியம்பட்டி:நீலகிரி மாவட்டம் தெங்குமரஹாடா பஞ்.,க்கு'); புளியம்பட்டி ('புன்செய்புளியம்பட்டி:நீலகிரி மாவட்டம் தெங்குமரஹாடா பஞ்.,க்கு')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - பவானிசாகர் வனப்பகுதியில் யானை தாக்கி தொழிலாளி பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The caption says the incident happened on 'டிசம்பர் 12' (December 12), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to its publication; the article's date line is 14-12-2026, so the day-before-yesterday would be 12 December and the date is not explicitly in the article, so this is an unsupported specific date (a date claim not stated in the article).
-  The caption adds a call to action 'புகார் அளிக்கலாம்' (you can file complaints) about யூனியன் சாலை and கிராம சாலை lorry issues, which is not stated in the article; the article only says people demanded police action.
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The caption says the incident happened on 'டிசம்பர் 12' (December 12), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to its publication; the article's date line is 14-12-2026, so the day-before-yesterday would be 12 December and the date is not explicitly in the article, so this is an unsupported specific date (a date claim not stated in the article).
-  fact-check: The caption adds a call to action 'புகார் அளிக்கலாம்' (you can file complaints) about யூனியன் சாலை and கிராம சாலை lorry issues, which is not stated in the article; the article only says people demanded police action.
-hl1 shortened at a natural break: 'சென்னிமலையில் டிப்பர் லாரி பேருந்து மீது உரசல்' -> 'சென்னிமலையில் டிப்பர் லாரி மீது உரசல்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - சென்னிமலை அருகே அதிக பாரம் டிப்பர் லாரி பேருந்து மீது உரசல்: சமாதானம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-image match: False The photo shows a night street scene with motorbikes displaying non-Indian license plates, which does not match the loca
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Chennimalai: MLA Natarajan urges police '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0747","first":"RN-745"}
-posting job started at once
-writing [N]: மொபட்டில் குட்கா கடத்திய மாற்றுத்திறனாளி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Worker killed in elephant attack in Bhav'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0747","first":"RN-746"}
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The caption's date line says 'டிசம்பர் 13, 2026 (நேற்று)' but the article's date is 14-12-2026 (the posting date); the caption states a date not supported by the article (the article says 'நேற்று' without giving the day, and the page date is 14 Dec 2026, so 'yesterday' would be 13 Dec, which is consistent only if the posting date is taken as 14 Dec — this is a derived date not stated in the article)
-  The reel_script says 'ஆண் வாகனத்தின் உட்புறம்' — the word 'ஆண்' is an invented/ungrammatical insertion that makes the sentence meaningless in Tamil and mixes unrelated words
-  The reel_script states the person was caught 'வாகனத்தின் உட்புறம்' but the sentence structure mixes the arrest subject with the concealment detail without a clear verb, making the claim about who hid the gutka unclear
-  The slides_spec and caption describe the vehicle as 'வாகனம்' and the reel_script refers to a 'மூன்று சக்கர வாகனம்' while the article states the vehicle was a TVS Jupiter three-wheeler; the article also calls it 'மொபட்' for seizure — the draft mixes the two vehicle descriptions (three-wheeler and moped) without explanation, and the moped seizure is presented as a separate vehicle from the one he arrived on, which is a conflation of facts
-  The slides_spec says 'டி.வி.எஸ். ஜூபிடர் மூன்று சக்கர வாகனத்தில் வந்தார்' which places the person on the TVS Jupiter three-wheeler, while the article says he came on a TVS Jupiter three-wheeler and the moped was seized — mixing two different vehicle facts into one sentence
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The caption's date line says 'டிசம்பர் 13, 2026 (நேற்று)' but the article's date is 14-12-2026 (the posting date); the caption states a date not supported by the article (the article says 'நேற்று' without giving the day, and the page date is 14 Dec 2026, so 'yesterday' would be 13 Dec, which is consistent only if the posting date is taken as 14 Dec — this is a derived date not stated in the article)
-  fact-check: The reel_script says 'ஆண் வாகனத்தின் உட்புறம்' — the word 'ஆண்' is an invented/ungrammatical insertion that makes the sentence meaningless in Tamil and mixes unrelated words
-  fact-check: The reel_script states the person was caught 'வாகனத்தின் உட்புறம்' but the sentence structure mixes the arrest subject with the concealment detail without a clear verb, making the claim about who hid the gutka unclear
-  fact-check: The slides_spec and caption describe the vehicle as 'வாகனம்' and the reel_script refers to a 'மூன்று சக்கர வாகனம்' while the article states the vehicle was a TVS Jupiter three-wheeler; the article also calls it 'மொபட்' for seizure — the draft mixes the two vehicle descriptions (three-wheeler and moped) without explanation, and the moped seizure is presented as a separate vehicle from the one he arrived on, which is a conflation of facts
-  fact-check: The slides_spec says 'டி.வி.எஸ். ஜூபிடர் மூன்று சக்கர வாகனத்தில் வந்தார்' which places the person on the TVS Jupiter three-wheeler, while the article says he came on a TVS Jupiter three-wheeler and the moped was seized — mixing two different vehicle facts into one sentence
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Overloaded tipper lorry grazes governmen'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0747","first":"RN-747"}
-writing [N]: 11 மது பாட்டிலுடன் வாலிபர் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-factcheck unavailable: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of 80,000 output tokens per minute (org: 23ff7dd9-a268-435f-898c-003627ca3bf1, model: claude-hai
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: could not be run
-claude rewrite failed: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of 80,000 output tokens per minu
-claude rewrite failed: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of 80,000 output tokens per minu
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - அந்தியூர் அருகே குட்கா கடத்திய மாற்றுத்திறனாளி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-factcheck unavailable: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of 80,000 output tokens per minute (org: 23ff7dd9-a268-435f-898c-003627ca3bf1, model: claude-hai
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: could not be run
-claude rewrite failed: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of 80,000 output tokens per minu
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-image brief failed, using the writer's image prompt: anthropic 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed your rate limit of
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
 claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - ஈரோடு கொல்லம்பாளையத்தில் 11 மது பாட்டில்களுடன் வாலிபர் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6
-switching away from groq/allam-2-7b for 10 min
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match: False The photo is an AI-generated image featuring a floating hand in front of stacked sacks inside a vehicle, rather than an 
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Physically challenged man arrested for s'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0748","first":"RN-748"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth arrested with 11 liquor bottles in'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0748","first":"RN-749"}
+::error title=Claude backup cannot write::anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits - the news is kept for the next round
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+::error title=Claude backup cannot write::anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits - the news is kept for the next round
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/young-man-with-11-bottles-of-wine-arrested/4402994
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kidnapped-disabled-person-on-mobit-arrested/4402999
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/mla-shocked-over-serial-bike-thefts-in-chennimalai-demands-action-at-police-station/4403003
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/labourer-killed-in-elephant-attack-in-bhavanisagar-forest/4403014
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/peaceful-action-in-case-of-overloaded-flying-tipper-trucks-crashing/4403004
-candidate filter: collected=5
-to write: 5 Erode district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Erode; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/debt-ridden-delusion/4402998
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dmk-protests-majhi-minister-boils-down/4403005
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/distribution-of-fruits-and-green-fodder-to-camp-going-elephants/4403006
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 77 min
-filed: 5 Erode district stories (target 5), reels only
+NOT filed (N) கடன் தொல்லையால் மாயம்: all free models failed: no usable answer from the models; claude: anthropic 400 {"type":"error","error":
+NOT filed (N) தி.மு.க.,வினர் ஆர்ப்பாட்டம்; மாஜி அமைச்சர் கொதிப்ப: all free models failed: no usable answer from the models; claude: anthropic 400 {"type":"error","error":
+NOT filed (N) முகாமுக்கு செல்லும் யானைகளுக்கு பழம், பசுந்தீவனம் : all free models failed: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce 
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min
+filed: 0 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 5
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 0
