@@ -1,154 +1,205 @@
-writing [N]: முகாமுக்கு செல்லும் யானைகளுக்கு பழம், பசுந்தீவனம் வழங்கல்
-writing [N]: தி.மு.க.,வினர் ஆர்ப்பாட்டம்; மாஜி அமைச்சர் கொதிப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: பவானிசாகர் அணையில் இருந்து பாசனத்திற்கு நீர் திறக்க நீர்வளத்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: கடன் தொல்லையால் மாயம்
+writing [N]: கடல் பாறை வரத்து அதிகரிப்பு
+writing [N]: கரூர் - கோவை, ஈரோடு பிரிவு சாலையில் ரவுண்டானா அமைக்க மக்கள் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (12s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (19s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('சத்தியமங்கலம்:சத்தியமங்கலம் அருகேயுள்ள ராஜீவ்நகரை சேர்ந்தவர்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (20s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (7s)
-factcheck by gemini/gemini-3.6-flash: 1 problems
-  reel_script describes the protest as sudden ('திடீர்'), which is an invented detail not mentioned in the article
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  fact-check: reel_script describes the protest as sudden ('திடீர்'), which is an invented detail not mentioned in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (60s)
-attempt 2 gemini/gemini-3.6-flash: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (44s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.5-flash (59s)
-attempt 3 gemini/gemini-3.5-flash: 2 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'அவிநாசி' and the news itself, e.g. 'அவிநாசி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.5-flash (23s)
-factcheck by gemini/gemini-3.5-flash: 0 problems
-attempt 2 gemini/gemini-3.5-flash: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (18s)
-proofread rejected (1 problems)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
   caption needs 5 hashtags (Instagram max), has 6
-viral: caption - ஈரோட்டில் திமுகவினர் கண்டன ஆர்ப்பாட்டம்: சென்னையில் உருவப்பொம்மை தொங்கவிடப்பட்டத
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 10 min
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (16s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  hl1 (the first headline on screen) must name the place 'திருக்காம்புலியூர்', e.g. 'திருக்காம்புலியூர்: ...' or 'திருக்காம்புலியூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+ok gemini/gemini-3-flash-preview (11s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 2 gemini/gemini-3-flash-preview: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (5s)
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+switching away from gemini/gemini-3-flash-preview for 10 min
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+viral: caption - பவானிசாகர் அணையில் இருந்து நாளை (டிசம்பர் 15) முதல் பாசனத்திற்கு நீர் திறப்பு: 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (3s)
+ok gemini/gemini-3-flash-preview (27s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The date 'December 13' and the year '2026' are not mentioned in the article and the year is incorrect.
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The date 'December 13' and the year '2026' are not mentioned in the article and the year is incorrect.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok gemini/gemini-3-flash-preview (23s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
+images made: 2 for 'Water release from Bhavanisagar Dam for '
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1636","first":"RN-753"}
+posting job started at once
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
 
-viral: caption - சத்தியமங்கலம் அருகே கடன் தொல்லையால் நபர் மாயம்
+viral: caption - ஈரோட்டில் கடல் பாறை மீன் வரத்து அதிகரிப்பு: ஒரு கிலோ ரூ.500
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
+claude answer not JSON (Expecting ':' delimiter: line 1 column 762 (char 761)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 2437, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 19116, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2665, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "கரூர் கோவை–ஈரோடு பிரிவு சாலையில் ரவுண்டானா அமைக்க மக்கள் கோரிக்கை", "english_headline": "Karur: residents urge roundabout at Coimbatore-Erode road junction near Muniyappan temple t'
+claude rewrite failed: Expecting ':' delimiter: line 1 column 762 (char 761)
 ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'அவிநாசி', e.g. 'அவிநாசி: ...' or 'அவிநாசி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4402424 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 440242420261213175024 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - அவிநாசி: முகாமுக்கு செல்லும் யானைகளுக்கு பழம், பசுந்தீவனம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-carousel news: one wide picture made for 'DMK holds protest in Erode over hanging '
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1558","first":"RN-750"}
-posting job started at once
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for 'Man missing near Sathyamangalam after de'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1559","first":"RN-751"}
+claude rewrite 4 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 270, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 4401623 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 440162320261212193654 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருவள்ளூர்', 'mainc')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - கரூர்: கோவை-ஈரோடு பிரிவு சாலையில் ரவுண்டானா அமைக்க மக்கள் வேண்டுகோள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Erode Stoney Bridge market gets 7 tonnes'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1637","first":"RN-754"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for 'Avinashi: Fruit and green fodder given t'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1600","first":"RN-752"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Karur residents urge roundabout at Coimb'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1637","first":"RN-755"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/debt-ridden-delusion/4402998
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dmk-protests-majhi-minister-boils-down/4403005
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/distribution-of-fruits-and-green-fodder-to-camp-going-elephants/4403006
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/increase-in-sea-rock-inflow/4403012
+manual link added: https://www.dailythanthi.com/news/tamilnadu/water-resources-department-orders-release-of-water-from-bhavanisagar-dam-for-irrigation
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/appeal-to-people-to-set-up-roundabout-on-karur-coimba-erode-section/4403020
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/water-resources-
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-carousel news (low-interest): wide picture for 'DMK holds protest in Erode over hanging '
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 74 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":3} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 3
