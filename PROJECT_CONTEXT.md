@@ -87,6 +87,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-15 | `8a9caaf` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
+| 2026-12-14 | `a424649` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
+| 2026-12-14 | `7c01b1e` | stories shared / Instagram pause |
+| 2026-12-14 | `be7ae61` | facebook RN-759 |
+| 2026-12-14 | `b71968f` | posted RN-759 |
+| 2026-12-14 | `2bb9d2d` | stories shared / Instagram pause |
+| 2026-12-14 | `4ff00eb` | stories shared / Instagram pause |
+| 2026-12-14 | `59c2fd4` | stories shared / Instagram pause |
+| 2026-12-14 | `574db2a` | stories shared / Instagram pause |
+| 2026-12-14 | `8e5da64` | pick: written and posted |
+| 2026-12-14 | `ebf1166` | stories shared / Instagram pause |
+| 2026-12-14 | `14fe154` | pick: picked news saved |
+| 2026-12-14 | `720265f` | pick: picked news saved |
+| 2026-12-14 | `2f613ce` | pick: list sent |
+| 2026-12-14 | `a99180c` | stories shared / Instagram pause |
+| 2026-12-14 | `4b57576` | stories shared / Instagram pause |
+| 2026-12-14 | `0ce2781` | stories shared / Instagram pause |
+| 2026-12-14 | `de9b998` | stories shared / Instagram pause |
+| 2026-12-14 | `40537a1` | stories shared / Instagram pause |
+| 2026-12-14 | `dcefa8b` | stories shared / Instagram pause |
 | 2026-12-14 | `750126d` | Rasipalan: built from 02:20, published every morning at 5:00 AM IST |
 | 2026-12-14 | `f20a249` | stories shared / Instagram pause |
 | 2026-12-14 | `82b781b` | stories shared / Instagram pause |
@@ -97,24 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `338277d` | stories shared / Instagram pause |
 | 2026-12-14 | `3ef8372` | stories shared / Instagram pause |
 | 2026-12-14 | `50512e0` | stories shared / Instagram pause |
-| 2026-12-14 | `c1e66a9` | stories shared / Instagram pause |
-| 2026-12-14 | `86621e2` | autofix: corrected held news |
-| 2026-12-14 | `d08948f` | stories shared / Instagram pause |
-| 2026-12-14 | `b71e082` | stories shared / Instagram pause |
-| 2026-12-14 | `fa4f1c1` | stories shared / Instagram pause |
-| 2026-12-14 | `a91a951` | stories shared / Instagram pause |
-| 2026-12-14 | `c1c78b9` | stories shared / Instagram pause |
-| 2026-12-14 | `7a07bec` | powercut: notices written |
-| 2026-12-14 | `79dbb65` | facebook RN-757 |
-| 2026-12-14 | `54ccff3` | posted RN-757 |
-| 2026-12-14 | `4df39ea` | stories shared / Instagram pause |
-| 2026-12-14 | `be886d1` | stories shared / Instagram pause |
-| 2026-12-14 | `8637967` | autofix: corrected held news |
-| 2026-12-14 | `a27122b` | facebook RN-750 |
-| 2026-12-14 | `d4346c5` | posted RN-750 |
-| 2026-12-14 | `ff5a524` | stories shared / Instagram pause |
-| 2026-12-14 | `9d619a6` | stories shared / Instagram pause |
-| 2026-12-14 | `bedcff0` | stories shared / Instagram pause |
-| 2026-12-14 | `fc5677d` | powercut: notices written |
-| 2026-12-14 | `97b1395` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
