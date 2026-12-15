@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `d07fe18` | Lowcar carousel: first comment uses the short text (fixes IndexError), tests updated for the short first comment |
-| 2026-12-14 | `e7fc3b6` | stories shared / Instagram pause |
-| 2026-12-15 | `82c83b7` | First comment back on, short: config switch, shorter comment text and test |
-| 2026-12-15 | `8a9caaf` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
-| 2026-12-14 | `a424649` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
-| 2026-12-14 | `7c01b1e` | stories shared / Instagram pause |
-| 2026-12-14 | `be7ae61` | facebook RN-759 |
-| 2026-12-14 | `b71968f` | posted RN-759 |
-| 2026-12-14 | `2bb9d2d` | stories shared / Instagram pause |
-| 2026-12-14 | `4ff00eb` | stories shared / Instagram pause |
-| 2026-12-14 | `59c2fd4` | stories shared / Instagram pause |
-| 2026-12-14 | `574db2a` | stories shared / Instagram pause |
-| 2026-12-14 | `8e5da64` | pick: written and posted |
-| 2026-12-14 | `ebf1166` | stories shared / Instagram pause |
-| 2026-12-14 | `14fe154` | pick: picked news saved |
-| 2026-12-14 | `720265f` | pick: picked news saved |
-| 2026-12-14 | `2f613ce` | pick: list sent |
-| 2026-12-14 | `a99180c` | stories shared / Instagram pause |
-| 2026-12-14 | `4b57576` | stories shared / Instagram pause |
-| 2026-12-14 | `0ce2781` | stories shared / Instagram pause |
-| 2026-12-14 | `de9b998` | stories shared / Instagram pause |
-| 2026-12-14 | `40537a1` | stories shared / Instagram pause |
-| 2026-12-14 | `dcefa8b` | stories shared / Instagram pause |
-| 2026-12-14 | `750126d` | Rasipalan: built from 02:20, published every morning at 5:00 AM IST |
-| 2026-12-14 | `f20a249` | stories shared / Instagram pause |
-| 2026-12-14 | `82b781b` | stories shared / Instagram pause |
-| 2026-12-14 | `bc348ea` | Power-cut e-mails: true skip reasons, MyEB short town names, clean Dinamalar text, whole brackets in headlines |
-| 2026-12-14 | `1c38ec0` | stories shared / Instagram pause |
-| 2026-12-14 | `b9affb0` | stories shared / Instagram pause |
-| 2026-12-14 | `5e7fcc0` | Power cuts: a new substation on the same cut day is not an Instagram duplicate |
+| 2026-12-15 | `e500423` | tests: power-cut split test no longer depends on today's date; CI installs pyyaml (both tests failed every run since 14 Dec) |
+| 2026-12-15 | `788f102` | stories shared / Instagram pause |
+| 2026-12-15 | `847499e` | autofix: corrected held news |
+| 2026-12-15 | `8861e47` | stories shared / Instagram pause |
+| 2026-12-15 | `d0981f2` | stories shared / Instagram pause |
+| 2026-12-15 | `beba314` | stories shared / Instagram pause |
+| 2026-12-15 | `87a2fdb` | powercut: notices written |
+| 2026-12-15 | `5d93671` | stories shared / Instagram pause |
+| 2026-12-15 | `3f09e51` | stories shared / Instagram pause |
+| 2026-12-15 | `dc4e381` | stories shared / Instagram pause |
+| 2026-12-15 | `c1f6eae` | stories shared / Instagram pause |
+| 2026-12-15 | `2c1f94d` | stories shared / Instagram pause |
+| 2026-12-15 | `c90e5a3` | stories shared / Instagram pause |
+| 2026-12-15 | `c584811` | powercut: notices written |
+| 2026-12-15 | `fc85316` | autofix: corrected held news |
+| 2026-12-15 | `6da8081` | stories shared / Instagram pause |
+| 2026-12-15 | `271fb58` | stories shared / Instagram pause |
+| 2026-12-15 | `1f32fc7` | stories shared / Instagram pause |
+| 2026-12-15 | `d1f2377` | stories shared / Instagram pause |
+| 2026-12-15 | `2c332d3` | stories shared / Instagram pause |
+| 2026-12-15 | `60da404` | stories shared / Instagram pause |
+| 2026-12-15 | `5387fe0` | powercut: notices written |
+| 2026-12-15 | `7d07801` | stories shared / Instagram pause |
+| 2026-12-15 | `adc307a` | stories shared / Instagram pause |
+| 2026-12-15 | `f5c6315` | stories shared / Instagram pause |
+| 2026-12-15 | `9ddd47d` | autofix: corrected held news |
+| 2026-12-15 | `a21a259` | stories shared / Instagram pause |
+| 2026-12-15 | `b17127e` | stories shared / Instagram pause |
+| 2026-12-15 | `6d2f0ab` | stories shared / Instagram pause |
+| 2026-12-15 | `50856c6` | powercut: notices written |
 <!-- recent-changes:end -->
