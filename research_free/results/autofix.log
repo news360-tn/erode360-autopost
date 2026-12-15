@@ -1,1 +1,65 @@
-19:28:09 0 held news to fix: []
+20:11:33 1 held news to fix: ['RN-776']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (29s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (5s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Slide text "அங்கிருந்தவர்கள் இருவரையும் மீட்டு வாகனத்தில்" is incomplete and unclear in Tamil
+  Reel script omits the article's mention of widespread panic/fear among locals after the elephant attack
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  fact-check: Slide text "அங்கிருந்தவர்கள் இருவரையும் மீட்டு வாகனத்தில்" is incomplete and unclear in Tamil
+  fact-check: Reel script omits the article's mention of widespread panic/fear among locals after the elephant attack
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சிக்கள்ளி' and the news itself, e.g. 'சிக்கள்ளி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3741 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3741 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the two-wheeler was damaged and the two riders fled, but it does not say the elephant attack was 'on the vehicle'; however the draft's tamil_headline says 'யானை தாக்கியதில் இருசக்கர வாகனம் சேதம்' which is consistent, so no issue there. The actual problem: the caption's 'Wild elephants attack two-wheeler near Sikkalli, Thalamalai road' and the reel_script's 'சிக்கள்ளி அருகே காட்டு யானைகள் தாக்கியதில் இருசக்கர வாகனம் சேதமடைந்தது' state the vehicle was attacked, while the article says the elephants attacked the people riding the vehicle, not the vehicle itself.
+  The slides_spec hl1 'சிக்கள்ளி அருகே யானை தாக்கியது' and the 'என்ன நடந்தது?' slide say elephants attacked the two people, which is accurate, but the caption states the riders were 'இக்களூர் கிராமத்தைச் சேர்ந்த விவசாயி பிரகாஷ் உள்ளிட்ட இருவரை' - the article names Prakash (46) as the farmer, so the reel_script's 'விவசாயி பிரகாஷ் உள்ளிட்ட இருவரும்' is consistent; no issue there.
+  The reel_script says 'இருவரும் வாகனத்தை அங்கேயே விட்டுவிட்டுத் தப்பி ஓடினர்' and the slides say the same; consistent with the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the two-wheeler was damaged and the two riders fled, but it does not say the elephant attack was 'on the vehicle'; however the draft's tamil_headline says 'யானை தாக்கியதில் இருசக்கர வாகனம் சேதம்' which is consistent, so no issue there. The actual problem: the caption's 'Wild elephants attack two-wheeler near Sikkalli, Thalamalai road' and the reel_script's 'சிக்கள்ளி அருகே காட்டு யானைகள் தாக்கியதில் இருசக்கர வாகனம் சேதமடைந்தது' state the vehicle was attacked, while the article says the elephants attacked the people riding the vehicle, not the vehicle itself.
+  fact-check: The slides_spec hl1 'சிக்கள்ளி அருகே யானை தாக்கியது' and the 'என்ன நடந்தது?' slide say elephants attacked the two people, which is accurate, but the caption states the riders were 'இக்களூர் கிராமத்தைச் சேர்ந்த விவசாயி பிரகாஷ் உள்ளிட்ட இருவரை' - the article names Prakash (46) as the farmer, so the reel_script's 'விவசாயி பிரகாஷ் உள்ளிட்ட இருவரும்' is consistent; no issue there.
+  fact-check: The reel_script says 'இருவரும் வாகனத்தை அங்கேயே விட்டுவிட்டுத் தப்பி ஓடினர்' and the slides say the same; consistent with the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3504 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3504 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article says the elephant attack happened near Sikkalli on the Thalavady-Thalamalai road, but the caption and reel script say the two were riding and attacked, while the draft's headline says 'இருவர் தப்பினர' — this matches; however the draft states the attacked persons were 'இருவரும்' riding together and that Prakash is one of them, which is consistent. No clear error found in location or numbers.
+  The caption says 'மீட்டு வாகனத்தில் அழைத்துச் சென்றனர்' and the article matches this; the claim that 'சிறு காயங்களுடன்' is consistent with the article's 'சிறிய காயங்களுடன்'.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article says the elephant attack happened near Sikkalli on the Thalavady-Thalamalai road, but the caption and reel script say the two were riding and attacked, while the draft's headline says 'இருவர் தப்பினர' — this matches; however the draft states the attacked persons were 'இருவரும்' riding together and that Prakash is one of them, which is consistent. No clear error found in location or numbers.
+  fact-check: The caption says 'மீட்டு வாகனத்தில் அழைத்துச் சென்றனர்' and the article matches this; the claim that 'சிறு காயங்களுடன்' is consistent with the article's 'சிறிய காயங்களுடன்'.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - சிக்கள்ளி அருகே இருசக்கர வாகனத்தில் சென்றவரை காட்டு யானைகள் தாக்கின
+20:14:43 RN-776 FIXED - posts with the corrected text: சிக்கள்ளி அருகே இருசக்கர வாகனத்தில் சென்றவரை காட்டு யானைகள் தாக்கின
