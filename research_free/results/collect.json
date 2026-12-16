@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-dies-after-being-hit-by-van/4404900",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tvk-celebrity-charges-executive-inspector/4404918",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/wifes-disappearance-husband-complains/4404926",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/complaint-filed-against-municipal-corporation-dmk-councillor/4404910",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/nurses-father-files-complaint/4404921",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/people-stage-protest-at-panchayat-kottai/4404920",
   "candidate filter: collected=3",
   "to write: 3 Erode district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -15,8 +15,9 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "carousel news (low-interest): wide picture for 'Over 70 people protest at Oorachikottai '",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
   "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Erode district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
@@ -25,16 +26,20 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
@@ -43,221 +48,237 @@
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21357 tokens, model takes 4096 - not sent",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21792 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21503 tokens, model takes 4096 - not sent",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2950 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok groq/openai/gpt-oss-20b (1s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3521 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/allam-2-7b: groq allam-2-7b 413: {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01m7a2q1qqe35a67",
-  "too large for groq/allam-2-7b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-20b (2s)"
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2716 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3169 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3478 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "அந்தியூர் அருகே வேன் மோதி வாலிபர் பலி",
-   "english_headline": "Youth dies after van hits his bike near Anthiyur",
+   "tamil_headline": "அந்தியூர் அருகே நர்ஸ் மாயம்: தந்தை போலீசில் புகார்",
+   "english_headline": "Nurse missing near Anthiyur since 13 Dec; father files complaint, police search",
    "category": "Crime & Safety",
-   "location": "Anthiyur, Erode district",
+   "location": "Puthurasankulam near Anthiyur, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை விபத்து",
-    "loc": "அந்தியூர், ஈரோடு மாவட்டம்",
-    "hl1": "அந்தியூர் அருகே வேன் மோதி வாலிபர் பலி",
-    "hl2": "ஆப்பக்கூடல் போலீசார்",
+    "cat": "மாயம்",
+    "loc": "அந்தியூர்",
+    "hl1": "அந்தியூர் அருகே நர்ஸ் மாயம்",
+    "hl2": "டிசம்பர் 13 முதல் வீடு",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "அந்தியூர் அருகே வேன் மோதி வாலிபர் உயிரிழந்தார்",
-       "பலத்த காயமடைந்தவர் அந்தியூர் அரசு மருத்துவமனைக்கு கொண்டு",
-       "உயிரிழந்தவர் பிரம்மதேசம், அட்டகல்லூரைச் சேர்ந்த"
+       "அந்தியூர் அருகே புதுராசான்குளத்தைச் சேர்ந்த",
+       "அந்தியூர் தேர்வீதியில் தனியார் மருத்துவமனையில் நர்ஸாக",
+       "டிசம்பர் <b>13</b> ஆம் தேதி காலை வேலைக்குச் சென்றவர் வீடு"
       ]
      },
      {
-      "title": "எப்படி நடந்தது?",
+      "title": "தேடல் நிலவரம்",
       "lines": [
-       "டிசம்பர் 14 இரவு அத்தாணி - அந்தியூர் சாலையில் பைக்கில்",
-       "தம்மங்கரடு பகுதி வழியாக வீட்டுக்குச் சென்றபோது விபத்து",
-       "எதிரே வந்த மஹேந்திரா புரோ சூப்ரோ வேன் மோதியது"
+       "உறவினர் மற்றும் தோழிகள் வீடுகளில் தேடியும் கிடைக்கவில்லை",
+       "தந்தை சண்முகம் அளித்த புகாரின்படி போலீசார் தேடி வருகின்றனர்"
       ]
      },
      {
-      "title": "வழக்கு விவரம்",
+      "title": "அடுத்தது என்ன?",
       "lines": [
-       "வேன் ஓட்டுநர் கோபியைச் சேர்ந்த நந்தகுமார், 35 மீது",
-       "வழக்குப்பதிவு செய்தவர்கள் ஆப்பக்கூடல் போலீசார்",
-       "போலீசார் விசாரணை நடத்தி வருகின்றனர்"
+       "போலீசார் தேடுதல் பணியைத் தொடர்கின்றனர்",
+       "தகவல் தெரிந்தவர்கள் அந்தியூர் போலீசுக்குத் தெரிவிக்கலாம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அந்தியூர் அருகே வேன் மோதி வாலிபர் ஒருவர் உயிரிழந்தார். டிசம்பர் 14ஆம் தேதி இரவு அத்தாணி - அந்தியூர் சாலையில் இந்த விபத்து நடந்தது. பிரம்மதேசம், அட்டகல்லூரைச் சேர்ந்த ரஞ்சித்குமார், கூலித் தொழிலாளி. அவர் ஸ்பிளண்டர் பைக்கில் தம்மங்கரடு பகுதி வழியாக வீட்டுக்குச் சென்று கொண்டிருந்தார். எதிரே வந்த மஹேந்திரா புரோ சூப்ரோ வேன் அவர் மீது மோதியது. பலத்த காயமடைந்த அவர் அந்தியூர் அரசு மருத்துவமனைக்கு கொண்டு செல்லும் வழியில் உயிரிழந்தார். வேன் ஓட்டுநர் கோபியைச் சேர்ந்த நந்தகுமார், 35 மீது ஆப்பக்கூடல் போலீசார் வழக்குப்பதிவு செய்துள்ளனர். போலீசார் விசாரணை நடத்தி வருகின்றனர். அந்த வழியாகச் செல்லும் உங்கள் நண்பர்கள் கவனமாகச் செல்ல இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 அந்தியூர் அருகே வேன் மோதி வாலிபர் பலி\n👮 நடவடிக்கை: ஆப்பக்கூடல் போலீசார் வழக்குப்பதிவு\n📍 இடம்: அத்தாணி - அந்தியூர் சாலை, தம்மங்கரடு பகுதி\n🗓️ நாள்: டிசம்பர் 14, 2026 (இரவு)\n📢 அந்த வழியாகச் செல்லும் உங்கள் நண்பர்கள் கவனமாகச் செல்ல இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nஅத்தாணி - அந்தியூர் சாலையில், தம்மங்கரடு பகுதி வழியாக டிசம்பர் 14 இரவு நடந்த விபத்தில் ரஞ்சித்குமார், 30 உயிரிழந்தார். பிரம்மதேசம், அட்டகல்லூரைச் சேர்ந்த இவர் கூலித் தொழிலாளி. ஸ்பிளண்டர் பைக்கில் வீட்டுக்குச் சென்றபோது, எதிரே வந்த மஹேந்திரா புரோ சூப்ரோ வேன் மோதியதில் பலத்த காயமடைந்தார். அந்தியூர் அரசு மருத்துவமனைக்கு கொண்டு செல்லும் வழியில் உயிரிழந்தார்.\nவேன் ஓட்டுநர் கோபியைச் சேர்ந்த நந்தகுமார், 35 மீது ஆப்பக்கூடல் போலீசார் வழக்குப்பதிவு செய்துள்ளனர். போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n\nAnthiyur van accident youth dies | Erode news\n📍 அந்தியூர், ஈரோடு மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Anthiyur #ErodeNews #ஈரோடு",
-   "prompts": "A Mahindra Pro Supro van collides with a splinter bike on a narrow stretch of Anthiyur road near the Tammanakadu area. The van’s front bumper is dented, and the bike’s frame is twisted, lying on the asphalt. The scene is set against a typical Erode town road lined with two‑wheelers and autorickshaws, with a faint glow from distant street lamps. From a low eye‑level angle, the van’s driver can be seen in the rear seat, while the rider’s body lies on the ground, both obscured by shadows. The road shows skid marks and a small puddle of water reflecting the night lights. The camera captures the whole incident in a wide 35 mm frame, emphasizing the collision and the surrounding traffic. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the damaged splinter bike’s frame shows a broken front fork and a twisted chain, the metal bent at a sharp angle where the Mahindra Pro Supro van struck. The bike’s side is marked with deep scratches and a dented rim, while a faint trail of skid marks runs across the asphalt behind it. The background is a blurred stretch of Anthiyur road, with the van’s rear side partially visible, its side door open. The night setting casts a dim glow, highlighting the metal’s sheen. The camera is positioned at eye level, using a 35 mm lens to focus on the fractured frame and the surrounding road surface. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-dies-after-being-hit-by-van/4404900",
-   "published": "2026-12-16T06:53:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('பவானி:அந்தியூர் அருகே பிரம்மதேசம், அட்டகல்லூரை சேர்ந்தவர் ரஞ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "அந்தியூர் அருகே நர்ஸ் ஒருவர் டிசம்பர் 13ஆம் தேதி முதல் மாயமாகியுள்ளார். புதுராசான்குளம் பழனியாண்டவர் கோவில் வீதியைச் சேர்ந்த அவர், அந்தியூர் தேர்வீதியில் உள்ள தனியார் மருத்துவமனையில் பணிபுரிகிறார். டிசம்பர் 13ஆம் தேதி காலை வேலைக்குச் சென்றவர் வீடு திரும்பவில்லை. உறவினர்கள் மற்றும் தோழிகளின் வீடுகளில் தேடியும் அவர் கிடைக்கவில்லை. இதையடுத்து, அவரது தந்தை சண்முகம் போலீசில் புகார் அளித்தார். அந்தியூர் போலீசார் அவரைத் தேடி வருகின்றனர். தகவல் தெரிந்தவர்கள் அந்தியூர் போலீசுக்குத் தெரிவிக்கலாம். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அந்தியூர் அருகே நர்ஸ் மாயம்: தந்தை போலீசில் புகார்\n📍 இடம்: புதுராசான்குளம், அந்தியூர்\n🗓️ நாள்: டிசம்பர் 13 முதல் மாயம்\n👮 நடவடிக்கை: அந்தியூர் போலீசார் தேடுதல் பணி\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nஅந்தியூர் அருகேயுள்ள புதுராசான்குளம் பழனியாண்டவர் கோவில் வீதியைச் சேர்ந்த இளம்பெண், அந்தியூர் தேர்வீதியில் உள்ள தனியார் மருத்துவமனையில் நர்ஸாகப் பணிபுரிகிறார்.\nடிசம்பர் 13ஆம் தேதி காலை வேலைக்குச் சென்றவர் வீடு திரும்பவில்லை. உறவினர்கள், தோழிகள் வீடுகளில் தேடியும் கிடைக்கவில்லை.\nதந்தை சண்முகம் அளித்த புகாரின்படி அந்தியூர் போலீசார் தேடி வருகின்றனர்.\n\nAnthiyur nurse missing since 13 Dec, police search | Erode news\n📍 அந்தியூர், ஈரோடு மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Anthiyur #ErodeNews #ஈரோடு",
+   "prompts": "A pair of Anthiyur police officers in khaki uniform walk down a quiet residential street in Puthurasankulam village near Anthiyur, Erode district, questioning a middle-aged man in a white shirt and lungi who stands at the gate of an ordinary tiled-roof house. Seen from behind and at a distance, the officers are in Tamil Nadu police khaki and carry notebooks, while two neighbours in plain cotton clothes stand near a small roadside tea shop. The street is a narrow mud-and-tar lane lined with low concrete houses, potted plants and a few parked two-wheelers, and a temple gopuram can be seen faintly at the end of the lane. It is bright morning daylight with soft sun on the walls. Shot at eye level with a 35 mm lens, wide enough to show the whole street and the houses around it. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a plain cotton saree and a folded notebook resting on the handlebar of a parked two-wheeler outside a small house gate in Puthurasankulam, Anthiyur, Erode district. Beside it sits a loose bundle of rolled papers and a folded white handkerchief on a low concrete step, with a few dry leaves on the ground. Behind them, slightly out of focus, a pair of police officers in khaki stand at the gate talking to a man seen only from behind. There is no visible text anywhere in the frame. It is early morning daylight with warm soft light, shot close and slightly low with a 50 mm lens to focus on the everyday objects that suggest a search for a missing person. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/nurses-father-files-complaint/4404921",
+   "published": "2026-12-16T07:05:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('அந்தியூர்:அந்தியூர் அருகேயுள்ள புதுராசான்குளம் பழனியாண்டவர் ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/7a06818b6cee00df.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/0611a3e53a922dd1.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/e40acd8d9b7f61d5.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/4fbf14471b8cf194.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "வீரப்பன்சத்திரத்தில் மனைவி மாயம்: கணவர் புகார், போலீசார் விசாரணை",
-   "english_headline": "Woman missing from Veerappanchatram; husband files complaint, police investigating",
-   "category": "Crime & Safety",
-   "location": "Veerappanchatram, Erode district",
+   "tamil_headline": "பவானி அருகே ஊராட்சிக்கோட்டையில் குடிநீர், வேகத்தடை கோரி 70க்கும் மேற்பட்டோர் ஆர்ப்பாட்டம்",
+   "english_headline": "Over 70 people protest at Oorachikottai bus stop near Bhavani demanding drinking water and a speed breaker on the national highway",
+   "category": "Civic Issues",
+   "location": "Oorachikottai, Bhavani, Erode district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Erode 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மாயம் புகார்",
-    "loc": "வீரப்பன்சத்திரம்",
-    "hl1": "வீரப்பன்சத்திரத்தில் மனைவி மாயம்",
-    "hl2": "கணவர் புகார், போலீசார்",
+    "cat": "மக்கள் ஆர்ப்பாட்டம்",
+    "loc": "ஊராட்சிக்கோட்டை, பவானி",
+    "hl1": "பவானி ஊராட்சிக்கோட்டையில் போராட்டம்",
+    "hl2": "குடிநீர், வேகத்தடை கோரிக்கை",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "ஈரோடு வீரப்பன்சத்திரம் ஐயன்காடு பகுதியில் ஒரு பெண் மாயம்",
-       "ஸ்ரீதுர்காதேவி, கடந்த <b>12ஆம் தேதி</b>",
-       "தாய் வீட்டுக்குச் செல்வதாகக் கூறிச் சென்ற அவர் திரும்பவில்லை"
+       "டிசம்பர் 15 70க்கும் மேற்பட்டோர் பஸ் நிறுத்தத்தில்",
+       "பவானி போலீசார் மக்களிடம் பேச்சுவார்த்தை நடத்தினர"
       ]
      },
      {
-      "title": "புகார் விவரம்",
+      "title": "மக்களின் புகார்",
       "lines": [
-       "கணவர் மணிகண்டன் புகார் அளித்தார்",
-       "திருமணமாகி ஒரு மாதம் ஆகிறது",
-       "முன்பு திருமணமானவர்; இரண்டு ஆண்டுக்கு முன் கருத்து"
+       "சில வாரங்களாக குடிநீர் வருவதில்லை என மக்கள் கூறினர",
+       "பஞ்சாயத்து நிர்வாகத்திடம் புகார் அளித்தும் நடவடிக்கை இல்லை"
       ]
      },
      {
-      "title": "போலீசார் நடவடிக்கை",
+      "title": "வேகத்தடை கோரிக்கை",
       "lines": [
-       "புகாரின்படி வீரப்பன்சத்திரம் போலீசார் விசாரிக்கின்றனர்",
-       "அதே பகுதியைச் சேர்ந்த ஜேக்கப் ராஜ்",
-       "தந்தை வெள்ளையன் புகாரின்படி போலீசார் தேடி வருகின்றனர்"
+       "தொப்பூர்-மேட்டூர்-பவானி தேசிய நெடுஞ்சாலையில் வாகனங்கள்",
+       "அடிக்கடி விபத்து ஏற்படுவதால் வேகத்தடை அமைக்க வேண்டும்"
+      ]
+     },
+     {
+      "title": "போலீசார் உறுதி",
+      "lines": [
+       "சம்பந்தப்பட்ட அதிகாரிகளிடம் பேசி நடவடிக்கை எடுப்பதாக",
+       "உறுதியை ஏற்று மக்கள் கலைந்து சென்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வீரப்பன்சத்திரத்தில் ஒரு பெண் வீட்டிலிருந்து சென்று திரும்பவில்லை, கணவர் போலீசில் புகார் அளித்துள்ளார். ஈரோடு வீரப்பன்சத்திரம் ஐயன்காடு பகுதியைச் சேர்ந்த ஸ்ரீதுர்காதேவி, கடந்த 12ஆம் தேதி தாய் வீட்டுக்குச் செல்வதாகக் கூறிச் சென்றார். அவர் இதுவரை வீடு திரும்பவில்லை. திருமணமாகி ஒரு மாதம் ஆகிறது. அவர் இரண்டு ஆண்டுக்கு முன் கருத்து வேறுபாட்டால் முதல் கணவரைப் பிரிந்தவர். கணவர் மணிகண்டன் அளித்த புகாரின்படி வீரப்பன்சத்திரம் போலீசார் விசாரிக்கின்றனர். இதே பகுதியைச் சேர்ந்த ஜேக்கப் ராஜ், வேலைக்குச் சென்றவர் வீடு திரும்பவில்லை. தந்தை வெள்ளையன் அளித்த புகாரின்படி போலீசார் அவரைத் தேடி வருகின்றனர். இந்த வழக்கில் போலீசார் தொடர்ந்து விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வீரப்பன்சத்திரத்தில் மனைவி மாயம்: கணவர் புகார், போலீசார் விசாரணை\n📍 இடம்: வீரப்பன்சத்திரம், ஈரோடு\n👮 நடவடிக்கை: இரு புகார்களின் அடிப்படையில் போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nஈரோடு வீரப்பன்சத்திரம் ஐயன்காடு பகுதியைச் சேர்ந்த மணிகண்டனின் மனைவி ஸ்ரீதுர்காதேவி. திருமணமாகி ஒரு மாதம் ஆகிறது. அவர் இரண்டு ஆண்டுக்கு முன் கருத்து வேறுபாட்டால் கணவரைப் பிரிந்தவர். கடந்த 12ஆம் தேதி தாய் வீட்டுக்குச் செல்வதாகக் கூறிச் சென்றவர் வீடு திரும்பவில்லை. மணிகண்டன் அளித்த புகாரின்படி வீரப்பன்சத்திரம் போலீசார் விசாரிக்கின்றனர்.\nவில்லரசம்பட்டி காந்தி நகரைச் சேர்ந்த வெள்ளையன் மகன் ஜேக்கப் ராஜ், வெட்டுக்காட்டு வலசில் உள்ள மணல் ஆபீசில் பணியாற்றி வருகிறார். வேலைக்குச் சென்றவர் வீடு திரும்பவில்லை. தந்தை வெள்ளையன் அளித்த புகாரின்படி வீரப்பன்சத்திரம் போலீசார் தேடி வருகின்றனர்.\n\nErode woman missing Veerappanchatram, husband complaint | Erode news\n📍 வீரப்பன்சத்திரம், ஈரோடு மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Veerappanchatram #ErodeNews #ஈரோடு",
-   "prompts": "A Tamil Nadu police officer in khaki uniform stands beside a jeep in a narrow residential lane of Iyyankadu, Veerappanchatram, Erode, while a man in a plain shirt stands with his back to the camera near the doorway of a modest tiled-roof house. Small brick houses with compound walls line the lane, a few two-wheelers are parked at the roadside, and a couple of neighbours in cotton saris and lungis stand at a distance talking. The scene is in daylight with soft, even light and a slightly overcast sky. Camera at eye level, 35 mm, wide enough to show the lane, the house, the police vehicle and the people, with no visible text or signboards. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a heap of grey river sand at a sand yard on the outskirts of Erode, with a few empty plastic sacks and a pair of worn work gloves resting on top. In the background, a tall stack of sand and a low tin-roofed shed are blurred, with a lorry partly visible at the edge of the frame. Daylight, dusty and warm, with fine sand particles hanging in the air. Camera slightly high, 50 mm, focused on the sand heap and gloves, with no readable text, labels or logos. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/wifes-disappearance-husband-complains/4404926",
-   "published": "2026-12-16T07:07:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('ஈரோடு,:ஈரோடு வீரப்பன்சத்திரம் ஐயன்காடு பகுதியை சேர்ந்த மணிகண'); 19 ('மணிகண்டன் புகாரின்படி வீரப்பன்சத்திரம் போலீசார் விசாரிக்கின்')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/cbac59c60b8b0fb1.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/2958e30808d3f7ee.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "சென்னிமலையில் தவெக பிரமுகர் குற்றச்சாட்டு: நிர்வாகி, இன்ஸ்பெக்டர் மீது புகார்",
-   "english_headline": "TVK functionary alleges threats by Chennimalai union secretary and Vellode inspector; complaint filed at Erode SP office",
-   "category": "Crime & Safety",
-   "location": "Chennimalai, Erode district",
-   "importance": "Medium",
-   "scope": "",
-   "post_to": "Erode 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குற்றச்சாட்டு",
-    "loc": "சென்னிமலை, ஈரோடு",
-    "hl1": "சென்னிமலையில் தவெக பிரமுகர் புகார்",
-    "hl2": "நடவடிக்கை கோரி எஸ்.பி.யிடம்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "சென்னிமலை வள்ளிபுரத்தான் பாளையத்தில் வசிப்பவர் ராஜேந்திரன்",
-       "சிபிஐ கட்சியிலிருந்து விலகி தவெக.வில் இணைந்தார்",
-       "கட்சி வாட்ஸ் ஆப் குழுவிலிருந்து நீக்கப்பட்டதாகக் கூறுகிறார்"
-      ]
-     },
-     {
-      "title": "யார் மீது புகார்?",
-      "lines": [
-       "சென்னிமலை ஒன்றிய செயலாளர் மாரிமுத்து மீது மிரட்டல் புகார்",
-       "மாற்றுத்திறனாளி மனைவியை தரக்குறைவாக",
-       "வெள்ளோடு இன்ஸ்பெக்டர் பத்ரா மீதும் குற்றச்சாட்டு"
-      ]
-     },
-     {
-      "title": "போலீஸ் நிலையத்தில்",
-      "lines": [
-       "புகார் மனு எழுதும்போது மகனை தாக்கியதாகக் கூறப்படுகிறது",
-       "டிசம்பர் 15 இரவு மனைவி, மகனுடன் ஈரோடு எஸ்.பி. அலுவலகம்",
-       "மாரிமுத்து, இன்ஸ்பெக்டர் மீது நடவடிக்கை கோரி மனு அளித்தார்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "சென்னிமலை அருகே தவெக பிரமுகர் ஒருவர், ஒன்றிய செயலாளர் மற்றும் இன்ஸ்பெக்டர் மீது குற்றச்சாட்டு தெரிவித்துள்ளார். சென்னிமலை வள்ளிபுரத்தான் பாளையத்தில் வசிக்கும் ராஜேந்திரன், இந்திய கம்யூனிஸ்ட் கட்சியிலிருந்து விலகி தவெக.வில் இணைந்தார். கட்சி வாட்ஸ் ஆப் குழுவில் கட்சிக்கு உழைக்கும் தொண்டர்களுக்கு அங்கீகாரம் அளிப்பதில்லை என அவர் பதிவிட்டார். இதனால் ராஜேந்திரனை குழுவிலிருந்து நீக்கிய சென்னிமலை ஒன்றிய செயலாளர் மாரிமுத்து, அவரை தொடர்பு கொண்டு மிரட்டியதாக அவர் கூறுகிறார். மாற்றுத்திறனாளி மனைவியையும் தரக்குறைவாக விமர்சித்ததாகக் குற்றச்சாட்டு. இதுகுறித்து புகார் அளிக்க வெள்ளோடு போலீஸ் நிலையத்துக்கு மனைவி, மகனுடன் சென்றார். புகார் மனு எழுதிக்கொண்டிருந்தபோது, இன்ஸ்பெக்டர் பத்ரா மகனை தாக்கியதாகக் கூறப்படுகிறது. இதனால் டிசம்பர் 15ஆம் தேதி இரவு ஈரோடு எஸ்.பி. அலுவலகத்துக்கு வந்து, மாரிமுத்து மற்றும் வெள்ளோடு இன்ஸ்பெக்டர் மீது நடவடிக்கை கோரி மனு அளித்தார். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🗳️ சென்னிமலையில் தவெக பிரமுகர் குற்றச்சாட்டு: நிர்வாகி, இன்ஸ்பெக்டர் மீது புகார்\n\n📰 முழு விவரம்:\nசென்னிமலை வள்ளிபுரத்தான் பாளையத்தில் வசிப்பவர் ராஜேந்திரன், 59. இந்திய கம்யூனிஸ்ட் கட்சியிலிருந்து விலகி தவெக.வில் இணைந்தார்.\nகட்சி வாட்ஸ் ஆப் குழுவில் கட்சிக்கு உழைக்கும் தொண்டர்களுக்கு அங்கீகாரம் அளிப்பதில்லை என அவர் பதிவிட்டார். இதனால் அவரை குழுவிலிருந்து நீக்கிய சென்னிமலை ஒன்றிய செயலாளர் மாரிமுத்து மிரட்டியதாக ராஜேந்திரன் கூறுகிறார். மாற்றுத்திறனாளி மனைவியையும் தரக்குறைவாக விமர்சித்ததாகக் குற்றச்சாட்டு உள்ளது.\nஇதுகுறித்து புகார் அளிக்க மனைவி கோமதி, மகனுடன் வெள்ளோடு போலீஸ் நிலையத்துக்கு ராஜேந்திரன் சென்றார். புகார் மனு எழுதிக்கொண்டிருந்தபோது இன்ஸ்பெக்டர் பத்ரா மகனை தாக்கியதாகக் கூறப்படுகிறது.\nஇதையடுத்து டிசம்பர் 15 இரவு மனைவி, மகனுடன் ஈரோடு எஸ்.பி. அலுவலகம் வந்த ராஜேந்திரன், மாரிமுத்து மற்றும் வெள்ளோடு இன்ஸ்பெக்டர் மீது நடவடிக்கை கோரி மனு அளித்தார்.\n\nTVK functionary alleges threats by union secretary, inspector | Erode news\n📍 சென்னிமலை, ஈரோடு மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Chennimalai #ErodeNews #ஈரோடு",
-   "prompts": "A 59‑year‑old man named Rajendran, wearing a simple shirt, is seen filing a complaint at the Erode SP office. The building is a typical government office in Erode, with brick walls, a row of windows, and a flagpole outside. Rajendran stands at a desk with his wife Komathi and their son beside him, all in khaki police uniforms, while Inspector Patra sits behind the desk, looking stern. The complaint petition lies on the desk, partially visible, with Rajendran’s name and a pen. The scene is shot at eye level, 35 mm, in the dim interior lighting of the office at night, with the faint glow of overhead lights. The camera captures the solemn atmosphere of a legal filing. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the complaint petition on the SP office desk. The paper is crisp, with Rajendran’s name, age, and signature clearly visible. A fountain pen rests beside it, hinting at the act of filing. The background is blurred, showing the office’s wooden desk and a faint outline of a government building. This detail emphasizes the legal claim against the union secretary and the inspector, the core of the story. The shot is taken with a 35 mm lens, eye level, capturing the paper’s texture and the seriousness of the document. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tvk-celebrity-charges-executive-inspector/4404918",
+   "reel_script": "பவானி அருகே ஊராட்சிக்கோட்டையில் 70க்கும் மேற்பட்டோர் பஸ் நிறுத்தத்தில் ஆர்ப்பாட்டத்தில் ஈடுபட்டனர். சில வாரங்களாக குடிநீர் வருவதில்லை என மக்கள் கூறினர். பஞ்சாயத்து நிர்வாகத்திடம் புகார் தெரிவித்தும் நடவடிக்கை எடுக்கப்படவில்லை. தொப்பூர்-மேட்டூர்-பவானி தேசிய நெடுஞ்சாலையில் வாகனங்கள் அதிவேகமாகச் செல்வதால் அடிக்கடி விபத்து ஏற்படுகிறது. எனவே ஊராட்சிக்கோட்டையில் வேகத்தடை அமைக்க வேண்டும் என மக்கள் கோரிக்கை வைத்தனர். பவானி போலீசார் மக்களிடம் பேச்சுவார்த்தை நடத்தினர். சம்பந்தப்பட்ட அதிகாரிகளிடம் பேசி உரிய நடவடிக்கை எடுப்பதாக போலீசார் தெரிவித்தனர். இதையடுத்து மக்கள் கலைந்து சென்றனர். உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 பவானி அருகே ஊராட்சிக்கோட்டையில் மக்கள் திடீர் ஆர்ப்பாட்டம்\n📍 இடம்: ஊராட்சிக்கோட்டை பஸ் நிறுத்தம், பவானி\n🗓️ நாள்: 15 டிசம்பர் 2026 (நேற்று)\n📢 உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nபவானி அருகேயுள்ள ஊராட்சிக்கோட்டை பஸ் நிறுத்தத்தில் 70க்கும் மேற்பட்டோர் டிசம்பர் 15 ஆர்ப்பாட்டத்தில் ஈடுபட்டனர். சில வாரங்களாக குடிநீர் வருவதில்லை என்றும், பஞ்சாயத்து நிர்வாகத்திடம் புகார் அளித்தும் நடவடிக்கை இல்லை என்றும் மக்கள் கூறினர்.\nதொப்பூர்-மேட்டூர்-பவானி தேசிய நெடுஞ்சாலையில் வாகனங்கள் அதிவேகமாகச் செல்வதால் அடிக்கடி விபத்து ஏற்படுகிறது; இதைக் கட்டுப்படுத்த வேகத்தடை அமைக்க வேண்டும் என்பது மக்களின் கோரிக்கை.\nபவானி போலீசார் மக்களிடம் பேச்சுவார்த்தை நடத்தினர். சம்பந்தப்பட்ட அதிகாரிகளிடம் பேசி உரிய நடவடிக்கை எடுப்பதாக போலீசார் தெரிவித்ததையடுத்து மக்கள் கலைந்து சென்றனர்.\n\nBhavani Oorachikottai protest over water and speed breaker | Erode news\n📍 Oorachikottai, Bhavani, Erode | 16 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Bhavani #ErodeNews #ஈரோடு",
+   "prompts": "Over seventy villagers stand together at a rural bus stop shelter on the national highway in Oorachikottai near Bhavani, Erode district, holding up empty steel water pots and standing in a loose protest crowd on the roadside. The bus stop is a simple concrete shelter with a tin roof beside a two-lane tar road, with dry roadside grass, a few palm trees, and low village houses with tiled roofs behind them. Most of the men wear white shirts and lungis, women wear cotton saris in muted colours, and a few children stand near the shelter; everyone is seen from behind or from a distance, faces turned away. Two khaki-uniformed Tamil Nadu police constables stand at the edge of the crowd in conversation with the people. Several fast lorries and a two-wheeler pass on the highway behind them, blurred by speed. Daylight, hazy afternoon sky. Camera at eye level, 35 mm, wide enough to show the highway, bus stop and crowd together. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/people-stage-protest-at-panchayat-kottai/4404920",
    "published": "2026-12-16T07:04:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "carousel news - free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/b95d551cdd7f1ec3.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/29f1b3972892f19e.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/7b58b618507f223d.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "ஈரோடு குமலன்குட்டையில் கடை அட்வான்ஸ் தொகை கேட்டதால் திமுக கவுன்சிலர் மீது பெண் புகார்",
+   "english_headline": "Erode: woman complains against DMK councillor over advance refund dispute at Kumalankuttai shop",
+   "category": "Crime & Safety",
+   "location": "Kumalankuttai, Erode city, Erode district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "புகார்",
+    "loc": "குமலன்குட்டை, ஈரோடு",
+    "hl1": "ஈரோடு கவுன்சிலர் மீது பெண் புகார்",
+    "hl2": "அட்வான்ஸ் தொகை தகராறு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "குமலன்குட்டையில் ஹோட்டல் வைக்க வாடகைக்கு எடுக்கப்பட்ட இடம்",
+       "வெள்ளோடு உலகபுரம் பெண் எஸ்.பி.யிடம் புகார் அளித்தார்",
+       "கவுன்சிலர் மீது நடவடிக்கை கோரி மனு"
+      ]
+     },
+     {
+      "title": "வாடகை விவரம்",
+      "lines": [
+       "மாத வாடகை <b>ரூ.8,500</b> என பேசப்பட்டது",
+       "அட்வான்ஸ் <b>ரூ.20,000</b> கொடுக்கப்பட்டது",
+       "இரண்டு மாதங்களுக்கு முன் வாடகைக்கு எடுக்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "அட்வான்ஸ் பிரச்னை",
+      "lines": [
+       "உடல்நலக் குறைவால் <b>10ஆம்</b> தேதி கடையை காலி செய்தார்",
+       "அட்வான்ஸ் தொகையை திருப்பிக் கேட்டபோது மறுக்கப்பட்டது",
+       "தகாத வார்த்தை பேசி தாக்கியதாக புகாரில் கூறப்பட்டுள்ளது"
+      ]
+     },
+     {
+      "title": "கவுன்சிலர் கருத்து",
+      "lines": [
+       "கவுன்சிலர் மோகன்குமார், இரண்டு மாத வாடகை கொடுக்கவில்லை",
+       "போலீசார் விசாரிக்கட்டும் என்றார்",
+       "பிரச்னை இல்லை என்று கூறினார்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஈரோடு குமலன்குட்டையில் கடை அட்வான்ஸ் தொகை தகராறில் திமுக கவுன்சிலர் மீது பெண் ஒருவர் புகார் அளித்துள்ளார். வெள்ளோடு உலகபுரம் அபிராமி நகரைச் சேர்ந்த கிரேஸ் மேரி, ஈரோடு எஸ்.பி. கிரண் ஸ்ருதியிடம் மனு அளித்துள்ளார். ஈரோடு மாநகராட்சி 20ஆவது வார்டு திமுக கவுன்சிலர் மோகன்குமாருக்குச் சொந்தமான இடத்தை, ஹோட்டல் வைக்க மாத வாடகை ரூ.8,500 என பேசி எடுத்ததாக அவர் தெரிவித்துள்ளார். ரூ.20,000 அட்வான்ஸ் கொடுத்து இரண்டு மாதங்களுக்கு முன் வாடகைக்கு எடுத்ததாகவும், உடல்நலக் குறைவால் 10ஆம் தேதி கடையை காலி செய்ததாகவும் கூறியுள்ளார். அட்வான்ஸ் தொகையை திருப்பிக் கேட்டபோது, கவுன்சிலர் தர முடியாது என்று கூறி தகாத வார்த்தை பேசி தாக்கியதாக புகாரில் கூறப்பட்டுள்ளது. கேட்ட கணவரையும் மிரட்டியதாக மனுவில் தெரிவித்துள்ளார். இதுகுறித்து கவுன்சிலர் மோகன்குமார், இரண்டு மாதமாக வாடகை கொடுக்கவில்லை என்றும், போலீசார் விசாரிக்கட்டும் என்றும் கூறினார். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏠 ஈரோடு குமலன்குட்டையில் அட்வான்ஸ் தொகை தகராறு: திமுக கவுன்சிலர் மீது பெண் புகார்\n⚠️ அட்வான்ஸ் தொகையைத் திருப்பிக் கேட்டபோது கவுன்சிலர் தர முடியாது என்று கூறி தகாத வார்த்தை பேசி தாக்கியதாகப் புகாரில் கூறப்பட்டுள்ளது. கணவரையும் மிரட்டியதாகத் தெரிவித்துள்ளார்.\n\n📰 முழு விவரம்:\nவெள்ளோடு உலகபுரம் அபிராமி நகரைச் சேர்ந்த கிரேஸ் மேரி, ஈரோடு எஸ்.பி. கிரண் ஸ்ருதியிடம் அளித்த மனுவில், ஈரோடு மாநகராட்சி 20ஆவது வார்டு திமுக கவுன்சிலர் மோகன்குமாருக்குச் சொந்தமான குமலன்குட்டை இடத்தில் ஹோட்டல் வைக்க வாடகைக்கு எடுத்ததாகத் தெரிவித்துள்ளார்.\n🏠 மாத வாடகை ரூ.8,500; அட்வான்ஸ் ரூ.20,000. இரண்டு மாதங்களுக்கு முன் வாடகைக்கு எடுத்தார்.\n🩺 உடல்நலக் குறைவால் 10ஆம் தேதி கடையை காலி செய்தார்.\n\n🗣️ கவுன்சிலர் மோகன்குமார் கூறுகையில், இரண்டு மாதமாக வாடகை கொடுக்கவில்லை; போலீசார் விசாரிக்கட்டும், பிரச்னை இல்லை என்றார்.\nErode councillor complaint over shop advance refund | Erode news\n📍 குமலன்குட்டை, ஈரோடு | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #ErodeNews #ஈரோடு",
+   "prompts": "A woman in a cotton saree stands at the closed shutter of a small vacant ground-floor shop on a busy Kumalankuttai street in Erode city, seen from behind and slightly to the side, with a sheet of paper in her hand as if holding a complaint petition. Nearby, two Tamil Nadu police constables in khaki uniform stand at a distance, and a two-wheeler and an autorickshaw pass on the road. The shop front is bare, its shutter half-lowered, with a plain wall and a dusty roadside drain in front. Daylight, mild haze, no visible rain. The scene shows an everyday Erode market street with a quiet tension, the woman's back turned to the camera and faces not visible. Shot at eye level, 35 mm, wide enough to show the street and the shop front clearly. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a small stack of cash notes and a folded petition paper placed on a plain wooden table inside a modest office or police room, with a khaki-uniformed police officer's sleeve visible at the edge of the frame. Beside the papers sits a steel tumbler of water and a blue ballpoint pen. The table surface is worn and the background is a plain cream wall. Soft daylight through a window, no visible text or lettering on the papers. The objects tell the story of an advance refund dispute and a formal complaint to the district police. Shot at a slightly high angle, 35 mm, tight enough to show the papers and money clearly without any readable writing. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/complaint-filed-against-municipal-corporation-dmk-councillor/4404910",
+   "published": "2026-12-16T07:00:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/59b509432a8edb5b.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261216/5855703ecc8a33b7.jpg#ai"
    ]
   }
  ]
