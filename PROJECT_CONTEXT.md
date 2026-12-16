@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `c50e0ef` | power-cut: headline names the main area (<district> <area> பகுதியில் <date> மின்தடை); all areas stay in the reel and caption |
-| 2026-12-15 | `14abd6f` | stories shared / Instagram pause |
-| 2026-12-15 | `352d02d` | facebook RN-772 |
-| 2026-12-15 | `c65f96b` | posted RN-772 |
-| 2026-12-15 | `9037c56` | stories shared / Instagram pause |
-| 2026-12-15 | `3792af0` | power-cut: Erode district area candidates (data only) |
-| 2026-12-15 | `4694953` | stories shared / Instagram pause |
-| 2026-12-15 | `c260800` | powercut: notices written |
-| 2026-12-15 | `3fc4fb4` | facebook RN-771 |
-| 2026-12-15 | `8dccc68` | posted RN-771 |
-| 2026-12-15 | `a8ac698` | autofix: corrected held news |
-| 2026-12-15 | `f7d40a4` | stories shared / Instagram pause |
-| 2026-12-15 | `decd002` | stories shared / Instagram pause |
-| 2026-12-15 | `7e41bda` | stories shared / Instagram pause |
-| 2026-12-15 | `feb8643` | facebook RN-770 |
-| 2026-12-15 | `73ffe37` | posted RN-770 |
-| 2026-12-15 | `5f6f9e9` | powercut: notices written |
-| 2026-12-15 | `735eee2` | stories shared / Instagram pause |
-| 2026-12-15 | `34b2c6f` | stories shared / Instagram pause |
-| 2026-12-15 | `dd6603d` | autofix: corrected held news |
-| 2026-12-15 | `1bee436` | facebook RN-768 |
-| 2026-12-15 | `d061006` | posted RN-768 |
-| 2026-12-15 | `ab65ce2` | stories shared / Instagram pause |
-| 2026-12-15 | `64535ae` | stories shared / Instagram pause |
-| 2026-12-15 | `3b1b366` | powercut: notices written |
-| 2026-12-15 | `f940662` | stories shared / Instagram pause |
-| 2026-12-15 | `11d9d6e` | stories shared / Instagram pause |
-| 2026-12-15 | `2148dc1` | stories shared / Instagram pause |
-| 2026-12-15 | `3e34796` | stories shared / Instagram pause |
-| 2026-12-15 | `d9033b2` | stories shared / Instagram pause |
+| 2026-12-16 | `0c86b0f` | tests: follow the 15 Dec power-cut headline form (<district> <area> பகுதியில்), cover limit 64; must-topics test checks the rule, not a fixed topic |
+| 2026-12-16 | `7e1be2f` | powercut: notices written |
+| 2026-12-16 | `4f63e5e` | stories shared / Instagram pause |
+| 2026-12-16 | `4e6a537` | stories shared / Instagram pause |
+| 2026-12-16 | `8fb9e51` | goldrate posted |
+| 2026-12-16 | `ced00a7` | stories shared / Instagram pause |
+| 2026-12-16 | `eda41c5` | stories shared / Instagram pause |
+| 2026-12-16 | `f89a382` | stories shared / Instagram pause |
+| 2026-12-16 | `e7ba3de` | facebook RN-790 |
+| 2026-12-16 | `63e11d0` | posted RN-790 |
+| 2026-12-16 | `513ee52` | stories shared / Instagram pause |
+| 2026-12-16 | `8b38c99` | powercut: notices written |
+| 2026-12-16 | `ceb98d0` | autofix: corrected held news |
+| 2026-12-16 | `0629ca7` | stories shared / Instagram pause |
+| 2026-12-16 | `ac4a54b` | facebook RN-793 |
+| 2026-12-16 | `125b22f` | posted RN-793 |
+| 2026-12-16 | `f76198b` | facebook RN-794 |
+| 2026-12-16 | `ddeed89` | posted RN-794 |
+| 2026-12-16 | `7d13d55` | facebook RN-791 |
+| 2026-12-16 | `bbad018` | posted RN-791 |
+| 2026-12-16 | `ad56d8d` | facebook RN-792 |
+| 2026-12-16 | `ed4c39e` | posted RN-792 |
+| 2026-12-16 | `6d401f6` | facebook RN-788 |
+| 2026-12-16 | `d19f44d` | posted RN-788 |
+| 2026-12-16 | `ba1a1e7` | powercut: notices written |
+| 2026-12-16 | `95944fe` | stories shared / Instagram pause |
+| 2026-12-16 | `42bfd99` | stories shared / Instagram pause |
+| 2026-12-16 | `92f4e9b` | stories shared / Instagram pause |
+| 2026-12-16 | `7a72bf4` | pick: written and posted |
+| 2026-12-16 | `835e11d` | pick: picked news saved |
 <!-- recent-changes:end -->
