@@ -1,4 +1,4 @@
-05:03:17 2 held news to fix: ['RN-779', 'RN-781']
+05:56:03 1 held news to fix: ['RN-779']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,6 +11,12 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (18s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+  day word wrong: the draft says நாளை but its day (14 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -18,65 +24,37 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20343 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20343 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
   stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
-  stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
-  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
-  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
-  stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
-  day word wrong: the draft says நாளை but its day (14 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  day word wrong: the draft says நாளை but its day (14 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
   stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
   stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
   stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
   stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
   stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
   day word wrong: the draft says நாளை but its day (15 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
+  stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
+  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
+  stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
+  day word wrong: the draft says நாளை but its day (15 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
+  stray Tamil sign 'ா' after 'ு' in «ும் துாய்ம»
+  stray Tamil sign 'ா' after 'ு' in «ேவா துாத் »
+  stray Tamil sign 'ா' after 'ு' in «ல், துாய்ம»
+  day word wrong: the draft says நாளை but its day (15 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2720 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2720 tokens, model takes 4096 - not sent
-viral: caption - தாராபுரத்தில் பாஜக.வின் மக்கள் தொடர்பு இயக்கம் குறித்து ஆலோசனை
-05:03:42 RN-779 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - day word wrong: the draft says நாளை but its day (14 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21975 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21975 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 115 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the price was at its maximum on 'டிசம்பர் 15' (December 15), but the article gives no such date; it only says 'இன்று' (today).
-  The caption says 'டிசம்பர் 15 458 மூட்டைகள் மட்டுமே கொண்டு வரப்பட்டன', again attaching the invented date to the bag count.
-  The slides_spec line 'விவாசாயிகள் மூட்டைகளைக் கொண்டு வரவில்லை' contains a misspelling of 'விவசாயிகள்' that makes the Tamil text incorrect.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the price was at its maximum on 'டிசம்பர் 15' (December 15), but the article gives no such date; it only says 'இன்று' (today).
-  fact-check: The caption says 'டிசம்பர் 15 458 மூட்டைகள் மட்டுமே கொண்டு வரப்பட்டன', again attaching the invented date to the bag count.
-  fact-check: The slides_spec line 'விவாசாயிகள் மூட்டைகளைக் கொண்டு வரவில்லை' contains a misspelling of 'விவசாயிகள்' that makes the Tamil text incorrect.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slide 2 line 2 longer than 60 characters
-  reel_script has 110 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - ஈரோட்டில் மஞ்சள் விலை கடும் சரிவு: ஒரே மாதத்தில் குவிண்டாலுக்கு ரூ.4,244 வீழ்ச்ச
-05:04:16 RN-781 FIXED - posts with the corrected text: ஈரோட்டில் மஞ்சள் விலை கடும் சரிவு: ஒரே மாதத்தில் குவிண்டாலுக்கு ரூ.4,244 வீழ்ச்ச
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3006 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3006 tokens, model takes 4096 - not sent
+viral: caption - தாராபுரத்தில் பாஜக ஆலோசனை கூட்டம்: வாஜ்பாய் பிறந்தநாளை ஒட்டி சேவைப் பணிகள்
+05:56:48 RN-779 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - day word wrong: the draft says நாளை but its day (14 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
