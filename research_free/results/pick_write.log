@@ -1,4 +1,4 @@
-writing [N]: முட்டை கொள்முதல் விலை 6-வது நாளாக உயர்வு..!
+writing [N]: சேலம், ஈரோடு, திருப்பூர் வழியாக கோட்டயத்திற்கு சிறப்பு ரயில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -18,124 +18,152 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-writing [N]: குடிநீர் இணைப்பு துண்டிப்பு பழங்குடி மக்கள் சாலை மறியல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22373 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22373 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: விபத்தில் தொழிலாளி சாவு
+writing [N]: ஆகாயத்தாமரை ஆக்கிரமிப்பால் ஆற்றில் அபாயம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+writing [N]: பயிர் காப்பீடு திட்டம் பயன் பெற அழைப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21357 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21357 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21700 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21700 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'நாமக்கல் மண்டலம்', e.g. 'நாமக்கல் மண்டலம்: ...' or 'நாமக்கல் மண்டலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2795 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2795 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 14
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 40 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script leaves out the headline's key number(s) 50 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் இணைப்பு துண்டிப்பு பழங்குடி மக்கள் சாலை மறியல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (,541, ,183, ,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 1183, 5045, 7
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says 'வரும் நாட்களில் கனமழை பெய்யாது' (heavy rain will not fall in coming days), but the article says 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது' (in coming days there will be no heavy rain and no water flow). The statement is at least a reasonable reading, but the reel_script also adds 'ஆகாயத்தாமரை அதிகமாக வளர்ந்துள்ளது' (water hyacinth has grown a lot), which the article does not say; it only says hyacinth has occupied the river.
+  The reel_script adds 'ஆற்றில் இறங்கும்போது பொதுமக்கள் கவனமாக இருக்க வேண்டும்' (public should be careful when entering the river), a warning not stated in the article.
+  The reel_script says the hyacinth grew 'அதிகமாக' (a lot) because of insufficient flow; the article only links the situation to lack of flow generally, and the 'அதிகமாக வளர்ந்துள்ளது' claim is an invented detail.
+  The slide line 'துணி துவைப்பவர்கள் ஆகாயத்தாமரையை அகற்றி விட்டு துணி' is truncated and does not form a complete, meaningful Tamil sentence.
+  The slide 'ஏன் ஆபத்து?' shows the people entering to bathe as the risk, but the caption and reel also state the danger from lack of current; the slide mixes the cause (no flow visibility) and the consequence (danger) without clear separation, which is acceptable but the truncated line is ungrammatical.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says 'வரும் நாட்களில் கனமழை பெய்யாது' (heavy rain will not fall in coming days), but the article says 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது' (in coming days there will be no heavy rain and no water flow). The statement is at least a reasonable reading, but the reel_script also adds 'ஆகாயத்தாமரை அதிகமாக வளர்ந்துள்ளது' (water hyacinth has grown a lot), which the article does not say; it only says hyacinth has occupied the river.
+  fact-check: The reel_script adds 'ஆற்றில் இறங்கும்போது பொதுமக்கள் கவனமாக இருக்க வேண்டும்' (public should be careful when entering the river), a warning not stated in the article.
+  fact-check: The reel_script says the hyacinth grew 'அதிகமாக' (a lot) because of insufficient flow; the article only links the situation to lack of flow generally, and the 'அதிகமாக வளர்ந்துள்ளது' claim is an invented detail.
+  fact-check: The slide line 'துணி துவைப்பவர்கள் ஆகாயத்தாமரையை அகற்றி விட்டு துணி' is truncated and does not form a complete, meaningful Tamil sentence.
+  fact-check: The slide 'ஏன் ஆபத்து?' shows the people entering to bathe as the risk, but the caption and reel also state the danger from lack of current; the slide mixes the cause (no flow visibility) and the consequence (danger) without clear separation, which is acceptable but the truncated line is ungrammatical.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has numbers without their meaning (,541, ,045, ,415, ,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 1183, 5045
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 14
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 40 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the water hyacinth 'spread' because of insufficient flow (போதிய நீரோட்டம் இல்லாததால் ஆகாயத்தாமரை பரவியுள்ளது); the article only says the lack of flow is the situation where hyacinth has occupied the river, with no explicit causal link stated as 'spread because of'.
+  The slide and caption say 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என எதிர்பார்ப்பு' / 'கனமழை, நீரோட்டம் இருக்காது என்பதால்' - the article says heavy rain and flow will not be there in coming days, which is a forecast-like claim; the draft's 'expectation' framing and the caption's causal 'because' linking it to hyacinth living long is an added causal inference not stated in the article.
+  The caption states 'ஆற்றின் நீரோட்டத்தை அறிய முடியாததால்' (because the flow cannot be known) as the cause of danger, combining two separate points from the article into one causal sentence not explicitly made there.
+  The slide 'ஏன் ஆபத்து?' (why is it dangerous) presents the danger reasoning as a causal explanation that the article does not explicitly state.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the water hyacinth 'spread' because of insufficient flow (போதிய நீரோட்டம் இல்லாததால் ஆகாயத்தாமரை பரவியுள்ளது); the article only says the lack of flow is the situation where hyacinth has occupied the river, with no explicit causal link stated as 'spread because of'.
+  fact-check: The slide and caption say 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என எதிர்பார்ப்பு' / 'கனமழை, நீரோட்டம் இருக்காது என்பதால்' - the article says heavy rain and flow will not be there in coming days, which is a forecast-like claim; the draft's 'expectation' framing and the caption's causal 'because' linking it to hyacinth living long is an added causal inference not stated in the article.
+  fact-check: The caption states 'ஆற்றின் நீரோட்டத்தை அறிய முடியாததால்' (because the flow cannot be known) as the cause of danger, combining two separate points from the article into one causal sentence not explicitly made there.
+  fact-check: The slide 'ஏன் ஆபத்து?' (why is it dangerous) presents the danger reasoning as a causal explanation that the article does not explicitly state.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 1183, 5045
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3180 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3180 tokens, model takes 4096 - not sent
+viral: voice send line, caption - ஈரோடு: பயிர் காப்பீடு செய்ய பிப்ரவரி 1 வரை கடைசி நாள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 03 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
+hl1 shortened at a natural break: 'ஈரோடு வழியாக கோட்டயத்துக்கு சிறப்பு ரயில்' -> 'ஈரோடு வழியாக சிறப்பு ரயில்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - சேலம், ஈரோடு வழியாக கோட்டயத்துக்கு சிறப்பு ரயில்: அட்டவணை வெளியீடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and slides_spec state the meeting decision was taken on December 16, but the article gives no date for the meeting (it only says 'today'); the date 16 is invented.
-  The caption repeats the invented December 16 date for the NECC meeting.
-  The reel_script says the increase was 'ஆறாவது நாளாக' (sixth day) which is fine, but the reel_script also says the 7 crore eggs are sent across Tamil Nadu and many states, while the article's sentence says the eggs are sent to parts of Tamil Nadu and various states of India - acceptable; however the reel_script omits the 8 crore hens fact, which is not a required element.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and slides_spec state the meeting decision was taken on December 16, but the article gives no date for the meeting (it only says 'today'); the date 16 is invented.
-  fact-check: The caption repeats the invented December 16 date for the NECC meeting.
-  fact-check: The reel_script says the increase was 'ஆறாவது நாளாக' (sixth day) which is fine, but the reel_script also says the 7 crore eggs are sent across Tamil Nadu and many states, while the article's sentence says the eggs are sent to parts of Tamil Nadu and various states of India - acceptable; however the reel_script omits the 8 crore hens fact, which is not a required element.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் இணைப்பு துண்டிப்பு பழங்குடி மக்கள் சாலை மறியல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  reel_script has numbers without their meaning (,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'சத்தியமங்கலம்', e.g. 'சத்தியமங்கலம்: ...' or 'சத்தியமங்கலம்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 14
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - திங்களூர் அருகே விபத்தில் தொழிலாளி உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('இதில் 8 கோடி முட்டை கோழிகள் வளர்க்கப்பட்டு வருகின்றன.')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3303 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3303 tokens, model takes 4096 - not sent
-viral: caption - நாமக்கல் மண்டலத்தில் முட்டை கொள்முதல் விலை 10 காசுகள் உயர்வு: ரூ.5.85
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-ok anthropic/claude-haiku-5-5
+  The article says the river is being occupied by water hyacinth, but the draft's slides say the water hyacinth is 'ஆக்கிரமிப்பு' (invasion) — this matches. However, the reel_script says 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என்று கூறப்படுகிறது', which states 'it is said' while the article states it as a flat fact; this attribution is not in the article.
+  The caption and slides say 'ஆற்றில் தற்போது 1,000 கன அடி தண்ணீர் செல்கிறது' — consistent with the article, no problem there. The slide 'அபாய எச்சரிக்கை' line 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என்று' is ungrammatical: it reads as if heavy rain itself will not flow, mixing two facts (heavy rain and absence of current) into a garbled sentence that does not clearly match the article's 'கனமழை இருக்காது' meaning.
+  The article says the water hyacinth may survive in the river because heavy rain and current will be absent; the draft's slide 'ஆகாயத்தாமரை ஆற்றிலேயே வாழ அதிக வாய்ப்புள்ளது' is accurate, but the slide sentence 'ஆற்றுக்குள் குளிக்க புதிதாக இறங்குபவர்கள் அபாயத்தை' is cut off mid-sentence across lines, so the 'சந்திக்கக்கூடிய' completion is split from its subject across slide lines, leaving the sentence without a clear meaning on the slide.
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('குடிநீர் இணைப்பு துண்டிப்பு பழங்குடி மக்கள் சாலை மறியல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-hl1 shortened at a natural break: 'சத்தியமங்கலம்: குடிநீர் இணைப்பு துண்டிப்பு' -> 'சத்தியமங்கலம் இணைப்பு துண்டிப்பு'
+  fact-check: The article says the river is being occupied by water hyacinth, but the draft's slides say the water hyacinth is 'ஆக்கிரமிப்பு' (invasion) — this matches. However, the reel_script says 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என்று கூறப்படுகிறது', which states 'it is said' while the article states it as a flat fact; this attribution is not in the article.
+  fact-check: The caption and slides say 'ஆற்றில் தற்போது 1,000 கன அடி தண்ணீர் செல்கிறது' — consistent with the article, no problem there. The slide 'அபாய எச்சரிக்கை' line 'வரும் நாட்களில் கனமழை, நீரோட்டம் இருக்காது என்று' is ungrammatical: it reads as if heavy rain itself will not flow, mixing two facts (heavy rain and absence of current) into a garbled sentence that does not clearly match the article's 'கனமழை இருக்காது' meaning.
+  fact-check: The article says the water hyacinth may survive in the river because heavy rain and current will be absent; the draft's slide 'ஆகாயத்தாமரை ஆற்றிலேயே வாழ அதிக வாய்ப்புள்ளது' is accurate, but the slide sentence 'ஆற்றுக்குள் குளிக்க புதிதாக இறங்குபவர்கள் அபாயத்தை' is cut off mid-sentence across lines, so the 'சந்திக்கக்கூடிய' completion is split from its subject across slide lines, leaving the sentence without a clear meaning on the slide.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-viral: caption - சத்தியமங்கலம்: குடிநீர் இணைப்பு துண்டிப்பு, பழங்குடி மக்கள் சாலை மறியல்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2823 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2823 tokens, model takes 4096 - not sent
+viral: caption - ஈரோடு கருங்கல்பாளையம் காவிரியில் ஆகாயத்தாமரை ஆக்கிரமிப்பு: ஆற்றில் அபாயம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 41 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Labourer dies after accident near Thinga'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0038","first":"RN-805"}
+images made: 2 for 'Erode: Crop insurance enrolment open for'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0135","first":"RN-807"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-carousel news: one wide picture made for 'Sathyamangalam: tribal villagers block r'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0038","first":"RN-806"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Water hyacinth covers Karungalpalayam Ca'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0135","first":"RN-808"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Special train from Guntur to Kottayam vi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0135","first":"RN-809"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/water-supply-cut-off-tribal-people-block-road/4405695
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/worker-dies-in-accident/4404899
-manual link added: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-price-rises-for-the-6th-consecutive-day
+manual link added: https://tamil.samayam.com/tamil-nadu/news/special-train-kundur-to-kottayam-via-salem-erode-and-tiruppur-timetable-released/articleshow/136792880.cms
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/danger-to-the-river-due-to-encroachment-of-the-aakayathamarai/4404917
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/call-to-avail-crop-insurance-scheme/4404911
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/special-train-kund
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-carousel news (low-interest): wide picture for 'Sathyamangalam: tribal villagers block r'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-NOT filed (N) முட்டை கொள்முதல் விலை 6-வது நாளாக உயர்வு..!: not Erode district news (the story's first lines name another place and no Erode place)
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 2
+stories: 3
