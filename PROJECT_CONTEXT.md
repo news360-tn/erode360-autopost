@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-17 | `b82c134` | Power cut never lost: no Hold before its day is over; English in brackets out of the voice |
+| 2026-12-17 | `373633b` | stories shared / Instagram pause |
+| 2026-12-17 | `ea403ea` | stories shared / Instagram pause |
+| 2026-12-17 | `503ccae` | powercut: daily report |
+| 2026-12-17 | `7c433fd` | powercut: notices written |
+| 2026-12-17 | `4d9bbc9` | stories shared / Instagram pause |
+| 2026-12-17 | `02b824b` | stories shared / Instagram pause |
 | 2026-12-17 | `5996959` | Power cut: a fast-lane notice whose cut day is over is never posted |
 | 2026-12-17 | `b5187cc` | stories shared / Instagram pause |
 | 2026-12-17 | `4d0174a` | stories shared / Instagram pause |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-17 | `4f98636` | posted RN-823 |
 | 2026-12-17 | `5fddcaf` | stories shared / Instagram pause |
 | 2026-12-17 | `39d1ea1` | autofix: corrected held news |
-| 2026-12-17 | `99e56b5` | stories shared / Instagram pause |
-| 2026-12-17 | `a98eb47` | stories shared / Instagram pause |
-| 2026-12-17 | `9ec3396` | stories shared / Instagram pause |
-| 2026-12-17 | `d9bb818` | stories shared / Instagram pause |
-| 2026-12-17 | `3c07424` | stories shared / Instagram pause |
-| 2026-12-17 | `94f4092` | powercut: notices written |
-| 2026-12-17 | `2b2e373` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
