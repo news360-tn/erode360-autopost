@@ -1,6 +1,14 @@
-writing [N]: முட்டை கொள்முதல் விலை 7-வது நாளாக உயர்வு..!
+writing [N]: கா்நாடக வனத்தில் இருந்து தாளவாடி வனத்துக்குள் நுழையும் யானைக
+writing [N]: இளைஞா்கள் தாக்கியதால் தலைமைக் காவலா் உயிரிழப்பு: உறவினா்கள் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,7 +19,7 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: 2,000 டன் நெல் ஈரோடுக்கு வரத்து
+writing [N]: ‘போதை’ சகோதரர்கள் தாக்கியதில் காயமடைந்த போலீஸ் ஏட்டு பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -27,86 +35,198 @@ fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 109 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  slide 2 line 2 longer than 60 characters
+  reel_script never says the place 'சேலம்' - say WHERE it happened (shorter must not mean incomplete)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slide 1 line 1 longer than 60 characters
+  slide 2 line 1 longer than 60 characters
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3595 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3595 tokens, model takes 4096 - not sent
+viral: caption - சேலத்தில் போதை சகோதரர்கள் தாக்கிய போலீஸ் ஏட்டு லோகநாதன் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2865 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+writing [N]: நாளைய மின்தடை: சத்தியமங்கலம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script, slides_spec and caption state the paddy arrived on 'டிசம்பர் 16' (December 16), but the ARTICLE only says it arrived 'நேற்று' (yesterday) with no date given, so this date is not supported by the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script, slides_spec and caption state the paddy arrived on 'டிசம்பர் 16' (December 16), but the ARTICLE only says it arrived 'நேற்று' (yesterday) with no date given, so this date is not supported by the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2665 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2665 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the power cut is in 'பனிரெண்டு பகுதிகள்' (twelve areas), but the article lists 12 areas only as the Sathyamangalam city locations; this count is consistent with the article's list, so no problem here after checking — however the reel_script's 'நாளை' and the tamil_headline's '(டிசம்பர் 19)' are consistent with the article's 'சனிக்கிழமை (டிச.19)'.
+  The reel_script and caption tell viewers to prepare water and mobile charge ('மொபைல் சார்ஜ்' / 'தண்ணீர், மொபைல் சார்ஜ்') as advice; this advice is not in the article, making it an invented detail.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script says the power cut is in 'பனிரெண்டு பகுதிகள்' (twelve areas), but the article lists 12 areas only as the Sathyamangalam city locations; this count is consistent with the article's list, so no problem here after checking — however the reel_script's 'நாளை' and the tamil_headline's '(டிசம்பர் 19)' are consistent with the article's 'சனிக்கிழமை (டிச.19)'.
+  fact-check: The reel_script and caption tell viewers to prepare water and mobile charge ('மொபைல் சார்ஜ்' / 'தண்ணீர், மொபைல் சார்ஜ்') as advice; this advice is not in the article, making it an invented detail.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 too large for groq/allam-2-7b - skipped for 30 min
 free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script says the paddy arrived on டிசம்பர் 16 (December 16), but the article gives no such date; it only says the paddy arrived 'நேற்று' (yesterday), so the date is an invented detail (the same date also appears in slides_spec and the caption).
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script says the paddy arrived on டிசம்பர் 16 (December 16), but the article gives no such date; it only says the paddy arrived 'நேற்று' (yesterday), so the date is an invented detail (the same date also appears in slides_spec and the caption).
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - ஈரோட்டுக்கு 2,000 டன் நெல் வரத்து: ரேஷன் கடைகள் மூலம் வினியோகம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 21 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '2,000 tonnes of paddy arrive in Erode by'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2036","first":"RN-824"}
-posting job started at once
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article gives the power-cut areas as 'சத்தியமங்கலம் நகா் பகுதியில்' but the draft's reel_script says 'சத்தியமங்கலம் நகரில் நாளை 12 பகுதிகளில்' – acceptable; however the draft's slides_spec line 'சத்தியமங்கலம் நகர் பகுதியில் 12 பகுதிகள் பாதிக்கப்படும்' is consistent with the article, so no issue there.
+  The reel_script states the power cut is 'நாளை' (tomorrow), but the article only states the day as சனிக்கிழமை (டிச.19); the draft's 'நாளை' is an unsupported timing claim relative to the posting date, not stated in the article.
+  The draft's tamil_headline and slides_spec headline say 'காலை 9 – மாலை 5 மணி வரை 12 பகுதிகளில்' and the caption says 'நாளை', which mixes the time range with the count of areas in a single headline phrase, which is a grammatical/meaning issue in Tamil.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article gives the power-cut areas as 'சத்தியமங்கலம் நகா் பகுதியில்' but the draft's reel_script says 'சத்தியமங்கலம் நகரில் நாளை 12 பகுதிகளில்' – acceptable; however the draft's slides_spec line 'சத்தியமங்கலம் நகர் பகுதியில் 12 பகுதிகள் பாதிக்கப்படும்' is consistent with the article, so no issue there.
+  fact-check: The reel_script states the power cut is 'நாளை' (tomorrow), but the article only states the day as சனிக்கிழமை (டிச.19); the draft's 'நாளை' is an unsupported timing claim relative to the posting date, not stated in the article.
+  fact-check: The draft's tamil_headline and slides_spec headline say 'காலை 9 – மாலை 5 மணி வரை 12 பகுதிகளில்' and the caption says 'நாளை', which mixes the time range with the count of areas in a single headline phrase, which is a grammatical/meaning issue in Tamil.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - ஈரோடு சத்தியமங்கலம் பகுதியில் நாளை (டிசம்பர் 19) மின்தடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'நாமக்கல் மண்டலம்', e.g. 'நாமக்கல் மண்டலம்: ...' or 'நாமக்கல் மண்டலம்-இல் ...' - viewers share news of their own area
+  hl1 (the first headline on screen) must name the place 'ஈரோடு அரசு மருத்துவமனை', e.g. 'ஈரோடு அரசு மருத்துவமனை: ...' or 'ஈரோடு அரசு மருத்துவமனை-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  reel_script states the price was raised on 'டிசம்பர் 17ஆம் தேதி' (December 17), a date that does not appear in the article
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: reel_script states the price was raised on 'டிசம்பர் 17ஆம் தேதி' (December 17), a date that does not appear in the article
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 1000
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  tamil_headline says '10-க்கும் மேற்பட்ட பயிர்களை' (10+ crops) but the article says 10+ elephants damaged the crops (ragi, maize), not 10+ crops
+  reel_script omits that elephants also chased people and that the forest department was informed of the elephant movement at the start is fine, but the caption's 'Talavadi elephants raid villages, crops damaged' English line and 'Erode news' are footer-like; main issue: slides_spec 'என்ன நடந்தது?' says 'சுமார் 3 மணி நேரம் கழித்து பட்டாசு வெடித்து' which is an incomplete sentence lacking a clear meaning (who fired crackers, what happened after)
+  slides_spec 'என்ன சேதம்?' says elephants 'தின்று மிதித்து சேதப்படுத்தின' and 'விவசாய வேலைகள் முடங்கின' - the article says people could not do daily farm work, which is acceptable, but 'ராகி, மக்காச்சோளப் பயிர்களை தின்று மிதித்து' mixes the elephants' eating and trampling into one incomplete clause ending without a verb of the same tense consistency
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: tamil_headline says '10-க்கும் மேற்பட்ட பயிர்களை' (10+ crops) but the article says 10+ elephants damaged the crops (ragi, maize), not 10+ crops
+  fact-check: reel_script omits that elephants also chased people and that the forest department was informed of the elephant movement at the start is fine, but the caption's 'Talavadi elephants raid villages, crops damaged' English line and 'Erode news' are footer-like; main issue: slides_spec 'என்ன நடந்தது?' says 'சுமார் 3 மணி நேரம் கழித்து பட்டாசு வெடித்து' which is an incomplete sentence lacking a clear meaning (who fired crackers, what happened after)
+  fact-check: slides_spec 'என்ன சேதம்?' says elephants 'தின்று மிதித்து சேதப்படுத்தின' and 'விவசாய வேலைகள் முடங்கின' - the article says people could not do daily farm work, which is acceptable, but 'ராகி, மக்காச்சோளப் பயிர்களை தின்று மிதித்து' mixes the elephants' eating and trampling into one incomplete clause ending without a verb of the same tense consistency
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-0037","first":"RN-825"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  Draft states the attack happened on December 6 and the head constable died on December 17 with the protest on December 18; the article gives the attack date as the 6th but only says he died on a Wednesday night and the protest was on Thursday morning, so the specific dates 17 and 18 are not stated in the article.
+  reel_script and caption say the death was at the hospital on the way, but the slides_spec 'இறுதியில' slide claims the body was handed over after post-mortem; the article does not say the body was handed over after post-mortem, only that it was sent for post-mortem before the protest.
+  The reel_script omits the key fact that the body was received only after the DSP said a murder case was registered in Salem, and omits that the protest was held at the Erode government hospital on Thursday morning - (this is present, so only the dates are at issue)
+  Caption says the attack happened 'கொண்டாலாம்பட்டி அருகே சேனைபாளையம்' and calls the two men 'அவர்கள்' attacked him by hands; the article says the men were 'போதையில் இருந்த நபா்கள்' who pushed him, which is consistent, but the draft's slides_spec claims he was 'தாக்கித் தள்ளினர்' from a bus context not stated (the bus conductor had put them off at the checkpoint).
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Draft states the attack happened on December 6 and the head constable died on December 17 with the protest on December 18; the article gives the attack date as the 6th but only says he died on a Wednesday night and the protest was on Thursday morning, so the specific dates 17 and 18 are not stated in the article.
+  fact-check: reel_script and caption say the death was at the hospital on the way, but the slides_spec 'இறுதியில' slide claims the body was handed over after post-mortem; the article does not say the body was handed over after post-mortem, only that it was sent for post-mortem before the protest.
+  fact-check: The reel_script omits the key fact that the body was received only after the DSP said a murder case was registered in Salem, and omits that the protest was held at the Erode government hospital on Thursday morning - (this is present, so only the dates are at issue)
+  fact-check: Caption says the attack happened 'கொண்டாலாம்பட்டி அருகே சேனைபாளையம்' and calls the two men 'அவர்கள்' attacked him by hands; the article says the men were 'போதையில் இருந்த நபா்கள்' who pushed him, which is consistent, but the draft's slides_spec claims he was 'தாக்கித் தள்ளினர்' from a bus context not stated (the bus conductor had put them off at the checkpoint).
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec say the elephants damaged crops in 'தாளவாடி எல்லை கிராமங்கள்' and the headline says 'தாளவாடியில', but the article names the border villages Arulvadi, Mallankuzhi, KongallI and Ethikatti as the places they entered; the draft's headline/location framing is broader than the article, which is fine, but the slide 'என்ன சேதம்?' line 1 says the elephants damaged crops while the article says they were in the villages - minor.
+  The slide 'என்ன நடந்தது?' and reel_script say the forest department 'முயன்றனர்' (tried) to drive the elephants away, whereas the article says they did drive them away with public help; the draft states an attempt, not the result, which is a misrepresentation of the outcome.
+  The reel_script states that after about 3 hours the people 'ஒன்றுசேர்ந்து பட்டாசு வெடித்து யானைகளைக் காட்டுக்குள் துரத்தினர்' but omits the key fact that the forest department and public together chased the elephants away, so the sequence of who did what is incomplete.
+  The slide 'கோரிக்கை' line 1 'சுமார் 3 மணி நேரத்துக்குப் பின் மக்கள் ஒன்றுசேர்ந்து' is cut off mid-sentence and does not form a clear Tamil meaning, merging the 3-hour event into the demand slide with no clear sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides_spec say the elephants damaged crops in 'தாளவாடி எல்லை கிராமங்கள்' and the headline says 'தாளவாடியில', but the article names the border villages Arulvadi, Mallankuzhi, KongallI and Ethikatti as the places they entered; the draft's headline/location framing is broader than the article, which is fine, but the slide 'என்ன சேதம்?' line 1 says the elephants damaged crops while the article says they were in the villages - minor.
+  fact-check: The slide 'என்ன நடந்தது?' and reel_script say the forest department 'முயன்றனர்' (tried) to drive the elephants away, whereas the article says they did drive them away with public help; the draft states an attempt, not the result, which is a misrepresentation of the outcome.
+  fact-check: The reel_script states that after about 3 hours the people 'ஒன்றுசேர்ந்து பட்டாசு வெடித்து யானைகளைக் காட்டுக்குள் துரத்தினர்' but omits the key fact that the forest department and public together chased the elephants away, so the sequence of who did what is incomplete.
+  fact-check: The slide 'கோரிக்கை' line 1 'சுமார் 3 மணி நேரத்துக்குப் பின் மக்கள் ஒன்றுசேர்ந்து' is cut off mid-sentence and does not form a clear Tamil meaning, merging the 3-hour event into the demand slide with no clear sentence.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'ஈரோடு அரசு மருத்துவமனை', e.g. 'ஈரோடு அரசு மருத்துவமனை: ...' or 'ஈரோடு அரசு மருத்துவமனை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('சேலம் மாவட்டம், கொண்டாலாம்பட்டி அருகே சேனைபாளையம் சோதனைச் சா')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - நாமக்கல் மண்டலத்தில் முட்டை கொள்முதல் விலை 7-வது நாளாக உயர்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
+viral: caption - சேலத்தில் அடிதடியில் தாக்கப்பட்ட தலைமைக் காவலர் உயிரிழப்பு: உறவினர்கள் போராட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script and caption say the elephants were 'more than 10' in the first sentence of the story as a whole, but the article says 10 or more ('10-க்கும் மேற்பட்ட') - this matches; however the slides_spec 'hl2' and 'lines' repeat it, which is consistent. No problem there.
+  The caption and reel_script say the forest department was informed about the elephants, but the article only says the information was given to Jeerahalli forest officials (ஜீரஹள்ளி வனத் துறையினருக்கு) - this matches too.
+  The caption adds 'கொங்கள்ளி, எத்திகட்டி' villages and 'தமிழக எல்லையான' - the article states Arulvadi and Mallankuzhi are the Tamil Nadu-Karnataka border villages, so calling Arulvadi/Mallankuzhi the border area is supported, but the draft's slide heading 'தாளவாடி கிராமங்களில்' and location 'தாளவாடி' are consistent with the article's Thalavadi forest area.
+  The reel_script says the elephants 'pushed' into the villages and that the villagers 'ஒன்றுசேர்ந்து' drove them out after about 3 hours; the article says the people, together, burst crackers after roughly 3 hours - consistent.
+  The reel_script states the elephants came 'கூட்டம் கூட்டமாக' from the Karnataka forest; the article says so - consistent.
+  The slide 'என்ன நடந்தது?' and the caption list 'சுமார் 3 மணி நேரத்துக்குப் பின்' - the article says this happened after the forest officials failed to drive them away initially; the draft omits that the first attempt failed and the elephants chased people, which is a notable missing fact of the event sequence.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script and caption say the elephants were 'more than 10' in the first sentence of the story as a whole, but the article says 10 or more ('10-க்கும் மேற்பட்ட') - this matches; however the slides_spec 'hl2' and 'lines' repeat it, which is consistent. No problem there.
+  fact-check: The caption and reel_script say the forest department was informed about the elephants, but the article only says the information was given to Jeerahalli forest officials (ஜீரஹள்ளி வனத் துறையினருக்கு) - this matches too.
+  fact-check: The caption adds 'கொங்கள்ளி, எத்திகட்டி' villages and 'தமிழக எல்லையான' - the article states Arulvadi and Mallankuzhi are the Tamil Nadu-Karnataka border villages, so calling Arulvadi/Mallankuzhi the border area is supported, but the draft's slide heading 'தாளவாடி கிராமங்களில்' and location 'தாளவாடி' are consistent with the article's Thalavadi forest area.
+  fact-check: The reel_script says the elephants 'pushed' into the villages and that the villagers 'ஒன்றுசேர்ந்து' drove them out after about 3 hours; the article says the people, together, burst crackers after roughly 3 hours - consistent.
+  fact-check: The reel_script states the elephants came 'கூட்டம் கூட்டமாக' from the Karnataka forest; the article says so - consistent.
+  fact-check: The slide 'என்ன நடந்தது?' and the caption list 'சுமார் 3 மணி நேரத்துக்குப் பின்' - the article says this happened after the forest officials failed to drive them away initially; the draft omits that the first attempt failed and the elephants chased people, which is a notable missing fact of the event sequence.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - தாளவாடியில் கர்நாடக வனத்திலிருந்து யானைகள் ஊருக்குள் நுழைந்து 10-க்கும் மேற்பட்ட
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for erode360 (299 MB, 21 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Head constable dies after being assaulte'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0038","first":"RN-826"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Elephants from the Karnataka forest ente'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0039","first":"RN-827"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-price-rises-for-the-7th-consecutive-day
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/2000-tonnes-of-paddy-arrives-in-erode/4405908
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/17/நாளைய-மின்தடை-சத்தியமங்கலம்-3
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/policeman-injured-in-attack-by-drug-brothers-dies/4406210
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/17/head-constable-dies-after-being-attacked-by-youths-relatives-stage-protest
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/17/elephants-entering-the-talavadi-forest-from-the-forests-of-karnataka
+candidate filter: collected=4
+to write: 4 Erode district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/policeman-inj
+NOT filed (N) ‘போதை’ சகோதரர்கள் தாக்கியதில் காயமடைந்த போலீஸ் ஏட்: duplicate after write
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+auto images: 0 of 1 stories ({})
 posting job started at once
-NOT filed (N) முட்டை கொள்முதல் விலை 7-வது நாளாக உயர்வு..!: not Erode district news (the story's first lines name another place and no Erode place)
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 78 min
-filed: 1 Erode district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 77 min
+filed: 3 Erode district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":1} 
+stories: 3
