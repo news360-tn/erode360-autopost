@@ -1,1 +1,125 @@
-00:11:03 0 held news to fix: []
+05:03:11 3 held news to fix: ['RN-827', 'RN-828', 'RN-834']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22578 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22578 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: voice send line, caption - தாளவாடி வனத்தில் யானைகள் ஊருக்குள் புகுந்து ராகி, மக்காச்சோளப் பயிர்களை சேதப்படு
+05:03:43 RN-827 FIXED - posts with the corrected text: தாளவாடி வனத்தில் யானைகள் ஊருக்குள் புகுந்து ராகி, மக்காச்சோளப் பயிர்களை சேதப்படு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3637 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3637 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script omits the article's demand that 10-to-30-year service staff get a pay raise and the 10-year staff be filled into government vacancies by merit, though the slide and caption include it; the reel_script covers only part of the key demands
+  reel_script and slides say the rally was 'நடத்தினர்' / 'நடைபெற்றது' under the union, but the article says the union 'சார்பில்' went as a demand rally, which is consistent; however the slide 'முக்கிய' title is an incomplete heading with no clear meaning
+  slide line 'பலர் கோரிக்கைகளை வலியுறுத்தினர்' repeats the earlier 'நிர்வாகிகள் ... பலர் பேசினர்' facts; the sentence 'பேரணி ஈரோடு தாலுகா அலுவலக வளாகத்தில் நிறைவு பெற்றது' is accurate but the caption's 'பெண் ஊழியர்களுக்கு மகப்பேறு விடுப்பு' is fine, so only the incomplete 'முக்கிய' heading and the omitted pay-raise/service-staff demands are flagged
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script omits the article's demand that 10-to-30-year service staff get a pay raise and the 10-year staff be filled into government vacancies by merit, though the slide and caption include it; the reel_script covers only part of the key demands
+  fact-check: reel_script and slides say the rally was 'நடத்தினர்' / 'நடைபெற்றது' under the union, but the article says the union 'சார்பில்' went as a demand rally, which is consistent; however the slide 'முக்கிய' title is an incomplete heading with no clear meaning
+  fact-check: slide line 'பலர் கோரிக்கைகளை வலியுறுத்தினர்' repeats the earlier 'நிர்வாகிகள் ... பலர் பேசினர்' facts; the sentence 'பேரணி ஈரோடு தாலுகா அலுவலக வளாகத்தில் நிறைவு பெற்றது' is accurate but the caption's 'பெண் ஊழியர்களுக்கு மகப்பேறு விடுப்பு' is fine, so only the incomplete 'முக்கிய' heading and the omitted pay-raise/service-staff demands are flagged
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3821 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3821 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The slides_spec line 'போராட்ட காலத்தில் பிடித்தம் செய்த <b>16 நாள்</b> ஊதியத்தை' is cut off and incomplete (it lacks the verb 'வழங்க வேண்டும்'), leaving the sentence without a clear meaning, and it contains a stray HTML <b> tag.
+  The slides_spec slide titled 'முக்கிய' is an incomplete/meaningless title and does not convey a clear heading in Tamil.
+  The reel_script omits the article's requirement that the ஆண் சத்துணவு அமைப்பாளர்களுக்கு சமூக நலத்துறையில் உதவியாளராக பதவி உயர்வு அரசாணையை உடனே வழங்க வேண்டும் demand, which is an important demand of the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The slides_spec line 'போராட்ட காலத்தில் பிடித்தம் செய்த <b>16 நாள்</b> ஊதியத்தை' is cut off and incomplete (it lacks the verb 'வழங்க வேண்டும்'), leaving the sentence without a clear meaning, and it contains a stray HTML <b> tag.
+  fact-check: The slides_spec slide titled 'முக்கிய' is an incomplete/meaningless title and does not convey a clear heading in Tamil.
+  fact-check: The reel_script omits the article's requirement that the ஆண் சத்துணவு அமைப்பாளர்களுக்கு சமூக நலத்துறையில் உதவியாளராக பதவி உயர்வு அரசாணையை உடனே வழங்க வேண்டும் demand, which is an important demand of the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption's 'முழு விவரம்' section mentions the caption-level claims, but the reel_script omits the key article point that the rally was a 'கோரிக்கை பேரணி' led by the Tamil Nadu Noon Meal Workers Association's district leader; this is actually present, so the substantive issue is the caption sentence 'பெண் அரசு ஊழியர்களுக்கு வழங்குவது போல சத்துணவு பெண் ஊழியர்களுக்கும் மகப்பேறு விடுப்பு வழங்க வேண்டும்' which is a faithful paraphrase, so no issue there.
+  The reel_script omits the article's demand that 10-year noon-meal workers be filled in government department vacancies on merit basis, and the male organisers' promotion to welfare-department assistant (அரசாணை) demand, which appear only in the caption and slides.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption's 'முழு விவரம்' section mentions the caption-level claims, but the reel_script omits the key article point that the rally was a 'கோரிக்கை பேரணி' led by the Tamil Nadu Noon Meal Workers Association's district leader; this is actually present, so the substantive issue is the caption sentence 'பெண் அரசு ஊழியர்களுக்கு வழங்குவது போல சத்துணவு பெண் ஊழியர்களுக்கும் மகப்பேறு விடுப்பு வழங்க வேண்டும்' which is a faithful paraphrase, so no issue there.
+  fact-check: The reel_script omits the article's demand that 10-year noon-meal workers be filled in government department vacancies on merit basis, and the male organisers' promotion to welfare-department assistant (அரசாணை) demand, which appear only in the caption and slides.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3260 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3260 tokens, model takes 4096 - not sent
+viral: caption - ஈரோட்டில் சத்துணவு ஊழியர்கள் கோரிக்கை பேரணி
+05:04:18 RN-828 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The caption's 'முழு விவரம்' section mentions the caption-level claims, but the reel_script omits the key article point that the rally was a 'கோரிக்க
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21916 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21916 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'ஈரோடு வழி' and the news itself, e.g. 'ஈரோடு வழி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2852 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2852 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the train passes through Erode, Salem and Tiruppur at midnight in the outbound direction, but the article gives Erode at 2:10 and Salem at 3:17 which the draft labels as 'நள்ளிரவு 2:10' (fine) — however the reel_script's sentence mixes several time-stamped stops into one sentence, so it is hard to follow; more importantly the reel_script omits Jolarpettai and the return-direction Salem and Tiruppur times.
+  The reel_script states the return-direction train reaches Mangaluru at 9:10 am and mentions Erode at 8:35 pm, but omits the other return stops (Jolarpettai 6:05 pm, Salem 7:37 pm, Tiruppur 9:28 pm, Bothanur 10:43 pm), which are important route facts.
+  The slides_spec and caption say 'ஈரோடு: நள்ளிரவு 2:10 மணி' and the caption says the train 'வழியாகச் சென்று' Jolarpettai at 5:20 — the caption is consistent with the article, but the reel_script's 'நள்ளிரவு 2:10' is labelled midnight, which the article does not state explicitly (it gives only 2:10).
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the train passes through Erode, Salem and Tiruppur at midnight in the outbound direction, but the article gives Erode at 2:10 and Salem at 3:17 which the draft labels as 'நள்ளிரவு 2:10' (fine) — however the reel_script's sentence mixes several time-stamped stops into one sentence, so it is hard to follow; more importantly the reel_script omits Jolarpettai and the return-direction Salem and Tiruppur times.
+  fact-check: The reel_script states the return-direction train reaches Mangaluru at 9:10 am and mentions Erode at 8:35 pm, but omits the other return stops (Jolarpettai 6:05 pm, Salem 7:37 pm, Tiruppur 9:28 pm, Bothanur 10:43 pm), which are important route facts.
+  fact-check: The slides_spec and caption say 'ஈரோடு: நள்ளிரவு 2:10 மணி' and the caption says the train 'வழியாகச் சென்று' Jolarpettai at 5:20 — the caption is consistent with the article, but the reel_script's 'நள்ளிரவு 2:10' is labelled midnight, which the article does not state explicitly (it gives only 2:10).
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'ஈரோடு வழி', e.g. 'ஈரோடு வழி: ...' or 'ஈரோடு வழி-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - மங்களூரு – எழும்பூர் சிறப்பு ரயில்: டிசம்பர் 21, 28-ல் புறப்படும்
+05:04:49 RN-834 FIXED - posts with the corrected text: மங்களூரு – எழும்பூர் சிறப்பு ரயில்: டிசம்பர் 21, 28-ல் புறப்படும்
