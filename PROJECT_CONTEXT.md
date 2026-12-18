@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-17 | `b82c134` | Power cut never lost: no Hold before its day is over; English in brackets out of the voice |
-| 2026-12-17 | `373633b` | stories shared / Instagram pause |
-| 2026-12-17 | `ea403ea` | stories shared / Instagram pause |
-| 2026-12-17 | `503ccae` | powercut: daily report |
-| 2026-12-17 | `7c433fd` | powercut: notices written |
-| 2026-12-17 | `4d9bbc9` | stories shared / Instagram pause |
-| 2026-12-17 | `02b824b` | stories shared / Instagram pause |
-| 2026-12-17 | `5996959` | Power cut: a fast-lane notice whose cut day is over is never posted |
-| 2026-12-17 | `b5187cc` | stories shared / Instagram pause |
-| 2026-12-17 | `4d0174a` | stories shared / Instagram pause |
-| 2026-12-17 | `a6c466d` | pick: written and posted |
-| 2026-12-17 | `78c8afd` | pick: picked news saved |
-| 2026-12-17 | `86571d5` | stories shared / Instagram pause |
-| 2026-12-17 | `a65c748` | Facebook / YouTube: power cut news, rasipalan and morning gold rate only; gold rate once a day (morning) |
-| 2026-12-17 | `c7f4a90` | pick: picked news saved |
-| 2026-12-17 | `9f6a054` | pick: list sent |
-| 2026-12-17 | `ebc7aa9` | stories shared / Instagram pause |
-| 2026-12-17 | `dce6185` | stories shared / Instagram pause |
-| 2026-12-17 | `55394b4` | stories shared / Instagram pause |
-| 2026-12-17 | `136d610` | powercut: notices written |
-| 2026-12-17 | `12b9867` | autofix: corrected held news |
-| 2026-12-17 | `49fce40` | stories shared / Instagram pause |
-| 2026-12-17 | `3b52258` | stories shared / Instagram pause |
-| 2026-12-17 | `1fe68fa` | stories shared / Instagram pause |
-| 2026-12-17 | `a060080` | stories shared / Instagram pause |
-| 2026-12-17 | `2caa423` | powercut: notices written |
-| 2026-12-17 | `867da76` | facebook RN-823 |
-| 2026-12-17 | `4f98636` | posted RN-823 |
-| 2026-12-17 | `5fddcaf` | stories shared / Instagram pause |
-| 2026-12-17 | `39d1ea1` | autofix: corrected held news |
+| 2026-12-18 | `fe69075` | Gold rate: price down = green, price up = red |
+| 2026-12-18 | `cb6afe0` | stories shared / Instagram pause |
+| 2026-12-18 | `a3d3d26` | powercut: notices written |
+| 2026-12-18 | `d704cc8` | stories shared / Instagram pause |
+| 2026-12-18 | `a8e98b2` | pick: picked news saved |
+| 2026-12-18 | `6d56e18` | pick: list sent |
+| 2026-12-18 | `302b1f8` | stories shared / Instagram pause |
+| 2026-12-18 | `93779f7` | stories shared / Instagram pause |
+| 2026-12-18 | `944cd02` | autofix: corrected held news |
+| 2026-12-18 | `9846f2c` | stories shared / Instagram pause |
+| 2026-12-18 | `9769458` | stories shared / Instagram pause |
+| 2026-12-18 | `64d0992` | powercut: notices written |
+| 2026-12-18 | `fecc96b` | stories shared / Instagram pause |
+| 2026-12-18 | `44d1fb2` | stories shared / Instagram pause |
+| 2026-12-18 | `cf40c03` | stories shared / Instagram pause |
+| 2026-12-18 | `eabe841` | stories shared / Instagram pause |
+| 2026-12-18 | `7353409` | stories shared / Instagram pause |
+| 2026-12-18 | `1746694` | powercut: notices written |
+| 2026-12-18 | `b99621b` | stories shared / Instagram pause |
+| 2026-12-18 | `72040df` | stories shared / Instagram pause |
+| 2026-12-18 | `482bae4` | autofix: corrected held news |
+| 2026-12-18 | `a14ea62` | stories shared / Instagram pause |
+| 2026-12-18 | `07b5dc6` | stories shared / Instagram pause |
+| 2026-12-18 | `d800369` | stories shared / Instagram pause |
+| 2026-12-18 | `53b1a60` | powercut: notices written |
+| 2026-12-18 | `93fe7b2` | stories shared / Instagram pause |
+| 2026-12-18 | `ce6df8b` | stories shared / Instagram pause |
+| 2026-12-18 | `8483ea1` | stories shared / Instagram pause |
+| 2026-12-18 | `17e7098` | facebook RN-845 |
+| 2026-12-18 | `8b9297a` | posted RN-845 |
 <!-- recent-changes:end -->
