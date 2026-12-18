@@ -1,16 +1,229 @@
+writing [N]: யானைகள் புத்துணா்வு முகாம்: ரூ.3 கோடி ஒதுக்கி அரசாணை
+writing [N]: 'வந்தே மாதரம்' பாடும்போது இருக்கையில் அமர்ந்த குருவாயூர் எம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: முட்டை கொள்முதல் விலை 8 நாட்களில் 70 காசுகள் உயர்வு..!
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+free models unavailable: no free model answered: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your c
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The reel_script states the meeting was held on 'டிசம்பர் 18ஆம் தேதி' (December 18), but the article does not give this date.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The reel_script states the meeting was held on 'டிசம்பர் 18ஆம் தேதி' (December 18), but the article does not give this date.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3430 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3430 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script says the Rs. 3 crore order was issued for a camp in Thekkampatti, but the article only says the camp is held in Thekkampatti; this is consistent, so no issue there.
+  The caption says 'சட்டப்பேரவையில்... அமைச்சர் ரமேஷ் 48 நாள்கள் முகாம் நடத்தப்படும் என அறிவித்தார்' but emoji 👮 (police officer) is attached to the minister's announcement, a mismatched icon is not a factual error.
+  The caption's 'Erode news' English line and 'ஈரோடு த்ரீ சிக்ஸ்டி' follow-line are page footer elements, not problems.
+  The reel_script states the camp 'தொடங்கி நடைபெற்று வருகிறது' (started and ongoing), consistent with article.
+  The slides_spec 'மருத்துவ' title is an incomplete/ungrammatical slide heading (missing a word such as 'மருத்துவ பராமரிப்பு'), which is an unclear Tamil phrase.
+  The caption's 25 temples / 27 elephants bullet is attached to 'மன அழுத்தம் குறைக்கும் நோக்கம்' in a way that combines two facts (elephant count and the stress-relief purpose) into one line, mixing facts.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script says the Rs. 3 crore order was issued for a camp in Thekkampatti, but the article only says the camp is held in Thekkampatti; this is consistent, so no issue there.
+  fact-check: The caption says 'சட்டப்பேரவையில்... அமைச்சர் ரமேஷ் 48 நாள்கள் முகாம் நடத்தப்படும் என அறிவித்தார்' but emoji 👮 (police officer) is attached to the minister's announcement, a mismatched icon is not a factual error.
+  fact-check: The caption's 'Erode news' English line and 'ஈரோடு த்ரீ சிக்ஸ்டி' follow-line are page footer elements, not problems.
+  fact-check: The reel_script states the camp 'தொடங்கி நடைபெற்று வருகிறது' (started and ongoing), consistent with article.
+  fact-check: The slides_spec 'மருத்துவ' title is an incomplete/ungrammatical slide heading (missing a word such as 'மருத்துவ பராமரிப்பு'), which is an unclear Tamil phrase.
+  fact-check: The caption's 25 temples / 27 elephants bullet is attached to 'மன அழுத்தம் குறைக்கும் நோக்கம்' in a way that combines two facts (elephant count and the stress-relief purpose) into one line, mixing facts.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  slides_spec 'யார் முடிவு?' slide says the decision was made on 'டிசம்பர் 18' (December 18), but the article gives no date for the meeting; it only says 'இன்று' (today). This is an invented date.
+  slides_spec 'யார் முடிவு?' slide line 'தேசிய முட்டை ஒருங்கிணைப்பு குழு (என்.இ.சி.சி.) விலையை' is an incomplete/ungrammatical sentence with no clear meaning; it omits what the committee does (fixes the egg price) in a readable way, and is then followed by a fragment line, so the slide does not form a clear sentence.
+  reel_script says the price increase is 'the' decision made under the chairmanship of Singhraj, which is consistent, but the reel_script says 'நாமக்கல், சேலம், ஈரோடு, கோவை உள்ளிட்ட மண்டலத்தில்' listing the places as within the zone, which is acceptable; however the caption/slide mention '1,000க்கும் மேற்பட்ட' while the article says 'ஆயிரத்திற்கும் மேற்பட்ட', consistent in meaning and not a problem.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: slides_spec 'யார் முடிவு?' slide says the decision was made on 'டிசம்பர் 18' (December 18), but the article gives no date for the meeting; it only says 'இன்று' (today). This is an invented date.
+  fact-check: slides_spec 'யார் முடிவு?' slide line 'தேசிய முட்டை ஒருங்கிணைப்பு குழு (என்.இ.சி.சி.) விலையை' is an incomplete/ungrammatical sentence with no clear meaning; it omits what the committee does (fixes the egg price) in a readable way, and is then followed by a fragment line, so the slide does not form a clear sentence.
+  fact-check: reel_script says the price increase is 'the' decision made under the chairmanship of Singhraj, which is consistent, but the reel_script says 'நாமக்கல், சேலம், ஈரோடு, கோவை உள்ளிட்ட மண்டலத்தில்' listing the places as within the zone, which is acceptable; however the caption/slide mention '1,000க்கும் மேற்பட்ட' while the article says 'ஆயிரத்திற்கும் மேற்பட்ட', consistent in meaning and not a problem.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3311 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3311 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3611 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3611 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The headline and reel_script say the camp is in Thekkampatti (தேக்கம்பட்டி) with the 'Coimbatore' location tag. The article supports Thekkampatti in Coimbatore district, so this is accurate.
+  The reel_script says the camp 'is currently being held' (நடைபெற்று வருகிறது) and the slides say the same. The article supports this, so no problem here.
+  The caption's English line 'Rejuvenation camp for temple elephants at Thekkampatti, Coimbatore | Erode news' is a claim not stated in the article ('Erode news' is a page label, which is excluded, but the Coimbatore location is supported).
+  The draft says the 27 elephants 'participate' in the camp (reel_script: 'இந்த முகாமில் 25 கோயில்களில் பராமரிக்கப்படும் 27 யானைகள் பங்கேற்கின்றன'). The article says the camp gives rest to 27 elephants from 25 temples, which is consistent, though the article describes it as a future benefit ('முகாம் உதவும்'), so this is a minor overstatement of certainty.
+  The reel_script says the camp is 'announced by minister Ramesh in the assembly' and that it 'is 48 days long', consistent with the article. The article does not state the elephants are cared for 'under the supervision of veterinarians' as already happening; it states the camp 'will help' provide care, and the draft states it 'will be provided', which is consistent.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The headline and reel_script say the camp is in Thekkampatti (தேக்கம்பட்டி) with the 'Coimbatore' location tag. The article supports Thekkampatti in Coimbatore district, so this is accurate.
+  fact-check: The reel_script says the camp 'is currently being held' (நடைபெற்று வருகிறது) and the slides say the same. The article supports this, so no problem here.
+  fact-check: The caption's English line 'Rejuvenation camp for temple elephants at Thekkampatti, Coimbatore | Erode news' is a claim not stated in the article ('Erode news' is a page label, which is excluded, but the Coimbatore location is supported).
+  fact-check: The draft says the 27 elephants 'participate' in the camp (reel_script: 'இந்த முகாமில் 25 கோயில்களில் பராமரிக்கப்படும் 27 யானைகள் பங்கேற்கின்றன'). The article says the camp gives rest to 27 elephants from 25 temples, which is consistent, though the article describes it as a future benefit ('முகாம் உதவும்'), so this is a minor overstatement of certainty.
+  fact-check: The reel_script says the camp is 'announced by minister Ramesh in the assembly' and that it 'is 48 days long', consistent with the article. The article does not state the elephants are cared for 'under the supervision of veterinarians' as already happening; it states the camp 'will help' provide care, and the draft states it 'will be provided', which is consistent.
+hl1 shortened at a natural break: 'தேக்கம்பட்டியில் யானைகள் புத்துணர்வு முகாம்' -> 'தேக்கம்பட்டியில் புத்துணர்வு முகாம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3145 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3145 tokens, model takes 4096 - not sent
+viral: caption - தேக்கம்பட்டியில் யானைகள் புத்துணர்வு முகாம்: ரூ.3 கோடி ஒதுக்கி அரசாணை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The caption says the 8 crore egg-laying hens are 'வளர்க்கப்படுகின்றன' (raised), which matches the article, so no issue there; however the caption's 'Namakkal zone egg price up 10 paise to Rs 6.05' is an English line that is fine. Main issue: the draft's reel_script and slides say the price was raised 'இப்போது ரூ.6.05' and that the 70 paise rise is cumulative over 8 days, but the article's 70 paise figure is stated only as the increase in the last 8 days, consistent with the draft. No factual error found in headline, reel or slides.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The caption says the 8 crore egg-laying hens are 'வளர்க்கப்படுகின்றன' (raised), which matches the article, so no issue there; however the caption's 'Namakkal zone egg price up 10 paise to Rs 6.05' is an English line that is fine. Main issue: the draft's reel_script and slides say the price was raised 'இப்போது ரூ.6.05' and that the 70 paise rise is cumulative over 8 days, but the article's 70 paise figure is stated only as the increase in the last 8 days, consistent with the draft. No factual error found in headline, reel or slides.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3289 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3289 tokens, model takes 4096 - not sent
+viral: caption - நாமக்கல் மண்டலத்தில் முட்டை கொள்முதல் விலை 10 காசுகள் உயர்வு: ரூ.6.05
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  reel_script says the BJP 'decided to approach the Kerala Governor and go to court' but the article says BJP decided to file a complaint with the governor and go to court only as a stated plan; this is consistent, so no issue here.
+  reel_script states the MLA 'said' only the first two verses should be sung 'by the national leaders' decision' - consistent with article, no issue.
+  reel_script omits the BJP's accusation that the MLA violated his oath of office and the 'Taliban Akbar' criticism, which are important reactions; mostly minor.
+  slides_spec and caption: the caption says 'அக்பர் எம்.எல்.ஏ பதவியில் நீடிக்கத் தகுதியற்றவர்' attributed to BJP district president - matches article.
+  reel_script says the Supreme Court said 'the song need not be compulsorily sung' is stated in slides_spec as 'பாடலைக் கட்டாயமாகப் பாட வேண்டியதில்லை என உச்ச நீதிமன்றம்' - matches article.
+  reel_script says 'சுரேஷ் கோபி இதற்குக் கடும் கண்டனம்' - article says he condemned strongly; consistent.
+  Caption says the inauguration was of the post office building 'மற்றும் விடுமுறை இல்லம்' - article says renovated post office building and holiday home; consistent.
+claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: reel_script says the BJP 'decided to approach the Kerala Governor and go to court' but the article says BJP decided to file a complaint with the governor and go to court only as a stated plan; this is consistent, so no issue here.
+  fact-check: reel_script states the MLA 'said' only the first two verses should be sung 'by the national leaders' decision' - consistent with article, no issue.
+  fact-check: reel_script omits the BJP's accusation that the MLA violated his oath of office and the 'Taliban Akbar' criticism, which are important reactions; mostly minor.
+  fact-check: slides_spec and caption: the caption says 'அக்பர் எம்.எல்.ஏ பதவியில் நீடிக்கத் தகுதியற்றவர்' attributed to BJP district president - matches article.
+  fact-check: reel_script says the Supreme Court said 'the song need not be compulsorily sung' is stated in slides_spec as 'பாடலைக் கட்டாயமாகப் பாட வேண்டியதில்லை என உச்ச நீதிமன்றம்' - matches article.
+  fact-check: reel_script says 'சுரேஷ் கோபி இதற்குக் கடும் கண்டனம்' - article says he condemned strongly; consistent.
+  fact-check: Caption says the inauguration was of the post office building 'மற்றும் விடுமுறை இல்லம்' - article says renovated post office building and holiday home; consistent.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  slides_spec and reel_script say the Guruvayur event was a post office opening, but the article says it was the opening of a renovated post office building and rest house (விடுமுறை இல்லம்); minor, but the caption is accurate. Main issue: reel_script says Suresh Gopi 'எச்சரித்தார்' about legal action without the article's context that the warning was directed at Akbar's conduct - acceptable.
+  reel_script says 'பாடலின் முதல் இரண்டு சரணங்களே அதிகாரபூர்வமானவை' and 'உச்ச நீதிமன்றம் பாடலைக் கட்டாயமாகப் பாட வேண்டியதில்லை எனத் தெளிவுபடுத்தியுள்ளதாக' - these are accurate to the article.
+  reel_script omits that Suresh Gopi is a central minister (it does say மத்திய இணை அமைச்சர்) - fine; however the reel_script omits that the BJP state vice-president accused Akbar of violating his oath of office and called him 'Taliban Akbar', and BJP district president said he was unfit to remain MLA - an important party-side fact partially missing (only 'பாஜக ... முடிவு' is mentioned).
+  slides_spec 'hl1' and reel_script say the event was 'குருவாயூரில்' while the article says the event was in Guruvayur, Kerala - accurate. The reel_script's 'கேரளாவில் நடந்த தபால் நிலையத் திறப்பு விழா' is consistent.
+  slides_spec slide 1 says 'குருவாயூரில் தபால் நிலையக் திறப்பு விழா' with a typo 'நிலையக்' used before a noun in the wrong case ('நிலையக் திறப்பு' is grammatically acceptable as compound) - minor.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: slides_spec and reel_script say the Guruvayur event was a post office opening, but the article says it was the opening of a renovated post office building and rest house (விடுமுறை இல்லம்); minor, but the caption is accurate. Main issue: reel_script says Suresh Gopi 'எச்சரித்தார்' about legal action without the article's context that the warning was directed at Akbar's conduct - acceptable.
+  fact-check: reel_script says 'பாடலின் முதல் இரண்டு சரணங்களே அதிகாரபூர்வமானவை' and 'உச்ச நீதிமன்றம் பாடலைக் கட்டாயமாகப் பாட வேண்டியதில்லை எனத் தெளிவுபடுத்தியுள்ளதாக' - these are accurate to the article.
+  fact-check: reel_script omits that Suresh Gopi is a central minister (it does say மத்திய இணை அமைச்சர்) - fine; however the reel_script omits that the BJP state vice-president accused Akbar of violating his oath of office and called him 'Taliban Akbar', and BJP district president said he was unfit to remain MLA - an important party-side fact partially missing (only 'பாஜக ... முடிவு' is mentioned).
+  fact-check: slides_spec 'hl1' and reel_script say the event was 'குருவாயூரில்' while the article says the event was in Guruvayur, Kerala - accurate. The reel_script's 'கேரளாவில் நடந்த தபால் நிலையத் திறப்பு விழா' is consistent.
+  fact-check: slides_spec slide 1 says 'குருவாயூரில் தபால் நிலையக் திறப்பு விழா' with a typo 'நிலையக்' used before a noun in the wrong case ('நிலையக் திறப்பு' is grammatically acceptable as compound) - minor.
+hl1 shortened at a natural break: 'குருவாயூர் எம்.எல்.ஏ-வின் இருக்கை சர்ச்சை' -> 'குருவாயூர் இருக்கை சர்ச்சை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - குருவாயூர்: வந்தே மாதரம் பாடலின்போது அமர்ந்த எம்.எல்.ஏ-வுக்கு கண்டனம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Guruvayur MLA N.K. Akbar sat during Vand'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0037","first":"RN-852"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/research-centre-for-turmeric-and-spices-in-erode-bjp-urges/4407417
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/get-farmer-identification-number-digital-survey-number-collector-s-instruction/4407189
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily cap: 25 stories already written today (cap 25) - only main / important news is written now
-archive round: priority scan only (urgent local news, if any)
-candidates waiting: 0 Erode; time left 79 min
-candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
-filed: 0 Erode district stories (target 2), reels only
+manual link added: https://www.vikatan.com/government-and-politics/suresh-gopi-condemns-mla-akbar-as-he-defamed-vande-mataram-in-keralam
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/17/elephant-rejuvenation-camp-government-order-issued-allocating-rs-3-crore
+manual link added: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-price-rises-by-70-paise-in-8-days
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/17/elephant-reju
+try (N) manual=True: https://www.vikatan.com/government-and-politics/suresh-gopi-
+NOT filed (N) யானைகள் புத்துணா்வு முகாம்: ரூ.3 கோடி ஒதுக்கி அரசா: not Erode district news (the story's first lines name another place and no Erode place)
+NOT filed (N) முட்டை கொள்முதல் விலை 8 நாட்களில் 70 காசுகள் உயர்வ: not Erode district news (the story's first lines name another place and no Erode place)
+carousel news (low-interest): wide picture for 'Guruvayur MLA N.K. Akbar sat during Vand'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 77 min
+filed: 1 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 0
+All News sheet: {"ok":true,"added":1,"updated":2} 
+stories: 1
