@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-18 | `6ec7e26` | Power cut: Kovai Minnal pattern headline '<district> மாவட்டத்தில் <day> மின்தடை: <area> உள்ளிட்ட பகுதிகளில் <time>' (cover = part before ':'), no area-count line; advertise-with-us banner off (owner will enable later) |
+| 2026-12-18 | `58286c4` | stories shared / Instagram pause |
+| 2026-12-18 | `b1acc83` | stories shared / Instagram pause |
+| 2026-12-18 | `51cf4b9` | stories shared / Instagram pause |
 | 2026-12-18 | `faa5885` | Power cut headline: notice stories name the most popular area ('<district> <area> பகுதியில் <day> மின்தடை'), not the district-only text |
 | 2026-12-18 | `70086f9` | stories shared / Instagram pause |
 | 2026-12-18 | `028320d` | stories shared / Instagram pause |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-18 | `9d8aa69` | autofix: corrected held news |
 | 2026-12-18 | `5255a85` | facebook RN-844 |
 | 2026-12-18 | `ea4d34f` | posted RN-844 |
-| 2026-12-18 | `26b9da2` | stories shared / Instagram pause |
-| 2026-12-18 | `8a344c7` | powercut: notices written |
-| 2026-12-18 | `8f29ebd` | stories shared / Instagram pause |
-| 2026-12-18 | `ad6f878` | powercut: notices written |
 <!-- recent-changes:end -->
