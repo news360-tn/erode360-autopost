@@ -1,6 +1,6 @@
-08:58:27 3 held news to fix: ['RN-842', 'RN-843', 'RN-844']
+09:39:02 1 held news to fix: ['RN-842']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -18,11 +18,10 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21714 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21714 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   numbers not found in the article: 10
@@ -33,64 +32,13 @@ claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 47 ('கோபி,:கவுந்தப்பாடி அருகேயுள்ள குமரன் நகரை சேர்ந்தவர் பாஸ்கர்')
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 10, 104
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 47 ('கோபி,:கவுந்தப்பாடி அருகேயுள்ள குமரன் நகரை சேர்ந்தவர் பாஸ்கர்')
+  numbers not found in the article: 10
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 47 ('கோபி,:கவுந்தப்பாடி அருகேயுள்ள குமரன் நகரை சேர்ந்தவர் பாஸ்கர்'); 16 ('துப்புரவு பணியாளர்; இவரது மகன், லிசாந்த், 16; கவுந்தப்பாடி அ'); 17 ('இந்நிலையில் 17ம் தேதி அதிகாலை லிசாந்த் படுக்கை அறையில் துாக்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3232 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3232 tokens, model takes 4096 - not sent
-viral: caption - கவுந்தப்பாடி அருகே பத்தாம் வகுப்பு மாணவன் உயிரிழப்பு: தாயின் கண்டிப்புக்குப் பின
-08:58:56 RN-842 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - numbers not found in the article: 10, 104
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21754 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21754 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2864 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2864 tokens, model takes 4096 - not sent
-viral: caption - கோபி தாலுகாவில் 2வது நாளாக 'உங்களை தேடி உங்கள் ஊரில்' ஆய்வு
-08:59:21 RN-843 FIXED - posts with the corrected text: கோபி தாலுகாவில் 2வது நாளாக 'உங்களை தேடி உங்கள் ஊரில்' ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21943 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21943 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சத்தியமங்கலம் ('சத்தியமங்கலம்:தாளவாடி மலைப்பகுதி ரேஷன் கடைகளில், தரமற்ற ரேஷன')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3259 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3259 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says 'இந்திய கம்யூனிஸ்ட்' (Communist Party of India) while the article says 'இ.கம்யூ.' which is CPI; the draft's full expansion is a mismatch with the article's wording and the slides say 'சிபிஐ', which is consistent with CPI but the reel_script's 'இந்திய கம்யூனிஸ்ட் ஒன்றிய செயலாளர்' is a plausible expansion, not an invented fact — however the article does not name the party in full, so this is an added detail.
-  reel_script says 'மக்கள் ஆர்ப்பாட்டம் நடத்தினர்' in the opening line while the article says 'பழங்குடி மக்கள் சங்கத்தினர்' — the protesters are the Tribal People's Association members, the reel_script's opening is vague but not wrong.
-  caption says 'சத்தியமங்கலம் அருகே' (near Sathyamangalam), but the article only gives Sathyamangalam as the dateline and does not say the Thalavadi stores are 'near' Sathyamangalam; this is an invented location relationship.
-  reel_script states the officials 'will' conduct inspections and the article says the officials 'assured' it; the draft presents the promised inspection as a future action, which is consistent, but the reel_script's last sentence about the officials assuring return of rice is accurate; no problem here beyond the above.
-  The article's key outcome — that a 'பேச்சுவார்த்தை' (talks) was held and the officials gave a firm assurance — is present; no missing critical facts identified.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: reel_script says 'இந்திய கம்யூனிஸ்ட்' (Communist Party of India) while the article says 'இ.கம்யூ.' which is CPI; the draft's full expansion is a mismatch with the article's wording and the slides say 'சிபிஐ', which is consistent with CPI but the reel_script's 'இந்திய கம்யூனிஸ்ட் ஒன்றிய செயலாளர்' is a plausible expansion, not an invented fact — however the article does not name the party in full, so this is an added detail.
-  fact-check: reel_script says 'மக்கள் ஆர்ப்பாட்டம் நடத்தினர்' in the opening line while the article says 'பழங்குடி மக்கள் சங்கத்தினர்' — the protesters are the Tribal People's Association members, the reel_script's opening is vague but not wrong.
-  fact-check: caption says 'சத்தியமங்கலம் அருகே' (near Sathyamangalam), but the article only gives Sathyamangalam as the dateline and does not say the Thalavadi stores are 'near' Sathyamangalam; this is an invented location relationship.
-  fact-check: reel_script states the officials 'will' conduct inspections and the article says the officials 'assured' it; the draft presents the promised inspection as a future action, which is consistent, but the reel_script's last sentence about the officials assuring return of rice is accurate; no problem here beyond the above.
-  fact-check: The article's key outcome — that a 'பேச்சுவார்த்தை' (talks) was held and the officials gave a firm assurance — is present; no missing critical facts identified.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சத்தியமங்கலம் ('சத்தியமங்கலம்:தாளவாடி மலைப்பகுதி ரேஷன் கடைகளில், தரமற்ற ரேஷன')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3103 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3103 tokens, model takes 4096 - not sent
-viral: voice send line, caption - தாளவாடியில் தரமற்ற ரேஷன் அரிசி: பழங்குடி மக்கள் ஆர்ப்பாட்டம்
-08:59:50 RN-844 FIXED - posts with the corrected text: தாளவாடியில் தரமற்ற ரேஷன் அரிசி: பழங்குடி மக்கள் ஆர்ப்பாட்டம்
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - கவுந்தப்பாடி அருகே பிளஸ் ஒன்றுக்கு... 
+09:39:27 RN-842 NOT fixed (try 2 of 3 ): not news: the draft tells another story than its article's headline (wrong article text)
