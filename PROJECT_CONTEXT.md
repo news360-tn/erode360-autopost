@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `8c99f95` | Design audit: Tamil vowel signs no longer count as a cut line (strip text kept its size); a zoomed long headline keeps its margins |
+| 2026-12-19 | `5571bf4` | stories shared / Instagram pause |
 | 2026-12-19 | `d80c637` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
 | 2026-12-19 | `8d565cf` | autofix: corrected held news |
 | 2026-12-19 | `9238f69` | stories shared / Instagram pause |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `a6525de` | pick: list sent |
 | 2026-12-19 | `7ce6665` | stories shared / Instagram pause |
 | 2026-12-19 | `400f623` | stories shared / Instagram pause |
-| 2026-12-19 | `da9b71d` | stories shared / Instagram pause |
-| 2026-12-19 | `1c663d3` | powercut: daily report |
 <!-- recent-changes:end -->
