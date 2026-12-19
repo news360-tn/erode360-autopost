@@ -1010,3 +1010,87 @@ filed: 0 Erode district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":0,"updated":1} 
 stories: 0
+writing [N]: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம், 
+அறச்சல
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22425 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22425 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl2 longer than 28 characters
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 57 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சிப்காட்' and the news itself, e.g. 'சிப்காட்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  reel_script says 'சிப்காட் உட்பட 5 துணை மின் நிலையப் பகுதிகள்' and headline says '5 பகுதிகள்' – article lists 5 substations, which is fine, but the reel_script/slides omit Kasturba Gramam's area names only partially; no outright error here
+  reel_script states the Sipcot area list includes 'ஊத்துக்குளி சாலை, மேலப்பாளையம்' under the Sipcot section, but in the article these belong to the Periyandipalayam substation, not Sipcot
+  slides_spec 'சிப்காட்' slide lists 'ஊத்துக்குளி சாலை, மேலப்பாளையம், செந்தாம்பாளையம்' under Sipcot, but these are Periyandipalayam substation areas per the article
+  reel_script says 'சிப்காட் வளாகம் தெற்கு, கம்புளியம்பட்டி, சரளை, ஊத்துக்குளி சாலை, மேலப்பாளையம்' – attributing Ooththukuli Road and Melappalayam to Sipcot, a mixing of two substations' areas
+  reel_script says 'ஈங்கூர், வெள்ளோடு ... கொங்கு கல்லூரி பகுதிகளிலும்' listing Kongu College as Ingur area, which is correct, but slides_spec 'ஈங்கூர், அறச்சலூர்' slide lists 'வேலாயுதம்பாளையம்' under ஈங்கூர் and Sipcot list mixes Varappalayam/Pudiyampalayam fine; however slide 'கஸ்தூரிபா கிராமம்' lists 'காந்தி நகர், குமாரபாளையம், வெங்கமேடு' which are correct
+  reel_script omits the Sipcot-related area 'காசிபில்லாம்பாளையம்' and Periyandipalayam substation as a distinct group, so the per-substation breakdown is not preserved
+  caption header says '5 பகுதிகளில்' while the article covers 5 substations – acceptable, but the headline phrase 'சிப்காட், ஈங்கூர் உட்பட 5 பகுதிகளில்' is ambiguous about whether 5 areas or 5 substations
+claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: reel_script says 'சிப்காட் உட்பட 5 துணை மின் நிலையப் பகுதிகள்' and headline says '5 பகுதிகள்' – article lists 5 substations, which is fine, but the reel_script/slides omit Kasturba Gramam's area names only partially; no outright error here
+  fact-check: reel_script states the Sipcot area list includes 'ஊத்துக்குளி சாலை, மேலப்பாளையம்' under the Sipcot section, but in the article these belong to the Periyandipalayam substation, not Sipcot
+  fact-check: slides_spec 'சிப்காட்' slide lists 'ஊத்துக்குளி சாலை, மேலப்பாளையம், செந்தாம்பாளையம்' under Sipcot, but these are Periyandipalayam substation areas per the article
+  fact-check: reel_script says 'சிப்காட் வளாகம் தெற்கு, கம்புளியம்பட்டி, சரளை, ஊத்துக்குளி சாலை, மேலப்பாளையம்' – attributing Ooththukuli Road and Melappalayam to Sipcot, a mixing of two substations' areas
+  fact-check: reel_script says 'ஈங்கூர், வெள்ளோடு ... கொங்கு கல்லூரி பகுதிகளிலும்' listing Kongu College as Ingur area, which is correct, but slides_spec 'ஈங்கூர், அறச்சலூர்' slide lists 'வேலாயுதம்பாளையம்' under ஈங்கூர் and Sipcot list mixes Varappalayam/Pudiyampalayam fine; however slide 'கஸ்தூரிபா கிராமம்' lists 'காந்தி நகர், குமாரபாளையம், வெங்கமேடு' which are correct
+  fact-check: reel_script omits the Sipcot-related area 'காசிபில்லாம்பாளையம்' and Periyandipalayam substation as a distinct group, so the per-substation breakdown is not preserved
+  fact-check: caption header says '5 பகுதிகளில்' while the article covers 5 substations – acceptable, but the headline phrase 'சிப்காட், ஈங்கூர் உட்பட 5 பகுதிகளில்' is ambiguous about whether 5 areas or 5 substations
+hl1 shortened at a natural break: 'சிப்காட், ஈங்கூர் உட்பட பல பகுதிகளில் டிசம்பர் 21 மின்தடை' -> 'சிப்காட், ஈங்கூர் உட்பட பல 21 மின்தடை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4284 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~4284 tokens, model takes 4096 - not sent
+cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - ஈரோடு மாவட்டத்தில் நாளை (டிசம்பர் 21) மின்தடை: பெருந்துறை உள்ளிட்ட பகுதிகளில் காலை 9 மணி ம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-20b (2s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261220-0124","first":"RN-881"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/19/power-outage-tomorrow-sipcot-eengoor-periyandipalayam-arachaloor-kasturiba-gramam
+candidate filter: collected=1
+to write: 1 Erode district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Erode; time left 39 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+auto images: 0 of 1 stories ({})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 39 min
+filed: 1 Erode district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
