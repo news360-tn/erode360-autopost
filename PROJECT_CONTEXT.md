@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `e2612ef` | Photo Card review: a long headline stays under the card (no !important top), takes 2 lines instead of a tiny zoom |
+| 2026-12-19 | `3e9e9d3` | stories shared / Instagram pause |
+| 2026-12-19 | `bacd7a1` | powercut: notices written |
+| 2026-12-19 | `e3680b1` | stories shared / Instagram pause |
 | 2026-12-19 | `7f8efa9` | Photo Card: taller card with a wider white strip and a bigger photo, headline/captions lower; style lookup safe on pages without reel_style() |
 | 2026-12-19 | `7f13ccc` | stories shared / Instagram pause |
 | 2026-12-19 | `440526d` | powercut: notices written |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `d6835b1` | stories shared / Instagram pause |
 | 2026-12-19 | `d694fab` | stories shared / Instagram pause |
 | 2026-12-19 | `e944627` | Reels: the place of the news leads the top left; the page name stays in the top-right logo only |
-| 2026-12-19 | `7e29e06` | stories shared / Instagram pause |
-| 2026-12-19 | `4119c5e` | powercut: notices written |
-| 2026-12-19 | `058473f` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
-| 2026-12-19 | `7fc95f4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
