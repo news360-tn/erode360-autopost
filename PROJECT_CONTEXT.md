@@ -88,6 +88,20 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `d80c637` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
+| 2026-12-19 | `8d565cf` | autofix: corrected held news |
+| 2026-12-19 | `9238f69` | stories shared / Instagram pause |
+| 2026-12-19 | `23e9577` | stories shared / Instagram pause |
+| 2026-12-19 | `84cb7a5` | powercut: notices written |
+| 2026-12-19 | `1046a96` | stories shared / Instagram pause |
+| 2026-12-19 | `8134d46` | facebook RN-861 |
+| 2026-12-19 | `c7c33a7` | posted RN-861 |
+| 2026-12-19 | `0d74055` | stories shared / Instagram pause |
+| 2026-12-19 | `b427f19` | stories shared / Instagram pause |
+| 2026-12-19 | `3354d1b` | facebook RN-853 |
+| 2026-12-19 | `76b9fc1` | posted RN-853 |
+| 2026-12-19 | `e19727d` | stories shared / Instagram pause |
+| 2026-12-19 | `6dd6a86` | powercut: notices written |
 | 2026-12-19 | `70560a4` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
 | 2026-12-19 | `abf33a0` | stories shared / Instagram pause |
 | 2026-12-19 | `2150106` | autofix: corrected held news |
@@ -104,18 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `400f623` | stories shared / Instagram pause |
 | 2026-12-19 | `da9b71d` | stories shared / Instagram pause |
 | 2026-12-19 | `1c663d3` | powercut: daily report |
-| 2026-12-19 | `c593a7f` | stories shared / Instagram pause |
-| 2026-12-19 | `1d93729` | powercut: notices written |
-| 2026-12-19 | `1712f60` | stories shared / Instagram pause |
-| 2026-12-19 | `3276c64` | stories shared / Instagram pause |
-| 2026-12-19 | `3eff18b` | stories shared / Instagram pause |
-| 2026-12-19 | `88e8c9f` | stories shared / Instagram pause |
-| 2026-12-19 | `fab012a` | pick: written and posted |
-| 2026-12-19 | `61ddf7f` | pick: picked news saved |
-| 2026-12-19 | `d68e195` | pick: picked news saved |
-| 2026-12-19 | `a56b8e4` | pick: list sent |
-| 2026-12-19 | `774374b` | stories shared / Instagram pause |
-| 2026-12-19 | `b04a040` | autofix: corrected held news |
-| 2026-12-19 | `a27b534` | stories shared / Instagram pause |
-| 2026-12-19 | `c0ce08b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
