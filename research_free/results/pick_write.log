@@ -1,16 +1,153 @@
+writing [N]: கூட்டுறவு பதிவாளரை கண்டித்து ஆர்ப்பாட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+writing [N]: மாரியம்மன் கோவிலில் 22ம் தேதி பூச்சாட்டுதல்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21271 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21271 tokens, model takes 4096 - not sent
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+writing [N]: முதியோர் இல்லத்தில் பிடிபட்ட சாரைப்பாம்பு
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21389 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21389 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slide 2 line 2 longer than 60 characters
+  slide 3 must have 2-3 lines
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The slide 'நிறைவு நாள்' says 31ம் தேதி மஞ்சள் நீராட்டம், but the article's order places மஞ்சள் நீராட்டம் on 31 (கம்பம் பிடுங்குதல், திருவீதி உலா, மஞ்சள் நீராட்டம்) — this is consistent, so no error there; however the reel_script and slides place 'மஞ்சள் நீராட்டம்' under 31 correctly.
+  The article does not name the month for the dates; the draft assigns 'டிசம்பர்' (December) to 22, 30, 31 and 'ஜனவரி' to 1 without the article stating the month, which is an invented detail not present in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The slide 'நிறைவு நாள்' says 31ம் தேதி மஞ்சள் நீராட்டம், but the article's order places மஞ்சள் நீராட்டம் on 31 (கம்பம் பிடுங்குதல், திருவீதி உலா, மஞ்சள் நீராட்டம்) — this is consistent, so no error there; however the reel_script and slides place 'மஞ்சள் நீராட்டம்' under 31 correctly.
+  fact-check: The article does not name the month for the dates; the draft assigns 'டிசம்பர்' (December) to 22, 30, 31 and 'ஜனவரி' to 1 without the article stating the month, which is an invented detail not present in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  source/outlet name or link appears: தினகரன்
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'தெற்கு குமாரபாளையம்', e.g. 'தெற்கு குமாரபாளையம்: ...' or 'தெற்கு குமாரபாளையம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  source/outlet name or link appears: தினகரன்
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script and slides_spec say the 31st has 'மஞ்சள் நீராட்டம்' (turmeric bathing) and the caption lists it under 31st, but the article gives the 31st for kambam pidunguthal and thiruveedhi ula, and the 31st is the date for மஞ்சள் நீராட்டம் only in the article's sequence - article says 'டிச.,31ம் தேதி கம்பம் பிடுங்குதல், அம்மன் திருவீதி உலா, மஞ்சள் நீராட்டம்', so this matches; however the reel_script says the festival 'நடப்பாண்டு பொங்கல் விழா நடக்கிறது' which is fine
+  reel_script and slides_spec state 'ஜனவரி 1ம் தேதி' / '1ம் தேதி' for மறுபூஜை while the article says ஜன.,1ம் தேதி - consistent, no issue
+  slides_spec line 'நடப்பாண்டு பொங்கல் விழா இது' and 'வீரப்பன்சத்திரம் மக்கள் திரளாக வருகை தர அழைப்பு' is an invented call-to-action not stated in the article
+  slides_spec third slide repeats '31ம் தேதி' for மஞ்சள் நீராட்டம் as a separate item while the article groups it with the 31st events; the caption also has 'Veerappanchatram ... from 22nd' English line with no article basis for an English headline
+  reel_script states the festival 'தொடங்குகிறது' at 22nd night with 'இரவு' - article says இரவு, correct
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script and slides_spec say the 31st has 'மஞ்சள் நீராட்டம்' (turmeric bathing) and the caption lists it under 31st, but the article gives the 31st for kambam pidunguthal and thiruveedhi ula, and the 31st is the date for மஞ்சள் நீராட்டம் only in the article's sequence - article says 'டிச.,31ம் தேதி கம்பம் பிடுங்குதல், அம்மன் திருவீதி உலா, மஞ்சள் நீராட்டம்', so this matches; however the reel_script says the festival 'நடப்பாண்டு பொங்கல் விழா நடக்கிறது' which is fine
+  fact-check: reel_script and slides_spec state 'ஜனவரி 1ம் தேதி' / '1ம் தேதி' for மறுபூஜை while the article says ஜன.,1ம் தேதி - consistent, no issue
+  fact-check: slides_spec line 'நடப்பாண்டு பொங்கல் விழா இது' and 'வீரப்பன்சத்திரம் மக்கள் திரளாக வருகை தர அழைப்பு' is an invented call-to-action not stated in the article
+  fact-check: slides_spec third slide repeats '31ம் தேதி' for மஞ்சள் நீராட்டம் as a separate item while the article groups it with the 31st events; the caption also has 'Veerappanchatram ... from 22nd' English line with no article basis for an English headline
+  fact-check: reel_script states the festival 'தொடங்குகிறது' at 22nd night with 'இரவு' - article says இரவு, correct
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'தெற்கு குமாரபாளையம்: முதியோர் இல்லத்தில் பாம்பு' -> 'தெற்கு குமாரபாளையம் இல்லத்தில் பாம்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - ஈரோடு தெற்கு குமாரபாளையம் முதியோர் இல்லத்தில் 7 அடி சாரைப்பாம்பு பிடிபட்டது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl2 longer than 28 characters
+  slide 3 must have 2-3 lines
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - வீரப்பன்சத்திரம் மாரியம்மன் கோவில் பொங்கல் விழா 22ம் தேதி பூச்சாட்டுதலுடன் தொடக்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  source/outlet name or link appears: தினகரன்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - ஈரோட்டில் கூட்டுறவு பதிவாளரை கண்டித்து ஆர்ப்பாட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '7-foot rat snake caught at an old-age ho'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0037","first":"RN-878"}
+posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Erode: Cooperative employees protest out'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0037","first":"RN-879"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+images made: 2 for 'Veerappanchatram Mariamman temple Pongal'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261220-0037","first":"RN-880"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/freedom-fighter-grievance-meeting/4407751
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/protest-against-cooperative-registrar/4407753
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/floral-offerings-at-mariamman-temple-on-22nd/4407761
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/snake-caught-in-old-age-home/4407769
-candidate filter: collected=2
-to write: 2 Erode district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily cap: 26 stories already written today (cap 25) - only main / important news is written now
-archive round: priority scan only (urgent local news, if any)
-candidates waiting: 0 Erode; time left 79 min
-candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
-filed: 0 Erode district stories (target 2), reels only
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+carousel news (low-interest): wide picture for 'Erode: Cooperative employees protest out'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 0
+All News sheet: {"ok":true,"added":0,"updated":3} 
+stories: 3
