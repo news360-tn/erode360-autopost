@@ -88,6 +88,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `272badd` | Reels: design rotation finds the power-cut test when the renderer runs alone (every reel had stayed A) |
+| 2026-12-19 | `211ee75` | stories shared / Instagram pause |
+| 2026-12-19 | `90259c2` | goldrate posted |
+| 2026-12-19 | `49bebe5` | autofix: corrected held news |
+| 2026-12-19 | `12ae576` | stories shared / Instagram pause |
+| 2026-12-19 | `6ba5fc5` | stories shared / Instagram pause |
+| 2026-12-19 | `6aae71c` | stories shared / Instagram pause |
+| 2026-12-19 | `6c4c3db` | stories shared / Instagram pause |
+| 2026-12-19 | `953dcae` | stories shared / Instagram pause |
+| 2026-12-19 | `66df914` | powercut: notices written |
+| 2026-12-19 | `80bd365` | stories shared / Instagram pause |
+| 2026-12-19 | `8686150` | facebook RN-867 |
+| 2026-12-19 | `f384f42` | posted RN-867 |
 | 2026-12-19 | `2278289` | stories shared / Instagram pause |
 | 2026-12-19 | `601d3e1` | Posting: watchdog file fetched with retries (GitHub SSL timeouts made runs red); direct upload waits 6/24/72 h after refusals in a row (Trichy ProcessingFailedError every 6 h); tests follow the banner switch and the new request form |
 | 2026-12-19 | `afb34f5` | stories shared / Instagram pause |
@@ -105,17 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `3533d03` | pick: picked news saved |
 | 2026-12-19 | `f486da9` | pick: picked news saved |
 | 2026-12-19 | `accfe0d` | pick: list sent |
-| 2026-12-19 | `9a31705` | stories shared / Instagram pause |
-| 2026-12-19 | `a619848` | stories shared / Instagram pause |
-| 2026-12-19 | `0ab1ce3` | stories shared / Instagram pause |
-| 2026-12-19 | `17e4d87` | stories shared / Instagram pause |
-| 2026-12-19 | `7414938` | powercut: notices written |
-| 2026-12-19 | `d455e15` | stories shared / Instagram pause |
-| 2026-12-19 | `d779b53` | autofix: corrected held news |
-| 2026-12-19 | `424e1cd` | stories shared / Instagram pause |
-| 2026-12-19 | `6165e85` | autofix: corrected held news |
-| 2026-12-19 | `19f7273` | facebook RN-863 |
-| 2026-12-19 | `8cf45b1` | posted RN-863 |
-| 2026-12-19 | `7aa9da0` | stories shared / Instagram pause |
-| 2026-12-19 | `8c25333` | powercut: notices written |
 <!-- recent-changes:end -->
