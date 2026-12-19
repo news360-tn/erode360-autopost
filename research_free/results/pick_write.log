@@ -1,183 +1,157 @@
-writing [N]: கோபி அருகே பாசன கசிவுநீா் வாய்க்காலில் கழிவு நீா் கலப்பதை தட
+writing [N]: பண்ணாரி வனத்தில் யானைகள் மோதல்: 50 வயது பெண் யானை உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: கோபி பிகேஆா் மகளிா் கல்லூரியில் நூல் வெளியீட்டு விழா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21977 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21977 tokens, model takes 4096 - not sent
+writing [N]: மானியத்தில் எலக்ட்ரிக் ஆட்டோ பெற அழைப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22293 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22293 tokens, model takes 4096 - not sent
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22175 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22175 tokens, model takes 4096 - not sent
-writing [N]: கொங்கு பள்ளி மாணவர்கள் கராத்தே, சிலம்பத்தில் அசத்தல்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21820 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21820 tokens, model takes 4096 - not sent
+writing [N]: பெருமாள் கோவில்களில் நாளை சொர்க்கவாசல் திறப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21488 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21488 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  not grounded: location 'வனம்' is not in the article
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slide 2 line 2 longer than 60 characters
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  reel_script has English words (gov, in, tn, tnuwwb) - the voice cannot read them; write them in Tamil letters
+  slide 3 line 3 longer than 60 characters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  source/outlet name or link appears: http
+  known issue english_in_voice: voice script has English words the voice skips (gov, in, tn, tnuwwb) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the institution is 'கோபி பிகேஆர் மகளிர் கலைக் கல்லூரி' but the draft's tamil_headline uses 'கல்லூரி' without the same name; minor, but the slides_spec says 'பிகேஆர் மகளிர் கலைக் கல்லூரி' as the location - consistent. (No issue on this point.)
-  The reel_script says the writer 'உதயசங்கர்' spoke about children's literature, which is correct, but it names the author as 'கா. உதயசங்கர்' while the article says 'கா. உதயசங்கா்' (same name, OCR variant) - not a problem.
-  The reel_script states 'மாணவிகள் மற்றும் ஆசிரியர்கள் இணைந்து புத்தகங்களை வெளியிட்டனர்' and the caption adds 'Book release at PKR Women's Arts College' in English, which is not in the article's Tamil text; the English caption lines 'Tales of Training Point' and 'Emotional Echoes' are transliterations of the article's English titles, acceptable.
-  The reel_script says '100-க்கும் மேற்பட்டோரின் படைப்புகளுடன் இரண்டு புத்தகங்கள் வெளியிடப்பட்டன' - the article says the books were released with works of 100+ people, which matches.
-  The reel_script omits the event's key stated purpose in the Tamil 'நோக்கவுரை' and the names of the speakers besides the author and publisher; the dignitary/role details and the welcome speech are not required, so not a problem.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the institution is 'கோபி பிகேஆர் மகளிர் கலைக் கல்லூரி' but the draft's tamil_headline uses 'கல்லூரி' without the same name; minor, but the slides_spec says 'பிகேஆர் மகளிர் கலைக் கல்லூரி' as the location - consistent. (No issue on this point.)
-  fact-check: The reel_script says the writer 'உதயசங்கர்' spoke about children's literature, which is correct, but it names the author as 'கா. உதயசங்கர்' while the article says 'கா. உதயசங்கா்' (same name, OCR variant) - not a problem.
-  fact-check: The reel_script states 'மாணவிகள் மற்றும் ஆசிரியர்கள் இணைந்து புத்தகங்களை வெளியிட்டனர்' and the caption adds 'Book release at PKR Women's Arts College' in English, which is not in the article's Tamil text; the English caption lines 'Tales of Training Point' and 'Emotional Echoes' are transliterations of the article's English titles, acceptable.
-  fact-check: The reel_script says '100-க்கும் மேற்பட்டோரின் படைப்புகளுடன் இரண்டு புத்தகங்கள் வெளியிடப்பட்டன' - the article says the books were released with works of 100+ people, which matches.
-  fact-check: The reel_script omits the event's key stated purpose in the Tamil 'நோக்கவுரை' and the names of the speakers besides the author and publisher; the dignitary/role details and the welcome speech are not required, so not a problem.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2886 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2886 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2660 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2660 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the competition was held in Kangapuram Texvalley; the article says Kangapuram Texvalley too, which is consistent, but the slides_spec 'loc' and cat are fine — however the reel_script omits that the principal (முதல்வர்) and other school officials were among those who praised, which is a minor omission and not critical.
-  The reel_script states the students 'சாதனை படைத்தனர்' — acceptable, but the reel_script says the trust organized the contest in a separate sentence; no factual error there.
-  The slides_spec slide 'பாராட்டு' says 'பள்ளி நிர்வாகத்தினரும் பாராட்டினர்' — consistent with the article, no error found in this item.
-  The slides_spec 'hl1' headline 'பெருந்துறை மாணவர்கள் அசத்தல்' and 'hl2' are not contradicted by the article.
-  The reel_script attributes the 'ஒட்டுமொத்த சாம்பியன் பட்டத்தை வென்றனர்' to the students in the same sentence as 'அதிக புள்ளிகள் எடுத்து' and the event names — combining two facts in one sentence, which is acceptable here.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the competition was held in Kangapuram Texvalley; the article says Kangapuram Texvalley too, which is consistent, but the slides_spec 'loc' and cat are fine — however the reel_script omits that the principal (முதல்வர்) and other school officials were among those who praised, which is a minor omission and not critical.
-  fact-check: The reel_script states the students 'சாதனை படைத்தனர்' — acceptable, but the reel_script says the trust organized the contest in a separate sentence; no factual error there.
-  fact-check: The slides_spec slide 'பாராட்டு' says 'பள்ளி நிர்வாகத்தினரும் பாராட்டினர்' — consistent with the article, no error found in this item.
-  fact-check: The slides_spec 'hl1' headline 'பெருந்துறை மாணவர்கள் அசத்தல்' and 'hl2' are not contradicted by the article.
-  fact-check: The reel_script attributes the 'ஒட்டுமொத்த சாம்பியன் பட்டத்தை வென்றனர்' to the students in the same sentence as 'அதிக புள்ளிகள் எடுத்து' and the event names — combining two facts in one sentence, which is acceptable here.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has English words (gov, in, tn, tnuwwb) - the voice cannot read them; write them in Tamil letters
+  slide 1 line 2 longer than 60 characters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  known issue english_in_voice: voice script has English words the voice skips (gov, in, tn, tnuwwb) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 3 line 1 longer than 60 characters
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article says the Sorgavasal opening is 'நாளை' (tomorrow) but gives no date; the draft states 'டிசம்பர் 20' (December 20) as the date, which is not in the article.
+  The article does not state a date for the event, so 'டிசம்பர் 20' in the tamil_headline, reel_script, slides_spec and caption is an invented detail.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article says the Sorgavasal opening is 'நாளை' (tomorrow) but gives no date; the draft states 'டிசம்பர் 20' (December 20) as the date, which is not in the article.
+  fact-check: The article does not state a date for the event, so 'டிசம்பர் 20' in the tamil_headline, reel_script, slides_spec and caption is an invented detail.
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  The article says the elephant was a 50-year-old, but the reel_script, slides and caption leave the age out; this is not a problem by itself.
+  The article says the injury was on the leg after the clash and that the elephant was given treatment for 6 days; the draft's caption says 'தொடர்ந்து 6 நாட்கள் சிகிச்சை அளித்தும் பலனில்லை', which is consistent, so no problem here.
+  The reel_script says 'வனத் துறையினர் அதன் நடமாட்டத்தைக் கண்காணித்தனர்' but the article says the elephant's movement was monitored after information was received; this is consistent, so no problem.
+  The article says the elephant died on the 13th after being treated for a total of 6 days, but the reel_script says the elephant was treated on the 8th and died on the 13th; these dates match the article.
+  The slides_spec line 'டிசம்பர் <b>8</b> ஆம் தேதி வனக் கால்நடை மருத்துவக் குழு' omits the verb (no treatment is stated), so the sentence is incomplete and has no clear meaning on its own.
+  The slides_spec line 'உடற்கூறாய்வு அறிக்கையில் யானைகளிடையே ஏற்பட்ட காயத்தால்' is cut off mid-sentence and does not state the cause clearly, so it is ungrammatical as written.
+  The caption and reel_script say the elephant died 'after clash' and 'காயத்தால் உயிரிழந்தது உறுதி' without repeating the detail that the elephant had no tusks in the slides; the tusk detail is in the reel_script and caption, so this is not missing.
+claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: The article says the elephant was a 50-year-old, but the reel_script, slides and caption leave the age out; this is not a problem by itself.
+  fact-check: The article says the injury was on the leg after the clash and that the elephant was given treatment for 6 days; the draft's caption says 'தொடர்ந்து 6 நாட்கள் சிகிச்சை அளித்தும் பலனில்லை', which is consistent, so no problem here.
+  fact-check: The reel_script says 'வனத் துறையினர் அதன் நடமாட்டத்தைக் கண்காணித்தனர்' but the article says the elephant's movement was monitored after information was received; this is consistent, so no problem.
+  fact-check: The article says the elephant died on the 13th after being treated for a total of 6 days, but the reel_script says the elephant was treated on the 8th and died on the 13th; these dates match the article.
+  fact-check: The slides_spec line 'டிசம்பர் <b>8</b> ஆம் தேதி வனக் கால்நடை மருத்துவக் குழு' omits the verb (no treatment is stated), so the sentence is incomplete and has no clear meaning on its own.
+  fact-check: The slides_spec line 'உடற்கூறாய்வு அறிக்கையில் யானைகளிடையே ஏற்பட்ட காயத்தால்' is cut off mid-sentence and does not state the cause clearly, so it is ungrammatical as written.
+  fact-check: The caption and reel_script say the elephant died 'after clash' and 'காயத்தால் உயிரிழந்தது உறுதி' without repeating the detail that the elephant had no tusks in the slides; the tusk detail is in the reel_script and caption, so this is not missing.
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the school 'won' the overall champion title (பட்டம் வென்று), but the article says the students won the title, which is a fine distinction only if it is clearly the students; the draft says 'மாணவர்கள்... வென்று' which matches, so no issue there.
-  The reel_script says the awards were given to the trainer and PE teachers by 'பள்ளியினர்' (the school), omitting the named school officials, but this is a simplification rather than a factual error.
-  The slides_spec 'என்ன போட்டி?' slide says the competitions were held at 'காங்கபுரம் டெக்ஸ்வேலியில்', which matches the article.
-  The slides_spec line 'சிலம்பம், கராத்தேவில் குமித்தே, கட்டா போட்டிகளில் அதிக' is split mid-phrase and reads as ungrammatical/incomplete Tamil with no clear meaning, since the sentence continues into the next line ('ஒட்டுமொத்த சாம்பியன் பட்டம் வென்றனர') without being properly completed.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the school 'won' the overall champion title (பட்டம் வென்று), but the article says the students won the title, which is a fine distinction only if it is clearly the students; the draft says 'மாணவர்கள்... வென்று' which matches, so no issue there.
-  fact-check: The reel_script says the awards were given to the trainer and PE teachers by 'பள்ளியினர்' (the school), omitting the named school officials, but this is a simplification rather than a factual error.
-  fact-check: The slides_spec 'என்ன போட்டி?' slide says the competitions were held at 'காங்கபுரம் டெக்ஸ்வேலியில்', which matches the article.
-  fact-check: The slides_spec line 'சிலம்பம், கராத்தேவில் குமித்தே, கட்டா போட்டிகளில் அதிக' is split mid-phrase and reads as ungrammatical/incomplete Tamil with no clear meaning, since the sentence continues into the next line ('ஒட்டுமொத்த சாம்பியன் பட்டம் வென்றனர') without being properly completed.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - பெருந்துறை கொங்கு வேளாளர் பள்ளி மாணவர்கள் கராத்தே, சிலம்பத்தில் அசத்தல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  Slide 3 says the book name is 'எமோசனல் எகோஸ்' only, but the article says two books were released: 'டேலஸ் ஆஃப் டிரையினிங் பாய்ன்ட்' and 'எமோசனல் எகோஸ்'; the draft drops one of the two titles.
-  Reel script says 'சிறார் இலக்கியப் படைப்பாக்கப் பயிற்சியும் நடத்தப்பட்டது' as a separate sentence, but the article describes it as part of the same event; this is acceptable, but slide 1 line 2 'நூல் வெளியீடு, சிறார் இலக்கியப் பயிற்சி நடைபெற்றது' is fine. (Minor: no clear factual error.)
-  Reel script omits the mention of the Tamil department head, library head and English department head roles only as minor speakers, which is not an important fact, so no issue there.
-  Slide 3 line 'புத்தகங்களின் பெயர்: எமோசனல் எகோஸ்' is incomplete: it names only one of two books, which misrepresents the article's account of the two publications.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: Slide 3 says the book name is 'எமோசனல் எகோஸ்' only, but the article says two books were released: 'டேலஸ் ஆஃப் டிரையினிங் பாய்ன்ட்' and 'எமோசனல் எகோஸ்'; the draft drops one of the two titles.
-  fact-check: Reel script says 'சிறார் இலக்கியப் படைப்பாக்கப் பயிற்சியும் நடத்தப்பட்டது' as a separate sentence, but the article describes it as part of the same event; this is acceptable, but slide 1 line 2 'நூல் வெளியீடு, சிறார் இலக்கியப் பயிற்சி நடைபெற்றது' is fine. (Minor: no clear factual error.)
-  fact-check: Reel script omits the mention of the Tamil department head, library head and English department head roles only as minor speakers, which is not an important fact, so no issue there.
-  fact-check: Slide 3 line 'புத்தகங்களின் பெயர்: எமோசனல் எகோஸ்' is incomplete: it names only one of two books, which misrepresents the article's account of the two publications.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'ஈரோடு கோட்டையில் டிசம்பர் 20 சொர்க்கவாசல்' -> 'ஈரோடு கோட்டையில் 20 சொர்க்கவாசல்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3491 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3491 tokens, model takes 4096 - not sent
-viral: voice send line, caption - கோபி பிகேஆர் மகளிர் கல்லூரியில் நூல் வெளியீட்டு விழா
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2961 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2961 tokens, model takes 4096 - not sent
+viral: caption - ஈரோடு கோட்டை கஸ்தூரி அரங்கநாதர் கோவிலில் டிசம்பர் 20 சொர்க்கவாசல் திறப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 1000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('இதற்கு அப்பகுதி விவசாயிகள் கடந்த 8ஆண்டுகளாக எதிா்ப்பு தெரிவி')
-hl1 shortened at a natural break: 'கோபி அருகே கழிவுநீர் கலப்பதை எதிர்த்து போராட்டம்' -> 'கோபி அருகே கழிவுநீர் எதிர்த்து போராட்டம்'
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has English words (gov, in, tn, tnuwwb) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  known issue english_in_voice: voice script has English words the voice skips (gov, in, tn, tnuwwb) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கோபி அருகே கங்கம்பாளையத்தில் கழிவுநீர் கலப்பதை தடுக்க விவசாயிகள் கோரிக்கை
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - ஈரோட்டில் மானியத்தில் எலக்ட்ரிக் ஆட்டோ பெற அழைப்பு: 1,000 ஓட்டுனர்களுக்கு வாய்ப்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'சத்தியமங்கலம்', e.g. 'சத்தியமங்கலம்: ...' or 'சத்தியமங்கலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3163 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3163 tokens, model takes 4096 - not sent
+viral: caption - பண்ணாரி வனத்தில் யானைகள் மோதல்: மக்னா யானை உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Perundurai Kongu Vellalar school student'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0836","first":"RN-866"}
+images made: 2 for 'Sorgavasal opening at Erode Kottai Kasth'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1236","first":"RN-869"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Book release and children's literature w'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0837","first":"RN-867"}
+images made: 2 for 'Elephant clash in Pannari forest: 50-yea'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1236","first":"RN-870"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Farmers in Gangampalayam near Gobichetti'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0837","first":"RN-868"}
+images made: 2 for 'Erode: Subsidy call for electric auto, 1'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1236","first":"RN-871"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/18/book-launch-event-at-gobi-pkr-womens-college
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kongu-school-students-thrash-in-karate-silambam/4407771
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/19/farmers-near-gobi-urge-action-to-prevent-sewage-from-entering-irrigation-seepage-canals
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/19/conflict-between-elephants-in-bannari-forest-50-year-old-female-elephant-dies
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tomorrow-heaven-gate-opening-in-perumal-temples/4407759
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/call-for-a-subsidized-electric-auto/4407754
 candidate filter: collected=3
 to write: 3 Erode district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Erode; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
