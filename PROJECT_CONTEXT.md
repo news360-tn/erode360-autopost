@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `8747817` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
+| 2026-12-19 | `04223bf` | stories shared / Instagram pause |
+| 2026-12-19 | `c473289` | stories shared / Instagram pause |
+| 2026-12-19 | `67ef5fd` | stories shared / Instagram pause |
+| 2026-12-19 | `61af3b2` | stories shared / Instagram pause |
+| 2026-12-19 | `c71d6b4` | stories shared / Instagram pause |
+| 2026-12-19 | `734b0bb` | stories shared / Instagram pause |
+| 2026-12-19 | `6ef58a0` | stories shared / Instagram pause |
 | 2026-12-19 | `99c358d` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
 | 2026-12-19 | `5c2a20f` | stories shared / Instagram pause |
 | 2026-12-19 | `3089d77` | stories shared / Instagram pause |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `8c99f95` | Design audit: Tamil vowel signs no longer count as a cut line (strip text kept its size); a zoomed long headline keeps its margins |
 | 2026-12-19 | `5571bf4` | stories shared / Instagram pause |
 | 2026-12-19 | `d80c637` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
-| 2026-12-19 | `8d565cf` | autofix: corrected held news |
-| 2026-12-19 | `9238f69` | stories shared / Instagram pause |
-| 2026-12-19 | `23e9577` | stories shared / Instagram pause |
-| 2026-12-19 | `84cb7a5` | powercut: notices written |
-| 2026-12-19 | `1046a96` | stories shared / Instagram pause |
-| 2026-12-19 | `8134d46` | facebook RN-861 |
-| 2026-12-19 | `c7c33a7` | posted RN-861 |
-| 2026-12-19 | `0d74055` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
