@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `f03373c` | Reels: the picture is made in the shape of its design - D / E get a wide picture for their window (nothing cut at the top or bottom), A / FULL / FULLG keep 9:16; the renderer gives a wide picture D or E and a tall one A, FULL or FULLG |
+| 2026-12-19 | `088b86f` | stories shared / Instagram pause |
+| 2026-12-19 | `3c6c474` | stories shared / Instagram pause |
+| 2026-12-19 | `91b6183` | stories shared / Instagram pause |
+| 2026-12-19 | `4027439` | powercut: notices written |
 | 2026-12-19 | `b251001` | Reels: designs D (white header/footer bands) and E (red bands) join the loop - A, FULL, FULLG, D, E take turns; picture fits the window; captions wait for the headline; power cut stays A |
 | 2026-12-19 | `1ef7ce8` | stories shared / Instagram pause |
 | 2026-12-19 | `5f3530d` | stories shared / Instagram pause |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `8410f52` | stories shared / Instagram pause |
 | 2026-12-19 | `c2acb01` | stories shared / Instagram pause |
 | 2026-12-19 | `3b13252` | stories shared / Instagram pause |
-| 2026-12-19 | `131dd96` | autofix: corrected held news |
-| 2026-12-19 | `28293ed` | stories shared / Instagram pause |
-| 2026-12-19 | `f04f3e5` | stories shared / Instagram pause |
-| 2026-12-19 | `a8968f5` | stories shared / Instagram pause |
-| 2026-12-19 | `c3ce984` | powercut: notices written |
 <!-- recent-changes:end -->
