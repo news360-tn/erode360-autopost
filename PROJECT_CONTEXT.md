@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `a8dcfdd` | Reel music: never the same track for every news; power cut keeps its approved sound |
-| 2026-12-19 | `3afc59d` | stories shared / Instagram pause |
-| 2026-12-19 | `085b2ea` | stories shared / Instagram pause |
-| 2026-12-19 | `cdb5f41` | pick: written and posted |
-| 2026-12-19 | `48c0c02` | stories shared / Instagram pause |
-| 2026-12-19 | `cd2206d` | pick: picked news saved |
-| 2026-12-19 | `f8ea9b8` | pick: picked news saved |
-| 2026-12-19 | `e86de5b` | pick: list sent |
-| 2026-12-19 | `0a03dec` | stories shared / Instagram pause |
-| 2026-12-19 | `21a2a3f` | powercut: notices written |
-| 2026-12-19 | `c81c43d` | stories shared / Instagram pause |
-| 2026-12-19 | `858a693` | stories shared / Instagram pause |
-| 2026-12-19 | `84b29f0` | stories shared / Instagram pause |
-| 2026-12-19 | `8747817` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
-| 2026-12-19 | `04223bf` | stories shared / Instagram pause |
-| 2026-12-19 | `c473289` | stories shared / Instagram pause |
-| 2026-12-19 | `67ef5fd` | stories shared / Instagram pause |
-| 2026-12-19 | `61af3b2` | stories shared / Instagram pause |
-| 2026-12-19 | `c71d6b4` | stories shared / Instagram pause |
-| 2026-12-19 | `734b0bb` | stories shared / Instagram pause |
-| 2026-12-19 | `6ef58a0` | stories shared / Instagram pause |
-| 2026-12-19 | `99c358d` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
-| 2026-12-19 | `5c2a20f` | stories shared / Instagram pause |
-| 2026-12-19 | `3089d77` | stories shared / Instagram pause |
-| 2026-12-19 | `858759b` | stories shared / Instagram pause |
-| 2026-12-19 | `2654747` | stories shared / Instagram pause |
-| 2026-12-19 | `5f1d90d` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
-| 2026-12-19 | `8ac3ba3` | autofix: corrected held news |
-| 2026-12-19 | `dbbf5dd` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
-| 2026-12-19 | `a316077` | stories shared / Instagram pause |
+| 2026-12-20 | `bd9239a` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
+| 2026-12-20 | `abd4b25` | stories shared / Instagram pause |
+| 2026-12-20 | `334ff86` | stories shared / Instagram pause |
+| 2026-12-20 | `2e14f83` | powercut: notices written |
+| 2026-12-20 | `0ed5957` | facebook RN-892 |
+| 2026-12-20 | `5b2ee2b` | posted RN-892 |
+| 2026-12-20 | `890d8da` | stories shared / Instagram pause |
+| 2026-12-20 | `0df4988` | stories shared / Instagram pause |
+| 2026-12-20 | `3c4b240` | facebook RN-889 |
+| 2026-12-20 | `be7c5c5` | posted RN-889 |
+| 2026-12-20 | `bd213f7` | stories shared / Instagram pause |
+| 2026-12-20 | `0c9f273` | stories shared / Instagram pause |
+| 2026-12-20 | `0939eaf` | facebook RN-890 |
+| 2026-12-20 | `76c64f0` | posted RN-890 |
+| 2026-12-20 | `5363dae` | autofix: corrected held news |
+| 2026-12-20 | `c6869f2` | powercut: notices written |
+| 2026-12-20 | `5c38270` | stories shared / Instagram pause |
+| 2026-12-20 | `b6e134d` | facebook RN-891 |
+| 2026-12-20 | `08d7a12` | posted RN-891 |
+| 2026-12-20 | `1bb61a5` | stories shared / Instagram pause |
+| 2026-12-20 | `a5e4c31` | powercut: notices written |
+| 2026-12-20 | `ad8361c` | stories shared / Instagram pause |
+| 2026-12-20 | `e9ca65d` | stories shared / Instagram pause |
+| 2026-12-20 | `c68f9e8` | autofix: corrected held news |
+| 2026-12-20 | `6ccbe6f` | facebook RN-887 |
+| 2026-12-20 | `959ead9` | posted RN-887 |
+| 2026-12-20 | `c897722` | stories shared / Instagram pause |
+| 2026-12-20 | `c9a2012` | stories shared / Instagram pause |
+| 2026-12-20 | `b5f02ae` | stories shared / Instagram pause |
+| 2026-12-20 | `1b640fa` | facebook RN-884 |
 <!-- recent-changes:end -->
