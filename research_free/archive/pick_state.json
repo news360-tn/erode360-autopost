@@ -54,7 +54,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-20T06:56:06.495844+05:30",
-   "picked_at": "2026-12-20T16:35:38.576568+05:30"
+   "picked_at": "2026-12-20T16:35:38.576568+05:30",
+   "refused": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
   },
   "Ca28c751": {
    "id": "Ca28c751",
@@ -67,7 +68,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-20T06:56:06.495844+05:30",
-   "picked_at": "2026-12-20T16:35:38.576566+05:30"
+   "picked_at": "2026-12-20T16:35:38.576566+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "Cb7bd9a2": {
    "id": "Cb7bd9a2",
@@ -93,7 +95,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T08:33:26.598096+05:30",
-   "picked_at": "2026-12-20T16:35:38.576563+05:30"
+   "picked_at": "2026-12-20T16:35:38.576563+05:30",
+   "refused": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
   }
  },
  "rounds": {
@@ -885,7 +888,12 @@
     "Ca28c751",
     "Cd7385cf",
     "Cea8a9e2"
-   ]
+   ],
+   "refused": {
+    "Cd7385cf": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.",
+    "Ca28c751": "not filed: duplicate after write",
+    "Cea8a9e2": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
+   }
   }
  },
  "retry": {
