@@ -107,7 +107,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-20T20:33:44.421118+05:30",
-   "picked_at": "2026-12-20T20:36:27.442859+05:30"
+   "picked_at": "2026-12-20T20:36:27.442859+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C8ddcf1c": {
    "id": "C8ddcf1c",
@@ -120,7 +121,8 @@
    "score": 6.0,
    "power_cut": false,
    "listed_at": "2026-12-20T20:33:44.421118+05:30",
-   "picked_at": "2026-12-20T20:36:27.442868+05:30"
+   "picked_at": "2026-12-20T20:36:27.442868+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C04dafff": {
    "id": "C04dafff",
@@ -922,7 +924,11 @@
    "written": [
     "C81dda19",
     "C8ddcf1c"
-   ]
+   ],
+   "refused": {
+    "C8ddcf1c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C81dda19": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   }
   }
  },
  "retry": {
