@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `ac128a3` | Power cut: every area of the notice, always - a written story that leaves out an area (voice or caption, also in the autofix rewrite) is replaced by the notice's own draft; the 40-45 s cut never touches a power cut |
+| 2026-12-20 | `0bad2f9` | stories shared / Instagram pause |
+| 2026-12-20 | `f7b9023` | stories shared / Instagram pause |
+| 2026-12-20 | `7a03103` | powercut: notices written |
+| 2026-12-20 | `e568972` | stories shared / Instagram pause |
+| 2026-12-20 | `684a152` | stories shared / Instagram pause |
+| 2026-12-20 | `9452afa` | autofix: corrected held news |
+| 2026-12-20 | `9b23729` | stories shared / Instagram pause |
 | 2026-12-20 | `49008bd` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
 | 2026-12-20 | `14b5edd` | stories shared / Instagram pause |
 | 2026-12-20 | `d3a7a67` | stories shared / Instagram pause |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `581ab4a` | stories shared / Instagram pause |
 | 2026-12-20 | `8f19b83` | stories shared / Instagram pause |
 | 2026-12-20 | `0855111` | powercut: notices written |
-| 2026-12-20 | `516f2a4` | stories shared / Instagram pause |
-| 2026-12-20 | `8968365` | stories shared / Instagram pause |
-| 2026-12-20 | `f33acf9` | Reels: never the same design twice in a row |
-| 2026-12-20 | `9e26a0a` | stories shared / Instagram pause |
-| 2026-12-20 | `6de6354` | stories shared / Instagram pause |
-| 2026-12-20 | `36b0d18` | autofix: corrected held news |
-| 2026-12-20 | `8e2ca01` | pick: written and posted |
-| 2026-12-20 | `5fc55d9` | pick: picked news saved |
 <!-- recent-changes:end -->
