@@ -94,7 +94,8 @@
    "power_cut": false,
    "listed_at": "2026-12-20T20:33:44.421118+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T00:37:13.064509+05:30"
+   "picked_at": "2026-12-21T00:37:13.064509+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C04dafff": {
    "id": "C04dafff",
@@ -120,7 +121,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T21:21:02.844111+05:30",
-   "picked_at": "2026-12-21T00:37:13.064511+05:30"
+   "picked_at": "2026-12-21T00:37:13.064511+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C1c202da": {
    "id": "C1c202da",
@@ -146,7 +148,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-21T00:33:30.734607+05:30",
-   "picked_at": "2026-12-21T00:37:13.064513+05:30"
+   "picked_at": "2026-12-21T00:37:13.064513+05:30",
+   "refused": "not filed: all free models failed: no free model answered: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": "
   }
  },
  "rounds": {
@@ -926,7 +929,12 @@
     "C64532d3",
     "C8ddcf1c",
     "Cf0930f3"
-   ]
+   ],
+   "refused": {
+    "C64532d3": "not filed: all free models failed: no free model answered: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": ",
+    "Cf0930f3": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "C8ddcf1c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   }
   }
  },
  "retry": {
