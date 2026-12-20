@@ -88,6 +88,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `f33acf9` | Reels: never the same design twice in a row |
+| 2026-12-20 | `9e26a0a` | stories shared / Instagram pause |
+| 2026-12-20 | `6de6354` | stories shared / Instagram pause |
+| 2026-12-20 | `36b0d18` | autofix: corrected held news |
+| 2026-12-20 | `8e2ca01` | pick: written and posted |
+| 2026-12-20 | `5fc55d9` | pick: picked news saved |
+| 2026-12-20 | `c964109` | stories shared / Instagram pause |
+| 2026-12-20 | `1b82547` | pick: picked news saved |
+| 2026-12-20 | `4d8a60e` | pick: list sent |
 | 2026-12-20 | `bd9239a` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
 | 2026-12-20 | `abd4b25` | stories shared / Instagram pause |
 | 2026-12-20 | `334ff86` | stories shared / Instagram pause |
@@ -109,13 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `08d7a12` | posted RN-891 |
 | 2026-12-20 | `1bb61a5` | stories shared / Instagram pause |
 | 2026-12-20 | `a5e4c31` | powercut: notices written |
-| 2026-12-20 | `ad8361c` | stories shared / Instagram pause |
-| 2026-12-20 | `e9ca65d` | stories shared / Instagram pause |
-| 2026-12-20 | `c68f9e8` | autofix: corrected held news |
-| 2026-12-20 | `6ccbe6f` | facebook RN-887 |
-| 2026-12-20 | `959ead9` | posted RN-887 |
-| 2026-12-20 | `c897722` | stories shared / Instagram pause |
-| 2026-12-20 | `c9a2012` | stories shared / Instagram pause |
-| 2026-12-20 | `b5f02ae` | stories shared / Instagram pause |
-| 2026-12-20 | `1b640fa` | facebook RN-884 |
 <!-- recent-changes:end -->
