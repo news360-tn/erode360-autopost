@@ -77,7 +77,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-21T07:04:19.023846+05:30"
   },
   "C8e89fb5": {
    "id": "C8e89fb5",
@@ -90,7 +91,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-21T07:04:19.023850+05:30"
   },
   "C9fad146": {
    "id": "C9fad146",
@@ -103,7 +105,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-21T07:04:19.023840+05:30"
   },
   "C684c3c8": {
    "id": "C684c3c8",
@@ -142,7 +145,8 @@
    "score": 13.5,
    "power_cut": true,
    "late_listed": true,
-   "listed_at": "2026-12-21T07:02:58.026815+05:30"
+   "listed_at": "2026-12-21T07:02:58.026815+05:30",
+   "picked_at": "2026-12-21T07:04:19.023832+05:30"
   },
   "Cd3a64af": {
    "id": "Cd3a64af",
@@ -154,7 +158,8 @@
    "category": "குற்றம்",
    "score": 12.5,
    "power_cut": false,
-   "listed_at": "2026-12-21T07:02:58.026815+05:30"
+   "listed_at": "2026-12-21T07:02:58.026815+05:30",
+   "picked_at": "2026-12-21T07:04:19.023843+05:30"
   },
   "Cf890800": {
    "id": "Cf890800",
@@ -166,7 +171,8 @@
    "category": "குற்றம்",
    "score": 12.5,
    "power_cut": false,
-   "listed_at": "2026-12-21T07:02:58.026815+05:30"
+   "listed_at": "2026-12-21T07:02:58.026815+05:30",
+   "picked_at": "2026-12-21T07:04:19.023836+05:30"
   },
   "C0c7ac82": {
    "id": "C0c7ac82",
@@ -190,7 +196,8 @@
    "category": "விபத்து",
    "score": 10.82,
    "power_cut": false,
-   "listed_at": "2026-12-21T07:02:58.026815+05:30"
+   "listed_at": "2026-12-21T07:02:58.026815+05:30",
+   "picked_at": "2026-12-21T07:04:19.023853+05:30"
   },
   "C3aa2343": {
    "id": "C3aa2343",
@@ -1047,8 +1054,28 @@
    ],
    "sent": false,
    "deadline": "2026-12-21T08:02:58.026815+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 5 of 21 by insights + 1 of a must topic + 1 power cut",
+    "ids": [
+     "C7a5bb28",
+     "Cf890800",
+     "C9fad146",
+     "Cd3a64af",
+     "C4bfedf5",
+     "C8e89fb5",
+     "Cff0e628"
+    ],
+    "at": "2026-12-21T07:04:19.023818+05:30"
+   },
+   "written": [
+    "C4bfedf5",
+    "C7a5bb28",
+    "C8e89fb5",
+    "C9fad146",
+    "Cd3a64af",
+    "Cf890800",
+    "Cff0e628"
+   ]
   }
  },
  "retry": {},
