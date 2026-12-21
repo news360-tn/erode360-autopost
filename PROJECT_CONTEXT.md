@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `ead368d` | Lost-news fixes: free writer chain survives a timeout / one bad answer / all-paused (no more 'no free model answered: None'); autofix also rewrites location, english_in_voice and guilt-word holds; pick rounds keep a reserve for picked news refused after writing |
+| 2026-12-21 | `a2e09ab` | stories shared / Instagram pause |
+| 2026-12-21 | `06c9b19` | powercut: notices written |
+| 2026-12-21 | `f4837a8` | facebook RN-924 |
+| 2026-12-21 | `e1ac156` | posted RN-924 |
 | 2026-12-21 | `9c6b7ef` | Posting plan: 24 hours a day, 3/4/3/1/3/4/3 normal news per IST block (21 a day), power cuts outside the count |
 | 2026-12-21 | `d1dc587` | stories shared / Instagram pause |
 | 2026-12-21 | `ea71095` | powercut: daily report |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `a485ae5` | Reels: only designs A, B, C, D, E stay; Photo Card (PC) and Studio (ST) removed from code, config, rotation and tests |
 | 2026-12-21 | `d9914f8` | stories shared / Instagram pause |
 | 2026-12-21 | `5ecc733` | stories shared / Instagram pause |
-| 2026-12-21 | `2b9fe83` | stories shared / Instagram pause |
-| 2026-12-21 | `01c284e` | stories shared / Instagram pause |
-| 2026-12-21 | `fcefedc` | stories shared / Instagram pause |
-| 2026-12-21 | `73bfb4f` | stories shared / Instagram pause |
-| 2026-12-21 | `73f5aee` | powercut: notices written |
 <!-- recent-changes:end -->
