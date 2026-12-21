@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `a6c5110` | tests: the area check may follow the code-writer rescue |
+| 2026-12-21 | `22fb1f1` | stories shared / Instagram pause |
 | 2026-12-21 | `b84d90d` | facebook RN-923 |
 | 2026-12-21 | `3057697` | posted RN-923 |
 | 2026-12-21 | `b29c78c` | Power-cut hook, faster voice, title and share call: sentence 1 carries place, area count, day and time; news reels read at +15%; no count line in the title; spoken, caption and end-card share call; news hook rule |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `16b74ce` | autofix: corrected held news |
 | 2026-12-21 | `368ea3b` | stories shared / Instagram pause |
 | 2026-12-21 | `90fdb3f` | stories shared / Instagram pause |
-| 2026-12-21 | `1c206b9` | stories shared / Instagram pause |
-| 2026-12-21 | `0ac3d5b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
