@@ -1,275 +1,179 @@
-writing [N]: நாளைய மின்தடை: சத்தியமங்கலம்
+writing [N]: நாளைய மின்தடை: கவுந்தப்பாடி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: சங்கரன்கோவிலில் டிச. 19 இல் மின் நிறுத்தம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: ஆன்லைன் மோசடியில் ஈடுபட்ட 55 பேர் கைது
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3-flash-preview (14s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (3s)
-factcheck by groq/openai/gpt-oss-120b: 3 problems
-  Headline adds "Erode" location which is not mentioned in the article
-  Reel script omits the important fact that circuit engineer S. Mariappan announced the power cut
-  Reel script contains unclear/ungrammatical phrase "மின்வாரியம் மின்தடை செய்கிறது"
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  fact-check: Headline adds "Erode" location which is not mentioned in the article
-  fact-check: Reel script omits the important fact that circuit engineer S. Mariappan announced the power cut
-  fact-check: Reel script contains unclear/ungrammatical phrase "மின்வாரியம் மின்தடை செய்கிறது"
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21690 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21690 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21675 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21675 tokens, model takes 4096 - not sent
+::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
+claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22331 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22331 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: நள்ளிரவில் தீ விபத்து மருந்து கடை சாம்பல்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: சத்தியமங்கலம்: மற்றொரு யானை தாக்கியதே இறப்பு காரணமாக கூறும் 
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: தெருநாய்களை கருணைக் கொலை செய்வது தொடா்பாக சிறப்புக் குழு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23754 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23754 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: பெண்ணுக்கு பாலியல் தொல்லை டாக்டரின் கார் டிரைவருக்கு வலை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 8
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  place opening: tamil_headline starts with the small place 'சங்கரன்கோவிலில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சங்கரன்கோவிலில்', 'CITY சங்கரன்கோவிலில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: reel_script starts with the small place 'சங்கரன்கோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சங்கரன்கோவில்', 'CITY சங்கரன்கோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl2 longer than 28 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2629 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2629 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3213 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3213 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and tamil_headline say 'நாளை' (tomorrow) and the slides say 'நாளை மின்தடை', but the article gives only the date (Saturday 19 Dec) and does not state it is tomorrow; this relative-time claim is not in the article.
-  The reel_script says 'சத்தியமங்கலம் நகர் பகுதிகளில்' (in Sathyamangalam town areas) while the article lists the affected areas as parts of the Sathyamangalam town; this is consistent, but the slides and caption add 'சத்தியமங்கலம் நகர் பகுதி' only as a parenthetical, which is fine; no issue here.
-  The slides_spec line 'முன்கூட்டியே தேவையானவற்றை தயார் செய்யுங்கள்' and the reel_script 'மின்தடை நேரத்துக்கு முன்பே தேவையான பணிகளை முடித்துக்கொள்ளுங்கள்' are advice not present in the article (the article only says power will not be available); this is an invented instruction.
-  The caption's '🔋 மின்தடை நேரத்துக்கு முன்பே தேவையான பணிகளை முடித்துக்கொள்ளுங்கள்' repeats the invented advice not found in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and tamil_headline say 'நாளை' (tomorrow) and the slides say 'நாளை மின்தடை', but the article gives only the date (Saturday 19 Dec) and does not state it is tomorrow; this relative-time claim is not in the article.
-  fact-check: The reel_script says 'சத்தியமங்கலம் நகர் பகுதிகளில்' (in Sathyamangalam town areas) while the article lists the affected areas as parts of the Sathyamangalam town; this is consistent, but the slides and caption add 'சத்தியமங்கலம் நகர் பகுதி' only as a parenthetical, which is fine; no issue here.
-  fact-check: The slides_spec line 'முன்கூட்டியே தேவையானவற்றை தயார் செய்யுங்கள்' and the reel_script 'மின்தடை நேரத்துக்கு முன்பே தேவையான பணிகளை முடித்துக்கொள்ளுங்கள்' are advice not present in the article (the article only says power will not be available); this is an invented instruction.
-  fact-check: The caption's '🔋 மின்தடை நேரத்துக்கு முன்பே தேவையான பணிகளை முடித்துக்கொள்ளுங்கள்' repeats the invented advice not found in the article.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The tamil_headline and reel_script state the district is Tirunelveli (திருநெல்வேலி மாவட்டம்), but the ARTICLE does not mention any district; this is an invented detail.
-  The caption's English line says 'Tenkasi news', which contradicts the district claim in the headline and reel_script and is not supported by the ARTICLE.
-  The reel_script says the power cut is because of 'மின் தடை' in a way that is fine, but the caption's 'Sankarankovil power cut on 19 Dec' English line adds a claim not in the ARTICLE's Tamil text (minor), and the caption lists 'களப்பாகுளம்' etc. correctly but the reel_script omits 'களப்பாகுளம்' and other listed areas while stating 'முழுப் பகுதிப் பட்டியல் விவரப்பகுதியில் உள்ளது' which is acceptable.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The tamil_headline and reel_script state the district is Tirunelveli (திருநெல்வேலி மாவட்டம்), but the ARTICLE does not mention any district; this is an invented detail.
-  fact-check: The caption's English line says 'Tenkasi news', which contradicts the district claim in the headline and reel_script and is not supported by the ARTICLE.
-  fact-check: The reel_script says the power cut is because of 'மின் தடை' in a way that is fine, but the caption's 'Sankarankovil power cut on 19 Dec' English line adds a claim not in the ARTICLE's Tamil text (minor), and the caption lists 'களப்பாகுளம்' etc. correctly but the reel_script omits 'களப்பாகுளம்' and other listed areas while stating 'முழுப் பகுதிப் பட்டியல் விவரப்பகுதியில் உள்ளது' which is acceptable.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஈரோடு ('ஈரோடு மாவட்டம் சத்தியமங்கலம் புலிகள் காப்பகத்திற்கு உட்பட்ட ')
-ok anthropic/claude-haiku-5-5
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: தனியாா் மருத்துவமனையில் பெண்ணுக்கு பாலியல் தொல்லை:
+ஓட்டுநா் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The slides_spec 'யார் தகவல்?' slide line 'சத்தியமங்கலம் நகர் பகுதியில் மின் விநியோகம் இருக்காது' is a second fact mixed in with the engineer's name, and it is not clearly tied to the article's stated scope.
-  The slides_spec lists only 9 of the 12 affected areas: கோட்டுவீராம்பாளையம் and கொங்கு நகர் are omitted from the slides, though they are in the article's list.
-  The caption's 📍 footer is excluded from review, but the caption's 'முழு விவரம்' section omits that the outage is in Sathyamangalam's town area as specified in the article's heading; this is minor and not a clear error.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The slides_spec 'யார் தகவல்?' slide line 'சத்தியமங்கலம் நகர் பகுதியில் மின் விநியோகம் இருக்காது' is a second fact mixed in with the engineer's name, and it is not clearly tied to the article's stated scope.
-  fact-check: The slides_spec lists only 9 of the 12 affected areas: கோட்டுவீராம்பாளையம் and கொங்கு நகர் are omitted from the slides, though they are in the article's list.
-  fact-check: The caption's 📍 footer is excluded from review, but the caption's 'முழு விவரம்' section omits that the outage is in Sathyamangalam's town area as specified in the article's heading; this is minor and not a clear error.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2918 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2918 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  place opening: tamil_headline starts with the small place 'சங்கரன்கோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சங்கரன்கோவில்', 'CITY சங்கரன்கோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: reel_script starts with the small place 'சங்கரன்கோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சங்கரன்கோவில்', 'CITY சங்கரன்கோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-place opening fixed: ['tamil_headline', 'reel_script']
+free models unavailable: no free model answered: None
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: போக்குவரத்து விதிமீறல் என்ற பெயரில் லிங்க் அனுப்பி ரூ.3.17 ல
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-cut share:cut share:  headline, voice (owner form), caption, cover hl1/hl2/loc - ஈரோடு மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: புளியம்பட்டி பகுதியில் காலை 10 மணி முதல் பிheadline, voice (owner form), caption, cover hl1/hl2/loc - ஈரோடு மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: சத்தியமங்கலம் உள்ளிட்ட பகுதிகளில் காலை 9 மண
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/allam-2-7b (0s)
-image brief failed, using the writer's image prompt: 'list' object has no attribute 'get'
-cut share: caption - ஈரோடு மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: சத்தியமங்கலம் உள்ளிட்ட பகுதிகளில் காலை 9 மண
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4786 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4786 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The reel_script and slides_spec state that the elephant was found dead on 'டிசம்பர் 14' with the article's date being the discovery date; this matches, but the reel_script's closing 'இதுவரை அதிகாரிகள் புதிய அறிவிப்பு வெளியிடவில்லை' (slide 4 line 3: 'officials have not issued any new announcement so far') is an invented claim not stated in the article
-  The slides_spec line 'யானையின் வயது சுமார் 45 முதல் 50 வயது' states the elephant's age, which is an age of the main subject and is acceptable, but the reel_script's sentence 'சுமார் 45 முதல் 50 வயது மதிக்கத்தக்க தந்தம் இல்லாத மக்னா யானை உயிரிழந்த நிலையில் கண்டெடுக்கப்பட்டது' is fine; no problem here
-  The reel_script says the cause was 'தந்தத்தால் தாக்கியதே இறப்புக்குக் காரணம' stated as settled cause, while the article says the forest department says it 'may have' died from the injuries (இறந்திருக்கலாம்); the draft states it as a definite cause rather than the department's tentative explanation
-  The reel_script says 'இனச்சேர்க்கையின்போது ஏற்பட்ட ஆதிக்கப் போட்டியில்' and the caption/slides also say the injuries came from another male elephant's tusk; the article specifies the attack was 'பலமாக' (strong), a detail not an error but the caption says 'பலமாகத் தாக்கியதில்' which matches; no issue
-  The slides_spec slide 3 line 'காயங்கள் தந்தக் குத்து போல் இல்லை' and the reel_script's 'துப்பாக்கிச் சூடு அல்லது வேறு ஆயுதத் தாக்குதல் தடயம் போல் உள்ளதாக' are consistent with the article; no problem
-  The reel_script misses the article's specific point that the body was examined by a 'புலிகள் காப்பக கால்நடை மருத்துவர்' team, which it does include; no omission
-  The reel_script and caption say the elephant was found 'ரோந்துப் பணியில் இருந்த வனத்துறையினர்' which matches the article; no problem
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: The reel_script and slides_spec state that the elephant was found dead on 'டிசம்பர் 14' with the article's date being the discovery date; this matches, but the reel_script's closing 'இதுவரை அதிகாரிகள் புதிய அறிவிப்பு வெளியிடவில்லை' (slide 4 line 3: 'officials have not issued any new announcement so far') is an invented claim not stated in the article
-  fact-check: The slides_spec line 'யானையின் வயது சுமார் 45 முதல் 50 வயது' states the elephant's age, which is an age of the main subject and is acceptable, but the reel_script's sentence 'சுமார் 45 முதல் 50 வயது மதிக்கத்தக்க தந்தம் இல்லாத மக்னா யானை உயிரிழந்த நிலையில் கண்டெடுக்கப்பட்டது' is fine; no problem here
-  fact-check: The reel_script says the cause was 'தந்தத்தால் தாக்கியதே இறப்புக்குக் காரணம' stated as settled cause, while the article says the forest department says it 'may have' died from the injuries (இறந்திருக்கலாம்); the draft states it as a definite cause rather than the department's tentative explanation
-  fact-check: The reel_script says 'இனச்சேர்க்கையின்போது ஏற்பட்ட ஆதிக்கப் போட்டியில்' and the caption/slides also say the injuries came from another male elephant's tusk; the article specifies the attack was 'பலமாக' (strong), a detail not an error but the caption says 'பலமாகத் தாக்கியதில்' which matches; no issue
-  fact-check: The slides_spec slide 3 line 'காயங்கள் தந்தக் குத்து போல் இல்லை' and the reel_script's 'துப்பாக்கிச் சூடு அல்லது வேறு ஆயுதத் தாக்குதல் தடயம் போல் உள்ளதாக' are consistent with the article; no problem
-  fact-check: The reel_script misses the article's specific point that the body was examined by a 'புலிகள் காப்பக கால்நடை மருத்துவர்' team, which it does include; no omission
-  fact-check: The reel_script and caption say the elephant was found 'ரோந்துப் பணியில் இருந்த வனத்துறையினர்' which matches the article; no problem
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3546 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3546 tokens, model takes 4096 - not sent
-viral: caption - சத்தியமங்கலம் பண்ணாரி வனப்பகுதியில் மக்னா யானை உயிரிழப்பு: வனத்துறை விளக்கத்தில்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2310","first":"RN-850"}
-posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2310","first":"RN-851"}
+free models unavailable: no free model answered: None
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 source dinamalar list: 15 items
-source google 'ஈரோடு': 59 items
+source google 'ஈரோடு': 61 items
 source bing 'ஈரோடு': 12 items
-source google 'பவானி': 11 items
+source google 'பவானி': 10 items
 source bing 'பவானி': 12 items
-source google 'கோபி': 8 items
+source google 'கோபி': 9 items
 source bing 'கோபி': 12 items
 source google 'கோபிசெட்டிபாளையம்': 0 items
-source bing 'கோபிசெட்டிபாளையம்': 10 items
+source bing 'கோபிசெட்டிபாளையம்': 5 items
 source google 'கோபிச்செட்டிபாளையம்': 0 items
 source bing 'கோபிச்செட்டிபாளையம்': 1 items
-source google 'சத்தியமங்கலம்': 8 items
+source google 'சத்தியமங்கலம்': 9 items
 source bing 'சத்தியமங்கலம்': 12 items
-source google 'பெருந்துறை': 7 items
+source google 'பெருந்துறை': 8 items
 source bing 'பெருந்துறை': 12 items
-source google 'அந்தியூர்': 4 items
+source google 'அந்தியூர்': 3 items
 source bing 'அந்தியூர்': 12 items
-source google 'கொடுமுடி': 2 items
+source google 'கொடுமுடி': 0 items
 source bing 'கொடுமுடி': 10 items
-source google 'மொடக்குறிச்சி': 2 items
+source google 'மொடக்குறிச்சி': 1 items
 source bing 'மொடக்குறிச்சி': 12 items
-source google 'தாளவாடி': 2 items
+source google 'தாளவாடி': 1 items
 source bing 'தாளவாடி': 6 items
 source google 'நம்பியூர்': 0 items
 source bing 'நம்பியூர்': 3 items
-source google 'சென்னிமலை': 2 items
-source bing 'சென்னிமலை': 6 items
-source google 'சிவகிரி': 3 items
+source google 'சென்னிமலை': 5 items
+source bing 'சென்னிமலை': 8 items
+source google 'சிவகிரி': 4 items
 source bing 'சிவகிரி': 6 items
-source google 'பவானிசாகர்': 4 items
+source google 'பவானிசாகர்': 2 items
 source bing 'பவானிசாகர்': 12 items
 source google 'புஞ்சைபுளியம்பட்டி': 0 items
 source bing 'புஞ்சைபுளியம்பட்டி': 0 items
-source google 'புளியம்பட்டி': 5 items
+source google 'புளியம்பட்டி': 3 items
 source bing 'புளியம்பட்டி': 12 items
-source google 'ஈரோடு மாவட்டம்': 53 items
+source google 'ஈரோடு மாவட்டம்': 48 items
 source bing 'ஈரோடு மாவட்டம்': 12 items
-source google 'ஈரோடு மின்தடை': 11 items
+source google 'ஈரோடு மின்தடை': 3 items
 source bing 'ஈரோடு மின்தடை': 10 items
 source google 'கோபி மின்தடை': 0 items
 source bing 'கோபி மின்தடை': 1 items
-source google 'சத்தியமங்கலம் மின்தடை': 2 items
-source bing 'சத்தியமங்கலம் மின்தடை': 6 items
+source google 'சத்தியமங்கலம் மின்தடை': 0 items
+source bing 'சத்தியமங்கலம் மின்தடை': 5 items
 source google 'பவானி மின்தடை': 0 items
-source bing 'பவானி மின்தடை': 6 items
+source bing 'பவானி மின்தடை': 5 items
 source google 'ஈரோடு ஆட்சியர் அறிவிப்பு': 0 items
 source bing 'ஈரோடு ஆட்சியர் அறிவிப்பு': 2 items
-source google 'ஈரோடு மாவட்ட நிர்வாகம்': 2 items
+source google 'ஈரோடு மாவட்ட நிர்வாகம்': 0 items
 source bing 'ஈரோடு மாவட்ட நிர்வாகம்': 7 items
-source google 'ஈரோடு வேலைவாய்ப்பு முகாம்': 0 items
+source google 'ஈரோடு வேலைவாய்ப்பு முகாம்': 1 items
 source bing 'ஈரோடு வேலைவாய்ப்பு முகாம்': 4 items
-source google 'ஈரோடு ஆட்சேர்ப்பு': 1 items
-source bing 'ஈரோடு ஆட்சேர்ப்பு': 0 items
-source google 'ஈரோடு சிறப்பு முகாம்': 2 items
+source google 'ஈரோடு ஆட்சேர்ப்பு': 2 items
+source bing 'ஈரோடு ஆட்சேர்ப்பு': 1 items
+source google 'ஈரோடு சிறப்பு முகாம்': 1 items
 source bing 'ஈரோடு சிறப்பு முகாம்': 3 items
-source google 'ஈரோடு குறைதீர் கூட்டம்': 3 items
+source google 'ஈரோடு குறைதீர் கூட்டம்': 2 items
 source bing 'ஈரோடு குறைதீர் கூட்டம்': 2 items
 source google 'சூரம்பட்டி': 1 items
 source bing 'சூரம்பட்டி': 9 items
-source google 'கருங்கல்பாளையம்': 1 items
+source google 'கருங்கல்பாளையம்': 9 items
 source bing 'கருங்கல்பாளையம்': 6 items
-source google 'வீரப்பன்சத்திரம்': 1 items
+source google 'வீரப்பன்சத்திரம்': 0 items
 source bing 'வீரப்பன்சத்திரம்': 4 items
-source google 'சம்பத் நகர்': 1 items
+source google 'சம்பத் நகர்': 0 items
 source bing 'சம்பத் நகர்': 7 items
 source google 'திண்டல்': 0 items
 source bing 'திண்டல்': 4 items
 source google 'காசிபாளையம்': 0 items
-source bing 'காசிபாளையம்': 7 items
+source bing 'காசிபாளையம்': 6 items
 source google 'கோபிசெட்டிபாளையம் மின்தடை': 0 items
 source bing 'கோபிசெட்டிபாளையம் மின்தடை': 0 items
 source google 'கோபிச்செட்டிபாளையம் மின்தடை': 0 items
 source bing 'கோபிச்செட்டிபாளையம் மின்தடை': 0 items
-source google 'பெருந்துறை மின்தடை': 0 items
+source google 'பெருந்துறை மின்தடை': 1 items
 source bing 'பெருந்துறை மின்தடை': 0 items
 source google 'அந்தியூர் மின்தடை': 0 items
 source bing 'அந்தியூர் மின்தடை': 5 items
 source google 'கொடுமுடி மின்தடை': 0 items
-source bing 'கொடுமுடி மின்தடை': 2 items
+source bing 'கொடுமுடி மின்தடை': 1 items
 source google 'மொடக்குறிச்சி மின்தடை': 0 items
 source bing 'மொடக்குறிச்சி மின்தடை': 1 items
 source google 'தாளவாடி மின்தடை': 0 items
 source bing 'தாளவாடி மின்தடை': 0 items
 source google 'நம்பியூர் மின்தடை': 0 items
 source bing 'நம்பியூர் மின்தடை': 0 items
-source google 'சென்னிமலை மின்தடை': 1 items
+source google 'சென்னிமலை மின்தடை': 0 items
 source bing 'சென்னிமலை மின்தடை': 0 items
 source google 'சிவகிரி மின்தடை': 0 items
 source bing 'சிவகிரி மின்தடை': 2 items
 source google 'பவானிசாகர் மின்தடை': 0 items
 source bing 'பவானிசாகர் மின்தடை': 0 items
-source google 'ஈரோடு மின்தடை நாளை': 9 items
+source google 'ஈரோடு மின்தடை நாளை': 4 items
 source bing 'ஈரோடு மின்தடை நாளை': 6 items
-source google 'ஈரோடு மின்தடை பகுதிகள்': 5 items
+source google 'ஈரோடு மின்தடை பகுதிகள்': 3 items
 source bing 'ஈரோடு மின்தடை பகுதிகள்': 5 items
 source google 'ஈரோடு மின் நிறுத்தம்': 0 items
 source bing 'ஈரோடு மின் நிறுத்தம்': 3 items
 source google தினமலர் 'ஈரோடு': 100 items
 source bing தினமலர் 'ஈரோடு': 12 items
-source google தினமலர் 'கோபி': 76 items
+source google தினமலர் 'கோபி': 50 items
 source bing தினமலர் 'கோபி': 12 items
-source google தினமணி 'ஈரோடு': 27 items
+source google தினமணி 'ஈரோடு': 31 items
 source bing தினமணி 'ஈரோடு': 12 items
 source google தினமணி 'கோபி': 7 items
 source bing தினமணி 'கோபி': 12 items
@@ -279,39 +183,39 @@ source google தினகரன் 'கோபி': 2 items
 source bing தினகரன் 'கோபி': 8 items
 source google ஒன்இந்தியா 'ஈரோடு': 5 items
 source bing ஒன்இந்தியா 'ஈரோடு': 12 items
-source google ஒன்இந்தியா 'கோபி': 0 items
-source bing ஒன்இந்தியா 'கோபி': 3 items
-source google தினத்தந்தி 'ஈரோடு': 7 items
+source google ஒன்இந்தியா 'கோபி': 1 items
+source bing ஒன்இந்தியா 'கோபி': 2 items
+source google தினத்தந்தி 'ஈரோடு': 100 items
 source bing தினத்தந்தி 'ஈரோடு': 12 items
-source google தினத்தந்தி 'கோபி': 4 items
+source google தினத்தந்தி 'கோபி': 12 items
 source bing தினத்தந்தி 'கோபி': 8 items
-source google மாலைமலர் 'ஈரோடு': 5 items
+source google மாலைமலர் 'ஈரோடு': 8 items
 source bing மாலைமலர் 'ஈரோடு': 11 items
-source google மாலைமலர் 'கோபி': 5 items
+source google மாலைமலர் 'கோபி': 16 items
 source bing மாலைமலர் 'கோபி': 12 items
 source google தந்தி டிவி 'ஈரோடு': 4 items
-source bing தந்தி டிவி 'ஈரோடு': 8 items
+source bing தந்தி டிவி 'ஈரோடு': 10 items
 source google தந்தி டிவி 'கோபி': 0 items
 source bing தந்தி டிவி 'கோபி': 0 items
-source google இந்து தமிழ் 'ஈரோடு': 3 items
-source bing இந்து தமிழ் 'ஈரோடு': 5 items
-source google இந்து தமிழ் 'கோபி': 3 items
-source bing இந்து தமிழ் 'கோபி': 4 items
-source google பாலிமர் 'ஈரோடு': 5 items
+source google இந்து தமிழ் 'ஈரோடு': 1 items
+source bing இந்து தமிழ் 'ஈரோடு': 4 items
+source google இந்து தமிழ் 'கோபி': 4 items
+source bing இந்து தமிழ் 'கோபி': 3 items
+source google பாலிமர் 'ஈரோடு': 0 items
 source bing பாலிமர் 'ஈரோடு': 2 items
-source google பாலிமர் 'கோபி': 36 items
+source google பாலிமர் 'கோபி': 13 items
 source bing பாலிமர் 'கோபி': 0 items
-source google மாலை முரசு 'ஈரோடு': 3 items
+source google மாலை முரசு 'ஈரோடு': 2 items
 source bing மாலை முரசு 'ஈரோடு': 0 items
 source google மாலை முரசு 'கோபி': 1 items
 source bing மாலை முரசு 'கோபி': 0 items
 source google நியூஸ்18 தமிழ் 'ஈரோடு': 100 items
 source bing நியூஸ்18 தமிழ் 'ஈரோடு': 12 items
 source google நியூஸ்18 தமிழ் 'கோபி': 100 items
-source bing நியூஸ்18 தமிழ் 'கோபி': 4 items
-source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'ஈரோடு': 3 items
-source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'ஈரோடு': 7 items
-source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோபி': 13 items
+source bing நியூஸ்18 தமிழ் 'கோபி': 6 items
+source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'ஈரோடு': 4 items
+source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'ஈரோடு': 6 items
+source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோபி': 15 items
 source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'கோபி': 0 items
 source தினமணி ஈரோடு: 9 items
 source ஒன்இந்தியா ஈரோடு: 17 items
@@ -322,84 +226,67 @@ source தினத்தந்தி ஈரோடு: 0 items
 source மாலைமலர் ஈரோடு: 1 items
 source மாலைமலர் ஈரோடு (TN): 0 items
 source தினகரன் ஈரோடு: 10 items
-Tamil outlets only: kept 1204 of 1329 items
-all sources: 1176 items -> 730 different news
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/17/நாளைய-மின்தடை-சத்தியமங்கலம்-3
-candidate filter: not written=416, not Erode district news (state-wide / ot=177, already filed=68, collected=30, old=24, not written=15, not written=1
-to write: 30 Erode district candidates (max 3 stories)
-round: top 3 of 30 candidates + 7 power cut(s)
-candidates waiting: 30 Erode; time left 53 min
+Tamil outlets only: kept 1260 of 1371 items
+all sources: 1233 items -> 790 different news
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/20/நாளைய-மின்தடை-கவுந்தப்பாடி-2
+candidate filter: not written=497, not Erode district news (state-wide / ot=171, already filed=57, old=29, collected=21, checked earlier=8, not written=8
+to write: 21 Erode district candidates (max 3 stories)
+round: top 3 of 21 candidates + 3 power cut(s)
+candidates waiting: 21 Erode; time left 53 min
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=False: முத்ரா திட்டத்தில் ரூ.30 லட்சம் கடன் பெற்று நுாதன மோசடி: இரு
-try (N) manual=False: கஸ்பாபேட்டை, கொடுமுடி இன்றைய மின்தடை ரத்து
-skip (N) no Erode place in article: முத்ரா திட்டத்தில் ரூ.30 லட்சம் கடன் பெற்று நூதன ம
-try (N) manual=False: சங்கரன்கோவிலில் டிச. 19 இல் மின் நிறுத்தம்
-skip (N) too old (2026-11-21T04:20:00+05:30): கஸ்பாபேட்டை, கொடுமுடி இன்றைய மின்தடை ரத்து
-try (N) manual=False: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-skip (N) no Erode place in article: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-try (N) manual=False: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில் நாளை(19.12
-skip (N) could not open: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில்  [https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb2p0NDB] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
-try (N) manual=False: நாளைய மின்தடை நன்னிலம், நீலக்குடி
-skip (N) no Erode place in article: நாளைய மின்தடை
-நன்னிலம், நீலக்குடி
-try (N) manual=False: பஸ் மோதி சாய்ந்த மின் கம்பம் மூன்று மணி நேரம் மின்தடை
-skip (N) too old (2026-07-21T05:58:00+05:30): பஸ் மோதி சாய்ந்த மின் கம்பம் மூன்று மணி நேரம் மின்
-try (N) manual=False: திருமங்கலத்தில் நாளை மின்தடை
-skip (N) no Erode place in article: திருமங்கலத்தில் நாளை மின்தடை
-try (N) manual=False: ஆய்வாளர் கைது
-skip (N) too old (2026-12-17T19:58:17+05:30): ஆய்வாளர் கைது
-try (N) manual=False: கராச்சி கிங்ஸ் அணி உரிமையாளர் மீது பாலியல் வன்கொடுமை வழக்கு.
-skip (N) no Erode place in article: கராச்சி கிங்ஸ் அணி உரிமையாளர் மீது பாலியல் வன்கொடு
-try (N) manual=False: போலி ஆவணங்கள்.. ஏஐ போட்டோஸ்.. சபரிமலை தரிசன டிக்கெட் முன்பதி
-skip (N) could not open: போலி ஆவணங்கள்.. ஏஐ போட்டோஸ்.. சபரிமலை தரிசன டிக்கெ [https://news.google.com/rss/articles/CBMirAFBVV95cUxONlp6aG5] 403 Client Error: Forbidden for url: https://tamil.news18.com/national/sabarimal
-try (N) manual=False: அரசு வங்கிக் கணக்கிலேயே கைவரிசை! ரூ 22 கோடி சுருட்டிய 2 பேர்
-skip (N) could not open: அரசு வங்கிக் கணக்கிலேயே கைவரிசை! ரூ 22 கோடி சுருட் [https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUtRcFd] 403 Client Error: Forbidden for url: https://tamil.news18.com/tamil-nadu/crore-r
-try (N) manual=False: வாலிபர் தற்கொலை முயற்சி
-skip (N) already filed: வாலிபர் தற்கொலை முயற்சி
-try (N) manual=False: ஓடும் ரயிலில் பெண் குழந்தையைக் கடத்த முயன்ற இளைஞா் கைது
-skip (N) too old (2026-12-09T01:30:28+05:30): ஓடும் ரயிலில் பெண் குழந்தையைக் கடத்த முயன்ற இளைஞா்
-try (N) manual=False: வீட்டில் கஞ்சா செடி வளா்த்தவா் கைது
-skip (N) too old (2026-12-16T01:12:48+05:30): வீட்டில் கஞ்சா செடி வளா்த்தவா் கைது
-try (N) manual=False: மது அருந்த பணம் தர மறுத்த தொழிலாளியைக் கொலை செய்த இருவா் கைத
-skip (N) too old (2026-12-12T07:00:00+05:30): மது அருந்த பணம் தர மறுத்த தொழிலாளியைக் கொலை செய்த 
-try (N) manual=False: மது குடிக்க பணம் தர மறுத்ததால் மாஜி டெக்ஸ்டைல் மேலாளர் கொலை
-skip (N) too old (2026-12-12T06:46:00+05:30): மது குடிக்க பணம் தர மறுத்ததால் மாஜி டெக்ஸ்டைல் மேல
-try (N) manual=False: மது, புகையிலை விற்ற 4 பேர் கைது
-skip (N) too old (2026-12-05T05:29:00+05:30): மது, புகையிலை விற்ற 4 பேர் கைது
-try (N) manual=False: தப்பியோடிய விசாரணை கைதி மீண்டும் பிடித்த போலீஸ்!
-skip (N) not a Tamil article: தப்பியோடிய விசாரணை கைதி மீண்டும் பிடித்த போலீஸ்! [https://www.dinamalar.com/videos/shorts-reels/escaped-undert]
-try (N) manual=False: பெண் தூக்கிட்டுத் தற்கொலை
-skip (N) no Erode place in article: பெண் தூக்கிட்டுத் தற்கொலை
-try (N) manual=False: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-skip (N) no Erode place in article: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-try (N) manual=False: திரைப்பட தயாரிப்பாளர் ரவீந்தரன் கைது! சைபர் மோசடி வழக்கில் ந
-skip (N) could not open: திரைப்பட தயாரிப்பாளர் ரவீந்தரன் கைது! சைபர் மோசடி  [https://news.google.com/rss/articles/CBMizgFBVV95cUxPeXZGVDl] 403 Client Error: Forbidden for url: https://tamil.news18.com/tamil-nadu/film-pr
-try (N) manual=False: போதையில் சாக்கடையில் விழுந்த தொழிலாளி பலி
-skip (N) no Erode place in article: போதையில் சாக்கடையில் விழுந்த தொழிலாளி பலி
-try (N) manual=False: சத்தியமங்கலம்: மற்றொரு யானை தாக்கியதே இறப்பு காரணமாக கூறும் 
-auto images: 0 of 1 stories ({})
-posting job started at once
-try (N) manual=False: வேன் கவிழ்ந்த விபத்தில் 2 பேர் பலி; 13 பேர் காயம்
-auto images: 0 of 1 stories ({})
-NOT filed (N) சத்தியமங்கலம்: மற்றொரு யானை தாக்கியதே இறப்பு காரணம: duplicate after write
-try (N) manual=False: குருவாயூா் வெடி விபத்து: பாதிக்கப்பட்ட குடும்பங்களுக்கு ...
-try (N) manual=False: வெடிவிபத்து ஏற்பட்ட நிலக்கரிச் சுரங்கத்தினுள் மீட்பு பணி நிற
-skip (N) too old (2026-01-17T05:36:00+05:30): வேன் கவிழ்ந்த விபத்தில் 2 பேர் பலி; 13 பேர் காயம்
-try (N) manual=False: நீர்யானை கறி சாப்பிட்டதால் நேர்ந்த கொடுமை... குழந்தைகள் உட்ப
-skip (N) too old (2026-12-15T03:17:53+05:30): குருவாயூா் வெடி விபத்து: பாதிக்கப்பட்ட குடும்பங்கள
-try (N) manual=False: சொத்து நகலுக்கு ரூ.200 லஞ்சம்; சார் பதிவாளருக்கு ஓராண்டு சிற
-skip (N) no Erode place in article: வெடிவிபத்து ஏற்பட்ட நிலக்கரிச் சுரங்கத்தினுள் மீட்
-skip (N) could not open: நீர்யானை கறி சாப்பிட்டதால் நேர்ந்த கொடுமை... குழந் [https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjVfUFd] 403 Client Error: Forbidden for url: https://tamil.news18.com/international/many
-skip (N) no Erode place in article: சொத்து நகலுக்கு ரூ.200 லஞ்சம்; சார் பதிவாளருக்கு ஓ
-candidate loop ended: left 0, tried={'N': 30}, done={'N': 2}, time left 50 min
-filed: 2 Erode district stories (target 3), reels only
-queue: 6 news waiting to be written
-All News sheet: {"ok":true,"added":49,"updated":11}
-All News sheet: {"ok":true,"added":49,"updated":11}
+try (N) manual=False: ஆன்லைன் மோசடியில் ஈடுபட்ட 55 பேர் கைது
+try (N) manual=False: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம்,
+அறச்சலூ
+NOT filed (N) நாளைய மின்தடை: கவுந்தப்பாடி: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+try (N) manual=False: நாளை மின் நிறுத்தம் ( 22ம் தேதி )
+skip (N) no Erode place in article: நாளை மின் நிறுத்தம் ( 22ம் தேதி )
+try (N) manual=False: நாளை, நாளை மறுநாள் மின்தடை
+skip (N) already filed: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம
+try (N) manual=False: குண்டா் தடுப்புச் சட்டத்தில் 4 போ் கைது
+NOT filed (N) ஆன்லைன் மோசடியில் ஈடுபட்ட 55 பேர் கைது: all free models failed: no free model answered: groq allam-2-7b: prompt ~22331 tokens, model takes 4096 
+try (N) manual=False: பெண்ணுக்கு பாலியல் தொல்லை டாக்டரின் கார் டிரைவருக்கு வலை
+skip (N) no Erode place in article: குண்டா் தடுப்புச் சட்டத்தில் 4 போ் கைது
+try (N) manual=False: நள்ளிரவில் தீ விபத்து மருந்து கடை சாம்பல்
+skip (N) no Erode place in article: நாளை, நாளை மறுநாள் மின்தடை
+try (N) manual=False: தெருநாய்களை கருணைக் கொலை செய்வது தொடா்பாக சிறப்புக் குழு
+NOT filed (N) நள்ளிரவில் தீ விபத்து மருந்து கடை சாம்பல்: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+try (N) manual=False: தனியாா் மருத்துவமனையில் பெண்ணுக்கு பாலியல் தொல்லை:
+ஓட்டுநா் 
+NOT filed (N) தெருநாய்களை கருணைக் கொலை செய்வது தொடா்பாக சிறப்புக: all free models failed: no free model answered: groq allam-2-7b: prompt ~23754 tokens, model takes 4096 
+try (N) manual=False: போக்குவரத்து விதிமீறல் என்ற பெயரில் லிங்க் அனுப்பி ரூ.3.17 ல
+NOT filed (N) பெண்ணுக்கு பாலியல் தொல்லை டாக்டரின் கார் டிரைவருக்: all free models failed: no free model answered: None
+try (N) manual=False: சூதாட்டம் 6 பேர் கைது
+NOT filed (N) தனியாா் மருத்துவமனையில் பெண்ணுக்கு பாலியல் தொல்லை:: all free models failed: no free model answered: None
+try (N) manual=False: காசோலை மோசடி வழக்கு: ஈரோடு நீதிமன்றத்தில் அமைச்சா் ஆஜா்
+skip (N) too old (2026-12-18T00:25:49+05:30): காசோலை மோசடி வழக்கு: ஈரோடு நீதிமன்றத்தில் அமைச்சா்
+try (N) manual=False: சிறுமிக்கு ஆபாச சைகை: தொழிலாளி கைது
+NOT filed (N) போக்குவரத்து விதிமீறல் என்ற பெயரில் லிங்க் அனுப்பி: all free models failed: no free model answered: None
+try (N) manual=False: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல் செய்ய நடவ
+skip (N) too old (2026-12-20T21:32:05+05:30): சூதாட்டம் 6 பேர் கைது
+try (N) manual=False: பாலத்தில் பைக் மோதி தாய், மகன் பலி
+skip (N) too old (2026-12-10T06:39:00+05:30): சிறுமிக்கு ஆபாச சைகை: தொழிலாளி கைது
+try (N) manual=False: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிகள் உயிரிழப
+skip (N) no Erode place in article: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல்
+try (N) manual=False: கன்டெய்னா் லாரி மோதியதில் மரம் முறிந்து விழுந்ததால் ...
+skip (N) too old (2026-12-18T00:20:51+05:30): கன்டெய்னா் லாரி மோதியதில் மரம் முறிந்து விழுந்ததால
+try (N) manual=False: துவாரகா விரைவுச்சாலையில் கார் விபத்து: பிறந்தநாள் கொண்டாடிய 
+skip (N) could not open: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிக [https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFVlVUp] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
+try (N) manual=False: வேன் மோதி முதியவா் உயிரிழப்பு
+skip (N) too old (2026-12-15T04:29:46+05:30): வேன் மோதி முதியவா் உயிரிழப்பு
+try (N) manual=False: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; அரசியல் வி
+skip (N) too old (2026-12-20T19:30:05+05:30): பாலத்தில் பைக் மோதி தாய், மகன் பலி
+skip (N) no Erode place in article: துவாரகா விரைவுச்சாலையில் கார் விபத்து: பிறந்தநாள் 
+skip (N) no Erode place in article: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; 
+candidate loop ended: left 0, tried={'N': 21}, done={'N': 0}, time left 52 min
+filed: 0 Erode district stories (target 3), reels only
+queue: 7 news waiting to be written
+All News sheet: {"ok":true,"added":46,"updated":14}
+All News sheet: {"ok":true,"added":29,"updated":31}
+All News sheet: {"ok":true,"added":56,"updated":4}
 All News sheet: {"ok":true,"added":55,"updated":5}
-All News sheet: {"ok":true,"added":60,"updated":0}
-All News sheet: {"ok":true,"added":49,"updated":11}
-All News sheet: {"ok":true,"added":60,"updated":0}
-All News sheet: {"ok":true,"added":44,"updated":16}
-All News sheet: {"ok":true,"added":15,"updated":6} 
-stories: 2
+All News sheet: {"ok":true,"added":50,"updated":10}
+All News sheet: {"ok":true,"added":34,"updated":26}
+All News sheet: {"ok":true,"added":59,"updated":1}
+All News sheet: {"ok":true,"added":43,"updated":17}
+All News sheet: {"ok":true,"added":2,"updated":31} 
+stories: 0
