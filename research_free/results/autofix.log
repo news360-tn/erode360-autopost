@@ -1,6 +1,6 @@
-04:15:51 1 held news to fix: ['RN-930']
+05:03:17 1 held news to fix: ['RN-935']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -18,24 +18,34 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22902 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22902 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 108 ('இதில், நிலைத்தடுமாறி கீழே விழுந்து படுகாயமடைந்த இருவரையும் அ')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஒசூர்' is where the people in the news live / were going ('ஒசூர் நோக்கி'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஒசூர்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); the article says it happened at பழனியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பேருந்து' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21582s, gemini/gemini-3.5-flash 21582s, gemini/gemini-3-flash-preview 21582s, groq/openai/gpt-oss-120b 1782s, groq/qwen/qwen3.8-27b 1782s, groq/openai/gpt-oss-20b 1783s) - tried again in the next round
-viral: caption - அந்தியூரில் 50க்கும் மேற்பட்டோர் ரத்த தானம்
-04:16:11 RN-930 FIXED - posts with the corrected text: அந்தியூரில் 50க்கும் மேற்பட்டோர் ரத்த தானம்
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: voice send line, caption - பழனியில் அரசுப் பேருந்து மோதி பேராசிரியர் உயிரிழப்பு
+05:03:44 RN-935 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in tamil_headline: 'பேருந்து' is where the people in the news live / were going ('பேருந்து ஓட்டுநரான கிருஷ்ணகிரியைச் சேர்ந்த'); ev
