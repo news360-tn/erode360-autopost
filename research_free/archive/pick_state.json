@@ -94,7 +94,8 @@
    "power_cut": false,
    "listed_at": "2026-12-20T20:33:44.421118+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T05:31:22.282116+05:30"
+   "picked_at": "2026-12-21T05:31:22.282116+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C04dafff": {
    "id": "C04dafff",
@@ -121,7 +122,8 @@
    "late_listed": true,
    "listed_at": "2026-12-20T21:21:02.844111+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T05:31:22.282115+05:30"
+   "picked_at": "2026-12-21T05:31:22.282115+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C1c202da": {
    "id": "C1c202da",
@@ -161,7 +163,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T05:31:22.282113+05:30"
+   "picked_at": "2026-12-21T05:31:22.282113+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23754 tokens, model takes 4096 "
   },
   "C8e89fb5": {
    "id": "C8e89fb5",
@@ -175,7 +178,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T05:31:22.282114+05:30"
+   "picked_at": "2026-12-21T05:31:22.282114+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C9fad146": {
    "id": "C9fad146",
@@ -189,7 +193,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T05:31:22.282111+05:30"
+   "picked_at": "2026-12-21T05:31:22.282111+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22259 tokens, model takes 4096 "
   },
   "C684c3c8": {
    "id": "C684c3c8",
@@ -1004,7 +1009,14 @@
     "C8e89fb5",
     "C9fad146",
     "Cf0930f3"
-   ]
+   ],
+   "refused": {
+    "C8ddcf1c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cf0930f3": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C8e89fb5": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "C4bfedf5": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23754 tokens, model takes 4096 ",
+    "C9fad146": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22259 tokens, model takes 4096 "
+   }
   }
  },
  "retry": {},
