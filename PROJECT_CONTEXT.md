@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `b30585f` | Power cut voice (owner 21 Dec): '<main area> பகுதியில் நாளை, டிசம்பர் N அன்று, <time> மின்தடை.', reason, then substation by substation every area; no bracket part spoken; '🔋 <substation>:' lines read; a notice with several times shows none in the headline |
+| 2026-12-21 | `472b0a6` | stories shared / Instagram pause |
+| 2026-12-21 | `035d71a` | stories shared / Instagram pause |
+| 2026-12-21 | `fea6ce2` | stories shared / Instagram pause |
 | 2026-12-21 | `33c1810` | Reel place card: never above the place row (power-cut reels have no fact cards, the card sat on the logo/date header) |
 | 2026-12-21 | `7f90d56` | Power cut template: keep the notice's whole 'பகுதிகள்:' list (Erode RN-903 kept 2 of 30) and name the substation in voice and caption |
 | 2026-12-21 | `baf93d5` | stories shared / Instagram pause |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `dcce3d3` | posted RN-903 |
 | 2026-12-21 | `352764a` | stories shared / Instagram pause |
 | 2026-12-21 | `e4c5558` | powercut: held notice corrected |
-| 2026-12-21 | `63d4e28` | stories shared / Instagram pause |
-| 2026-12-21 | `210f381` | stories shared / Instagram pause |
-| 2026-12-21 | `679f53e` | stories shared / Instagram pause |
-| 2026-12-21 | `ce78aa2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
