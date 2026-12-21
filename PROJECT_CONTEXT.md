@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `5878053` | Power-cut verify: a duplicate refusal repeated 3+ times no longer turns every run red |
+| 2026-12-21 | `7260b81` | stories shared / Instagram pause |
+| 2026-12-21 | `62097d9` | autofix: corrected held news |
+| 2026-12-21 | `1185e54` | autofix: corrected held news |
+| 2026-12-21 | `fb22c0a` | stories shared / Instagram pause |
 | 2026-12-21 | `ee7554c` | Topic mix: drop politics completely, boost crime / accident / civic / weather, keep a minimum for the weak topics |
 | 2026-12-21 | `ea561fa` | autofix: rewrite() finds the hold itself (main keeps calling rewrite(row, now)) |
 | 2026-12-21 | `ead368d` | Lost-news fixes: free writer chain survives a timeout / one bad answer / all-paused (no more 'no free model answered: None'); autofix also rewrites location, english_in_voice and guilt-word holds; pick rounds keep a reserve for picked news refused after writing |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `4bc5942` | pick: picked news saved |
 | 2026-12-21 | `b2b8663` | pick: list sent |
 | 2026-12-21 | `90e336e` | stories shared / Instagram pause |
-| 2026-12-21 | `5df2c6c` | autofix: corrected held news |
-| 2026-12-21 | `64c6f96` | stories shared / Instagram pause |
-| 2026-12-21 | `4a73a1c` | stories shared / Instagram pause |
-| 2026-12-21 | `9a9fcd1` | powercut: notices written |
-| 2026-12-21 | `a485ae5` | Reels: only designs A, B, C, D, E stay; Photo Card (PC) and Studio (ST) removed from code, config, rotation and tests |
 <!-- recent-changes:end -->
