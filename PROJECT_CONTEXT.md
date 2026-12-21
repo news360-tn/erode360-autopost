@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `9c6b7ef` | Posting plan: 24 hours a day, 3/4/3/1/3/4/3 normal news per IST block (21 a day), power cuts outside the count |
+| 2026-12-21 | `d1dc587` | stories shared / Instagram pause |
+| 2026-12-21 | `ea71095` | powercut: daily report |
+| 2026-12-21 | `0a4d9c8` | powercut: notices written |
 | 2026-12-21 | `a6c5110` | tests: the area check may follow the code-writer rescue |
 | 2026-12-21 | `22fb1f1` | stories shared / Instagram pause |
 | 2026-12-21 | `b84d90d` | facebook RN-923 |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `fcefedc` | stories shared / Instagram pause |
 | 2026-12-21 | `73bfb4f` | stories shared / Instagram pause |
 | 2026-12-21 | `73f5aee` | powercut: notices written |
-| 2026-12-21 | `a183816` | stories shared / Instagram pause |
-| 2026-12-21 | `16b74ce` | autofix: corrected held news |
-| 2026-12-21 | `368ea3b` | stories shared / Instagram pause |
-| 2026-12-21 | `90fdb3f` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
