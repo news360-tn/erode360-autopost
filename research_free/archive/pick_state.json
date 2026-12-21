@@ -1,5 +1,5 @@
 {
- "last_end": "2026-12-21T03:25:33.737509+05:30",
+ "last_end": "2026-12-21T05:29:17.152430+05:30",
  "pool": {
   "C2ddd8c0": {
    "id": "C2ddd8c0",
@@ -158,8 +158,7 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "picked_at": "2026-12-21T03:28:30.313377+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   "writer_retries": 1
   },
   "C8e89fb5": {
    "id": "C8e89fb5",
@@ -172,8 +171,7 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "picked_at": "2026-12-21T03:28:30.313379+05:30",
-   "refused": "not filed: all free models failed: no free model answered: None"
+   "writer_retries": 1
   },
   "C9fad146": {
    "id": "C9fad146",
@@ -186,8 +184,7 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:25:33.737509+05:30",
-   "picked_at": "2026-12-21T03:28:30.313375+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   "writer_retries": 1
   },
   "C684c3c8": {
    "id": "C684c3c8",
@@ -217,46 +214,6 @@
   }
  },
  "rounds": {
-  "2026-12-19_04": {
-   "window": [
-    "2026-12-19T03:56:13.141564+05:30",
-    "2026-12-19T04:33:53.398596+05:30"
-   ],
-   "ids": [
-    "Cfa4ac36",
-    "Cb4dca92",
-    "C627497b",
-    "C08d171c",
-    "C533c9e0",
-    "C85cfd24",
-    "C3f64bae",
-    "C286fb45",
-    "C5a835d2",
-    "Ca499ca0",
-    "C003cfaf",
-    "Ce932dcc"
-   ],
-   "sent": false,
-   "deadline": "2026-12-19T05:33:53.398596+05:30",
-   "decided": {
-    "how": "automatic: top 5 of 11 by insights",
-    "ids": [
-     "Cfa4ac36",
-     "Cb4dca92",
-     "C08d171c",
-     "C003cfaf",
-     "C533c9e0"
-    ],
-    "at": "2026-12-19T04:35:33.397096+05:30"
-   },
-   "written": [
-    "C003cfaf",
-    "C08d171c",
-    "C533c9e0",
-    "Cb4dca92",
-    "Cfa4ac36"
-   ]
-  },
   "2026-12-19_07": {
    "window": [
     "2026-12-19T04:33:53.398596+05:30",
@@ -1002,45 +959,35 @@
     "C4bfedf5": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
     "C9fad146": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
    }
+  },
+  "2026-12-21_05": {
+   "window": [
+    "2026-12-21T03:25:33.737509+05:30",
+    "2026-12-21T05:29:17.152430+05:30"
+   ],
+   "ids": [
+    "C4bfedf5",
+    "C8e89fb5",
+    "C9fad146",
+    "C8ddcf1c",
+    "Cf0930f3",
+    "C684c3c8",
+    "Cea8a9e2",
+    "Cd7385cf",
+    "Cb7bd9a2",
+    "C04dafff",
+    "C1c202da",
+    "C64532d3",
+    "Cf19a718"
+   ],
+   "sent": false,
+   "deadline": "2026-12-21T06:29:17.152430+05:30",
+   "decided": null,
+   "written": []
   }
  },
  "retry": {},
  "seen": {
-  "G9b87a61276": "2026-12-18T16:34 D",
-  "G72c05e0808": "2026-12-18T16:34 D",
-  "Ga9f1946e55": "2026-12-18T16:34 D",
-  "G812834f7dd": "2026-12-18T16:34 D",
-  "Gf258b7ee3b": "2026-12-18T16:34 D",
-  "Gb58c676058": "2026-12-18T16:34 D",
-  "Gd9565a6e80": "2026-12-18T16:34 D",
-  "G11ac08cae4": "2026-12-18T16:34 D",
-  "Gf66fbd85f0": "2026-12-18T16:34 D",
-  "G4259655b0c": "2026-12-18T16:34 D",
-  "Ge52ebc2323": "2026-12-18T16:34 D",
-  "G2db7d3d6b0": "2026-12-18T16:34 D",
-  "Gb0799d0b9a": "2026-12-18T16:34 D",
-  "Gaa0b1fd330": "2026-12-18T16:34 D",
-  "G35708e3656": "2026-12-18T16:34 D",
-  "Gbcc4a40ca8": "2026-12-18T16:34 D",
-  "G1bca0ca714": "2026-12-18T16:34 D",
-  "G09da8a5b0c": "2026-12-18T16:34 D",
-  "G6b900504ab": "2026-12-18T16:34 D",
-  "G10dd5a66c3": "2026-12-18T16:34 D",
-  "Gba1f4d5c1b": "2026-12-18T16:34 D",
-  "Ge33db665e0": "2026-12-18T16:34 D",
-  "Gf65b681922": "2026-12-18T16:34 D",
-  "C5e8b503": "2026-12-18T16:34 already posted",
-  "C849cbfb": "2026-12-18T16:34 not Erode district",
-  "C3b99ac0": "2026-12-18T16:34 not Erode district",
-  "C0db2c34": "2026-12-18T16:34 not Erode district",
-  "C81c6250": "2026-12-18T16:34 not Erode district",
-  "C6fd57b2": "2026-12-18T16:34 only a headline",
-  "Cf33d141": "2026-12-18T16:34 not Erode district",
-  "C7df090c": "2026-12-18T16:34 not Erode district",
-  "Cb5860d9": "2026-12-18T16:34 not Erode district",
-  "C60bec79": "2026-12-18T16:34 not Erode district",
-  "C41e095f": "2026-12-18T16:34 not Erode district",
-  "Ce782025": "2026-12-18T16:34 not Erode district",
   "Gdcccbe8f5a": "2026-12-18T20:34 D",
   "G2a2e67e5f6": "2026-12-18T20:34 D",
   "G32cfbb4c46": "2026-12-18T20:34 D",
@@ -2285,6 +2232,39 @@
   "C5ded7a6": "2026-12-21T03:25 not Erode district",
   "C97e7c50": "2026-12-21T03:25 not Erode district",
   "C7c09fde": "2026-12-21T03:25 not Erode district",
-  "Ce1d191f": "2026-12-21T03:25 not Erode district"
+  "Ce1d191f": "2026-12-21T03:25 not Erode district",
+  "Gddca80040e": "2026-12-21T05:29 D",
+  "G152446daa7": "2026-12-21T05:29 D",
+  "G8624c7ebfa": "2026-12-21T05:29 D",
+  "Gdeabcc1aa1": "2026-12-21T05:29 D",
+  "G654eceb2be": "2026-12-21T05:29 D",
+  "Ge37735d393": "2026-12-21T05:29 D",
+  "Gdd37b35366": "2026-12-21T05:29 D",
+  "G72008d0ece": "2026-12-21T05:29 D",
+  "Geef2af5f76": "2026-12-21T05:29 D",
+  "Ge8c6a68e61": "2026-12-21T05:29 D",
+  "Gd74195c9b8": "2026-12-21T05:29 D",
+  "G1a02b7ddb7": "2026-12-21T05:29 D",
+  "G40ba25ebc3": "2026-12-21T05:29 D",
+  "G81adeabe14": "2026-12-21T05:29 D",
+  "G3f484e5cf4": "2026-12-21T05:29 D",
+  "G469b2a7da6": "2026-12-21T05:29 D",
+  "G3f571e2c6c": "2026-12-21T05:29 D",
+  "G104fc4e473": "2026-12-21T05:29 D",
+  "Ga6c5a9b20f": "2026-12-21T05:29 D",
+  "G95430d94c3": "2026-12-21T05:29 D",
+  "Gd18a29fdc7": "2026-12-21T05:29 D",
+  "Cfac8715": "2026-12-21T05:29 already posted",
+  "C1ef2e60": "2026-12-21T05:29 already listed in an earlier round",
+  "C367268a": "2026-12-21T05:29 already listed in an earlier round",
+  "Cd28917c": "2026-12-21T05:29 not Erode district",
+  "C75b7f15": "2026-12-21T05:29 not Erode district",
+  "C32b60d6": "2026-12-21T05:29 not Erode district",
+  "Cb43f63e": "2026-12-21T05:29 not Erode district",
+  "C8436550": "2026-12-21T05:29 not Erode district",
+  "C675cb07": "2026-12-21T05:29 not Erode district",
+  "C4afd0b6": "2026-12-21T05:29 not Erode district",
+  "C219ce47": "2026-12-21T05:29 not Erode district",
+  "C7ee9df7": "2026-12-21T05:29 not Erode district"
  }
 }
