@@ -54,7 +54,8 @@
    "category": "குற்றம்",
    "score": 12.8,
    "power_cut": false,
-   "listed_at": "2026-12-23T00:33:49.114824+05:30"
+   "listed_at": "2026-12-23T00:33:49.114824+05:30",
+   "picked_at": "2026-12-23T00:37:05.536524+05:30"
   },
   "C81ee74a": {
    "id": "C81ee74a",
@@ -66,7 +67,8 @@
    "category": "விபத்து",
    "score": 11.05,
    "power_cut": false,
-   "listed_at": "2026-12-23T00:33:49.114824+05:30"
+   "listed_at": "2026-12-23T00:33:49.114824+05:30",
+   "picked_at": "2026-12-23T00:37:05.536527+05:30"
   }
  },
  "rounds": {
@@ -943,8 +945,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-23T01:33:49.114824+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 2 by insights",
+    "ids": [
+     "C2594286",
+     "C81ee74a"
+    ],
+    "topics": {
+     "C2594286": "crime",
+     "C81ee74a": "accident"
+    },
+    "at": "2026-12-23T00:37:05.536511+05:30"
+   },
+   "written": [
+    "C2594286",
+    "C81ee74a"
+   ]
   }
  },
  "retry": {
