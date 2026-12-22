@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `ab3d82e` | Power-cut hook names the known town |
+| 2026-12-22 | `8f0756b` | autofix: corrected held news |
+| 2026-12-22 | `b7a69b0` | facebook RN-946 |
+| 2026-12-22 | `5db8dbb` | posted RN-946 |
+| 2026-12-22 | `9fe0e70` | stories shared / Instagram pause |
+| 2026-12-22 | `156ff84` | stories shared / Instagram pause |
+| 2026-12-22 | `6bb8fb3` | stories shared / Instagram pause |
+| 2026-12-22 | `62c18d6` | powercut: notices written |
 | 2026-12-22 | `d42c1bc` | Restore daily news volume per page; cap Facebook and YouTube at 10 a day |
 | 2026-12-22 | `db07fb2` | stories shared / Instagram pause |
 | 2026-12-22 | `330a923` | stories shared / Instagram pause |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `b35d6dd` | autofix: corrected held news |
 | 2026-12-22 | `c949ce2` | facebook RN-945 |
 | 2026-12-22 | `709471b` | posted RN-945 |
-| 2026-12-22 | `23559f9` | Power cut night hold off (night posts get the most views); caption search line on line 2 (owner 22 Dec) |
-| 2026-12-22 | `cb3d28a` | pick: written and posted |
-| 2026-12-22 | `a653eca` | pick: picked news saved |
-| 2026-12-22 | `c28ab19` | stories shared / Instagram pause |
-| 2026-12-22 | `a1ea96a` | stories shared / Instagram pause |
-| 2026-12-22 | `50c514d` | pick: picked news saved |
-| 2026-12-22 | `a4bcb0a` | pick: list sent |
-| 2026-12-22 | `2c95b3a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
