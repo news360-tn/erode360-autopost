@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `2540452` | Give the condolence chip to an illness story only when it reports a death |
-| 2026-12-22 | `26adc53` | stories shared / Instagram pause |
-| 2026-12-23 | `04b7f4b` | Keep the picture turns and the place card on news reels that carry the news chip |
-| 2026-12-23 | `4fbbda9` | Remove the old design-rotation records |
-| 2026-12-22 | `a7700d5` | stories shared / Instagram pause |
-| 2026-12-22 | `61c7860` | stories shared / Instagram pause |
-| 2026-12-22 | `39ce7c4` | pick: written and posted |
-| 2026-12-22 | `e0993f6` | pick: picked news saved |
-| 2026-12-23 | `fcb31e0` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
-| 2026-12-22 | `dfbbf72` | stories shared / Instagram pause |
-| 2026-12-22 | `fdd4c86` | pick: picked news saved |
-| 2026-12-22 | `4c674a8` | pick: list sent |
-| 2026-12-22 | `8fdf9c2` | stories shared / Instagram pause |
-| 2026-12-22 | `1c221e2` | stories shared / Instagram pause |
-| 2026-12-22 | `2369d06` | stories shared / Instagram pause |
-| 2026-12-22 | `16035f3` | stories shared / Instagram pause |
-| 2026-12-22 | `c1ad95e` | stories shared / Instagram pause |
-| 2026-12-22 | `e3022f4` | stories shared / Instagram pause |
-| 2026-12-22 | `8c5bd8b` | stories shared / Instagram pause |
-| 2026-12-22 | `2d926c6` | stories shared / Instagram pause |
-| 2026-12-22 | `dff5ffc` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
-| 2026-12-22 | `5fd4cbe` | stories shared / Instagram pause |
-| 2026-12-22 | `d2756e9` | stories shared / Instagram pause |
-| 2026-12-22 | `0ac9d27` | Power-cut hook: another district's town is never matched by its short alias |
-| 2026-12-22 | `78849af` | stories shared / Instagram pause |
-| 2026-12-22 | `645a806` | posted RN-948 |
-| 2026-12-22 | `4558a22` | stories shared / Instagram pause |
-| 2026-12-22 | `2da9cb0` | stories shared / Instagram pause |
-| 2026-12-22 | `253a6a0` | stories shared / Instagram pause |
-| 2026-12-22 | `c9c90c6` | stories shared / Instagram pause |
+| 2026-12-23 | `99b735e` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `795ea7e` | stories shared / Instagram pause |
+| 2026-12-23 | `7546266` | stories shared / Instagram pause |
+| 2026-12-23 | `7e729de` | stories shared / Instagram pause |
+| 2026-12-23 | `c1a1e96` | stories shared / Instagram pause |
+| 2026-12-23 | `68f46ff` | stories shared / Instagram pause |
+| 2026-12-23 | `83f2547` | autofix: corrected held news |
+| 2026-12-23 | `f66705d` | stories shared / Instagram pause |
+| 2026-12-23 | `0c67f75` | goldrate posted |
+| 2026-12-23 | `105ec34` | powercut: notices written |
+| 2026-12-23 | `a103a6d` | stories shared / Instagram pause |
+| 2026-12-23 | `e3849b2` | stories shared / Instagram pause |
+| 2026-12-23 | `6299b9a` | stories shared / Instagram pause |
+| 2026-12-23 | `ad822e2` | stories shared / Instagram pause |
+| 2026-12-23 | `477e6ff` | facebook RN-962 |
+| 2026-12-23 | `6240d35` | posted RN-962 |
+| 2026-12-23 | `0017dc0` | stories shared / Instagram pause |
+| 2026-12-23 | `02f6794` | stories shared / Instagram pause |
+| 2026-12-23 | `49c4d28` | facebook RN-959 |
+| 2026-12-23 | `e6f00e1` | posted RN-959 |
+| 2026-12-23 | `7390a01` | powercut: notices written |
+| 2026-12-23 | `b0dee12` | autofix: corrected held news |
+| 2026-12-23 | `25542b3` | stories shared / Instagram pause |
+| 2026-12-23 | `518f19d` | stories shared / Instagram pause |
+| 2026-12-23 | `4c1c939` | facebook RN-961 |
+| 2026-12-23 | `b088338` | posted RN-961 |
+| 2026-12-23 | `64e7f70` | stories shared / Instagram pause |
+| 2026-12-23 | `e4c4bca` | powercut: notices written |
+| 2026-12-23 | `3535a8c` | stories shared / Instagram pause |
+| 2026-12-23 | `c4028c4` | autofix: corrected held news |
 <!-- recent-changes:end -->
