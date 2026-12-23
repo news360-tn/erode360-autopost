@@ -4,20 +4,253 @@
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/22/elephants-damaging-farmlands-in-bargur-farmers-concerned",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/goods-lorry-damaged-due-to-bridge-work-in-the-middle-of-the-road/4411144",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/inauguration-of-tyagi-kumaran-mani-mandapam-at-chennimalai/4411609",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/opposition-to-temple-construction-in-chennimalai/4411151",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/goods-lorry-damaged-due-to-bridge-work-in-the-middle-of-the-road/4411144",
   "candidate filter: collected=4",
-  "to write: 4 Erode district candidates (max 2 stories)",
-  "round: top 2 of 4 candidates",
-  "daily cap: 26 stories already written today (cap 25) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Erode; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Erode district stories (target 2), reels only",
+  "to write: 4 Erode district candidates (max 3 stories)",
+  "round: top 3 of 4 candidates",
+  "candidates waiting: 4 Erode; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "carousel news (low-interest): wide picture for 'Residents of Kothangadu in Chennimalai o'",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "candidate loop ended: left 1, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Erode district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":3}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":4}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22408 tokens, model takes 8000 - not sent",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2781 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3420 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6",
+  "switching away from groq/allam-2-7b for 3 min",
+  "ok anthropic/claude-haiku-5-5"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "சென்னிமலையில் தியாகி குமரன் மணி மண்டபம் திறப்பு",
+   "english_headline": "Thiyagi Kumaran memorial hall opened in Chennimalai, Erode district",
+   "category": "Temples & Events",
+   "location": "Chennimalai, Erode district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "நிகழ்ச்சி",
+    "loc": "சென்னிமலை",
+    "hl1": "சென்னிமலையில் குமரன் மணி மண்டபம் திறப்பு",
+    "hl2": "ரூ.2.50 கோடி செலவில்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "சுதந்திரப் போராட்ட வீரர் திருப்பூர் குமரனுக்கு மணி மண்டபம்",
+       "சென்னிமலை, ஓட்டப்பாறை ஊராட்சி, மேலப்பாளையத்தில் அமைந்துள்ளது",
+       "முழு உருவ சிலையுடன் <b>ரூ.2.50 கோடி</b> செலவில் கட்டப்பட்டது"
+      ]
+     },
+     {
+      "title": "யார் திறந்து",
+      "lines": [
+       "அமைச்சர்கள் செங்கோட்டையன், ராஜ்மோகன், அருண்ராஜ், விஜய்பாலாஜி",
+       "செய்தி துறை இயக்குனர் ராஜாராமன் தலைமை வகித்தார்",
+       "மாவட்ட கலெக்டர் கந்தசாமி நன்றி கூறினார்"
+      ]
+     },
+     {
+      "title": "யார்",
+      "lines": [
+       "எம்.எல்.ஏ. மொடக்குறிச்சி சண்முகன், பவானிசாகர் தமிழ்செல்வி",
+       "பெருந்துறை முன்னாள் எம்.எல்.ஏ. ஜெயக்குமார் உட்பட பலர்",
+       "அமைச்சர்கள் குமரன் சிலைக்கு மலர் தூவி மரியாதை செலுத்தினர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னிமலையில் தியாகி குமரன் மணி மண்டபம் திறக்கப்பட்டது. சுதந்திரப் போராட்ட வீரர் திருப்பூர் குமரன் பிறந்த ஊரான சென்னிமலையில் அவருக்கு மணி மண்டபம் கட்ட வேண்டும் என பல ஆண்டுகளாக மக்கள் கோரிக்கை விடுத்து வந்தனர். கடந்த ஆட்சியில் ஓட்டப்பாறை ஊராட்சி, மேலப்பாளையத்தில் மணி மண்டபம் கட்டப்பட்டது. ரூ.2.50 கோடி செலவில் முழு உருவ சிலையுடன் இந்த மண்டபம் அமைக்கப்பட்டுள்ளது. டிசம்பர் 22ஆம் தேதி நடைபெற்ற திறப்பு விழாவில் அமைச்சர்கள் செங்கோட்டையன், ராஜ்மோகன், அருண்ராஜ், விஜய்பாலாஜி ஆகியோர் மண்டபத்தைத் திறந்து வைத்தனர். குமரன் சிலைக்கு மலர் தூவி மரியாதை செலுத்தினர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ சென்னிமலையில் தியாகி குமரன் மணி மண்டபம் திறப்பு\n💰 ரூ.2.50 கோடி செலவில் முழு உருவ சிலையுடன் இந்த மண்டபம் அமைக்கப்பட்டுள்ளது.\n🗓️ நேற்று (டிசம்பர் 23) நடைபெற்ற திறப்பு விழாவுக்கு செய்தி துறை இயக்குனர் ராஜாராமன் தலைமை வகித்தார்.\n\n📰 முழு விவரம்:\nசுதந்திரப் போராட்ட வீரர் கொடி காத்த திருப்பூர் குமரன் பிறந்த ஊரான சென்னிமலையில் அவருக்கு மணி மண்டபம் கட்ட வேண்டும் என்பது பல ஆண்டுகளாக மக்களின் கோரிக்கையாக இருந்தது.\nகடந்த ஆட்சியில் சென்னிமலை யூனியன், ஓட்டப்பாறை ஊராட்சி, மேலப்பாளையத்தில் சென்னிமலை சுப்பிரமணியசுவாமி கோவில் இடத்தில் தமிழ் வளர்ச்சித் துறை சார்பில் மணி மண்டபம் கட்டப்பட்டது.\n\n👥 வருவாய் துறை அமைச்சர் செங்கோட்டையன், பள்ளி கல்வித்துறை அமைச்சர் ராஜ்மோகன், மக்கள் நல்வாழ்வு துறை அமைச்சர் அருண்ராஜ், கைத்தறி துறை அமைச்சர் விஜய்பாலாஜி ஆகியோர் மண்டபத்தைத் திறந்து வைத்து குமரன் சிலைக்கு மலர் தூவி மரியாதை செலுத்தினர்.\n🙏 எம்.எல்.ஏ. மொடக்குறிச்சி சண்முகன், பவானிசாகர் தமிழ்செல்வி, பெருந்துறை முன்னாள் எம்.எல்.ஏ. ஜெயக்குமார் உட்பட பலர் கலந்துகொண்டனர்.\nமாவட்ட கலெக்டர் கந்தசாமி நன்றி கூறினார்.\nThiyagi Kumaran memorial hall opened in Chennimalai | Erode news\n📍 சென்னிமலை, ஈரோடு மாவட்டம் | 23 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Chennimalai #ErodeNews #ஈரோடு",
+   "prompts": "A row of officials and guests in white veshti and shirts, seen from behind, pauses before a newly opened memorial hall in Chennimalai as a government official in a formal shirt scatters flowers at the full-size bronze statue of freedom fighter Tirupur Kumaran, standing in front of the hall's pillared entrance with a tricolour flag hanging nearby. The place is a clean stone memorial hall in a small Erode district town, with a neat garden, a few palm trees and the gopuram of a nearby South Indian temple visible at the edge of the frame. Several people in white and pastel saris and dhotis stand at a distance, slightly blurred, holding flower garlands. The time is midday under bright daylight, with clear sky and soft shadows. Camera: eye level, 35 mm, wide enough to show the hall, the statue and the crowd. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a garland of fresh marigold and jasmine flowers resting on the base of a bronze statue of freedom fighter Tirupur Kumaran, holding a national flag, inside a newly built memorial hall in Chennimalai. Scattered petals lie on the polished granite plinth, and the blurred feet of guests in sandals and white dhotis stand just beyond it. Soft light falls through the open hall entrance, with a pillar and a folded tricolour in the background. The mood is solemn and respectful. Camera: slightly high angle, 50 mm, shallow depth of field, focusing on the flowers and statue base. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/inauguration-of-tyagi-kumaran-mani-mandapam-at-chennimalai/4411609",
+   "published": "2026-12-23T20:00:05+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261223/0235db806cf169c9.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261223/8e99063d3170f786.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "சென்னிமலை அருகே பாலப்பணியால் நடுரோட்டில் சரக்கு லாரி பழுது",
+   "english_headline": "Cargo lorry breaks down mid-road on Kangayam-Chennimalai road due to half-built bridge in Chennimalai",
+   "category": "Roads & Transport",
+   "location": "Chennimalai, Erode district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சாலை பாதிப்பு",
+    "loc": "சென்னிமலை",
+    "hl1": "சென்னிமலை அருகே நடுரோட்டில் லாரி பழுது",
+    "hl2": "பாதியில் நிற்கும் பாலப்பணி",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "காங்கேயம் - சென்னிமலை சாலையில் சரக்கு லாரி ஆக்சில் உடைந்து",
+       "பசுவபட்டி பிரிவில் பாதியளவு கட்டப்பட்ட பாலத்தில் இந்த",
+       "சாலை குண்டும் குழியுமாக இருந்ததே காரணம்"
+      ]
+     },
+     {
+      "title": "போக்குவரத்து",
+      "lines": [
+       "சாலையில் பிற வாகனங்கள் செல்ல முடியாத நிலை ஏற்பட்டது",
+       "மெக்கானிக் வரவழைக்கப்பட்டு லாரி பழுது பார்க்கப்பட்டது",
+       "மாலை வரை பணி நீடித்ததால் <b>பல மணி நேரம்</b> போக்குவரத்து பாதிப்பு"
+      ]
+     },
+     {
+      "title": "ஏற்கனவே நடந்தது",
+      "lines": [
+       "கூரபாளையம் பிரிவில் பாலத்துக்காக தோண்டிய பள்ளத்தில் லாரி",
+       "பாதியில் நிற்கும் பாலம், நான்கு வழிச்சாலை பணிகளை விரைந்து",
+       "நெடுஞ்சாலைத் துறையினர் கவனிக்க வேண்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னிமலை அருகே பாதியில் நிற்கும் பாலப்பணியால் நடுரோட்டில் சரக்கு லாரி பழுதானது. டிசம்பர் 23ஆம் தேதி அதிகாலை காங்கேயம் - சென்னிமலை பிரதான சாலையில் சரக்கு லாரி சென்னிமலை நோக்கி சென்றது. பசுவபட்டி பிரிவில் பாதியளவு மட்டுமே கட்டப்பட்டுள்ள பாலத்தில் சாலை குண்டும் குழியுமாக இருந்தது. அதில் ஏறி இறங்கியபோது லாரியின் ஆக்சில் உடைந்து நடுரோட்டில் நின்றது. இதனால் சாலையில் பிற வாகனங்கள் செல்ல முடியாத நிலை ஏற்பட்டது. மெக்கானிக் வரவழைக்கப்பட்டு பழுது பார்க்கும் பணி தொடங்கியது. மாலை வரை பணி நீடித்ததால் பல மணி நேரம் போக்குவரத்து பாதிக்கப்பட்டது. ஏற்கனவே கூரபாளையம் பிரிவில் பாலத்துக்காக தோண்டிய பள்ளத்தில் லாரி இறங்கி விபத்துக்குள்ளானது. பாதியில் நிற்கும் பாலம் மற்றும் நான்கு வழிச்சாலை பணிகளை விரைந்து முடிக்க நெடுஞ்சாலைத் துறையினரிடம் கோரிக்கை எழுந்துள்ளது. மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚛 சென்னிமலை அருகே பாதியில் நிற்கும் பாலப்பணியால் நடுரோட்டில் லாரி பழுது\n📌 பாலப்பணி பாதியில் நிற்பதால் சாலை பயணிகளுக்கு ஆபத்து\n\n📰 முழு விவரம்:\nடிசம்பர் 23ஆம் தேதி அதிகாலை காங்கேயம் - சென்னிமலை பிரதான சாலையில் சென்னிமலை நோக்கி வந்த சரக்கு லாரி, பசுவபட்டி பிரிவில் பாதியளவு மட்டுமே கட்டப்பட்டுள்ள பாலத்தில் ஏறி இறங்கியபோது ஆக்சில் உடைந்து நடுரோட்டில் நின்றது.\nசாலை குண்டும் குழியுமாக இருந்ததால் இந்தப் பழுது ஏற்பட்டது.\nசாலையில் பிற வாகனங்கள் செல்ல முடியாத நிலை ஏற்பட்டது.\nமெக்கானிக் வரவழைக்கப்பட்டு லாரியைப் பழுது பார்க்கும் பணி தொடங்கியது; மாலை வரை பணி நீடித்தது.\nபல மணி நேரம் போக்குவரத்து பாதிக்கப்பட்டது.\nஏற்கனவே கூரபாளையம் பிரிவில் பாலம் கட்டத் தோண்டிய பள்ளத்தில் லாரி இறங்கி விபத்துக்குள்ளானது.\nபாதியில் நிற்கும் பாலம் மற்றும் நான்கு வழிச்சாலை பணிகளை விரைந்து முடிக்க நெடுஞ்சாலைத் துறையினரிடம் கோரிக்கை எழுந்துள்ளது.\n\nCennimalai cargo lorry breakdown on half-built bridge | Erode news\n📍 சென்னிமலை, ஈரோடு மாவட்டம் | 23 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Chennimalai #ErodeNews #ஈரோடு",
+   "prompts": "A cargo lorry stands stalled in the middle of a main road in Chennimalai, its front wheel dropped at an angle after the axle broke, while a mechanic in work clothes kneels beside the wheel with tools. Behind it, a line of two-wheelers, an autorickshaw and a car wait stopped on the road, unable to pass. The road is a busy two-lane tar road in a small Erode district town, with an unfinished concrete bridge with exposed reinforcement rods and half-built pillars at the side, and deep potholes and uneven patches on the tarmac. The scene is in full daylight with a clear sky. Camera at eye level, 35 mm, wide enough to show the lorry, the queue of stalled vehicles and the unfinished bridge. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the cargo lorry's front wheel and axle sunk into a deep pothole at the edge of an unfinished bridge on a Tamil Nadu village-town road. The broken axle sits at a tilt over the uneven, cracked tarmac, with loose gravel and rainwater in the hollow. A mechanic's tool bag and a spanner lie on the road beside the tyre, and a half-built concrete bridge edge with exposed iron rods rises in the background. Daylight, dry road with dust. Camera low and close, 35 mm, focused on the broken wheel and the damaged road surface. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/goods-lorry-damaged-due-to-bridge-work-in-the-middle-of-the-road/4411144",
+   "published": "2026-12-23T07:28:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 93 words; need 47-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261223/cee12c8268c35ed4.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261223/f8fd0ed1a2493cec.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "சென்னிமலை கொத்தங்காட்டில் கோவில் கட்ட எதிர்ப்பு: மக்கள் மனு",
+   "english_headline": "Residents of Kothangadu in Chennimalai oppose temple construction in residential area, petition Erode Collector",
+   "category": "Civic Issues",
+   "location": "Kothangadu, Chennimalai town panchayat, Erode district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Erode 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மக்கள் மனு",
+    "loc": "கொத்தங்காடு, சென்னிமலை",
+    "hl1": "சென்னிமலை கோவில் எதிர்ப்பு",
+    "hl2": "மக்கள் கலெக்டரிடம் மனு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "சென்னிமலை டவுன் பஞ்சாயத்து 12வது வார்டு கொத்தங்காடு மக்கள்",
+       "சென்னிமலை போலீஸ் மற்றும் ஈரோடு கலெக்டரிடம் மனு",
+       "குடியிருப்பு பகுதியில் கோவில் கட்டும் முயற்சிக்கு எதிர்ப்பு"
+      ]
+     },
+     {
+      "title": "யார் மீது புகார்?",
+      "lines": [
+       "காட்டூரைச் சேர்ந்த ஓய்வு பெற்ற அரசு ஊழியர் தம்பதி மீது",
+       "மக்களின் எதிர்ப்பை மீறி, உரிய அனுமதியின்றி கோவில் கட்டும்",
+       "தற்காலிக கொட்டகை அமைத்து பூஜை நடக்கிறது"
+      ]
+     },
+     {
+      "title": "மக்களின் கோரிக்கை",
+      "lines": [
+       "அதிகாரிகள் தலையிட்டு கட்டும் பணியை தடுக்க வேண்டும்",
+       "மக்களின் அமைதியான வாழ்க்கைக்கு வழி செய்ய வேண்டும்",
+       "மனுவில் இவ்வாறு தெரிவித்துள்ளனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னிமலை கொத்தங்காட்டில் குடியிருப்பு பகுதியில் கோவில் கட்டும் முயற்சிக்கு மக்கள் எதிர்ப்பு தெரிவித்துள்ளனர். சென்னிமலை டவுன் பஞ்சாயத்து 12வது வார்டுக்கு உட்பட்ட கொத்தங்காட்டைச் சேர்ந்த மக்கள், சென்னிமலை போலீசார் மற்றும் ஈரோடு கலெக்டரிடம் கோரிக்கை மனு அளித்தனர். காட்டூரைச் சேர்ந்த ஓய்வு பெற்ற அரசு ஊழியர் தம்பதி, மக்களின் எதிர்ப்பை மீறி, உரிய அனுமதியின்றி கோவில் கட்டும் முயற்சியில் ஈடுபட்டுள்ளதாக மனுவில் கூறப்பட்டுள்ளது. தற்போது தற்காலிகமாக கொட்டகை அமைத்து பூஜை செய்து வருகின்றனர். அதிகாரிகள் தலையிட்டு கட்டும் பணியைத் தடுத்து நிறுத்த வேண்டும் என்று மக்கள் கோரியுள்ளனர். மக்களின் அமைதியான வாழ்க்கைக்கு வழி செய்ய வேண்டும் என்றும் மனுவில் தெரிவித்துள்ளனர். மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛕 சென்னிமலை கொத்தங்காட்டில் கோவில் கட்டும் முயற்சிக்கு எதிர்ப்பு\n📍 இடம்: கொத்தங்காடு, சென்னிமலை டவுன் பஞ்சாயத்து, 12வது வார்டு\n👮 நடவடிக்கை: கட்டும் பணியைத் தடுத்து நிறுத்தி, மக்களின் அமைதியான வாழ்க்கைக்கு வழி செய்ய அதிகாரிகள் தலையிட வேண்டும் என்று மக்கள் கோரியுள்ளனர்.\n\n📰 முழு விவரம்:\nசென்னிமலை டவுன் பஞ்சாயத்து 12வது வார்டுக்கு உட்பட்ட கொத்தங்காடு பகுதி மக்கள், சென்னிமலை போலீசார் மற்றும் ஈரோடு கலெக்டரிடம் கோரிக்கை மனு அளித்துள்ளனர்.\nகாட்டூரைச் சேர்ந்த ஓய்வு பெற்ற அரசு ஊழியர் தம்பதி, மக்களின் எதிர்ப்பை மீறி, உரிய அனுமதியின்றி குடியிருப்பு பகுதியில் கோவில் கட்டும் முயற்சியில் ஈடுபட்டுள்ளதாக மனுவில் குறிப்பிடப்பட்டுள்ளது.\nதற்போது தற்காலிகமாக கொட்டகை அமைத்து பூஜை செய்து வருகின்றனர்.\n\nChennimalai temple construction protest, Kothangadu | Erode news\n📍 கொத்தங்காடு, சென்னிமலை, ஈரோடு மாவட்டம் | 23 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Erode360 #Erode #Chennimalai #ErodeNews #ஈரோடு",
+   "prompts": "A group of local residents in simple cotton clothes stands on a residential street in Kothangadu, Chennimalai, holding a bundle of petition papers as they walk toward a police station gate. The street has modest tiled-roof houses and concrete compound walls, with a small unfinished temporary shed of bamboo poles and tarpaulin at the end of the lane, and a few marigold garlands hanging from it. Two of the residents are seen from behind, while others are far off, faces not visible. Some women carry steel water pots and a man holds a folder against his chest. Chennimalai hills are faintly visible in the distance under soft morning daylight with a light overcast sky. Camera at eye level, 35 mm lens, wide enough to show the street and the shed. Photorealistic on-the-spot press photograph from Erode city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-erode/opposition-to-temple-construction-in-chennimalai/4411151",
+   "published": "2026-12-23T07:33:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 78 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "carousel news - free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/erode360/20261223/512e24ae05032d33.jpg#ai"
+   ]
+  }
+ ]
 }
