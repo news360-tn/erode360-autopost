@@ -88,6 +88,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `9ffcf36` | Voice: amounts of 1,000 crore and more no longer stop the reel; the backup voice gets its missing package |
+| 2026-12-24 | `1abd025` | stories shared / Instagram pause |
+| 2026-12-24 | `6f7436d` | stories shared / Instagram pause |
+| 2026-12-24 | `4ce2f74` | stories shared / Instagram pause |
+| 2026-12-24 | `ebf8754` | stories shared / Instagram pause |
+| 2026-12-24 | `4d2d6ea` | stories shared / Instagram pause |
+| 2026-12-24 | `eb8605a` | stories shared / Instagram pause |
+| 2026-12-24 | `031ae51` | autofix: corrected held news |
+| 2026-12-24 | `0a98b8e` | stories shared / Instagram pause |
+| 2026-12-24 | `638c2fc` | stories shared / Instagram pause |
+| 2026-12-24 | `e6ce042` | stories shared / Instagram pause |
+| 2026-12-24 | `50f9832` | powercut: notices written |
+| 2026-12-24 | `739183b` | stories shared / Instagram pause |
+| 2026-12-24 | `904eedb` | stories shared / Instagram pause |
+| 2026-12-24 | `895c0b2` | stories shared / Instagram pause |
 | 2026-12-24 | `0798bfa` | stories shared / Instagram pause |
 | 2026-12-24 | `f2024d1` | Reel header: the place and the AI label back inside the red band |
 | 2026-12-24 | `5bc18f0` | stories shared / Instagram pause |
@@ -103,19 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `2c57b26` | powercut: daily report |
 | 2026-12-24 | `d8a8e9b` | powercut: notices written |
 | 2026-12-24 | `5283690` | stories shared / Instagram pause |
-| 2026-12-24 | `10fcf23` | stories shared / Instagram pause |
-| 2026-12-24 | `c16ae28` | autofix: corrected held news |
-| 2026-12-24 | `34ce434` | stories shared / Instagram pause |
-| 2026-12-24 | `2f7b5a4` | pick: written and posted |
-| 2026-12-24 | `7dea915` | stories shared / Instagram pause |
-| 2026-12-24 | `339d7ff` | pick: picked news saved |
-| 2026-12-24 | `21a5681` | pick: picked news saved |
-| 2026-12-24 | `e653d80` | pick: list sent |
-| 2026-12-24 | `5fa4f9d` | stories shared / Instagram pause |
-| 2026-12-24 | `3451fcd` | stories shared / Instagram pause |
-| 2026-12-24 | `a92ea7e` | stories shared / Instagram pause |
-| 2026-12-24 | `09640a8` | powercut: notices written |
-| 2026-12-24 | `5823c19` | stories shared / Instagram pause |
-| 2026-12-24 | `87b80b0` | stories shared / Instagram pause |
-| 2026-12-24 | `82bedad` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
