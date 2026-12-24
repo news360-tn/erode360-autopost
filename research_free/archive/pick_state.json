@@ -80,7 +80,8 @@
    "category": "விபத்து",
    "score": 11.08,
    "power_cut": false,
-   "listed_at": "2026-12-25T01:45:14.617089+05:30"
+   "listed_at": "2026-12-25T01:45:14.617089+05:30",
+   "picked_at": "2026-12-25T01:47:46.465360+05:30"
   },
   "C33bcf58": {
    "id": "C33bcf58",
@@ -92,7 +93,8 @@
    "category": "பொது",
    "score": 10.9,
    "power_cut": false,
-   "listed_at": "2026-12-25T01:45:14.617089+05:30"
+   "listed_at": "2026-12-25T01:45:14.617089+05:30",
+   "picked_at": "2026-12-25T01:47:46.465362+05:30"
   },
   "C6845ae9": {
    "id": "C6845ae9",
@@ -104,7 +106,8 @@
    "category": "பொது",
    "score": 6.7,
    "power_cut": false,
-   "listed_at": "2026-12-25T01:45:14.617089+05:30"
+   "listed_at": "2026-12-25T01:45:14.617089+05:30",
+   "picked_at": "2026-12-25T01:47:46.465364+05:30"
   },
   "Ccfde0c3": {
    "id": "Ccfde0c3",
@@ -952,8 +955,25 @@
    ],
    "sent": false,
    "deadline": "2026-12-25T02:45:14.617089+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 8 by insights",
+    "ids": [
+     "C3a06fbe",
+     "C33bcf58",
+     "C6845ae9"
+    ],
+    "topics": {
+     "C3a06fbe": "accident",
+     "C33bcf58": "civic",
+     "C6845ae9": "other"
+    },
+    "at": "2026-12-25T01:47:46.465351+05:30"
+   },
+   "written": [
+    "C33bcf58",
+    "C3a06fbe",
+    "C6845ae9"
+   ]
   }
  },
  "retry": {
