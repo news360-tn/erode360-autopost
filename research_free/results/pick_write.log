@@ -1,11 +1,8 @@
-held power cuts that never posted do not count as filed: ['RN-830', 'RN-850', 'RN-904']
-writing [N]: அரையாண்டு விடுமுறை துவக்கம் பஸ்களில் அலைமோதிய கூட்டம்
-writing [N]: ஆற்றில் மூழ்கி எலக்ட்ரீஷியன் பலி
-writing [N]: கடை உரிமையாளர் விபத்தில் உயிரிழப்பு
+held power cuts that never posted do not count as filed: ['RN-850', 'RN-904']
+writing [N]: பிடியாணை பிறப்பித்தும் ஆஜராகாமல் தலைமறைவாக உள்ளவா் மீது வழக்
+writing [N]: கோபியில் விற்பனைக்கு வந்த கரும்பு: ஜோடி ரூ.150-க்கு விற்பனை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -18,16 +15,6 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -48,524 +35,181 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~22737 tokens, model takes 8000 - not sent
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22562 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22562 tokens, model takes 4096 - not sent
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22408 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22408 tokens, model takes 4096 - not sent
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22433 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22433 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
+writing [N]: கஞ்சாவுடன் சிக்கிய இரு வாலிபர்களுக்கு குண்டாஸ்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, gemini/gemini-3.5-fla
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, gemini/gemini-3.5-flash 21598s, gemini/ge
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 93 words; need 59-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The article says the death happened 'நேற்று காலை' (yesterday morning) but does not give a calendar date; the draft states 'டிசம்பர் 23' as the date of the incident in the reel_script, slides_spec and caption, which is not in the article.
-  The caption says 'நாள்: டிசம்பர் 23 (நேற்று)' and the reel_script says 'டிசம்பர் 23ஆம் தேதி', presenting an invented date not supported by the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article says the death happened 'நேற்று காலை' (yesterday morning) but does not give a calendar date; the draft states 'டிசம்பர் 23' as the date of the incident in the reel_script, slides_spec and caption, which is not in the article.
-  fact-check: The caption says 'நாள்: டிசம்பர் 23 (நேற்று)' and the reel_script says 'டிசம்பர் 23ஆம் தேதி', presenting an invented date not supported by the article.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('அரையாண்டு விடுமுறை துவக்கம் பஸ்களில் அலைமோதிய கூட்டம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 76 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'சத்தியமங்கலத்தில் ஆற்றில் ஒருவர் உயிரிழப்பு' -> 'சத்தியமங்கலத்தில் ஒருவர் உயிரிழப்பு'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3045 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3045 tokens, model takes 4096 - not sent
-viral: caption - சத்தியமங்கலத்தில் பவானி ஆற்றில் மூழ்கி எலக்ட்ரீஷியன் உயிரிழப்பு
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21574s, gemini/gemini-3.5-fla
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 92 words; need 59-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3360 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3360 tokens, model takes 4096 - not sent
-viral: caption - ஈரோடு பஸ் ஸ்டாண்டில் அரையாண்டு விடுமுறை கூட்டம் அலைமோதியது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The draft's slides_spec and tamil_headline say the shop owner fell from a two-wheeler and died, but the article says he fell while riding his Honda Activa; the draft's 'டூ-வீலரில் இருந்து விழுந்து' is consistent, so no issue there.
-  The reel_script states the fall happened on 'டிசம்பர் 22ஆம் தேதி', but the article only says 'கடந்த 22' without naming the month, so the month is an invented detail.
-  The reel_script says he was going from the shop 'to' or the sequence is altered: the article says he was travelling from Erode shop street (ஈரோடு கடை வீதி) to his shop, and the draft's slides say 'ஈரோடு கடை வீதியில் இருந்து கடைக்குச் செல்லும்போது' which matches, but the caption says the fall occurred 'டிசம்பர் 22 மதியம்' while the article says the date is 'கடந்த 22', so the month is again invented.
-  The slide 'என்ன நடந்தது?' and caption place the shop as in 'ஈரோடு எஸ்.கே.சி. சாலை' while the headline and reel place the victim's residence/location as 'ஈரோடு சூரம்பட்டி'; the article says he lives at Surampatti S.K.C. Road 2nd street, which is consistent, but the reel_script says 'ஈரோடு சூரம்பட்டியில் கடை உரிமையாளர் குமரேஷ்' implying the accident happened in Surampatti, while the article places the fall on M.S. Road, so the location of the accident in the headline is inaccurate.
-  The slides_spec 'loc' and headline 'சூரம்பட்டியில் விபத்தில் உயிரிழப்பு' attribute the accident location to Surampatti, which the article does not state for the accident itself.
-  The reel_script omits that he was found unconscious (மயங்கி கிடந்தார) is included, but it omits the fact that bystanders took him to hospital only in passing; this is present, so no omission there.
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: The draft's slides_spec and tamil_headline say the shop owner fell from a two-wheeler and died, but the article says he fell while riding his Honda Activa; the draft's 'டூ-வீலரில் இருந்து விழுந்து' is consistent, so no issue there.
-  fact-check: The reel_script states the fall happened on 'டிசம்பர் 22ஆம் தேதி', but the article only says 'கடந்த 22' without naming the month, so the month is an invented detail.
-  fact-check: The reel_script says he was going from the shop 'to' or the sequence is altered: the article says he was travelling from Erode shop street (ஈரோடு கடை வீதி) to his shop, and the draft's slides say 'ஈரோடு கடை வீதியில் இருந்து கடைக்குச் செல்லும்போது' which matches, but the caption says the fall occurred 'டிசம்பர் 22 மதியம்' while the article says the date is 'கடந்த 22', so the month is again invented.
-  fact-check: The slide 'என்ன நடந்தது?' and caption place the shop as in 'ஈரோடு எஸ்.கே.சி. சாலை' while the headline and reel place the victim's residence/location as 'ஈரோடு சூரம்பட்டி'; the article says he lives at Surampatti S.K.C. Road 2nd street, which is consistent, but the reel_script says 'ஈரோடு சூரம்பட்டியில் கடை உரிமையாளர் குமரேஷ்' implying the accident happened in Surampatti, while the article places the fall on M.S. Road, so the location of the accident in the headline is inaccurate.
-  fact-check: The slides_spec 'loc' and headline 'சூரம்பட்டியில் விபத்தில் உயிரிழப்பு' attribute the accident location to Surampatti, which the article does not state for the accident itself.
-  fact-check: The reel_script omits that he was found unconscious (மயங்கி கிடந்தார) is included, but it omits the fact that bystanders took him to hospital only in passing; this is present, so no omission there.
-hl2 shortened at a natural break: 'டூ-வீலரில் இருந்து விழுந்தார்' -> 'டூ-வீலரில் விழுந்தார்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21570s, gemini/gemini-3.5-flash 21571s, gemini/gemini-3-flash-preview 21571s, groq/openai/gpt-oss-120b 1771s, groq/qwen/qwen3.8-27b 1771s, groq/openai/gpt-oss-20b 1771s) - tried again in the next round
-viral: caption - ஈரோடு சூரம்பட்டியில் கடை உரிமையாளர் விபத்தில் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Erode bus stand crowded as half-yearly e'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0830","first":"RN-979"}
-posting job started at once
-writing [N]: பல்சர் பைக் மோதி முதியவர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22227 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22227 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21530s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft gives the accident date as டிசம்பர் 22 (in both reel_script and caption), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) with no calendar date; the date is invented.
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft gives the accident date as டிசம்பர் 22 (in both reel_script and caption), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) with no calendar date; the date is invented.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Electrician found dead in Bhavani river '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0831","first":"RN-980"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slides must have 3 or 4 items
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21523s, gemini/gemini-3.5-flash 21523s, gemini/gemini-3-flash-preview 21523s, groq/openai/gpt-oss-120b 1723s, groq/qwen/qwen3.8-27b 1723s, groq/openai/gpt-oss-20b 1723s) - tried again in the next round
-viral: voice send line, caption - பவானி அருகே பல்சர் பைக் மோதி முதியவர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Shop owner dies after falling from scoot'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0831","first":"RN-981"}
-writing [N]: காா் மோதி நடைப்பயிற்சி சென்றவா் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21502s, gemini/gemini-3.5-flash 21502s, gemini/ge
-writing [N]: நகை திருடிய வியாபாரி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22673 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22673 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 81 words; need 55-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-images made: 2 for 'Elderly man dies after Pulsar bike hits '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0831","first":"RN-982"}
-writing [N]: வீடு புகுந்து கொள்ளை: குண்டா் சட்டத்தில் இளைஞா் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21489s, gemini/gemini-3.5-flash 21490s, gemini/ge
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3080 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3080 tokens, model takes 4096 - not sent
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2911 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2911 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The draft's slide 'யார்?' names the locality 'கெட்டிசமுத்திரம், புதுப்பாளையம்' as the person's place, which is consistent, but the slides_spec 'loc' and headline are fine; however the reel_script omits the key fact that the car driver was identified and is named as யுவராஜ் (37) of அந்தியூர் சங்கராபாளையம, which the draft replaces with 'ஒருவரிடம்' — the driver's place is changed from அந்தியூர் சங்கராபாளையம (article) to just 'சங்கராபாளையம' with no அந்தியூர், which is a minor location inconsistency.
-  The reel_script says the victim was treated 'ஈரோட்டில் சிகிச்சை பெற்றபோது உயிரிழந்தார்' which is consistent with the article, but the slide 'அடுத்து?' line 'அந்தியூர் போலீசார் வழக்குப் பதிவு செய்துள்ளனர்' is accurate; no clear error beyond the driver location omission.
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The draft's slide 'யார்?' names the locality 'கெட்டிசமுத்திரம், புதுப்பாளையம்' as the person's place, which is consistent, but the slides_spec 'loc' and headline are fine; however the reel_script omits the key fact that the car driver was identified and is named as யுவராஜ் (37) of அந்தியூர் சங்கராபாளையம, which the draft replaces with 'ஒருவரிடம்' — the driver's place is changed from அந்தியூர் சங்கராபாளையம (article) to just 'சங்கராபாளையம' with no அந்தியூர், which is a minor location inconsistency.
-  fact-check: The reel_script says the victim was treated 'ஈரோட்டில் சிகிச்சை பெற்றபோது உயிரிழந்தார்' which is consistent with the article, but the slide 'அடுத்து?' line 'அந்தியூர் போலீசார் வழக்குப் பதிவு செய்துள்ளனர்' is accurate; no clear error beyond the driver location omission.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft states the arrest date as 23 December (டிசம்பர் 23ஆம் தேதி) in the reel_script, but the article only says the arrest happened 'நேற்று' (yesterday) with no date given, so this date is invented.
-  The article says the theft happened on the 16th, but the draft's reel_script and slides say 'கடந்த 16ஆம் தேதி' without the article specifying a month or year; the claim of 'காலை' for leaving and 'மாலை' for returning is consistent, but the slide's 'காலை முதல் மாலைக்குள்' is acceptable. No issue there.
-  The reel_script says 'காய்கறி வியாபாரி குடும்பத்தினர்' and the caption names 'மகாலிங்கம்' as the vegetable trader, which matches the article; however the caption says 'பழைய இரும்பு வியாபாரி மாரிமுத்துவைக் கைது' and the article names him as 'மாரிமுத்து, 43', which is consistent.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft states the arrest date as 23 December (டிசம்பர் 23ஆம் தேதி) in the reel_script, but the article only says the arrest happened 'நேற்று' (yesterday) with no date given, so this date is invented.
-  fact-check: The article says the theft happened on the 16th, but the draft's reel_script and slides say 'கடந்த 16ஆம் தேதி' without the article specifying a month or year; the claim of 'காலை' for leaving and 'மாலை' for returning is consistent, but the slide's 'காலை முதல் மாலைக்குள்' is acceptable. No issue there.
-  fact-check: The reel_script says 'காய்கறி வியாபாரி குடும்பத்தினர்' and the caption names 'மகாலிங்கம்' as the vegetable trader, which matches the article; however the caption says 'பழைய இரும்பு வியாபாரி மாரிமுத்துவைக் கைது' and the article names him as 'மாரிமுத்து, 43', which is consistent.
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2812 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2812 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'மோதூர்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  slide 2 line 1 is cut off mid-phrase ('யைச் சேர்ந்த பிரதாப்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாலனியைச் சேர்ந்த பிரதாப்') - rewrite so it does not happen again
+  month 'அக்டோபர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 81 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2997 tokens, model takes 4096 - not sent
-viral: caption - ஈரோட்டில் வீடு புகுந்து நகை திருடிய வியாபாரி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 77 words; need 55-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21475s, gemini/gemini-3.5-flash 21476s, gemini/gemini-3-flash-preview 21476s, groq/openai/gpt-oss-120b 1676s, groq/qwen/qwen3.8-27b 1676s, groq/openai/gpt-oss-20b 1676s) - tried again in the next round
-viral: caption - அந்தியூர் அருகே கார் மோதி நடைப்பயிற்சி சென்றவர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 2 line 1 is cut off mid-phrase ('யைச் சேர்ந்த பிரதாப்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாலனியைச் சேர்ந்த பிரதாப்') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 8 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'மோதூரில்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூரில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'மோதூரில்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூரில்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'மோதூர்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'மோதூர்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'மோதூரில்' is where the people in the news live / were going ('மோதூர் எம்ஜிஆர் காலனியை சேர்ந்த'); the article says it happened at கோபி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மோதூரில்' only as 'X-ஐச் சேர்ந்த' in the story
-  slide 2 line 1 is cut off mid-phrase ('யைச் சேர்ந்த பிரதாப்') - write a complete short phrase
-  reel_script has 75 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாலனியைச் சேர்ந்த பிரதாப்') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21467s, gemini/gemini-3.5-flash 21467s, gemini/gemini-3-flash-preview 21467s, groq/openai/gpt-oss-120b 1667s, groq/qwen/qwen3.8-27b 1667s, groq/openai/gpt-oss-20b 1667s) - tried again in the next round
-viral: caption - கோபி அருகே வீடு புகுந்து கொள்ளை: இளைஞர் குண்டர் சட்டத்தில் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Walker dies after car hits him near Anth'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0832","first":"RN-983"}
-writing [N]: வீட்டுக்குள் புகுந்து நகை திருடிய பழைய இரும்பு வியாபாரி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22975 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22975 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2q1qqe35a6
-switching away from groq/allam-2-7b for 3 min
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  slides_spec line 'கோபி பகுதியில் விற்பனைக்கு குவித்துள்ளனர்' (in the 'எங்கிருந்து?' slide) attaches the selling-in-Gobi fact to the traders sourcing from Salem, which is consistent with the article, so no issue there; however the slide 'எங்கே, எப்போது?' line 'பொங்கல் பண்டிகை, கோயில் திருவிழாகளை முன்னிட்டு' contains a spelling error ('திருவிழாகளை' should be 'திருவிழாக்களை')
+  reel_script omits the article's note that the Kondathukaali Amman temple kundam festival is among the upcoming events in a clear way is present, but the caption and reel do not mention that the sugarcane is sold 'in Gobi area' (வட்டாரத்தில்) broadly; this is minor and not a factual error
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'சின்னமுத்து' is where the people in the news live / were going ('சின்னமுத்து முதல் வீதியைச் சேர்ந்த'); the article says it happened at திருடிய / திருடிச் / சுற்றுப்புறப் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'சின்னமுத்து' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Scrap iron trader arrested for stealing '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0832","first":"RN-984"}
-writing [N]: வீட்டின் பூட்டை உடைத்து நகை, பணம் திருடியவர் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21441s, gemini/gemini-3.5-flash 21441s, gemini/ge
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21441s, gemini/gemini-3.5-fla
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Caption says the 3 g gold jewellery and the brass items were recovered, but the article only says the police recovered the jewellery and brass items - minor, but the article says 'நகை மற்றும் பித்தளை பொருள்களை போலீஸாா் மீட்டனா்', which matches; however the caption's 'காமாட்சி விளக்கு, குத்து விளக்கு ஆகியவை மீட்கப்பட்டன' goes beyond the article's wording by listing the specific items as recovered
-  Caption says 'நகை திருட்டு நடந்தது' at Idaiyankattuvalasu, but the article places the theft at the house of Mahalingam whose address is that location - acceptable; however the caption states the owner's address without a clear link to the theft date, fine
-  reel_script says the owner returned in the evening 'வீடு திரும்பியபோது' and the caption says the theft happened on the 16th - the article says the 16th is when everyone left in the morning and the theft occurred between then and evening, which the draft's slide 'காலை முதல் மாலைக்குள்' conveys correctly
-  Slide 'என்ன' line 'பித்தளை தட்டு, காமாட்சி விளக்கு, குத்து விளக்கு' lists items but the article's wording suggests they were stolen along with the gold; the draft's 'பித்தளைப் பொருட்கள் மீட்கப்பட்டன' is consistent
-  Caption's 'Erode gold theft, scrap dealer arrested' English line is an addition not in the article but is a translation of the same facts - no factual invention
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Caption says the 3 g gold jewellery and the brass items were recovered, but the article only says the police recovered the jewellery and brass items - minor, but the article says 'நகை மற்றும் பித்தளை பொருள்களை போலீஸாா் மீட்டனா்', which matches; however the caption's 'காமாட்சி விளக்கு, குத்து விளக்கு ஆகியவை மீட்கப்பட்டன' goes beyond the article's wording by listing the specific items as recovered
-  fact-check: Caption says 'நகை திருட்டு நடந்தது' at Idaiyankattuvalasu, but the article places the theft at the house of Mahalingam whose address is that location - acceptable; however the caption states the owner's address without a clear link to the theft date, fine
-  fact-check: reel_script says the owner returned in the evening 'வீடு திரும்பியபோது' and the caption says the theft happened on the 16th - the article says the 16th is when everyone left in the morning and the theft occurred between then and evening, which the draft's slide 'காலை முதல் மாலைக்குள்' conveys correctly
-  fact-check: Slide 'என்ன' line 'பித்தளை தட்டு, காமாட்சி விளக்கு, குத்து விளக்கு' lists items but the article's wording suggests they were stolen along with the gold; the draft's 'பித்தளைப் பொருட்கள் மீட்கப்பட்டன' is consistent
-  fact-check: Caption's 'Erode gold theft, scrap dealer arrested' English line is an addition not in the article but is a translation of the same facts - no factual invention
+  fact-check: slides_spec line 'கோபி பகுதியில் விற்பனைக்கு குவித்துள்ளனர்' (in the 'எங்கிருந்து?' slide) attaches the selling-in-Gobi fact to the traders sourcing from Salem, which is consistent with the article, so no issue there; however the slide 'எங்கே, எப்போது?' line 'பொங்கல் பண்டிகை, கோயில் திருவிழாகளை முன்னிட்டு' contains a spelling error ('திருவிழாகளை' should be 'திருவிழாக்களை')
+  fact-check: reel_script omits the article's note that the Kondathukaali Amman temple kundam festival is among the upcoming events in a clear way is present, but the caption and reel do not mention that the sugarcane is sold 'in Gobi area' (வட்டாரத்தில்) broadly; this is minor and not a factual error
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
   hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 1 longer than 60 characters
+  reel_script has 87 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 44 ('புன்செய்புளியம்பட்டி,:புன்செய் புளியம்பட்டி அடுத்த என்.ஆலம்ப')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  month 'அக்டோபர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 79 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2879 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2879 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 77 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script and slides_spec omit the Muthampatti (முள்ளாம்பட்டி) source area that the article names among the farmer sources; the draft lists only Edappadi and Devur, though this is a minor omission rather than an error.
+  The caption's 'முழு விவரம்' body and the reel_script describe the Gobi sugarcane sale as the main news; the article's price range 'ரூ.100 முதல் 150' is consistent, but the slide 'எங்கே, எப்போது?' places the Kondathukali Amman Kundam festival as already scheduled while the article says it is upcoming, which is acceptable wording but the Pongal/festival timing is stated as 'முன்னிட்டு' without the 'இன்னும் சில வாரங்களே' context.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script and slides_spec omit the Muthampatti (முள்ளாம்பட்டி) source area that the article names among the farmer sources; the draft lists only Edappadi and Devur, though this is a minor omission rather than an error.
+  fact-check: The caption's 'முழு விவரம்' body and the reel_script describe the Gobi sugarcane sale as the main news; the article's price range 'ரூ.100 முதல் 150' is consistent, but the slide 'எங்கே, எப்போது?' places the Kondathukali Amman Kundam festival as already scheduled while the article says it is upcoming, which is acceptable wording but the Pongal/festival timing is stated as 'முன்னிட்டு' without the 'இன்னும் சில வாரங்களே' context.
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  month 'அக்டோபர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21429s, gemini/gemini-3.5-flash 21429s, gemini/gemini-3-flash-preview 21429s, groq/openai/gpt-oss-120b 1629s, groq/qwen/qwen3.8-27b 1630s, groq/openai/gpt-oss-20b 1630s) - tried again in the next round
-viral: caption - ஈரோடு: வீட்டில் நகை திருடிய பழைய இரும்பு வியாபாரி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 158 s
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 76 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 44 ('புன்செய்புளியம்பட்டி,:புன்செய் புளியம்பட்டி அடுத்த என்.ஆலம்ப')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 44 ('புன்செய்புளியம்பட்டி,:புன்செய் புளியம்பட்டி அடுத்த என்.ஆலம்ப')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 146 s
-image match: False The image shows a wooden closet and money on a table, but does not display any youth, police, or arrest event associated
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth arrested under Goondas Act for hou'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0833","first":"RN-985"}
-writing [N]: ரேஷன் அரிசி கடத்தல் வழக்கில் தலைமறைவானவா் ஆஜராக உத்தரவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 130 s
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3262 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3262 tokens, model takes 4096 - not sent
-viral: caption - புன்செய் புளியம்பட்டி அருகே வீட்டில் நகை, பணம் திருட்டு: ஒருவர் கைது
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22434 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22434 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளியாக') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Arrest in Punjai Puliampatti house break'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0835","first":"RN-986"}
-writing [N]: பவானி அருகே ஓடும் லாரியில் தீ விபத்து
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21573s, gemini/gemini-3.5-flash 21573s, gemini/gemini-3-flash-preview 21574s, groq/openai/gpt-oss-120b 1774s, groq/qwen/qwen3.8-27b 1774s, groq/openai/gpt-oss-20b 1774s) - tried again in the next round
+viral: caption - பெருந்துறையில் தலைமறைவு நபர் மீது வழக்கு பதிவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21256s, gemini/gemini-3.5-flash 21256s, gemini/ge
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21571s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 76 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3402 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3402 tokens, model takes 4096 - not sent
+viral: caption - ஈரோடு ரயில் நிலையம் அருகே கஞ்சா: 2 பேருக்கு குண்டாஸ்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The slide 'எங்கிருந்து?' line 'முள்ளாம்பட்டி உள்ளிட்ட பகுதிகளில் இருந்து கொள்முதல்' and 'வியாபாரிகள் விவசாயிகளிடம் வாங்கி' are fragmentary and do not form a clear sentence; the second line is grammatically incomplete and unclear in Tamil.
+  The reel_script states that the traders bought sugarcane from farmers in Salem district areas, but the phrase 'வியாபாரிகள் சேலம் மாவட்டம் ... பகுதிகளில் இருந்து' blends the source-district fact with the purchasing action in a way that conflates two separate facts (where the traders are from versus where the cane is bought), which is not as stated in the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The slide 'எங்கிருந்து?' line 'முள்ளாம்பட்டி உள்ளிட்ட பகுதிகளில் இருந்து கொள்முதல்' and 'வியாபாரிகள் விவசாயிகளிடம் வாங்கி' are fragmentary and do not form a clear sentence; the second line is grammatically incomplete and unclear in Tamil.
+  fact-check: The reel_script states that the traders bought sugarcane from farmers in Salem district areas, but the phrase 'வியாபாரிகள் சேலம் மாவட்டம் ... பகுதிகளில் இருந்து' blends the source-district fact with the purchasing action in a way that conflates two separate facts (where the traders are from versus where the cane is bought), which is not as stated in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3039 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3039 tokens, model takes 4096 - not sent
+viral: caption - கோபியில் கரும்பு விற்பனை தொடக்கம்: ஒரு ஜோடி ரூ.100 முதல் ரூ.150 வரை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Police book absconding accused in Perund'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-1236","first":"RN-991"}
+posting job started at once
+writing [N]: மண் எடுக்க அனுமதி மறுப்பு: அந்தியூரில் 150 செங்கல் சூளைகள் ம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23319 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23319 tokens, model takes 4096 - not sent
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two youths held with 11 kg ganja near Er'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-1237","first":"RN-992"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 85 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('மண் எடுக்க அனுமதி மறுப்பு: அந்தியூரில் 150 செங்கல் சூளைகள் மூடல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளியாக') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-writing [N]: விவசாயியிடம் பணம் பறித்த வாலிபர் கைது
+  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('மண் எடுக்க அனுமதி மறுப்பு: அந்தியூரில் 150 செங்கல் சூளைகள் மூடல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Sugarcane sales begin in Gobichettipalay'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-1237","first":"RN-993"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('மண் எடுக்க அனுமதி மறுப்பு: அந்தியூரில் 150 செங்கல் சூளைகள் மூடல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('மேலும் நேரடியாகவும் மறைமுகமாகவும் சுமாா் 20 ஆயிரம் போ் வாழ்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21526s, gemini/gemini-3.5-flash 21526s, gemini/gemini-3-flash-preview 21526s, groq/openai/gpt-oss-120b 1726s, groq/qwen/qwen3.8-27b 1727s, groq/openai/gpt-oss-20b 1727s) - tried again in the next round
+viral: caption - அந்தியூர் செங்கல் சூளைகள்: மண் அனுமதி மறுப்பால் 150 சூளைகள் மூடல்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21250s, gemini/gemini-3.5-flash 21251s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 73 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளியாக') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21246s, gemini/gemini-3.5-flash 21247s, gemini/gemini-3-flash-preview 21247s, groq/openai/gpt-oss-120b 1447s, groq/qwen/qwen3.8-27b 1447s, groq/openai/gpt-oss-20b 1447s) - tried again in the next round
-viral: caption - ஈரோடு: ரேஷன் அரிசி கடத்தல் வழக்கில் தலைமறைவானவருக்கு ஆஜராக உத்தரவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21240s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21239s, gemini/gemini-3.5-flash 21239s, gemini/gemini-3-flash-preview 21239s, groq/openai/gpt-oss-120b 1440s, groq/qwen/qwen3.8-27b 1440s, groq/allam-2-7b 1769s) - tried again in the next round
-viral: caption - பவானி அருகே ஓடும் லாரியில் தீ விபத்து
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21233s, gemini/gemini-3.5-fla
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and slides say the farmer's place is 'கதிரம்பட்டி' only in the headline; the reel_script says 'கதிரம்பட்டி விவசாயி' which matches the article, so no issue there, but the slides_spec 'loc' field is 'ஈரோடு, நசியனூர் சாலை' which is acceptable.
-  slides_spec slide 1 line 1 reads 'ஈரோடு கதிரம்பட்டி பகுதியைச் சேர்ந்த விவசாயி பணம்' - the sentence is cut off and has no clear meaning (the word 'பணம்' is left dangling).
-  slides_spec slide 3 line 2 reads 'சித்தோடு அண்ணாமலையார் நகரைச் சேர்ந்த தமிழ்' - the name is incomplete (missing 'செல்வன்'), so the sentence is ungrammatical/unclear.
-  slides_spec slide 3 line 3 says 'மற்றொருவரைத் தேடும் பணி நடைபெறுகிறது' (search for another person is ongoing), which is not stated in the article and is an invented detail.
-  The reel_script omits the important fact that the arrested youth is Tamil Selvan, aged 24, from Chithode Annamalaiyar Nagar, and mentions only the place without the name in the same way the article does; the name 'தமிழ் செல்வன்' is not given in the reel_script at all, which omits an important fact (the arrest details).
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and slides say the farmer's place is 'கதிரம்பட்டி' only in the headline; the reel_script says 'கதிரம்பட்டி விவசாயி' which matches the article, so no issue there, but the slides_spec 'loc' field is 'ஈரோடு, நசியனூர் சாலை' which is acceptable.
-  fact-check: slides_spec slide 1 line 1 reads 'ஈரோடு கதிரம்பட்டி பகுதியைச் சேர்ந்த விவசாயி பணம்' - the sentence is cut off and has no clear meaning (the word 'பணம்' is left dangling).
-  fact-check: slides_spec slide 3 line 2 reads 'சித்தோடு அண்ணாமலையார் நகரைச் சேர்ந்த தமிழ்' - the name is incomplete (missing 'செல்வன்'), so the sentence is ungrammatical/unclear.
-  fact-check: slides_spec slide 3 line 3 says 'மற்றொருவரைத் தேடும் பணி நடைபெறுகிறது' (search for another person is ongoing), which is not stated in the article and is an invented detail.
-  fact-check: The reel_script omits the important fact that the arrested youth is Tamil Selvan, aged 24, from Chithode Annamalaiyar Nagar, and mentions only the place without the name in the same way the article does; the name 'தமிழ் செல்வன்' is not given in the reel_script at all, which omits an important fact (the arrest details).
-images made: 2 for 'Erode: Absconding person in ration rice '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0836","first":"RN-987"}
-writing [N]: குப்பை எரிப்பால் இணைப்பு சாலையில் சுகாதார சீர்கேடு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21224s, gemini/gemini-3.5-flash 21225s, gemini/ge
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 77 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21222s, gemini/gemini-3.5-flash 21222s, gemini/gemini-3-flash-preview 21222s, groq/openai/gpt-oss-120b 1422s, groq/qwen/qwen3.8-27b 1422s, groq/openai/gpt-oss-20b 1422s) - tried again in the next round
-viral: caption - நசியனூர் சாலையில் விவசாயியிடம் ரூ.50 ஆயிரம் பறிப்பு: வாலிபர் கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Moving lorry catches fire near Bhavani, '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0836","first":"RN-988"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Youth arrested for snatching Rs.50,000 f'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0836","first":"RN-989"}
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21199s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and slides say the garbage is burned 'அடிக்கடி' by 'மர்ம நபர்கள்' (mystery persons) - the article supports this, but the caption claim that vehicle riders fall 'கீழே விழுகின்றனர்' at night is accurate; however the reel_script and slides_spec say 'சிலர்' (some people) fall, which the article does not quantify - article says 'வாகனங்களில் பயணிப்போர்' generally fall, so 'சிலர்' is an unsupported qualifier.
-  The caption describes the garbage as 'மூட்டை மூட்டையாகக் கட்டப்பட்ட' - the article says it is placed in polythene covers as bundles, which is consistent, but the caption also states the stray dogs 'முகர்ந்து அட்டகாசம் செய்கின்றன' - this is supported. No further issues there.
-  The reel_script omits the stray dog problem and the note that the garbage is in polythene bags, which are minor, but the reel_script also omits the fact that the garbage is piled up on the roadside 'குவிக்கப்படுகிறது' - it does mention roadside piling, so this is covered.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and slides say the garbage is burned 'அடிக்கடி' by 'மர்ம நபர்கள்' (mystery persons) - the article supports this, but the caption claim that vehicle riders fall 'கீழே விழுகின்றனர்' at night is accurate; however the reel_script and slides_spec say 'சிலர்' (some people) fall, which the article does not quantify - article says 'வாகனங்களில் பயணிப்போர்' generally fall, so 'சிலர்' is an unsupported qualifier.
-  fact-check: The caption describes the garbage as 'மூட்டை மூட்டையாகக் கட்டப்பட்ட' - the article says it is placed in polythene covers as bundles, which is consistent, but the caption also states the stray dogs 'முகர்ந்து அட்டகாசம் செய்கின்றன' - this is supported. No further issues there.
-  fact-check: The reel_script omits the stray dog problem and the note that the garbage is in polythene bags, which are minor, but the reel_script also omits the fact that the garbage is piled up on the roadside 'குவிக்கப்படுகிறது' - it does mention roadside piling, so this is covered.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21196s, gemini/gemini-3.5-flash 21196s, gemini/gemini-3-flash-preview 21196s, groq/openai/gpt-oss-120b 1396s, groq/qwen/qwen3.8-27b 1397s, groq/openai/gpt-oss-20b 1397s) - tried again in the next round
-viral: caption - கோபி அருகே கரட்டூரில் குப்பை எரிப்பால் சுகாதாரக் கேடு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2886 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Garbage burning causes health hazard on '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-0836","first":"RN-990"}
+images made: 2 for 'Anthiyur brick kilns: 150 shut as mud-ex'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-1237","first":"RN-994"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/sugarcane-arrives-for-sale-in-gobi-sold-at-rs-150-per-pair
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/permission-to-extract-soil-denied-150-brick-kilns-in-anthiyur-shut-down
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/garbage-burning-leads-to-health-deterioration-on-the-approach-road/4412057
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/young-man-snatches-money-from-farmer-arrested/4412065
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/%E0%AE%AA%E0%AE%B5%E0%AE%BE%E0%AE%A9%E0%AE%BF-%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%87-%E0%AE%93%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D-%E0%AE%B2%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AF%80-%E0%AE%B5%E0%AE%BF%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/order-issued-for-the-appearance-of-an-individual-absconding-in-a-case-involving-the-smuggling-of-ration-rice
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/he-broke-the-lock-of-the-house-and-stole-jewellery-and-money-arrested/4412060
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/வீட்டுக்குள்-புகுந்து-நகை-திருடிய-பழைய-இரும்பு-வியாபாரி-கைது
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/burglary-at-a-home-youth-arrested-under-the-goondas-act
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/jeweller-stolen-arrested/4412044
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/காா்-மோதி-நடைப்பயிற்சி-சென்றவா்-உயிரிழப்பு
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-dies-after-being-hit-by-pulsar-bike/4412070
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/shop-owner-killed-in-accident/4412066
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/half-yearly-holiday-begins-with-bus-rush/4412059
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/electrician-drowns-in-river/4412069
-candidate filter: collected=15
-to write: 15 Erode district candidates (max 12 stories)
-round: top 12 of 15 candidates
-candidates waiting: 15 Erode; time left 79 min
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/government-event-near-modakkurichi-welfare-assistance-worth-rs-5803-crore-distributed-to-beneficiaries
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/cannabis-sale-insures-4-persons/4412068
+manual link added (reserve): https://tamil.abplive.com/news/tamil-nadu/three-arrested-grindr-robbery-salem-edappadi-tnn-282621
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/permission-to-extract-soil-denied-150-brick-kilns-in-anthiyur-shut-down
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/sugarcane-arrives-for-sale-in-gobi-sold-at-rs-150-per-pair
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/case-filed-against-absconding-person-who-failed-to-appear-despite-arrest-warrant-issued
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kundas-for-two-youths-caught-with-ganja/4412046
+candidate filter: collected=7
+to write: 7 Erode district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 15})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 17})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) வீட்டுக்குள் புகுந்து நகை திருடிய பழைய இரும்பு விய: duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 19})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 21})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 23})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 25})
-candidate loop ended: left 2, tried={'N': 13}, done={'N': 12}, time left 72 min
-filed: 12 Erode district stories (target 12), reels only
+candidate loop ended: left 3, tried={'N': 4}, done={'N': 4}, time left 78 min
+filed: 4 Erode district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":15,"updated":0} 
-stories: 12
+All News sheet: {"ok":true,"added":5,"updated":2} 
+stories: 4
