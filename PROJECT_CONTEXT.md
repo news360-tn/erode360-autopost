@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `de6e955` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
+| 2026-12-24 | `3715ab6` | stories shared / Instagram pause |
+| 2026-12-24 | `b9ac638` | stories shared / Instagram pause |
+| 2026-12-24 | `8d9d984` | stories shared / Instagram pause |
+| 2026-12-24 | `8562f84` | stories shared / Instagram pause |
+| 2026-12-24 | `acdc7fc` | powercut: notices written |
+| 2026-12-24 | `d915e1f` | stories shared / Instagram pause |
 | 2026-12-24 | `58a8e52` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
 | 2026-12-24 | `68598d6` | stories shared / Instagram pause |
 | 2026-12-24 | `50b2b6a` | stories shared / Instagram pause |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `52ddbb0` | powercut: notices written |
 | 2026-12-24 | `5e49253` | stories shared / Instagram pause |
 | 2026-12-24 | `1a0fa48` | powercut: notices written |
-| 2026-12-24 | `1bc7687` | autofix: corrected held news |
-| 2026-12-24 | `0302a6d` | facebook RN-992 |
-| 2026-12-24 | `744563a` | posted RN-992 |
-| 2026-12-24 | `0b29b81` | stories shared / Instagram pause |
-| 2026-12-24 | `6cccf45` | stories shared / Instagram pause |
-| 2026-12-24 | `ca9f4bb` | stories shared / Instagram pause |
-| 2026-12-24 | `44e3118` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
