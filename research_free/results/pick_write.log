@@ -1,5 +1,5 @@
 held power cuts that never posted do not count as filed: ['RN-904']
-writing [N]: அரசுப் பணிகளில் இடஒதுக்கீடு ரத்து செய்ததை எதிா்த்து உச்சநீதி
+writing [N]: திறக்காத சொர்க்கவாசலுக்கு திரட்டிய பல லகரம் சுருட்டப்பட்டதை 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -19,107 +19,211 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+writing [N]: தான்தோன்றியம்மன் கோவிலில் மாவிளக்கு பூஜை கோலாகலம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~22506 tokens, model takes 7000 - not sent
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: வீ.சத்திரம் மாரியம்மன் கோவில் விழா கம்பத்துக்கு புனிதநீர் ஊற
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+writing [N]: 108 ஆம்புலன்ஸ் பணிக்கு 26ல் வேலைவாய்ப்பு முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22385 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22385 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, gemini/gemini-3.5-flash 21597s, gemini/ge
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 3 must have 2-3 lines
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 88 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 has 19 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slides_spec.loc 'வெயிலூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  known issue meta_article: caption talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 101 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 77 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2623 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2623 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~7827 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~7827 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the festival began 'நேற்று முன்தினம்' (the day before yesterday), but the draft gives the date as டிசம்பர் 22 without any source for that date; the article itself gives no calendar date for the start.
-  The article says the kambam was planted on the same evening as the festival start ('அன்றைய தினம் இரவு'), so the date 22 December is not confirmed by the article.
-  The article says the Tirtham from Kaveri is taken on 29th at 4:00 PM, but the draft's reel_script and slides say 'காவிரியில் இருந்து தீர்த்தம் எடுத்து வருதல்' without the article's implied continuity; this matches, so no issue there.
-  The article does not state the month of the festival dates (29, 30, 31, Jan 1); the draft assigns டிசம்பர் to 29, 30, 31 and ஜனவரி to 1, which is an inferred month not stated in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the festival began 'நேற்று முன்தினம்' (the day before yesterday), but the draft gives the date as டிசம்பர் 22 without any source for that date; the article itself gives no calendar date for the start.
-  fact-check: The article says the kambam was planted on the same evening as the festival start ('அன்றைய தினம் இரவு'), so the date 22 December is not confirmed by the article.
-  fact-check: The article says the Tirtham from Kaveri is taken on 29th at 4:00 PM, but the draft's reel_script and slides say 'காவிரியில் இருந்து தீர்த்தம் எடுத்து வருதல்' without the article's implied continuity; this matches, so no issue there.
-  fact-check: The article does not state the month of the festival dates (29, 30, 31, Jan 1); the draft assigns டிசம்பர் to 29, 30, 31 and ஜனவரி to 1, which is an inferred month not stated in the article.
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the Sorgavasal service was cancelled and the amount was collected from donors, but it does not say the service was cancelled 'due to' kumbabishekam work as a single cause in the reel; the reel's wording is loosely connected, though the article ties the cancellation to kumbabishekam work — acceptable.
+  The reel_script says the collection was 'லட்சக்கணக்கில்' and that the rest was 'சுருட்டப்பட்டதாக' — the article says 'லட்சக்கணக்கில்' and 'சில ஆயிரங்களில்' for the flower decoration, which the draft omits; not a contradiction but the claim that the service was 'நடக்காமலேயே நடந்ததாகக் கணக்கு காட்டி' is consistent with the article.
+  The article attributes the cancellation of all services to the kumbabishekam work, and the draft's slide says 'பணிகள் ஆண்டுக்கணக்கில் பாதியில் முடங்கியுள்ளன' — consistent.
+  The caption states 'அரசும் அறநிலையத் துறையும் ... நடவடிக்கை எடுக்க வேண்டும் என பக்தர்கள் கோரியுள்ளனர்' — consistent with article.
+  The article says the 'ப' vitamins (officials) up to senior officers were implicated (பாய்ந்துள்ளதாம்), a detail missing from the reel_script: that senior administrative officers of the temple management are implicated in the misuse.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the Sorgavasal service was cancelled and the amount was collected from donors, but it does not say the service was cancelled 'due to' kumbabishekam work as a single cause in the reel; the reel's wording is loosely connected, though the article ties the cancellation to kumbabishekam work — acceptable.
+  fact-check: The reel_script says the collection was 'லட்சக்கணக்கில்' and that the rest was 'சுருட்டப்பட்டதாக' — the article says 'லட்சக்கணக்கில்' and 'சில ஆயிரங்களில்' for the flower decoration, which the draft omits; not a contradiction but the claim that the service was 'நடக்காமலேயே நடந்ததாகக் கணக்கு காட்டி' is consistent with the article.
+  fact-check: The article attributes the cancellation of all services to the kumbabishekam work, and the draft's slide says 'பணிகள் ஆண்டுக்கணக்கில் பாதியில் முடங்கியுள்ளன' — consistent.
+  fact-check: The caption states 'அரசும் அறநிலையத் துறையும் ... நடவடிக்கை எடுக்க வேண்டும் என பக்தர்கள் கோரியுள்ளனர்' — consistent with article.
+  fact-check: The article says the 'ப' vitamins (officials) up to senior officers were implicated (பாய்ந்துள்ளதாம்), a detail missing from the reel_script: that senior administrative officers of the temple management are implicated in the misuse.
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-hl2 shortened at a natural break: 'கம்பத்துக்கு புனிதநீர் வழிபாடு' -> 'கம்பத்துக்கு வழிபாடு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21572s, gemini/gemini-3.5-flash 21572s, gemini/gemini-3-flash-preview 21572s, groq/openai/gpt-oss-120b 1772s, groq/qwen/qwen3.8-27b 1773s, groq/openai/gpt-oss-20b 1773s) - tried again in the next round
-viral: caption - வீரப்பன்சத்திரம் மாரியம்மன் கோவில் திருவிழா: கம்பத்துக்கு புனிதநீர் ஊற்றி வழிபாட
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21574s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the mavilakku puja took place on December 23 (டிசம்பர் 23ஆம் தேதி), but the article says it happened 'நேற்று' (yesterday) relative to the article date of 24 December, so 23 is consistent; however the article does not state an explicit date for the puja, so the specific date 'டிசம்பர் 23ஆம் தேதி' is an inferred detail not stated in the article.
+  The article says the kundam festival is held 'இன்று (டிச.,24ல்)' and the 9th start and 21st sandal-paste events are stated, but the draft's slides and caption say the puja took place on 'டிசம்பர் 23' only in the reel_script, while the slides_spec and caption mention no puja date, creating an inconsistency between the reel_script and the rest of the draft.
+  The caption's 'Modachur Gobichettipalayam' location line and the caption's statement that 'Erode temple festival' are fine, but the caption's '🛕 ... டிசம்பர் 24 குண்டம் திருவிழா' headline is supported; no further issues found beyond the inferred puja date.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the mavilakku puja took place on December 23 (டிசம்பர் 23ஆம் தேதி), but the article says it happened 'நேற்று' (yesterday) relative to the article date of 24 December, so 23 is consistent; however the article does not state an explicit date for the puja, so the specific date 'டிசம்பர் 23ஆம் தேதி' is an inferred detail not stated in the article.
+  fact-check: The article says the kundam festival is held 'இன்று (டிச.,24ல்)' and the 9th start and 21st sandal-paste events are stated, but the draft's slides and caption say the puja took place on 'டிசம்பர் 23' only in the reel_script, while the slides_spec and caption mention no puja date, creating an inconsistency between the reel_script and the rest of the draft.
+  fact-check: The caption's 'Modachur Gobichettipalayam' location line and the caption's statement that 'Erode temple festival' are fine, but the caption's '🛕 ... டிசம்பர் 24 குண்டம் திருவிழா' headline is supported; no further issues found beyond the inferred puja date.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3213 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3213 tokens, model takes 4096 - not sent
+viral: caption - கோபி அருகே மொடச்சூர் தான்தோன்றியம்மன் கோவிலில் மாவிளக்கு பூஜை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/allam-2-7b (1s)
+image brief failed, using the writer's image prompt: 'list' object has no attribute 'get'
+writing [N]: வறட்சி நிவாரணம் எப்போது கிடைக்கும்?; அமைச்சர் செங்கோட்டையன் 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22358 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22358 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4042 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4042 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 93 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('ஆனால், சட்ட விதிகளின்படி 15 நாட்களுக்கு முன்பே நோட்டீஸ் கொடு')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21565s, gemini/gemini-3.5-flash 21565s, gemini/gemini-3-flash-preview 21565s, groq/openai/gpt-oss-120b 1766s, groq/qwen/qwen3.8-27b 1767s, groq/openai/gpt-oss-20b 1767s) - tried again in the next round
+viral: caption - வெயிலூர் கோயில்: சொர்க்கவாசல் சேவைக்கு திரட்டிய பல லட்சம் ரூபாய் முறைகேடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4221 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the camp is on 26 (பின் வரும் 26 அன்று), with no month stated; the draft adds 'டிசம்பர்' (December) to the headline, reel_script, slides_spec and caption, which is not in the article.
+  The caption's last Tamil paragraph says the camp is held at the 108 ambulance office compound, but the reel_script and slides_spec say it is held at the Erode government hospital compound; the article places the office in the hospital compound, so the reel's wording is accurate, but the reel omits that the camp itself is at the 108 office.
+  The slides state 'ஓட்டுனர் பணிக்கு ... பேட்ஜ் வாகன உரிமம், 3 ஆண்டு அனுபவம் தேவை', which merges the light vehicle licence and the 3-year experience requirement with the badge licence requirement; the article says the 3-year experience applies to those holding a light-vehicle licence, and the 1-year badge-licence requirement is absent from the slide and reel.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the camp is on 26 (பின் வரும் 26 அன்று), with no month stated; the draft adds 'டிசம்பர்' (December) to the headline, reel_script, slides_spec and caption, which is not in the article.
+  fact-check: The caption's last Tamil paragraph says the camp is held at the 108 ambulance office compound, but the reel_script and slides_spec say it is held at the Erode government hospital compound; the article places the office in the hospital compound, so the reel's wording is accurate, but the reel omits that the camp itself is at the 108 office.
+  fact-check: The slides state 'ஓட்டுனர் பணிக்கு ... பேட்ஜ் வாகன உரிமம், 3 ஆண்டு அனுபவம் தேவை', which merges the light vehicle licence and the 3-year experience requirement with the badge licence requirement; the article says the 3-year experience applies to those holding a light-vehicle licence, and the 1-year badge-licence requirement is absent from the slide and reel.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21563s, gemini/gemini-3.5-flash 21563s, gemini/gemini-3-flash-preview 21563s, groq/openai/gpt-oss-120b 1764s, groq/qwen/qwen3.8-27b 1765s, groq/openai/gpt-oss-20b 1765s) - tried again in the next round
+viral: caption - ஈரோடு: 108 ஆம்புலன்ஸ் பணிக்கு டிசம்பர் 26ல் வேலைவாய்ப்பு முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4818 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4818 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21554s, gemini/gemini-3.5-fla
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script says the statement was made on 'டிசம்பர் 24ஆம் தேதி புதன்கிழமை', but the article gives only 'புதன்கிழமை' with no date; the date 24 December is an invented detail.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script says the statement was made on 'டிசம்பர் 24ஆம் தேதி புதன்கிழமை', but the article gives only 'புதன்கிழமை' with no date; the date 24 December is an invented detail.
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3700 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3700 tokens, model takes 4096 - not sent
-viral: caption - ஈரோடு: இடஒதுக்கீடு ரத்து தீர்ப்பை எதிர்த்து உச்சநீதிமன்றத்தில் சிறப்பு அனுமதி மன
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21553s, gemini/gemini-3.5-flash 21553s, gemini/gemini-3-flash-preview 21554s, groq/openai/gpt-oss-120b 1754s, groq/qwen/qwen3.8-27b 1755s, groq/openai/gpt-oss-20b 1755s) - tried again in the next round
+viral: caption - மொடக்குறிச்சியில் வறட்சி நிவாரணம்: அமைச்சர் செங்கோட்டையன் பதில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3329 tokens, model takes 4096 - not sent
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 ok anthropic/claude-haiku-5-5
-image match: True The image depicts a Dravidian temple setting during a festival where devotees in traditional attire gather around a flow
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Veerappanchatram Mariamman temple festiv'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-2036","first":"RN-1004"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Temple donation funds for cancelled Sorg'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0038","first":"RN-1006"}
 posting job started at once
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for 'Tamil Nadu govt to file special leave pe'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261224-2036","first":"RN-1005"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Erode: 108 ambulance job camp on 26 Dece'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0039","first":"RN-1007"}
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Modakurichi: Minister Sengottaiyan says '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0039","first":"RN-1008"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinakaran.com/news/sengottaiyan-relief
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/mavilakku-puja-at-thanthondiamman-temple/4412053
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/job-camp-for-108-ambulance-on-26th/4412054
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/23/special-leave-petition-filed-in-the-supreme-court-challenging-the-cancellation-of-reservation-in-government-jobs-minister-rajmohan
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/-mariamman-temple-ceremony-worship-by-pouring-holy-water-on-the-pillar/4412074
-candidate filter: collected=5
-to write: 5 Erode district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Erode; time left 79 min
+manual link added: https://www.dinakaran.com/news/svargavasal_lagaram_wikiyananda
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/job-camp-for-108-ambulance-on-26th/4412054
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/mavilakku-puja-at-thanthondiamman-temple/4412053
+candidate filter: collected=4
+to write: 4 Erode district candidates (max 3 stories)
+round: top 3 of 4 candidates
+candidates waiting: 4 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinakaran.com/news/svargavasal_lagaram_wikiyanan
+NOT filed (N) தான்தோன்றியம்மன் கோவிலில் மாவிளக்கு பூஜை கோலாகலம்: stale: announcement of a coming event, but its day (24 Dec) has passed
+try (N) manual=True: https://www.dinakaran.com/news/sengottaiyan-relief
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Erode district stories (target 2), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+carousel news (low-interest): wide picture for 'Modakurichi: Minister Sengottaiyan says '
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 77 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":2} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":3} 
+stories: 3
