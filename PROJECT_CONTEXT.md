@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `385d7ee` | Reels: header in separate boxes instead of the red band, ticker just above the profile name (power cuts get it too), cards and headline start on the header line, cleaner power-cut notice, long page names fit before the logo |
-| 2026-12-23 | `2ef02c7` | stories shared / Instagram pause |
-| 2026-12-23 | `1747f8d` | stories shared / Instagram pause |
-| 2026-12-23 | `3054c50` | autofix: corrected held news |
-| 2026-12-23 | `b02bd5f` | stories shared / Instagram pause |
-| 2026-12-23 | `ba568cc` | stories shared / Instagram pause |
-| 2026-12-23 | `71d0487` | stories shared / Instagram pause |
-| 2026-12-23 | `ddf6d5b` | stories shared / Instagram pause |
-| 2026-12-23 | `7edcfec` | stories shared / Instagram pause |
-| 2026-12-23 | `d3defcb` | stories shared / Instagram pause |
-| 2026-12-23 | `2a8ff44` | stories shared / Instagram pause |
-| 2026-12-23 | `4e28bc7` | stories shared / Instagram pause |
-| 2026-12-23 | `14bf2f2` | powercut: notices written |
-| 2026-12-23 | `d19141b` | stories shared / Instagram pause |
-| 2026-12-23 | `80b2f3d` | autofix: corrected held news |
-| 2026-12-23 | `bf094ba` | facebook RN-968 |
-| 2026-12-23 | `e72ff7a` | posted RN-968 |
-| 2026-12-23 | `a368a4f` | stories shared / Instagram pause |
-| 2026-12-23 | `33f7b84` | stories shared / Instagram pause |
-| 2026-12-23 | `84f583e` | facebook RN-974 |
-| 2026-12-23 | `d867d64` | posted RN-974 |
-| 2026-12-23 | `c5a61a3` | stories shared / Instagram pause |
-| 2026-12-23 | `f8b941f` | powercut: notices written |
-| 2026-12-23 | `7f7b200` | stories shared / Instagram pause |
-| 2026-12-23 | `ed202eb` | stories shared / Instagram pause |
-| 2026-12-23 | `e2ab2fb` | stories shared / Instagram pause |
-| 2026-12-23 | `c7b0321` | autofix: corrected held news |
-| 2026-12-23 | `00bf699` | stories shared / Instagram pause |
-| 2026-12-23 | `3b2d05b` | stories shared / Instagram pause |
-| 2026-12-23 | `940ba3c` | stories shared / Instagram pause |
+| 2026-12-24 | `466301d` | Tests follow the 22 Dec rules (45 s power cuts, own AI pictures, one notice one reel) and no longer depend on the date |
+| 2026-12-24 | `f59216d` | pick: picked news saved |
+| 2026-12-24 | `422b9fa` | pick: list sent |
+| 2026-12-24 | `ddd901e` | stories shared / Instagram pause |
+| 2026-12-24 | `c9b0263` | stories shared / Instagram pause |
+| 2026-12-24 | `d3d398b` | powercut: notices written |
+| 2026-12-24 | `3885e7f` | stories shared / Instagram pause |
+| 2026-12-24 | `5c384a9` | stories shared / Instagram pause |
+| 2026-12-24 | `7064f7c` | stories shared / Instagram pause |
+| 2026-12-24 | `0413ea7` | stories shared / Instagram pause |
+| 2026-12-24 | `325cad7` | stories shared / Instagram pause |
+| 2026-12-24 | `c469461` | autofix: corrected held news |
+| 2026-12-24 | `5d42c80` | stories shared / Instagram pause |
+| 2026-12-24 | `572410e` | powercut: notices written |
+| 2026-12-24 | `1b0741e` | stories shared / Instagram pause |
+| 2026-12-24 | `8ae7539` | stories shared / Instagram pause |
+| 2026-12-24 | `849d9ff` | stories shared / Instagram pause |
+| 2026-12-24 | `d129b47` | stories shared / Instagram pause |
+| 2026-12-24 | `ca0420f` | stories shared / Instagram pause |
+| 2026-12-24 | `e86545f` | stories shared / Instagram pause |
+| 2026-12-24 | `40ea5dd` | powercut: notices written |
+| 2026-12-24 | `bb0bd82` | facebook RN-976 |
+| 2026-12-24 | `2eb4cd4` | posted RN-976 |
+| 2026-12-24 | `0028048` | stories shared / Instagram pause |
+| 2026-12-24 | `4b9454e` | autofix: corrected held news |
+| 2026-12-24 | `f6a0e47` | stories shared / Instagram pause |
+| 2026-12-24 | `99eab82` | stories shared / Instagram pause |
+| 2026-12-24 | `7369b5b` | stories shared / Instagram pause |
+| 2026-12-24 | `25d6d8d` | stories shared / Instagram pause |
+| 2026-12-24 | `b761d43` | powercut: notices written |
 <!-- recent-changes:end -->
