@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `9242f36` | News writing: 32 written a day (was 25), so refused drafts no longer empty the evening; posts stay at 24-25 |
-| 2026-12-24 | `e8c3c6f` | stories shared / Instagram pause |
-| 2026-12-24 | `28caec6` | powercut: notices written |
-| 2026-12-24 | `b50a6a9` | stories shared / Instagram pause |
-| 2026-12-24 | `e7f5445` | stories shared / Instagram pause |
-| 2026-12-24 | `656b0ae` | stories shared / Instagram pause |
-| 2026-12-24 | `1f804b2` | stories shared / Instagram pause |
-| 2026-12-24 | `89bcba7` | autofix: corrected held news |
-| 2026-12-24 | `34e0a85` | stories shared / Instagram pause |
-| 2026-12-24 | `0f5aff7` | stories shared / Instagram pause |
-| 2026-12-24 | `c7092ab` | stories shared / Instagram pause |
-| 2026-12-24 | `61d1bd1` | powercut: notices written |
-| 2026-12-24 | `39c9d93` | stories shared / Instagram pause |
-| 2026-12-24 | `d16d85a` | stories shared / Instagram pause |
-| 2026-12-24 | `cc3b371` | stories shared / Instagram pause |
-| 2026-12-24 | `01ab4a6` | stories shared / Instagram pause |
-| 2026-12-24 | `20b01f5` | stories shared / Instagram pause |
-| 2026-12-24 | `066bd90` | powercut: notices written |
-| 2026-12-24 | `ac5025e` | stories shared / Instagram pause |
-| 2026-12-24 | `613d36d` | autofix: corrected held news |
-| 2026-12-24 | `7f7502d` | facebook RN-998 |
-| 2026-12-24 | `1498319` | posted RN-998 |
-| 2026-12-24 | `3877a1b` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
-| 2026-12-24 | `c29785e` | stories shared / Instagram pause |
-| 2026-12-24 | `de6e955` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
-| 2026-12-24 | `3715ab6` | stories shared / Instagram pause |
-| 2026-12-24 | `b9ac638` | stories shared / Instagram pause |
-| 2026-12-24 | `8d9d984` | stories shared / Instagram pause |
-| 2026-12-24 | `8562f84` | stories shared / Instagram pause |
-| 2026-12-24 | `acdc7fc` | powercut: notices written |
+| 2026-12-24 | `0798bfa` | stories shared / Instagram pause |
+| 2026-12-24 | `f2024d1` | Reel header: the place and the AI label back inside the red band |
+| 2026-12-24 | `5bc18f0` | stories shared / Instagram pause |
+| 2026-12-24 | `178a13c` | stories shared / Instagram pause |
+| 2026-12-24 | `d4b1cd8` | powercut: notices written |
+| 2026-12-24 | `a394eea` | autofix: corrected held news |
+| 2026-12-24 | `25a7480` | stories shared / Instagram pause |
+| 2026-12-24 | `b205fcc` | stories shared / Instagram pause |
+| 2026-12-24 | `ea989b6` | stories shared / Instagram pause |
+| 2026-12-24 | `c95c126` | stories shared / Instagram pause |
+| 2026-12-24 | `221b52a` | stories shared / Instagram pause |
+| 2026-12-24 | `19529af` | stories shared / Instagram pause |
+| 2026-12-24 | `2c57b26` | powercut: daily report |
+| 2026-12-24 | `d8a8e9b` | powercut: notices written |
+| 2026-12-24 | `5283690` | stories shared / Instagram pause |
+| 2026-12-24 | `10fcf23` | stories shared / Instagram pause |
+| 2026-12-24 | `c16ae28` | autofix: corrected held news |
+| 2026-12-24 | `34ce434` | stories shared / Instagram pause |
+| 2026-12-24 | `2f7b5a4` | pick: written and posted |
+| 2026-12-24 | `7dea915` | stories shared / Instagram pause |
+| 2026-12-24 | `339d7ff` | pick: picked news saved |
+| 2026-12-24 | `21a5681` | pick: picked news saved |
+| 2026-12-24 | `e653d80` | pick: list sent |
+| 2026-12-24 | `5fa4f9d` | stories shared / Instagram pause |
+| 2026-12-24 | `3451fcd` | stories shared / Instagram pause |
+| 2026-12-24 | `a92ea7e` | stories shared / Instagram pause |
+| 2026-12-24 | `09640a8` | powercut: notices written |
+| 2026-12-24 | `5823c19` | stories shared / Instagram pause |
+| 2026-12-24 | `87b80b0` | stories shared / Instagram pause |
+| 2026-12-24 | `82bedad` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
