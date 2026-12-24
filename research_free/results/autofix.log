@@ -1,1 +1,56 @@
-22:48:11 0 held news to fix: []
+01:48:58 1 held news to fix: ['RN-1009']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22938 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22938 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft's reel_script says the scheme operates in 13 of the 15 panchayats as an invented/altered claim: the article says the first phase covers 13 of 15 panchayats, which the draft states but slides_spec line 'முதல்கட்டமாக 15 ஊராட்சிகளில் 13 ஊராட்சிகளில் தேர்வு' garbles into a confusing/ungrammatical sentence (selection from 15 panchayats in 13 panchayats) and mixes two facts into one line
+  The reel_script states 'ஒவ்வொரு பயனாளிக்கும் ரூ.5 லட்சம் நிதி வழங்கப்படுகிறது' while the article only says Rs 5 lakh funding is to be provided per beneficiary for building houses; the caption and slides say the order for the funding was issued, so the reel's claim that the funds are being paid is not stated in the article
+  The reel_script says 'வீடு இல்லாதோருக்கு இது பெரிய உதவியாக அமையும்' which is an invented claim not present in the article
+  The reel_script omits the key fact that the programme's first phase covers 13 of 15 panchayats only from the article's framing of 'முதல்கட்டமாக', and it names the inauguration as the MLA's action but the slides say the function 'தொடக்கவிழா' took place 'வியாழக்கிழமை' without confirming the date, which is acceptable; however the slides_spec 'லoc' field and hl text are fine
+  The slides_spec line 'வியாழக்கிழமை நடைபெற்றது' is listed under 'எங்கே, எப்போது?' with the venue line, which is acceptable, but the reel_script's 'பல நிர்வாகிகள் கலந்துகொண்டனர்' omits the article's named participants and the 'முன்னாள் ஊராட்சி ஒன்றியக் குழுத் துணைத் தலைவர்' context; this is a minor omission of important people's roles
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft's reel_script says the scheme operates in 13 of the 15 panchayats as an invented/altered claim: the article says the first phase covers 13 of 15 panchayats, which the draft states but slides_spec line 'முதல்கட்டமாக 15 ஊராட்சிகளில் 13 ஊராட்சிகளில் தேர்வு' garbles into a confusing/ungrammatical sentence (selection from 15 panchayats in 13 panchayats) and mixes two facts into one line
+  fact-check: The reel_script states 'ஒவ்வொரு பயனாளிக்கும் ரூ.5 லட்சம் நிதி வழங்கப்படுகிறது' while the article only says Rs 5 lakh funding is to be provided per beneficiary for building houses; the caption and slides say the order for the funding was issued, so the reel's claim that the funds are being paid is not stated in the article
+  fact-check: The reel_script says 'வீடு இல்லாதோருக்கு இது பெரிய உதவியாக அமையும்' which is an invented claim not present in the article
+  fact-check: The reel_script omits the key fact that the programme's first phase covers 13 of 15 panchayats only from the article's framing of 'முதல்கட்டமாக', and it names the inauguration as the MLA's action but the slides say the function 'தொடக்கவிழா' took place 'வியாழக்கிழமை' without confirming the date, which is acceptable; however the slides_spec 'லoc' field and hl text are fine
+  fact-check: The slides_spec line 'வியாழக்கிழமை நடைபெற்றது' is listed under 'எங்கே, எப்போது?' with the venue line, which is acceptable, but the reel_script's 'பல நிர்வாகிகள் கலந்துகொண்டனர்' omits the article's named participants and the 'முன்னாள் ஊராட்சி ஒன்றியக் குழுத் துணைத் தலைவர்' context; this is a minor omission of important people's roles
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - பவானிசாகரில் வெற்றி வீடு கட்டும் திட்டம் தொடக்கம்
+01:49:34 RN-1009 NOT fixed (try 1 of 2 ): still held: held: voice script too short (58 words, needs 60+ for 40-45 s) - rewritten with every key fact
