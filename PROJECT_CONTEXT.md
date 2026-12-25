@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `9ffcf36` | Voice: amounts of 1,000 crore and more no longer stop the reel; the backup voice gets its missing package |
-| 2026-12-24 | `1abd025` | stories shared / Instagram pause |
-| 2026-12-24 | `6f7436d` | stories shared / Instagram pause |
-| 2026-12-24 | `4ce2f74` | stories shared / Instagram pause |
-| 2026-12-24 | `ebf8754` | stories shared / Instagram pause |
-| 2026-12-24 | `4d2d6ea` | stories shared / Instagram pause |
-| 2026-12-24 | `eb8605a` | stories shared / Instagram pause |
-| 2026-12-24 | `031ae51` | autofix: corrected held news |
-| 2026-12-24 | `0a98b8e` | stories shared / Instagram pause |
-| 2026-12-24 | `638c2fc` | stories shared / Instagram pause |
-| 2026-12-24 | `e6ce042` | stories shared / Instagram pause |
-| 2026-12-24 | `50f9832` | powercut: notices written |
-| 2026-12-24 | `739183b` | stories shared / Instagram pause |
-| 2026-12-24 | `904eedb` | stories shared / Instagram pause |
-| 2026-12-24 | `895c0b2` | stories shared / Instagram pause |
-| 2026-12-24 | `0798bfa` | stories shared / Instagram pause |
-| 2026-12-24 | `f2024d1` | Reel header: the place and the AI label back inside the red band |
-| 2026-12-24 | `5bc18f0` | stories shared / Instagram pause |
-| 2026-12-24 | `178a13c` | stories shared / Instagram pause |
-| 2026-12-24 | `d4b1cd8` | powercut: notices written |
-| 2026-12-24 | `a394eea` | autofix: corrected held news |
-| 2026-12-24 | `25a7480` | stories shared / Instagram pause |
-| 2026-12-24 | `b205fcc` | stories shared / Instagram pause |
-| 2026-12-24 | `ea989b6` | stories shared / Instagram pause |
-| 2026-12-24 | `c95c126` | stories shared / Instagram pause |
-| 2026-12-24 | `221b52a` | stories shared / Instagram pause |
-| 2026-12-24 | `19529af` | stories shared / Instagram pause |
-| 2026-12-24 | `2c57b26` | powercut: daily report |
-| 2026-12-24 | `d8a8e9b` | powercut: notices written |
-| 2026-12-24 | `5283690` | stories shared / Instagram pause |
+| 2026-12-25 | `0d78ced` | stories shared / Instagram pause |
+| 2026-12-25 | `c6ae165` | autofix: corrected held news |
+| 2026-12-25 | `66992e5` | stories shared / Instagram pause |
+| 2026-12-25 | `22096fe` | stories shared / Instagram pause |
+| 2026-12-25 | `eab9847` | stories shared / Instagram pause |
+| 2026-12-25 | `f6cc77d` | powercut: notices written |
+| 2026-12-25 | `32a1c7c` | Power cut: no false alerts, no double filing, namesake villages never lead |
+| 2026-12-25 | `41ec1da` | stories shared / Instagram pause |
+| 2026-12-25 | `ec0e80b` | stories shared / Instagram pause |
+| 2026-12-25 | `cc1d820` | stories shared / Instagram pause |
+| 2026-12-25 | `e12e8fc` | stories shared / Instagram pause |
+| 2026-12-25 | `6b682e7` | stories shared / Instagram pause |
+| 2026-12-25 | `b8726e8` | stories shared / Instagram pause |
+| 2026-12-25 | `a348047` | powercut: notices written |
+| 2026-12-25 | `b982269` | autofix: corrected held news |
+| 2026-12-25 | `499453e` | stories shared / Instagram pause |
+| 2026-12-25 | `eb00608` | stories shared / Instagram pause |
+| 2026-12-25 | `03f7d05` | stories shared / Instagram pause |
+| 2026-12-25 | `27424ff` | stories shared / Instagram pause |
+| 2026-12-25 | `7779f32` | powercut: notices written |
+| 2026-12-25 | `f346356` | stories shared / Instagram pause |
+| 2026-12-25 | `9647686` | stories shared / Instagram pause |
+| 2026-12-25 | `d88aca3` | stories shared / Instagram pause |
+| 2026-12-25 | `0651d96` | stories shared / Instagram pause |
+| 2026-12-25 | `7cc44d5` | stories shared / Instagram pause |
+| 2026-12-25 | `e8622e3` | stories shared / Instagram pause |
+| 2026-12-25 | `c8de8fc` | stories shared / Instagram pause |
+| 2026-12-25 | `6668964` | facebook RN-1030 |
+| 2026-12-25 | `366be3b` | posted RN-1030 |
+| 2026-12-25 | `dbf8954` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
