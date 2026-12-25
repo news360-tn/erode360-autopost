@@ -23,7 +23,8 @@
    "category": "பொது",
    "score": 5.7,
    "power_cut": false,
-   "listed_at": "2026-12-25T08:16:31.710985+05:30"
+   "listed_at": "2026-12-25T08:16:31.710985+05:30",
+   "picked_at": "2026-12-25T16:36:02.554654+05:30"
   },
   "C26e05cf": {
    "id": "C26e05cf",
@@ -59,7 +60,8 @@
    "category": "பொது",
    "score": 2.7,
    "power_cut": false,
-   "listed_at": "2026-12-25T08:16:31.710985+05:30"
+   "listed_at": "2026-12-25T08:16:31.710985+05:30",
+   "picked_at": "2026-12-25T16:36:02.554657+05:30"
   },
   "C35efc1f": {
    "id": "C35efc1f",
@@ -71,7 +73,8 @@
    "category": "பொது",
    "score": 2.7,
    "power_cut": false,
-   "listed_at": "2026-12-25T08:16:31.710985+05:30"
+   "listed_at": "2026-12-25T08:16:31.710985+05:30",
+   "picked_at": "2026-12-25T16:36:02.554649+05:30"
   },
   "C15423ca": {
    "id": "C15423ca",
@@ -83,7 +86,8 @@
    "category": "பொது",
    "score": 2.7,
    "power_cut": false,
-   "listed_at": "2026-12-25T08:16:31.710985+05:30"
+   "listed_at": "2026-12-25T08:16:31.710985+05:30",
+   "picked_at": "2026-12-25T16:36:02.554652+05:30"
   },
   "Ca351af6": {
    "id": "Ca351af6",
@@ -95,7 +99,8 @@
    "category": "மின்தடை",
    "score": 14.5,
    "power_cut": true,
-   "listed_at": "2026-12-25T16:34:03.460062+05:30"
+   "listed_at": "2026-12-25T16:34:03.460062+05:30",
+   "picked_at": "2026-12-25T16:36:02.554645+05:30"
   },
   "Cab7c40b": {
    "id": "Cab7c40b",
@@ -959,8 +964,31 @@
    ],
    "sent": false,
    "deadline": "2026-12-25T17:34:03.460062+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 4 of 8 by insights + 1 power cut",
+    "ids": [
+     "Ca351af6",
+     "C35efc1f",
+     "C15423ca",
+     "Cfb78aeb",
+     "Cbf9aa03"
+    ],
+    "topics": {
+     "Ca351af6": "power_cut",
+     "C35efc1f": "other",
+     "C15423ca": "other",
+     "Cfb78aeb": "other",
+     "Cbf9aa03": "other"
+    },
+    "at": "2026-12-25T16:36:02.554630+05:30"
+   },
+   "written": [
+    "C15423ca",
+    "C35efc1f",
+    "Ca351af6",
+    "Cbf9aa03",
+    "Cfb78aeb"
+   ]
   }
  },
  "retry": {
