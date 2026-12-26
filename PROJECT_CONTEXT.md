@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `6415eb4` | facebook RN-1053 |
+| 2026-12-26 | `771ee87` | posted RN-1053 |
+| 2026-12-26 | `8502a02` | End card: no condolence line on the release or bail of an accused person |
+| 2026-12-26 | `5bd8288` | pick: written and posted |
+| 2026-12-26 | `7869a2b` | pick: picked news saved |
+| 2026-12-26 | `fd7a6b1` | stories shared / Instagram pause |
 | 2026-12-26 | `a771868` | Picture library: the picking job has the key of the private copy too |
 | 2026-12-26 | `1e7a755` | powercut: notices written |
 | 2026-12-26 | `5592ca3` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `42fcf30` | autofix: corrected held news |
 | 2026-12-26 | `0f10bca` | stories shared / Instagram pause |
 | 2026-12-26 | `12fb46d` | stories shared / Instagram pause |
-| 2026-12-26 | `2ed3033` | stories shared / Instagram pause |
-| 2026-12-26 | `9d107b3` | stories shared / Instagram pause |
-| 2026-12-26 | `15fc53d` | First comment on every news, source and link above the hashtags, correction box on the end card, copy and child-name checks |
-| 2026-12-26 | `0e93f23` | stories shared / Instagram pause |
-| 2026-12-26 | `92e0932` | stories shared / Instagram pause |
-| 2026-12-26 | `5dd8e73` | Picture library: opening picture per kind of news, one-day rest, private copy with a read-only key |
 <!-- recent-changes:end -->
