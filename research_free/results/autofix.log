@@ -1,4 +1,4 @@
-21:08:07 1 held news to fix: ['RN-1059']
+21:53:17 1 held news to fix: ['RN-1059']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,6 +11,12 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (46s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஈரோடு ('கோபி: ஈரோடு மாவட்டம், கோபி யூனியன் அலுவலகத்தில், வெற்றி வீடு')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -25,4 +31,9 @@ too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-21:08:12 RN-1059 NOT fixed (try 1 of 2 ): all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+hl2 shortened at a natural break: 'அமைச்சர் செங்கோட்டையன் வழங்கல்' -> 'அமைச்சர் வழங்கல்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21598s, gemini/gemini-3.6-flash 21551s, gemini/gemini-3.5-flash 21551s, groq/openai/gpt-oss-120b 1798s, groq/qwen/qwen3.8-27b 1799s, groq/openai/gpt-oss-20b 1799s) - tried again in the next round
+viral: caption - கோபியில் 307 பேருக்கு நலத்திட்ட உதவிகள்: அமைச்சர் செங்கோட்டையன் வழங்கினார்
+21:54:09 RN-1059 FIXED - posts with the corrected text: கோபியில் 307 பேருக்கு நலத்திட்ட உதவிகள்: அமைச்சர் செங்கோட்டையன் வழங்கினார்
