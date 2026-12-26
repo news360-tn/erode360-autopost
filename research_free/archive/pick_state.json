@@ -37,7 +37,8 @@
    "category": "பொது",
    "score": 2.4,
    "power_cut": false,
-   "listed_at": "2026-12-26T08:08:39.209446+05:30"
+   "listed_at": "2026-12-26T08:08:39.209446+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22932 tokens, model takes 4096 "
   },
   "C4abeccd": {
    "id": "C4abeccd",
@@ -62,7 +63,8 @@
    "score": 5.7,
    "power_cut": false,
    "listed_at": "2026-12-26T20:33:48.725289+05:30",
-   "picked_at": "2026-12-26T22:11:52.909772+05:30"
+   "picked_at": "2026-12-26T22:11:52.909772+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "Ccddd51c": {
    "id": "Ccddd51c",
@@ -75,7 +77,8 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-26T20:33:48.725289+05:30",
-   "picked_at": "2026-12-26T22:11:52.909777+05:30"
+   "picked_at": "2026-12-26T22:11:52.909777+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   }
  },
  "rounds": {
@@ -852,7 +855,11 @@
    "written": [
     "C473d534",
     "Ccddd51c"
-   ]
+   ],
+   "refused": {
+    "Ccddd51c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C473d534": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   }
   }
  },
  "retry": {},
