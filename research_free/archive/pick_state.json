@@ -1,5 +1,5 @@
 {
- "last_end": "2026-12-26T22:10:01.001121+05:30",
+ "last_end": "2026-12-27T00:33:54.929450+05:30",
  "pool": {
   "C9e1cd69": {
    "id": "C9e1cd69",
@@ -38,7 +38,7 @@
    "score": 2.4,
    "power_cut": false,
    "listed_at": "2026-12-26T08:08:39.209446+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22932 tokens, model takes 4096 "
+   "writer_retries": 1
   },
   "C4abeccd": {
    "id": "C4abeccd",
@@ -63,8 +63,7 @@
    "score": 5.7,
    "power_cut": false,
    "listed_at": "2026-12-26T20:33:48.725289+05:30",
-   "picked_at": "2026-12-26T22:11:52.909772+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   "writer_retries": 1
   },
   "Ccddd51c": {
    "id": "Ccddd51c",
@@ -77,64 +76,23 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-26T20:33:48.725289+05:30",
-   "picked_at": "2026-12-26T22:11:52.909777+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   "writer_retries": 1
+  },
+  "Cc9d3db7": {
+   "id": "Cc9d3db7",
+   "url": "https://www.dinamalar.com/news/business-general-news/free-school-uniforms-require-6163-tonnes-of-fibre/4414381",
+   "title": "இலவச பள்ளி சீருடைக்கு 6,163 டன் நூல் தேவை",
+   "summary": "ஈரோடு: வரும், 2027 – 28ம் கல்வி ஆண்டின் பள்ளி இலவச சீருடை திட்டத்துக்கு, தேவையான 6,163 டன் நுால் கொள்முதலுக்கு கைத்தறி துறை தயாராகி வருவதாக தெரிவிக்கப்பட்டுள்ளது.",
+   "source": "தினமலர்",
+   "published": "2026-12-26T22:04:03+05:30",
+   "category": "கல்வி",
+   "score": 6.4,
+   "power_cut": false,
+   "late_listed": true,
+   "listed_at": "2026-12-27T00:33:54.929450+05:30"
   }
  },
  "rounds": {
-  "2026-12-24_16": {
-   "window": [
-    "2026-12-24T12:33:47.523741+05:30",
-    "2026-12-24T16:33:48.991233+05:30"
-   ],
-   "ids": [
-    "C71bd973",
-    "Cadc8fb0",
-    "C5339e76",
-    "C2c1966e",
-    "C834135b",
-    "Cef3cb53",
-    "C4be34f3",
-    "Cedf158a",
-    "C417f813",
-    "Cecc235d",
-    "Cd90ed2c",
-    "Cf489e4e",
-    "C882d3ad",
-    "C2658c86"
-   ],
-   "sent": false,
-   "deadline": "2026-12-24T17:33:48.991233+05:30",
-   "decided": {
-    "how": "automatic: top 4 of 13 by insights + 1 of a must topic",
-    "ids": [
-     "Cd90ed2c",
-     "C834135b",
-     "Cadc8fb0",
-     "C4be34f3",
-     "C71bd973"
-    ],
-    "topics": {
-     "Cd90ed2c": "other",
-     "C834135b": "other",
-     "Cadc8fb0": "other",
-     "C4be34f3": "other",
-     "C71bd973": "accident"
-    },
-    "at": "2026-12-24T16:36:35.158278+05:30"
-   },
-   "written": [
-    "C4be34f3",
-    "C71bd973",
-    "C834135b",
-    "Cadc8fb0",
-    "Cd90ed2c"
-   ],
-   "refused": {
-    "C834135b": "not filed: not Erode district news (the story's first lines name another place and no Erode place)",
-    "Cd90ed2c": "not filed: not Erode district news (the story's first lines name another place and no Erode place)"
-   }
-  },
   "2026-12-24_19": {
    "window": [
     "2026-12-24T16:33:48.991233+05:30",
@@ -860,69 +818,43 @@
     "Ccddd51c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
     "C473d534": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
    }
+  },
+  "2026-12-27_00": {
+   "window": [
+    "2026-12-26T22:10:01.001121+05:30",
+    "2026-12-27T00:33:54.929450+05:30"
+   ],
+   "ids": [
+    "Cc9d3db7",
+    "C9e1cd69",
+    "C473d534",
+    "C4abeccd",
+    "Ccddd51c",
+    "Ca8787a3"
+   ],
+   "sent": false,
+   "deadline": "2026-12-27T01:33:54.929450+05:30",
+   "decided": null,
+   "written": []
   }
  },
- "retry": {},
+ "retry": {
+  "https://www.dinamalar.com/news/tamil-nadu-district-news-madurai/contempt-against-a-high-court-judge-one-arrested/4414429": {
+   "it": {
+    "key": "CBMivAFBVV95cUxPMW9WM3hjdXFRUHlVNGwzcGpfQzgyZlZWbnMtLWN2NDJqUjd1TmxPZ1QwRF8xaE51clQ5R3JoS19nNGlSbWVCY2pQSTJoV1pfOGdvVzFEUG9vTHBHSmxaV2VPenJJbC1CbC1sVGpXMGRQTmVkanVJajljYmNSTUlOLURvWFFoSm5mTVRxa1JUaDFueF93T3lCTkdWMHNTODlBNnhFZ0tKR2d5THNyWWVoa0JSajFiTDNpdFdDUA",
+    "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-madurai/contempt-against-a-high-court-judge-one-arrested/4414429",
+    "title": "ஐகோர்ட் நீதிபதிக்கு எதிராக அவதுாறு: ஒருவர் கைது",
+    "site": "https://www.dinamalar.com",
+    "source": "Dinamalar",
+    "published": "2026-12-26T22:56:00+05:30",
+    "via": "google",
+    "query": "ஈரோடு site:dinamalar.com",
+    "snippet": " ஐகோர்ட் நீதிபதிக்கு எதிராக அவதுாறு: ஒருவர் கைது    Dinamalar "
+   },
+   "first": "2026-12-27T00:33:54.929450+05:30"
+  }
+ },
  "seen": {
-  "G13abc320e1": "2026-12-24T12:33 D",
-  "G6f5afbabb8": "2026-12-24T12:33 D",
-  "G211f49bdcd": "2026-12-24T12:33 D",
-  "G19cb726cb8": "2026-12-24T12:33 D",
-  "Ga19bcbcac3": "2026-12-24T12:33 D",
-  "Gdcce933abc": "2026-12-24T12:33 D",
-  "G22d2ae6df9": "2026-12-24T12:33 D",
-  "G7bd60481ed": "2026-12-24T12:33 D",
-  "G7406480799": "2026-12-24T12:33 D",
-  "Ga7fe8de13b": "2026-12-24T12:33 D",
-  "G87ff842f19": "2026-12-24T12:33 D",
-  "G7ef63d9659": "2026-12-24T12:33 D",
-  "G9ef6463690": "2026-12-24T12:33 D",
-  "Gb6a3af7455": "2026-12-24T12:33 D",
-  "G48cdf775f8": "2026-12-24T12:33 D",
-  "G03c481b0b3": "2026-12-24T12:33 D",
-  "Ge02f10d4f5": "2026-12-24T12:33 D",
-  "G1a9253c787": "2026-12-24T12:33 D",
-  "Gf19b9774ca": "2026-12-24T12:33 D",
-  "G934455d24b": "2026-12-24T12:33 D",
-  "G62a3f33da6": "2026-12-24T12:33 D",
-  "G4e0f7e5d0c": "2026-12-24T12:33 D",
-  "Gd720cac004": "2026-12-24T12:33 D",
-  "Ge47f780204": "2026-12-24T12:33 D",
-  "G46e365292e": "2026-12-24T12:33 D",
-  "G5d2bb50d5e": "2026-12-24T12:33 D",
-  "Gc0935bf5e2": "2026-12-24T12:33 D",
-  "G676ddf748c": "2026-12-24T12:33 D",
-  "G53ac34d895": "2026-12-24T12:33 D",
-  "G67e3a81949": "2026-12-24T12:33 D",
-  "G381280c0f7": "2026-12-24T12:33 D",
-  "G8a31ddcea7": "2026-12-24T12:33 D",
-  "Gc0166b6c49": "2026-12-24T12:33 D",
-  "G8267aefc63": "2026-12-24T12:33 D",
-  "G00224da0ee": "2026-12-24T12:33 D",
-  "G508cec5378": "2026-12-24T12:33 D",
-  "G68573d52bf": "2026-12-24T12:33 D",
-  "C7fbe513": "2026-12-24T12:33 published before this window",
-  "C08cdaf8": "2026-12-24T12:33 politics (dropped)",
-  "Cc0fb856": "2026-12-24T12:33 same event already posted",
-  "Cc9e18df": "2026-12-24T12:33 not Erode district",
-  "C53a0bca": "2026-12-24T12:33 not Erode district",
-  "Cefc715c": "2026-12-24T12:33 not Erode district",
-  "C29d1c79": "2026-12-24T12:33 not Erode district",
-  "Cdb8b88b": "2026-12-24T12:33 not Erode district",
-  "C1acbc7e": "2026-12-24T12:33 not Erode district",
-  "Ca73337d": "2026-12-24T12:33 politics (dropped)",
-  "C9379a45": "2026-12-24T12:33 not Erode district",
-  "C631a754": "2026-12-24T12:33 politics (dropped)",
-  "C2e722ae": "2026-12-24T12:33 not Erode district",
-  "Cc6d9c11": "2026-12-24T12:33 politics (dropped)",
-  "C2f92916": "2026-12-24T12:33 not Erode district",
-  "C0f2c0b3": "2026-12-24T12:33 not Erode district",
-  "Cd9c7e7f": "2026-12-24T12:33 not Erode district",
-  "C1bde970": "2026-12-24T12:33 not Erode district",
-  "Ccedc6b7": "2026-12-24T12:33 not Erode district",
-  "C8bf113e": "2026-12-24T12:33 not Erode district",
-  "Caa02b26": "2026-12-24T12:33 not Erode district",
-  "C5b0c76f": "2026-12-24T12:33 not Tamil",
   "G2e801e25b3": "2026-12-24T16:33 D",
   "G5771b9a70a": "2026-12-24T16:33 D",
   "G4547cab714": "2026-12-24T16:33 D",
@@ -1944,6 +1876,63 @@
   "C3d9b939": "2026-12-26T22:10 politics (dropped)",
   "Cacbdf57": "2026-12-26T22:10 not Erode district",
   "C9493e33": "2026-12-26T22:10 not Erode district",
-  "Cdd0a47e": "2026-12-26T22:10 not Erode district"
+  "Cdd0a47e": "2026-12-26T22:10 not Erode district",
+  "Gedcaddbaf5": "2026-12-27T00:33 D",
+  "G8cb0e75c3d": "2026-12-27T00:33 D",
+  "G783559f88c": "2026-12-27T00:33 D",
+  "Gbc07009b93": "2026-12-27T00:33 D",
+  "G285df46575": "2026-12-27T00:33 D",
+  "G5895b5c87b": "2026-12-27T00:33 D",
+  "Gf04cecbb6a": "2026-12-27T00:33 D",
+  "G909a579278": "2026-12-27T00:33 D",
+  "G5068e5ba3c": "2026-12-27T00:33 D",
+  "G097c7e66dd": "2026-12-27T00:33 D",
+  "Gac7d66c0fd": "2026-12-27T00:33 D",
+  "Gcad9a4f7c0": "2026-12-27T00:33 D",
+  "Gb9979c0062": "2026-12-27T00:33 D",
+  "G6f5adef4a3": "2026-12-27T00:33 D",
+  "Gbdfd312b8c": "2026-12-27T00:33 D",
+  "Gf0e6bb392c": "2026-12-27T00:33 D",
+  "G0c47480de0": "2026-12-27T00:33 D",
+  "G4f6e6c0a98": "2026-12-27T00:33 D",
+  "G47097b69d7": "2026-12-27T00:33 D",
+  "Gae19c748b8": "2026-12-27T00:33 D",
+  "G754b9de0e8": "2026-12-27T00:33 D",
+  "G10f8b6a18c": "2026-12-27T00:33 D",
+  "G3e53c5a12c": "2026-12-27T00:33 D",
+  "G9fa1c7ea5d": "2026-12-27T00:33 D",
+  "G75ef38a336": "2026-12-27T00:33 D",
+  "G98a13b09a6": "2026-12-27T00:33 D",
+  "G711cc0baf7": "2026-12-27T00:33 D",
+  "G191a4ba551": "2026-12-27T00:33 D",
+  "Gd6c517618e": "2026-12-27T00:33 D",
+  "G65430b77f1": "2026-12-27T00:33 D",
+  "Gbf790de891": "2026-12-27T00:33 D",
+  "G95dc60500e": "2026-12-27T00:33 D",
+  "Gbd141b0137": "2026-12-27T00:33 D",
+  "Gdf4cb02b55": "2026-12-27T00:33 D",
+  "C7fbe513": "2026-12-27T00:33 published before this window",
+  "C08cdaf8": "2026-12-27T00:33 politics (dropped)",
+  "Cdba8119": "2026-12-27T00:33 politics (dropped)",
+  "Cd8c438e": "2026-12-27T00:33 already posted",
+  "Cdd50d6e": "2026-12-27T00:33 already posted",
+  "Ce2d3b4c": "2026-12-27T00:33 already posted",
+  "C5374a17": "2026-12-27T00:33 already posted",
+  "C58355ed": "2026-12-27T00:33 not Erode district",
+  "Cd8b850a": "2026-12-27T00:33 not Erode district",
+  "C9296562": "2026-12-27T00:33 not Erode district",
+  "Cf55a329": "2026-12-27T00:33 not Erode district",
+  "Cebbb8cc": "2026-12-27T00:33 not Erode district",
+  "Cb2fd5a2": "2026-12-27T00:33 not Erode district",
+  "C39f1fdd": "2026-12-27T00:33 not Erode district",
+  "Ce360724": "2026-12-27T00:33 could not open (404 Client Error: Not Fo",
+  "Ceafdeaf": "2026-12-27T00:33 not Erode district",
+  "C8027f02": "2026-12-27T00:33 not Erode district",
+  "C01d32a4": "2026-12-27T00:33 not Erode district",
+  "C5411214": "2026-12-27T00:33 not Erode district",
+  "Cea73991": "2026-12-27T00:33 not Erode district",
+  "C4bec4cf": "2026-12-27T00:33 not Erode district",
+  "C8541de5": "2026-12-27T00:33 only a headline",
+  "Cca7d332": "2026-12-27T00:33 politics (dropped)"
  }
 }
