@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-25 | `0d78ced` | stories shared / Instagram pause |
-| 2026-12-25 | `c6ae165` | autofix: corrected held news |
-| 2026-12-25 | `66992e5` | stories shared / Instagram pause |
-| 2026-12-25 | `22096fe` | stories shared / Instagram pause |
-| 2026-12-25 | `eab9847` | stories shared / Instagram pause |
-| 2026-12-25 | `f6cc77d` | powercut: notices written |
-| 2026-12-25 | `32a1c7c` | Power cut: no false alerts, no double filing, namesake villages never lead |
-| 2026-12-25 | `41ec1da` | stories shared / Instagram pause |
-| 2026-12-25 | `ec0e80b` | stories shared / Instagram pause |
-| 2026-12-25 | `cc1d820` | stories shared / Instagram pause |
-| 2026-12-25 | `e12e8fc` | stories shared / Instagram pause |
-| 2026-12-25 | `6b682e7` | stories shared / Instagram pause |
-| 2026-12-25 | `b8726e8` | stories shared / Instagram pause |
-| 2026-12-25 | `a348047` | powercut: notices written |
-| 2026-12-25 | `b982269` | autofix: corrected held news |
-| 2026-12-25 | `499453e` | stories shared / Instagram pause |
-| 2026-12-25 | `eb00608` | stories shared / Instagram pause |
-| 2026-12-25 | `03f7d05` | stories shared / Instagram pause |
-| 2026-12-25 | `27424ff` | stories shared / Instagram pause |
-| 2026-12-25 | `7779f32` | powercut: notices written |
-| 2026-12-25 | `f346356` | stories shared / Instagram pause |
-| 2026-12-25 | `9647686` | stories shared / Instagram pause |
-| 2026-12-25 | `d88aca3` | stories shared / Instagram pause |
-| 2026-12-25 | `0651d96` | stories shared / Instagram pause |
-| 2026-12-25 | `7cc44d5` | stories shared / Instagram pause |
-| 2026-12-25 | `e8622e3` | stories shared / Instagram pause |
-| 2026-12-25 | `c8de8fc` | stories shared / Instagram pause |
-| 2026-12-25 | `6668964` | facebook RN-1030 |
-| 2026-12-25 | `366be3b` | posted RN-1030 |
-| 2026-12-25 | `dbf8954` | stories shared / Instagram pause |
+| 2026-12-26 | `1578836` | Docs: schedule, limits, pictures and status as the code runs now |
+| 2026-12-26 | `5a8f267` | Tests: a check of the names on new commits |
+| 2026-12-26 | `119ead5` | Pictures: the scene prompt asks for 3 pictures; a missing one no longer holds the news |
+| 2026-12-26 | `35a7850` | YouTube titles: cut at a word end, search word from the headline |
+| 2026-12-26 | `8451e74` | Gold rate: a 22K move over 3.5% waits for a second read, as on Coimbatore |
+| 2026-12-26 | `b9b1471` | autofix: corrected held news |
+| 2026-12-26 | `2d60b4e` | stories shared / Instagram pause |
+| 2026-12-26 | `2244ad3` | powercut: notices written |
+| 2026-12-26 | `f767783` | powercut: notices written |
+| 2026-12-26 | `1a0d097` | stories shared / Instagram pause |
+| 2026-12-26 | `bbce869` | stories shared / Instagram pause |
+| 2026-12-26 | `f56ca7f` | stories shared / Instagram pause |
+| 2026-12-26 | `8a386e9` | autofix: corrected held news |
+| 2026-12-26 | `e55afa7` | stories shared / Instagram pause |
+| 2026-12-26 | `bc2e7b2` | stories shared / Instagram pause |
+| 2026-12-26 | `70e7ff0` | stories shared / Instagram pause |
+| 2026-12-26 | `4f00a24` | powercut: notices written |
+| 2026-12-26 | `c9e6498` | stories shared / Instagram pause |
+| 2026-12-26 | `c83b562` | facebook RN-1040 |
+| 2026-12-26 | `80e10b8` | posted RN-1040 |
+| 2026-12-26 | `a05db91` | pick: written and posted |
+| 2026-12-26 | `3fa8745` | pick: picked news saved |
+| 2026-12-26 | `ef33d97` | stories shared / Instagram pause |
+| 2026-12-26 | `6850ba7` | stories shared / Instagram pause |
+| 2026-12-26 | `9eb56d4` | pick: picked news saved |
+| 2026-12-26 | `44c5120` | pick: list sent |
+| 2026-12-26 | `c606273` | stories shared / Instagram pause |
+| 2026-12-26 | `a2dae05` | stories shared / Instagram pause |
+| 2026-12-26 | `6e9000e` | stories shared / Instagram pause |
+| 2026-12-26 | `0696e01` | autofix: corrected held news |
 <!-- recent-changes:end -->
