@@ -1,14 +1,14 @@
 held power cuts that never posted do not count as filed: ['RN-1031']
-writing [N]: பா்கூரில் குடும்பப் பிரச்னையில் 
-இளம்பெண் தீக்குளித்து தற்கொ
-writing [N]: கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு
 writing [N]: கிளினிக் பூட்டை உடைத்து 
 ரூ.16 ஆயிரம் திருட்டு
+writing [N]: கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: பா்கூரில் குடும்பப் பிரச்னையில் 
+இளம்பெண் தீக்குளித்து தற்கொ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -20,21 +20,16 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -60,49 +55,49 @@ too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~22483 tokens, model takes 7000 - not sent
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22483 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22483 tokens, model takes 4096 - not sent
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22613 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22613 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-writing [N]: பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு
-writing [N]: பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22811 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22811 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா் கைது
-writing [N]: நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில் அரசு நலத்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22848 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~22848 tokens, model takes 8000 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22816 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~22816 tokens, model takes 8000 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு
+writing [N]: பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா் கைது
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, gemini/gemini-3.5-flash 21598s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, gemini/gemini-3.5-flash 21598s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: தென்னை, வாழையில் பூச்சி நோய் தாக்குதலை கட்டுப்படுத்திட அறிவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, gemini/gemini-3.5-flash 21598s, gemini/ge
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, gemini/gemini-3.5-flash 21597s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில் அரசு நலத்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: ஊஞ்சலூரில் 6 ரயில்கள் நின்று செல்ல உத்தரவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
@@ -128,25 +123,25 @@ candidates waiting: 9 Erode; time left 79 min
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) கிளினிக் பூட்டை உடைத்து 
-ரூ.16 ஆயிரம் திருட்டு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+NOT filed (N) கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) பா்கூரில் குடும்பப் பிரச்னையில் 
-இளம்பெண் தீக்குளி: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+இளம்பெண் தீக்குளி: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22811 tokens, model takes 4096 
+NOT filed (N) கிளினிக் பூட்டை உடைத்து 
+ரூ.16 ஆயிரம் திருட்டு: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 
+NOT filed (N) பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, g
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா்: all free models failed: no free model answered: groq openai/gpt-oss-20b: prompt ~22848 tokens, model tak
+NOT filed (N) பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, g
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில்: all free models failed: no free model answered: groq openai/gpt-oss-20b: prompt ~22816 tokens, model tak
+NOT filed (N) வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/6-trains-orde
-NOT filed (N) கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
-NOT filed (N) தென்னை, வாழையில் பூச்சி நோய் தாக்குதலை கட்டுப்படுத: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21598s, g
+NOT filed (N) தென்னை, வாழையில் பூச்சி நோய் தாக்குதலை கட்டுப்படுத: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g
+NOT filed (N) நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 
 NOT filed (N) ஊஞ்சலூரில் 6 ரயில்கள் நின்று செல்ல உத்தரவு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21595s, g
 candidate loop ended: left 0, tried={'N': 9}, done={'N': 0}, time left 79 min
 filed: 0 Erode district stories (target 6), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":8,"updated":1} 
+All News sheet: {"ok":true,"added":0,"updated":9} 
 stories: 0
