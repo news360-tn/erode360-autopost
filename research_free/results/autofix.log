@@ -1,6 +1,6 @@
-16:58:29 3 held news to fix: ['RN-1064', 'RN-1069', 'RN-1073']
+17:43:59 2 held news to fix: ['RN-1069', 'RN-1075']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,8 +11,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -22,109 +20,80 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22878 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22878 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிரைவர் உட்பட 4 பேர் படுகாயம்' -> 'டிரைவர் 4 பேர் படுகாயம்'
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 81 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45, ('45, ஆகியோர் படுகாயம் அடைந்தனர்.')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 94 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45, ('45, ஆகியோர் படுகாயம் அடைந்தனர்.')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - ஆப்பக்கூடல் அருகே லாரி மீது பஸ் மோதி 4 பேர் படுகாயம்
-17:01:12 RN-1064 FIXED - posts with the corrected text: ஆப்பக்கூடல் அருகே லாரி மீது பஸ் மோதி 4 பேர் படுகாயம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22920 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22920 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு' -> 'பெருந்துறை அருகே கடித்து பெண் உயிரிழப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft says the incident happened on டிசம்பர் 24 (December 24), but the article only says 'கடந்த 24-ஆம் தேதி' (the 24th of an unspecified month) and gives no month.
-  The draft says the woman was taken to Erode government hospital 'சனிக்கிழமை' (Saturday) for further treatment, but the article says she was taken there on Saturday; the draft's reel_script and caption place the death on the way, which the article supports, so no issue there, however the caption's 'நாள்: டிசம்பர் 24, 2026' adds a specific year (2026) not stated in the article.
-  The draft says the woman was 'வேலை செய்துகொண்டிருந்தபோது' at a 'தனியார் தோட்டத்தில' - supported, but the article states she is 'விவசாயி கூலித் தொழிலாளி' (agricultural labourer); the draft omits this, which is acceptable.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft says the incident happened on டிசம்பர் 24 (December 24), but the article only says 'கடந்த 24-ஆம் தேதி' (the 24th of an unspecified month) and gives no month.
-  fact-check: The draft says the woman was taken to Erode government hospital 'சனிக்கிழமை' (Saturday) for further treatment, but the article says she was taken there on Saturday; the draft's reel_script and caption place the death on the way, which the article supports, so no issue there, however the caption's 'நாள்: டிசம்பர் 24, 2026' adds a specific year (2026) not stated in the article.
-  fact-check: The draft says the woman was 'வேலை செய்துகொண்டிருந்தபோது' at a 'தனியார் தோட்டத்தில' - supported, but the article states she is 'விவசாயி கூலித் தொழிலாளி' (agricultural labourer); the draft omits this, which is acceptable.
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'பெருந்துறையில் பாம்பு கடித்து பெண் உயிரிழப்பு' -> 'பெருந்துறையில் கடித்து பெண் உயிரிழப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft's reel_script and caption say the snake bit her while she was working in the private farm and that she was taken to Erode government hospital on Saturday, which matches the article; however the caption's 'Perundurai woman dies of snakebite' English line is an extra English-language claim outside the Tamil text and is acceptable, but the caption says 'முதலுதவி அளிக்கப்பட்ட பின்னர்' and 'பெருந்துறை அரசு மருத்துவக் கல்லூரி மருத்துவமனையில்' which is consistent; no clear factual error found in those parts.
-  The reel_script describes the victim as 'பெருந்துறையில் தோட்டத்தில் வேலை செய்த பெண்' and the slide says 'பெருந்துறையில் தனியார் தோட்டத்தில் வேலை செய்த பெண்ணை' — consistent with article.
-  The reel_script says 'பூபதியின் மனைவி விமலா' with no age; not a problem per rules.
-  The article states the bite happened on the 24th (கடந்த 24-ஆம் தேதி), and the caption's date line is acceptable, but the caption states 'நாள்: கடந்த 24ஆம் தேதி வேலையின்போது பாம்பு கடித்தது' which matches the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft's reel_script and caption say the snake bit her while she was working in the private farm and that she was taken to Erode government hospital on Saturday, which matches the article; however the caption's 'Perundurai woman dies of snakebite' English line is an extra English-language claim outside the Tamil text and is acceptable, but the caption says 'முதலுதவி அளிக்கப்பட்ட பின்னர்' and 'பெருந்துறை அரசு மருத்துவக் கல்லூரி மருத்துவமனையில்' which is consistent; no clear factual error found in those parts.
-  fact-check: The reel_script describes the victim as 'பெருந்துறையில் தோட்டத்தில் வேலை செய்த பெண்' and the slide says 'பெருந்துறையில் தனியார் தோட்டத்தில் வேலை செய்த பெண்ணை' — consistent with article.
-  fact-check: The reel_script says 'பூபதியின் மனைவி விமலா' with no age; not a problem per rules.
-  fact-check: The article states the bite happened on the 24th (கடந்த 24-ஆம் தேதி), and the caption's date line is acceptable, but the caption states 'நாள்: கடந்த 24ஆம் தேதி வேலையின்போது பாம்பு கடித்தது' which matches the article.
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'பெருந்துறையில் பாம்பு கடித்து பெண் உயிரிழப்பு' -> 'பெருந்துறையில் கடித்து பெண் உயிரிழப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the woman was bitten while working on a 'தனியார் தோட்டத்தில்' (private farm/garden) in Perundurai, which the draft matches, but the caption adds 'பாம்பு கடித்தால் பதற்றப்படாமல் உடனடியாக மருத்துவமனைக்குச் செல்லுங்கள்' – a safety tip not in the article (invented claim)
-  The caption's 'நாள்: கடந்த 24ஆம் தேதி பாம்பு கடித்தது' and the reel say 'சனிக்கிழமை' for the hospital transfer; the article gives no date for Saturday, so the day/date linkage is not stated (minor, but not in article)
-  The caption's '24ஆம் தேதி இந்தச் சம்பவத்தில் காயமடைந்தார்' places the 24th as the injury date, consistent with the article, but the reel_script's sentence 'மேல் சிகிச்சைக்காக சனிக்கிழமை ஈரோடு அரசு மருத்துவமனைக்கு அழைத்துச் செல்லப்பட்டபோது வழியிலேயே அவர் உயிரிழந்தார்' is fine; however the reel's closing identification 'கொளத்துப்பாளையத்தைச் சேர்ந்த பூபதியின் மனைவி விமலா என்ற பெண் இவர்' is placed after the death, reading as an unclear mixed sentence in Tamil flow
-  The slides_spec 'யார்?' slide describes Vimala as 'விவசாயக் கூலித் தொழிலாளி', while the article says 'விவசாயி கூலித் தொழிலாளி' (farmer/agricultural labourer); the wording differs from the source
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the woman was bitten while working on a 'தனியார் தோட்டத்தில்' (private farm/garden) in Perundurai, which the draft matches, but the caption adds 'பாம்பு கடித்தால் பதற்றப்படாமல் உடனடியாக மருத்துவமனைக்குச் செல்லுங்கள்' – a safety tip not in the article (invented claim)
-  fact-check: The caption's 'நாள்: கடந்த 24ஆம் தேதி பாம்பு கடித்தது' and the reel say 'சனிக்கிழமை' for the hospital transfer; the article gives no date for Saturday, so the day/date linkage is not stated (minor, but not in article)
-  fact-check: The caption's '24ஆம் தேதி இந்தச் சம்பவத்தில் காயமடைந்தார்' places the 24th as the injury date, consistent with the article, but the reel_script's sentence 'மேல் சிகிச்சைக்காக சனிக்கிழமை ஈரோடு அரசு மருத்துவமனைக்கு அழைத்துச் செல்லப்பட்டபோது வழியிலேயே அவர் உயிரிழந்தார்' is fine; however the reel's closing identification 'கொளத்துப்பாளையத்தைச் சேர்ந்த பூபதியின் மனைவி விமலா என்ற பெண் இவர்' is placed after the death, reading as an unclear mixed sentence in Tamil flow
-  fact-check: The slides_spec 'யார்?' slide describes Vimala as 'விவசாயக் கூலித் தொழிலாளி', while the article says 'விவசாயி கூலித் தொழிலாளி' (farmer/agricultural labourer); the wording differs from the source
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3037 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3037 tokens, model takes 4096 - not sent
-viral: caption - பெருந்துறை தோட்டத்தில் பாம்பு கடித்து பெண் உயிரிழப்பு
-17:01:51 RN-1069 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - fact-check: The draft says the incident happened on டிசம்பர் 24 (December 24), but the article only says 'கடந்த 24-ஆம் தேதி' (the 24th of an unspecified month) 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  place order is wrong (சிறுமுகை அருகே பவானி ஆற்றில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-  slide 3 line 1 longer than 60 characters
-  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  place order is wrong (சிறுமுகை அருகே பவானி ஆற்றில்; சிறுமுகை அருகே பவானி ஆற்றில்; சிறுமுகை அருகே பவானி ஆற்றில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-  slide 3 line 1 longer than 60 characters
-  hl1 (the first headline on screen) must name the place 'கிச்சகத்தூர்', e.g. 'கிச்சகத்தூர்: ...' or 'கிச்சகத்தூர்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slide 3 line 1 longer than 60 characters
-  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl1 shortened at a natural break: 'பெருந்துறையில் பாம்பு கடித்து பெண் உயிரிழப்பு' -> 'பெருந்துறையில் கடித்து பெண் உயிரிழப்பு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21373s, gemini/gemini-3.5-flash 21374s, gemini/gemini-3-flash-preview 21509s, groq/openai/gpt-oss-120b 1709s, groq/qwen/qwen3.8-27b 1709s, groq/openai/gpt-oss-20b 1774s) - tried again in the next round
-viral: caption - மேட்டுப்பாளையம் கிச்சகத்தூரில் பவானி ஆற்றில் முதலை நடமாட்டம்: பொதுமக்கள் ஆற்றில்
-17:02:17 RN-1073 FIXED - posts with the corrected text: மேட்டுப்பாளையம் கிச்சகத்தூரில் பவானி ஆற்றில் முதலை நடமாட்டம்: பொதுமக்கள் ஆற்றில்
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article does not give the month of the 24th; the draft's reel_script adds 'டிசம்பர்' (December), which is an invented detail not in the article.
+  The caption's 'நாள்: டிசம்பர் 24' repeats the invented month 'December'.
+  The draft's slides_spec and tamil_headline say 'பெருந்துறையில் கடித்து பெண் உயிரிழப்பு' in the hl1 field, which is ungrammatical and has no clear meaning (a snakebite cannot be 'in Perundurai' as written); it is missing the subject 'பாம்பு'.
+  The draft says the victim was taken to Erode 'அரசு மருத்துவமனைக்கு' on Saturday, which matches the article, but the reel_script's 'சனிக்கிழமை மேல் சிகிச்சைக்காக... செல்லப்பட்டபோது வழியிலேயே உயிரிழந்தார்' is accurate; however the caption states the death occurred on 'சனிக்கிழமை (உயிரிழப்பு)' in a way that conflates the Saturday transfer with the death date, which is acceptable only because the article says she died on the way, so no separate problem there.
+  The slides_spec line 'கொளத்துப்பாளையத்தைச் சேர்ந்த விமலா உயிரிழந்தார்' names the person as from Kolathupalayam and describes the death, mixing the place-of-residence fact into the death sentence; the 'கட்டுவிரியன் பாம்பு கடித்தது' line is separate and correct.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article does not give the month of the 24th; the draft's reel_script adds 'டிசம்பர்' (December), which is an invented detail not in the article.
+  fact-check: The caption's 'நாள்: டிசம்பர் 24' repeats the invented month 'December'.
+  fact-check: The draft's slides_spec and tamil_headline say 'பெருந்துறையில் கடித்து பெண் உயிரிழப்பு' in the hl1 field, which is ungrammatical and has no clear meaning (a snakebite cannot be 'in Perundurai' as written); it is missing the subject 'பாம்பு'.
+  fact-check: The draft says the victim was taken to Erode 'அரசு மருத்துவமனைக்கு' on Saturday, which matches the article, but the reel_script's 'சனிக்கிழமை மேல் சிகிச்சைக்காக... செல்லப்பட்டபோது வழியிலேயே உயிரிழந்தார்' is accurate; however the caption states the death occurred on 'சனிக்கிழமை (உயிரிழப்பு)' in a way that conflates the Saturday transfer with the death date, which is acceptable only because the article says she died on the way, so no separate problem there.
+  fact-check: The slides_spec line 'கொளத்துப்பாளையத்தைச் சேர்ந்த விமலா உயிரிழந்தார்' names the person as from Kolathupalayam and describes the death, mixing the place-of-residence fact into the death sentence; the 'கட்டுவிரியன் பாம்பு கடித்தது' line is separate and correct.
+ok anthropic/claude-haiku-5-5
+hl1 shortened at a natural break: 'பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு' -> 'பெருந்துறை அருகே கடித்து பெண் உயிரிழப்பு'
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 74 words; need 49-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21572s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The caption says the snakebite happened 'கடந்த 24ஆம் தேதி' with the posting date footer being today's date, but the caption also lists the 'நாள்' as '(வேலை நேரம்)' which is an unclear and invented qualifier not present in the article.
+  The caption's sentence 'மேல் சிகிச்சைக்காக சனிக்கிழமை ஈரோடு அரசு மருத்துவமனைக்கு அழைத்துச் செல்லப்பட்டபோது வழியிலேயே உயிரிழந்தார்' is accurate, but the caption's 'நாள்' line lumps the 24th date together with the event, mixing the date of the bite with an unclear 'work time' label, which is ungrammatical/meaningless in Tamil context.
+  The reel_script omits the specific victim's husband and that she was an agricultural/daily-wage labourer (விவசாயி கூலித் தொழிலாளி), an important descriptive fact of who she was.
+  The slides_spec line 'கடந்த 24ஆம் தேதி சம்பவம் நடந்தது' places the date with a bolded fact that is fine, but the slides_spec 'hl2' headline states 'தோட்டத்தில் வேலை செய்தபோது' which is accurate; however the slide line 'பெருந்துறையிலுள்ள தனியார் தோட்டத்தில் வேலை செய்த பெண்' combined with 'இவர் கொளத்துப்பாளையத்தைச் சேர்ந்த விமலா' mixes two facts into separate lines without the victim's identity being clearly tied, which is acceptable only as a list.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The caption says the snakebite happened 'கடந்த 24ஆம் தேதி' with the posting date footer being today's date, but the caption also lists the 'நாள்' as '(வேலை நேரம்)' which is an unclear and invented qualifier not present in the article.
+  fact-check: The caption's sentence 'மேல் சிகிச்சைக்காக சனிக்கிழமை ஈரோடு அரசு மருத்துவமனைக்கு அழைத்துச் செல்லப்பட்டபோது வழியிலேயே உயிரிழந்தார்' is accurate, but the caption's 'நாள்' line lumps the 24th date together with the event, mixing the date of the bite with an unclear 'work time' label, which is ungrammatical/meaningless in Tamil context.
+  fact-check: The reel_script omits the specific victim's husband and that she was an agricultural/daily-wage labourer (விவசாயி கூலித் தொழிலாளி), an important descriptive fact of who she was.
+  fact-check: The slides_spec line 'கடந்த 24ஆம் தேதி சம்பவம் நடந்தது' places the date with a bolded fact that is fine, but the slides_spec 'hl2' headline states 'தோட்டத்தில் வேலை செய்தபோது' which is accurate; however the slide line 'பெருந்துறையிலுள்ள தனியார் தோட்டத்தில் வேலை செய்த பெண்' combined with 'இவர் கொளத்துப்பாளையத்தைச் சேர்ந்த விமலா' mixes two facts into separate lines without the victim's identity being clearly tied, which is acceptable only as a list.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3108 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3108 tokens, model takes 4096 - not sent
+viral: caption - பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
+17:44:31 RN-1069 FIXED - posts with the corrected text: பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22818 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22818 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21558s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the body was 'found' (கண்டெடுக்கப்பட்டது) at the location; the article only says the man was found dead there with injuries, so this is a minor wording addition but not a factual error
+  reel_script states 'போலீசார் விசாரணை நடத்தி வருகின்றனர்' (police are investigating); the article only says an inquiry is underway ('விசாரணை நடந்து வருகிறது') without naming police as the investigating body, so this attribution is not clearly supported
+  caption states 'போலீசார் விசாரணை நடத்தி வருகின்றனர்' under 'நடவடிக்கை' (action), attributing the investigation to police, which the article does not explicitly state
+  slides_spec slide 2 says the body was taken 'to Sathyamangalam government hospital' without the article's detail that it was for post-mortem examination in that hospital; this is consistent, but the phrase 'உடல் மீட்கப்பட்டு ... அனுப்பப்பட்டது' is grammatically awkward and splits the sentence across lines in a way that loses the clear 'for post-mortem' meaning in slide text
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the body was 'found' (கண்டெடுக்கப்பட்டது) at the location; the article only says the man was found dead there with injuries, so this is a minor wording addition but not a factual error
+  fact-check: reel_script states 'போலீசார் விசாரணை நடத்தி வருகின்றனர்' (police are investigating); the article only says an inquiry is underway ('விசாரணை நடந்து வருகிறது') without naming police as the investigating body, so this attribution is not clearly supported
+  fact-check: caption states 'போலீசார் விசாரணை நடத்தி வருகின்றனர்' under 'நடவடிக்கை' (action), attributing the investigation to police, which the article does not explicitly state
+  fact-check: slides_spec slide 2 says the body was taken 'to Sathyamangalam government hospital' without the article's detail that it was for post-mortem examination in that hospital; this is consistent, but the phrase 'உடல் மீட்கப்பட்டு ... அனுப்பப்பட்டது' is grammatically awkward and splits the sentence across lines in a way that loses the clear 'for post-mortem' meaning in slide text
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21549s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21548s, gemini/gemini-3.5-flash 21548s, gemini/gemini-3-flash-preview 21548s, groq/openai/gpt-oss-120b 1749s, groq/qwen/qwen3.8-27b 1749s, groq/openai/gpt-oss-20b 1750s) - tried again in the next round
+viral: caption - கடம்பூர் அருகே அடையாளம் தெரியாத ஆண் உடல்: யானை தாக்கி இறந்ததா?
+17:44:52 RN-1075 FIXED - posts with the corrected text: கடம்பூர் அருகே அடையாளம் தெரியாத ஆண் உடல்: யானை தாக்கி இறந்ததா?
