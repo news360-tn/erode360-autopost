@@ -1,10 +1,15 @@
 held power cuts that never posted do not count as filed: ['RN-1031']
+writing [N]: கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு
 writing [N]: கொசுவா்த்தி சுருளிலிருந்து படுக்கைக்கு பரவிய தீயில் கருகி மூ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -15,9 +20,16 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: மொபட் மீது கார் மோதி முதியவர் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -25,15 +37,16 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22397 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22397 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22461 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22461 tokens, model takes 4096 - not sent
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-writing [N]: பஸ் சக்கரம் ஏறியதில் வாலிபர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
@@ -41,8 +54,14 @@ Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this 
 writing [N]: கிளினிக் பூட்டை உடைத்து 
 ரூ.16 ஆயிரம் திருட்டு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22483 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22483 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: மொபட் மீது கார் மோதி முதியவர் பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, gemini/gemini-3.5-flash 21593s, gemini/ge
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, gemini/gemini-3.5-flash 21597s, gemini/ge
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: பா்கூரில் குடும்பப் பிரச்னையில் 
 இளம்பெண் தீக்குளித்து தற்கொ
@@ -51,86 +70,78 @@ groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-2
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~22613 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~22613 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: வங்கி பெண் மேலாளரிடம் 2 பவுன் செயின் பறிப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, gemini/gemini-3.5-flash 21590s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, gemini/gemini-3.5-flash 21590s, gemini/ge
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21596s, gemini/gemini-3.5-flash 21596s, gemini/ge
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: வங்கி பெண் மேலாளரிடம் 2 பவுன் செயின் பறிப்பு
+writing [N]: பஸ் சக்கரம் ஏறியதில் வாலிபர் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 writing [N]: பாலக்காடு அருகே பரிதாபம் தமிழக கல்லூரி மாணவர்கள் 4 பேர் பவான
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22904 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22904 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22540 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22540 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
+writing [N]: வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா் கைது
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~23518 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~23518 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில் அரசு நலத்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில் அரசு நலத்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 24
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21589s, gemini/gemini-3.6-flash 21587s, gem
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: அடையாளம் தெரியாத உடல் -யானை தாக்கி கொன்றதா?
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21588s, gemini/gemini-3.6-flash 21586s, gem
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: குடும்ப பிரச்னையால் தீ வைத்து கொண்ட பெண்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22396 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22396 tokens, model takes 4096 - not sent
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: பெண்ணிடம் 3 பவுன் நெக்லஸ் வழிப்பறி
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, gemini/gemini-3.5-flash 21595s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: அடையாளம் தெரியாத உடல் -யானை தாக்கி கொன்றதா?
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22643 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22643 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22310 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22310 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: நசியனூர் 4 ரோட்டில் சிக்னல் நிறுவும் பணி மும்முரம்
+writing [N]: குடும்ப பிரச்னையால் தீ வைத்து கொண்ட பெண்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21583s, gemini/gemini-3.6-flash 21581s, gem
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, gemini/gemini-3.5-flash 21591s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: பெண்ணிடம் 3 பவுன் நெக்லஸ் வழிப்பறி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, gemini/gemini-3.5-flash 21591s, gemini/ge
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: கம்பத்துக்கு பெண்கள் பொட்டு வைத்து வழிபாடு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21582s, gemini/gemini-3.6-flash 21580s, gem
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22375 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22375 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+writing [N]: நசியனூர் 4 ரோட்டில் சிக்னல் நிறுவும் பணி மும்முரம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22633 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22633 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: தேரோடும் 4 ராஜ வீதிகளும் படுமோசம் தேர் விழாவிற்கு முன் சீரமை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21580s, gemini/gemini-3.6-flash 21578s, gem
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-ok gemini/gemini-3.6-flash (25s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'மைக்கேல்பாளையம்' is where the people in the news live / were going ('மைக்கேல்பாளையம், ஓடைமேட்டைச் சேர்ந்தவர் சேர்ந்த'); the article says it happened at கல்லூரியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மைக்கேல்பாளையம்' only as 'X-ஐச் சேர்ந்த' in the story
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21574s, gemini/gemini-3.5-flash 21574s, gemini/ge
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21587s, gemini/gemini-3.5-flash 21588s, gemini/ge
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
@@ -138,65 +149,65 @@ pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-chariot-and-4-royal-streets-are-expected-to-be-repaired-before-the-badumosam-election-ceremony/4414575
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/women-offer-prayers/4414610
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/signal-installation-work-on-nasianur-4-road-in-full-swing/4414578
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/வலி-நிவாரணி-மாத்திரைகள்-பறிமுதல்-இளைஞா்கள்-இருவா்-கைது
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-pounds-necklace-passage-to-woman/4414577
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/woman-set-on-fire-by-family/4414583
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/unidentified-body-elephant-attacked-and-killed/4414581
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/நாகதேவம்பாளையத்தில்-பயனாளிகளுக்கு-ரூ471-கோடியில்-அரசு-நலத்திட்ட-உதவிகள்
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/வலி-நிவாரணி-மாத்திரைகள்-பறிமுதல்-இளைஞா்கள்-இருவா்-கைது
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/பெருந்துறை-அருகே-பாம்பு-கடித்து-பெண்-உயிரிழப்பு-3
 manual link added: https://www.dinakaran.com/news/palakkad_tragedy_students_fatalities_sorrow/amp
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/பெண்-வங்கி-மேலாளரிடம்-நகைப்-பறிப்பு
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bank-woman-manager-robbed-of-2-pounds-chains/4414590
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/பா்கூரில்-குடும்பப்-பிரச்னையில்-இளம்பெண்-தீக்குளித்து-தற்கொலை-முயற்சி
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bank-woman-manager-robbed-of-2-pounds-chains/4414590
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/கிளினிக்-பூட்டை-உடைத்து-ரூ16-ஆயிரம்-திருட்டு
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-killed-as-bus-overturns/4414591
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/கொசுவா்த்தி-சுருளிலிருந்து-படுக்கைக்கு-பரவிய-தீயில்-கருகி-மூதாட்டி-உயிரிழப்பு
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/%E0%AE%95%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF-%E0%AE%B5%E0%AE%BF%E0%AE%B4%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4-%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%B5%E0%AE%BE%E0%AF%8D-%E0%AE%89%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B4%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/elderly-man-killed-in-car-truck-collision/4414582
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/%E0%AE%95%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF-%E0%AE%B5%E0%AE%BF%E0%AE%B4%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4-%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%B5%E0%AE%BE%E0%AF%8D-%E0%AE%89%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B4%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81
 candidate filter: collected=18
 to write: 18 Erode district candidates (max 15 stories)
 round: top 15 of 18 candidates
 candidates waiting: 18 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) மொபட் மீது கார் மோதி முதியவர் பலி: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+NOT filed (N) கொசுவா்த்தி சுருளிலிருந்து படுக்கைக்கு பரவிய தீயில: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) பஸ் சக்கரம் ஏறியதில் வாலிபர் உயிரிழப்பு: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+NOT filed (N) கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) கிளினிக் பூட்டை உடைத்து 
-ரூ.16 ஆயிரம் திருட்டு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, g
+ரூ.16 ஆயிரம் திருட்டு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22483 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+NOT filed (N) மொபட் மீது கார் மோதி முதியவர் பலி: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) பா்கூரில் குடும்பப் பிரச்னையில் 
 இளம்பெண் தீக்குளி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22613 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) வங்கி பெண் மேலாளரிடம் 2 பவுன் செயின் பறிப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, g
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, g
+NOT filed (N) பெண் வங்கி மேலாளரிடம் நகைப் பறிப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21596s, g
 try (N) manual=True: https://www.dinakaran.com/news/palakkad_tragedy_students_fat
+NOT filed (N) வங்கி பெண் மேலாளரிடம் 2 பவுன் செயின் பறிப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22904 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+NOT filed (N) பஸ் சக்கரம் ஏறியதில் வாலிபர் உயிரிழப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22540 tokens, model takes 4096 
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) பாலக்காடு அருகே பரிதாபம் தமிழக கல்லூரி மாணவர்கள் 4: all free models failed: no free model answered: groq allam-2-7b: prompt ~23518 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) பெருந்துறை அருகே பாம்பு கடித்து பெண் உயிரிழப்பு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22580 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-NOT filed (N) நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22816 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) கல் தடுக்கி விழுந்த முதியவா் உயிரிழப்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) அடையாளம் தெரியாத உடல் -யானை தாக்கி கொன்றதா?: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) குடும்ப பிரச்னையால் தீ வைத்து கொண்ட பெண்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22396 tokens, model takes 4096 
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 NOT filed (N) வலி நிவாரணி மாத்திரைகள் பறிமுதல்: இளைஞா்கள் இருவா்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22848 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) பெண்ணிடம் 3 பவுன் நெக்லஸ் வழிப்பறி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22643 tokens, model takes 4096 
+NOT filed (N) நாகதேவம்பாளையத்தில் பயனாளிகளுக்கு ரூ.4.71 கோடியில்: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, g
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) நசியனூர் 4 ரோட்டில் சிக்னல் நிறுவும் பணி மும்முரம்: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
+NOT filed (N) அடையாளம் தெரியாத உடல் -யானை தாக்கி கொன்றதா?: all free models failed: no free model answered: groq allam-2-7b: prompt ~22310 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) கம்பத்துக்கு பெண்கள் பொட்டு வைத்து வழிபாடு: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
-NOT filed (N) தேரோடும் 4 ராஜ வீதிகளும் படுமோசம் தேர் விழாவிற்கு : all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
-NOT filed (N) கொசுவா்த்தி சுருளிலிருந்து படுக்கைக்கு பரவிய தீயில: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21574s, g
+NOT filed (N) குடும்ப பிரச்னையால் தீ வைத்து கொண்ட பெண்: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, g
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+NOT filed (N) பெண்ணிடம் 3 பவுன் நெக்லஸ் வழிப்பறி: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, g
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+NOT filed (N) கம்பத்துக்கு பெண்கள் பொட்டு வைத்து வழிபாடு: all free models failed: no free model answered: groq allam-2-7b: prompt ~22375 tokens, model takes 4096 
+NOT filed (N) நசியனூர் 4 ரோட்டில் சிக்னல் நிறுவும் பணி மும்முரம்: all free models failed: no free model answered: groq allam-2-7b: prompt ~22633 tokens, model takes 4096 
+NOT filed (N) தேரோடும் 4 ராஜ வீதிகளும் படுமோசம் தேர் விழாவிற்கு : all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21587s, g
 candidate loop ended: left 0, tried={'N': 18}, done={'N': 0}, time left 79 min
 filed: 0 Erode district stories (target 15), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":15} 
+All News sheet: {"ok":true,"added":0,"updated":18} 
 stories: 0
