@@ -1,6 +1,22 @@
-writing [N]: தென்னை, வாழையில் பூச்சி நோய் தாக்குதலை கட்டுப்படுத்திட அறிவு
+writing [N]: எரியாத தெருவிளக்கு
+writing [N]: விபத்து அபாயம்
+writing [N]: சாலையை சீரமைக்க வேண்டும்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,145 +27,127 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: ஈரோட்டில் பில்ட் எக்ஸ்போ 2026 கட்டட பொருட்கள் கண்காட்சி
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok gemini/gemini-3.1-flash-lite (3s)
 attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The claim 'வாகன ஓட்டிகள் கவனமாக செல்ல அறிவுறுத்தல்' (Advising drivers to drive carefully) in the slides_spec is not mentioned in the article.
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  fact-check: The claim 'வாகன ஓட்டிகள் கவனமாக செல்ல அறிவுறுத்தல்' (Advising drivers to drive carefully) in the slides_spec is not mentioned in the article.
+ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பவானி அருகே பருவாச்சி சாலையில் ஆள் உயர முட்செடிகள்: வாகன ஓட்டிகள் அவதி
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: only 49% of the words come from the article (e.g. மக்கள், பகுதியில், இந்த, பழுதடைந்துள்ளது, நேரங்களில்); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (2s)
+picture library: the private copy is used
+library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+opening check: th_road_1.jpg 45, th_road_2.jpg 85, th_road_3.jpg 30, th_road_4.jpg 65
+image match: False The image shows giant artificial-looking spike strips or weird fungal spiky objects on a road, not overgrown natural tho
+image match: False The image shows a small dry thorny stub on a curb, not overgrown thorny bushes posing an accident risk on a specific nam
+image match: False The photo shows a rural road with hedges, but there is no evidence it is the specific road mentioned, nor does it show a
+image match: False The photo shows a paved road with red dirt shoulders and dense green trees, but there are no overgrown thorny bushes obs
+images made: 3 for 'Overgrown thorny bushes on the road from'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2241","first":"RN-1083"}
+posting job started at once
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide mentioning 'women and elderly people facing difficulty' is an invented detail not present in the article.
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  fact-check: The slide mentioning 'women and elderly people facing difficulty' is an invented detail not present in the article.
 ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (4 problems)
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 has 18 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
-viral: caption - ஈரோடு: தென்னை, வாழையில் பூச்சி நோய் தாக்குதலை கட்டுப்படுத்த தோட்டக் கலைத் துறை அ
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோபி ல.கள்ளிப்பட்டி பிரிவில் 2 மாதங்களாக எரியாத தெருவிளக்கு: மக்கள் அச்சம்
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (3s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - ஈரோடு பரிமளம் மஹாலில் பில்ட் எக்ஸ்போ 2026: 170க்கும் மேற்பட்ட அரங்குகளுடன் கண்கா
-picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (2s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_banana_tapioca_01.jpg 80, tn_coconut_01.jpg 80
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a person in a banana plantation surrounded by banana trees and coconut palms, aligning with the context 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a pheromone trap hanging in a garden setting with banana plants, which relates to pest control measures 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a coconut and banana crop plantation field with rows and irrigation channels, matching the agricultural 
-images made: 3 for 'Erode: Horticulture Department advises o'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2039","first":"RN-1081"}
-posting job started at once
-library check: tn_books_expo_01.jpg 35
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The sign reads 'Waulld Expoo Eraada' (likely AI-generated gibberish or a misspelling) and the building does not match Pa
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Erode Build Expo 2026 begins at Parimala' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a large exhibition space resembling a build expo with various construction and home decor material sampl
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows an indoor exhibition hall with stalls, but there is no specific visual evidence confirming it is the Ero
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Erode Build Expo 2026 begins at Parimala' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Erode Build Expo 2026 begins at Parimala'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2040","first":"RN-1082"}
+library check: nothing fits
+library check, gemini-3.5-flash-lite: RuntimeError 503
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: voice send line, caption - அந்தியூர் வெள்ளாளபாளையம் சாலை சேதம்: குண்டும் குழியுமான சாலையால் விபத்துகள் அதிக
+opening check: th_civic_1.jpg 20, th_civic_2.jpg 55, th_civic_3.jpg 50, th_civic_4.jpg 95
+ok gemini/gemini-3.1-flash-lite (1s)
+image match: True The image clearly shows a street light mounted on a pole near a water tank, which corresponds to the location and subjec
+image match: False the street light is clearly working and illuminated, whereas the news story states the light is not working
+image match: False The street light in the image is clearly illuminated and working, contradicting the claim that it has not been working f
+images made: 3 for 'Street light near water tank at L. Kalli'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2242","first":"RN-1084"}
+library check: nothing fits
+opening check: th_accident_1.jpg 70, th_accident_2.jpg 70, th_accident_3.jpg 65, th_accident_4.jpg 65, th_accident_5.jpg 70, th_accident_6.jpg 70, th_accident_7.jpg 65, th_accident_8.jpg 70
+image match: False The image shows a large pothole and a motorcycle on a road, but it does not specifically depict the Vellalapalayam road 
+image match: False The image shows a large pothole on a road with a person riding a scooter and onlookers, but there is no specific visual 
+image match: True The image shows a large, dangerous pothole on a paved road, which directly illustrates road damage and the hazard that l
+image match: False The image shows a generic rural road with potholes, but there are no specific visual markers confirming it is the Vellal
+image match: True The image depicts a severely damaged road with a large pothole, consistent with reports of road infrastructure issues in
+images made: 3 for 'Vellalapalayam road connecting Anthiyur-'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2243","first":"RN-1085"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/lighting-puja-at-karuppanna-swamy-temple/4414580
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/வன-விலங்குகளின்-தாகம்-தீா்க்க-18-இடங்களில்-தண்ணீா்த்-தொட்டிகள்
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/chennimalai-chenniyappan-climbs-1320-steps-again/4414588
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/build-expo-2026-building-materials-exhibition-at-erode/4414589
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/26/தென்னை-வாழையில்-பூச்சி-நோய்-தாக்குதலை-கட்டுப்படுத்திட-அறிவுறுத்தல்
-candidate filter: collected=5
-to write: 5 Erode district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Erode; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/sewage/news-69694
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/dsp-memo-due-to-action-delay/4415091
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/sewage/news-69689
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69693
+manual link added: https://pukaarpetti.dailythanthi.com/electricity/news-69691
+manual link added: https://pukaarpetti.dailythanthi.com/transportation/news-69697
+candidate filter: collected=6
+to write: 6 Erode district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Erode; time left 79 min
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/transportation/news-696
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/electricity/news-69691
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69693
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 posting job started at once
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Erode district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 77 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":2} 
-stories: 2
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 3
