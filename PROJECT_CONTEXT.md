@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `6144713` | Rasipalan and gold reels: bigger words, the panchangam times side by side, the gold rates on screen from the first frame |
-| 2026-12-26 | `4bf8ed2` | stories shared / Instagram pause |
-| 2026-12-26 | `926afe4` | stories shared / Instagram pause |
-| 2026-12-26 | `147d3a7` | autofix: corrected held news |
-| 2026-12-26 | `faefc30` | powercut: notices written |
-| 2026-12-26 | `27c6f33` | facebook RN-1054 |
-| 2026-12-26 | `7582d8f` | posted RN-1054 |
-| 2026-12-26 | `c8f96ed` | First comment and end card: 'news video link' instead of 'Reel link' |
-| 2026-12-26 | `5f319bb` | stories shared / Instagram pause |
-| 2026-12-26 | `a0421a4` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
-| 2026-12-26 | `dea9e04` | stories shared / Instagram pause |
-| 2026-12-26 | `4c78375` | stories shared / Instagram pause |
-| 2026-12-26 | `6415eb4` | facebook RN-1053 |
-| 2026-12-26 | `771ee87` | posted RN-1053 |
-| 2026-12-26 | `8502a02` | End card: no condolence line on the release or bail of an accused person |
-| 2026-12-26 | `5bd8288` | pick: written and posted |
-| 2026-12-26 | `7869a2b` | pick: picked news saved |
-| 2026-12-26 | `fd7a6b1` | stories shared / Instagram pause |
-| 2026-12-26 | `a771868` | Picture library: the picking job has the key of the private copy too |
-| 2026-12-26 | `1e7a755` | powercut: notices written |
-| 2026-12-26 | `5592ca3` | stories shared / Instagram pause |
-| 2026-12-26 | `aa18478` | stories shared / Instagram pause |
-| 2026-12-26 | `490c972` | stories shared / Instagram pause |
-| 2026-12-26 | `613dc77` | stories shared / Instagram pause |
-| 2026-12-26 | `fd36aa8` | pick: picked news saved |
-| 2026-12-26 | `1ee53ba` | pick: list sent |
-| 2026-12-26 | `48dbc6b` | autofix: corrected held news |
-| 2026-12-26 | `32ed96d` | stories shared / Instagram pause |
-| 2026-12-26 | `ce42f67` | stories shared / Instagram pause |
-| 2026-12-26 | `98024c3` | stories shared / Instagram pause |
+| 2026-12-27 | `a396709` | Fewer paid AI calls for power cuts, same checks |
+| 2026-12-27 | `1a01719` | stories shared / Instagram pause |
+| 2026-12-27 | `69fa46a` | pick: written and posted |
+| 2026-12-27 | `2a9d8b3` | pick: picked news saved |
+| 2026-12-27 | `541d61f` | facebook RN-1062 |
+| 2026-12-27 | `a41b31e` | posted RN-1062 |
+| 2026-12-27 | `d5d1a9b` | powercut: notices written |
+| 2026-12-27 | `62cfe6b` | stories shared / Instagram pause |
+| 2026-12-27 | `27fcf33` | pick: picked news saved |
+| 2026-12-27 | `9476347` | pick: list sent |
+| 2026-12-27 | `d98fa13` | facebook RN-1061 |
+| 2026-12-27 | `8c2ca54` | posted RN-1061 |
+| 2026-12-27 | `77a2d09` | stories shared / Instagram pause |
+| 2026-12-27 | `6b89d3e` | autofix: corrected held news |
+| 2026-12-27 | `e428e4c` | stories shared / Instagram pause |
+| 2026-12-27 | `08c5034` | powercut: notices written |
+| 2026-12-27 | `2653bb3` | stories shared / Instagram pause |
+| 2026-12-27 | `f023490` | stories shared / Instagram pause |
+| 2026-12-27 | `646552f` | stories shared / Instagram pause |
+| 2026-12-27 | `a28f8d0` | stories shared / Instagram pause |
+| 2026-12-27 | `9248ddd` | stories shared / Instagram pause |
+| 2026-12-27 | `69d153b` | stories shared / Instagram pause |
+| 2026-12-27 | `5d56291` | powercut: notices written |
+| 2026-12-27 | `e705347` | stories shared / Instagram pause |
+| 2026-12-27 | `82b86a4` | stories shared / Instagram pause |
+| 2026-12-27 | `c115df8` | autofix: corrected held news |
+| 2026-12-27 | `b543e37` | stories shared / Instagram pause |
+| 2026-12-27 | `262bf83` | stories shared / Instagram pause |
+| 2026-12-27 | `49a489f` | pick: written and posted |
+| 2026-12-27 | `6cc1477` | pick: picked news saved |
 <!-- recent-changes:end -->
