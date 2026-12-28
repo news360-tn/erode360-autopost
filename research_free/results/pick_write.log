@@ -1,256 +1,172 @@
-writing [N]: கிரிக்கெட் கோப்பையை வென்று திரும்பியபோது கோர விபத்து: 6 இளம்
+writing [N]: சென்னிமலை கொங்கு வேளாளர் அறக்கட்டளை சார்பில் பாராட்டு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+writing [N]: புதிய வகுப்பறை கட்டும் பணி பூமி பூஜை செய்து துவக்கி வைப்பு
+writing [N]: புதிய சந்தன, செம்மர கொள்கையை மத்திய, மாநில அரசுகள் உருவாக்கக
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-writing [N]: ஈரோடு மாவட்டத்தில் வறட்சியால் 6 லட்சம் ஏக்கராக குறைந்த மஞ்சள
-writing [N]: தென்னை மரத்தில் சிக்கிய ட்ரோனால் பரபரப்பு
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
   hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('இறுதிப் போட்டியில் அபார வெற்றி பெற்று கோப்பையையும், 30 ஆயிரம'); 16 ('இறுதிப் போட்டியில் அபார வெற்றி பெற்று கோப்பையையும், 30 ஆயிரம')
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 20 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 15 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 12 ('கடந்த 2024ம் ஆண்டில் சுமார் 12 லட்சம் ஏக்கரில் மஞ்சள் பயிரிட'); 9 ('கடந்த 2024ம் ஆண்டில் சுமார் 12 லட்சம் ஏக்கரில் மஞ்சள் பயிரிட'); 2 ('கடந்த 2024ம் ஆண்டில் சுமார் 12 லட்சம் ஏக்கரில் மஞ்சள் பயிரிட')
-ok gemini/gemini-3.1-flash-lite (3s)
+  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 7
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 20 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 15 ('வரும் மார்ச் மாதம் வரை மழைப்பொழிவு இல்லையெனில் 2027ல் மஞ்சள்'); 25 ('3 மணி நேரம் வரை நடைபெறும் ஏலம் இப்போது ஒரு மணி நேரத்தில் முட'); 29 ('3 மணி நேரம் வரை நடைபெறும் ஏலம் இப்போது ஒரு மணி நேரத்தில் முட'); 17 ('அந்த மாதத்திலேயே குவிண்டால் ரூ.17 ஆயிரம் வரை விற்பனையாக வாய்')
-ok gemini/gemini-3.1-flash-lite (3s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
-ok gemini/gemini-3.1-flash-lite (5s)
-hl2 shortened at a natural break: 'லாரி மீது வாகனம் மோதி விபத்து' -> 'லாரி மீது மோதி விபத்து'
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): கோபி ('அதே சமயம் கொடுமுடி, கோபி, சத்தியமங்கலம் வட்டங்களில் வழக்கமான'); சத்தியமங்கலம் ('அதே சமயம் கொடுமுடி, கோபி, சத்தியமங்கலம் வட்டங்களில் வழக்கமான'); கொடுமுடி ('அதே சமயம் கொடுமுடி, கோபி, சத்தியமங்கலம் வட்டங்களில் வழக்கமான')
-ok gemini/gemini-3.1-flash-lite (2s)
+hl2 shortened at a natural break: 'சந்தன, செம்மர கொள்கை கோரிக்கை' -> 'சந்தன கொள்கை கோரிக்கை'
+ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (4s)
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 7203, cached 0, cache write 0, out 1488)
 ok gemini/gemini-3.1-flash-lite (2s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோடு வீரப்பன்சத்திரத்தில் தென்னை மரத்தில் சிக்கிய ட்ரோன்: தீயணைப்பு வீரர்கள் மீ
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (5s)
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - கர்னூல் அருகே கிரிக்கெட் வீரர்கள் சென்ற வாகனம் லாரி மீது மோதி 6 பேர் உயிரிழப்பு
-picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோடு மாவட்டத்தில் வறட்சியால் 30 ஆயிரம் ஏக்கராகக் குறைந்த மஞ்சள் சாகுபடி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_coconut_01.jpg 20
-ok gemini/gemini-3.1-flash-lite (2s)
-library check, gemini-3.5-flash-lite: RuntimeError 503
-opening check: th_arrest_3.jpg 10, th_arrest_4.jpg 10, th_arrest_5.jpg 10, th_arrest_6.jpg 10, th_crime_1.jpg 10, th_crime_2.jpg 10, th_crime_3.jpg 10, th_crime_4.jpg 10
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (15s)
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The photo shows a fire department official in uniform holding a pole near a drone stuck in a coconut tree during a night
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a drone stuck in a palm tree and being retrieved using a pole, which matches the news story context.
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image depicts a surreal, AI-generated scene with a helicopter-like drone, a fire truck, and firefighters on a buildi
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Drone gets stuck in a coconut tree durin' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Drone gets stuck in a coconut tree durin'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1238","first":"RN-1106"}
+viral: caption - ஈரோட்டில் விவசாயிகள் சங்கமம்: புதிய சந்தன, செம்மர கொள்கை உருவாக்கக் கோரிக்கை
+ok gemini/gemini-3-flash-preview (7s)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (8s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1557","first":"RN-1110"}
 posting job started at once
-writing [N]: திம்பம் மலைப்பாதையில் கடும் போக்குவரத்து நெரிசல்திம்பம் மலைப
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+writing [N]: ஈரோடு ரயில் நிலையத்தில் பயணியின் உயிரைக் காப்பாற்றிய ரயில்வே
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  reel_script has 86 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 10
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('27.12.2026 அன்று இரவு சுமார் 22.50 மணியளவில், ஈரோடு ரயில் நி'); 1274 ('யாதவ் ஜோகிந்தர் (CT/1274), நிலைமையின் தீவிரத்தை உணர்ந்து உடன')
+  copied sentences: the caption repeats 21 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.6-flash (58s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  reel_script has numbers without their meaning (10); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
   reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சென்னிமலையில் 200 மாணவ-மாணவியருக்கு பாராட்டு விழா: 35 பள்ளிகளைச் சேர்ந்த மாணவர்க
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3-flash-preview (14s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1558","first":"RN-1111"}
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+writing [N]: வாடிக்கையாளரை ஏமாற்றிய பிரபல நிறுவனம்.. வட்டியுடன் பணத்தைத் 
+ok gemini/gemini-3.1-flash-lite (4s)
+hl2 shortened at a natural break: 'ரூ.85 லட்சத்தில் கட்டுமானப் பணி' -> 'ரூ.85 லட்சத்தில்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' contains an invented detail not mentioned in the article.
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  fact-check: The slide 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' contains an invented detail not mentioned in the article.
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The claim 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' (Construction work will be completed soon) is an invented detail not mentioned in the article.
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  fact-check: The claim 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' (Construction work will be completed soon) is an invented detail not mentioned in the article.
+hl1 shortened at a natural break: 'புன்செய்புளியம்பட்டியில் புதிய வகுப்பறைகள்' -> 'புன்செய்புளியம்பட்டியில் வகுப்பறைகள்'
+hl2 shortened at a natural break: 'ரூ.85 லட்சத்தில் கட்டுமானப் பணி' -> 'ரூ.85 லட்சத்தில்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-library check: lib_drought_dry_lake_1.jpg 35, lib_turmeric_drying_1.jpg 92, tn_dry_crop_01.jpg 50
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-ok groq/openai/gpt-oss-120b (3s)
-repair 1 groq/openai/gpt-oss-120b: 2 -> 1 problems
-  reel_script leaves out the headline's key number(s) 14, 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-ok groq/openai/gpt-oss-120b (1s)
-repair 2 groq/openai/gpt-oss-120b: 1 -> 1 problems
-  reel_script has 44 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 3702, cached 0, cache write 0, out 393)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+viral: caption - ஈரோடு ரயில் நிலையத்தில் ஓடும் ரயிலில் விழுந்த பயணி மீட்பு: வீரரின் துரித செயல்பா
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3471, cached 0, cache write 0, out 1348)
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' (Construction work will be completed soon) is an invented detail not mentioned in the article.
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
+  fact-check: The slide 'கட்டுமானப் பணிகள் விரைவில் நிறைவடையும்' (Construction work will be completed soon) is an invented detail not mentioned in the article.
+ok gemini/gemini-3-flash-preview (7s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1558","first":"RN-1112"}
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - புன்செய்புளியம்பட்டியில் ரூ.85 லட்சத்தில் புதிய பள்ளி வகுப்பறைகள்: அமைச்சர்கள் ப
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1600","first":"RN-1113"}
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  reel_script has 88 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'சத்தியமங்கலம்', e.g. 'சத்தியமங்கலம்: ...' or 'சத்தியமங்கலம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35,000 ('ஈரோடு,பேட்டரி திறன் குறித்த விவரங்களை மறைத்து மடிக்கணினி விற'); 16 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 1605 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 1627 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 10 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 15 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின')
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 shortened at a natural break: 'சத்தியமங்கலம்: அசுஸ் நிறுவனத்திற்கு அபராதம்' -> 'சத்தியமங்கலம் நிறுவனத்திற்கு அபராதம்'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
   reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 3 min
-ok groq/qwen/qwen3.8-27b (2s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-viral: voice send line, caption - திம்பம் மலைப்பாதையில் கடும் போக்குவரத்து நெரிசல்: 3 முதல் 14-வது வளைவு வரை வாகனங
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-opening check: th_farming_2.jpg 85, th_farming_3.jpg 80, th_farming_4.jpg 80
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok groq/qwen/qwen3.8-27b (1s)
-image match: False The image shows workers inside a warehouse filled with turmeric roots, not a drought-affected cultivation field.
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Turmeric cultivation area drops to 30,00' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Turmeric cultivation area drops to 30,00'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1239","first":"RN-1107"}
-library check: tn_death_condolence_01.jpg 45
-opening check: th_accident_2.jpg 70, th_accident_3.jpg 70, th_accident_4.jpg 65, th_accident_5.jpg 60, th_accident_6.jpg 50, th_accident_7.jpg 65, th_accident_8.jpg 75
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a close-up of a damaged truck bumper and litter on the road, with no people, cricket context, or visible
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for '6 young cricketers killed in a tragic ro' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image depicts a highway checkpoint with police officers and vehicles, rather than a tragic road accident scene invol
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for '6 young cricketers killed in a tragic ro' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for '6 young cricketers killed in a tragic ro'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1241","first":"RN-1108"}
-library check: lib_hill_road_1.jpg 98, lib_traffic_jam_1.jpg 40, tn_procession_march_01.jpg 30, tn_traffic_01.jpg 30
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-opening check: th_road_1.jpg 35, th_road_3.jpg 30, th_road_4.jpg 25, th_road_2.jpg 40
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a severe traffic congestion on a winding ghat road with numerous vehicles queued along a mountain curve,
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a severe traffic jam on a winding mountain road with multiple hairpin bends and Indian police officers m
-images made: 3 for 'Heavy traffic jam on Thimbam ghat road: '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1242","first":"RN-1109"}
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 5 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 1607 ('இது குறித்து புகார் அளித்ததையடுத்து, கடந்த 2025 ஜூலை மாதம் அ'); 27 ('இது குறித்து புகார் அளித்ததையடுத்து, கடந்த 2025 ஜூலை மாதம் அ'); 5 ('இது குறித்து அவர் ஈரோடு மாவட்ட நுகர்வோர் குறைதீர் ஆணையத்தில்'); 5 ('மடிக்கணினி போன்ற கையடக்க சாதனங்களுக்கு பேட்டரி திறன் என்பது ')
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 shortened at a natural break: 'சத்தியமங்கலம்: அசுஸ் நிறுவனத்திற்கு அபராதம்' -> 'சத்தியமங்கலம் நிறுவனத்திற்கு அபராதம்'
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 5 ('மோகன்தாஸ் என்பவர், கடந்த 2025 மே 7-ம் தேதி அசுஸ் நிறுவனத்தின'); 1607 ('இது குறித்து புகார் அளித்ததையடுத்து, கடந்த 2025 ஜூலை மாதம் அ'); 27 ('இது குறித்து புகார் அளித்ததையடுத்து, கடந்த 2025 ஜூலை மாதம் அ'); 5 ('இது குறித்து அவர் ஈரோடு மாவட்ட நுகர்வோர் குறைதீர் ஆணையத்தில்'); 5 ('மடிக்கணினி போன்ற கையடக்க சாதனங்களுக்கு பேட்டரி திறன் என்பது ')
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 5683, cached 0, cache write 0, out 1964)
+claude repair 1 anthropic/claude-haiku-5-5: 4 -> 2 problems
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சத்தியமங்கலம்', e.g. 'சத்தியமங்கலம்: ...' or 'சத்தியமங்கலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 4 problems
+viral: caption - ஈரோட்டில் அசுஸ் நிறுவனத்திற்கு அபராதம்: மடிக்கணினி தொகையை வட்டியுடன் திருப்பித் 
+ok gemini/gemini-3-flash-preview (8s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1602","first":"RN-1114"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/appreciation-on-behalf-of-chennimalai-kongu-vellalar-trust/4415323
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/resolution-demanding-central-and-state-governments-to-formulate-a-new-sandalwood-and-sheep-policy/4415319
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/turmeric-cultivation-on-30000-acres-in-erode-district-collapses/4415313
-manual link added: https://www.dinakaran.com/news/thimbam-mountain-pass-traffic-congestion
-manual link added: https://www.dailythanthi.com/news/india/tragic-accident-while-returning-after-winning-a-cricket-trophy-6-young-players-killed
-manual link added: https://www.dinakaran.com/news/drought-erode-district-turmeric-cultivation
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/drone-crashes-into-coconut-tree/4415327
-candidate filter: collected=7
-to write: 7 Erode district candidates (max 4 stories)
-round: top 4 of 7 candidates
-candidates waiting: 7 Erode; time left 79 min
+manual link added: https://www.dailythanthi.com/news/tamilnadu/54990-laptop-with-just-four-hours-of-battery-backup-consumer-wins-refund-and-35000-compensation
+manual link added: https://www.dinakaran.com/news/erode-railway-station-railway-protection-force-personnel
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/resolution-demanding-central-and-state-governments-to-formulate-a-new-sandalwood-and-sheep-policy/4415319
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/appreciation-on-behalf-of-chennimalai-kongu-vellalar-trust/4415323
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bhoomi-pujan-for-the-construction-of-a-new-classroom/4415328
+candidate filter: collected=5
+to write: 5 Erode district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinakaran.com/news/drought-erode-district-turmer
-try (N) manual=True: https://www.dailythanthi.com/news/india/tragic-accident-whil
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=True: https://www.dinakaran.com/news/thimbam-mountain-pass-traffic
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 8})
-candidate loop ended: left 3, tried={'N': 4}, done={'N': 4}, time left 73 min
-filed: 4 Erode district stories (target 4), reels only
+try (N) manual=True: https://www.dinakaran.com/news/erode-railway-station-railway
+auto images: 0 of 1 stories ({})
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/54990-laptop-wit
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 72 min
+filed: 5 Erode district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":3} 
-stories: 4
+All News sheet: {"ok":true,"added":3,"updated":2} 
+stories: 5
