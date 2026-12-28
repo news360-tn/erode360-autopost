@@ -90,34 +90,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-27 | `6353d0a` | Fact-check: the article's day words, home towns and day numbers no longer hold right news |
-| 2026-12-27 | `32b6c84` | stories shared / Instagram pause |
-| 2026-12-27 | `0099656` | stories shared / Instagram pause |
-| 2026-12-27 | `507b625` | stories shared / Instagram pause |
-| 2026-12-27 | `e442f06` | stories shared / Instagram pause |
-| 2026-12-27 | `bc331e6` | powercut: notices written |
-| 2026-12-27 | `8cf123a` | stories shared / Instagram pause |
-| 2026-12-27 | `3c40688` | stories shared / Instagram pause |
-| 2026-12-27 | `8a20f15` | stories shared / Instagram pause |
-| 2026-12-27 | `a66aa24` | autofix: corrected held news |
-| 2026-12-27 | `60b52eb` | facebook RN-1071 |
-| 2026-12-27 | `ff4ecfb` | posted RN-1071 |
-| 2026-12-27 | `09857d0` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
-| 2026-12-27 | `7df9ba6` | stories shared / Instagram pause |
-| 2026-12-27 | `83b465f` | stories shared / Instagram pause |
-| 2026-12-27 | `a38df07` | powercut: notices written |
-| 2026-12-27 | `c3f0cdc` | powercut: notices written |
-| 2026-12-27 | `1b5aa40` | stories shared / Instagram pause |
-| 2026-12-27 | `ddd27d7` | stories shared / Instagram pause |
-| 2026-12-27 | `29f0e96` | facebook RN-1076 |
-| 2026-12-27 | `f1c1220` | posted RN-1076 |
-| 2026-12-27 | `26b8112` | Free models write and repair the news, the paid one is only the backup |
-| 2026-12-27 | `5b9c3ac` | Rasipalan and gold rate: two collaborations of 5 pages, none on Rasipuram 360 |
-| 2026-12-27 | `d3d08a9` | stories shared / Instagram pause |
-| 2026-12-27 | `9495caf` | autofix: corrected held news |
-| 2026-12-27 | `b5ccf43` | stories shared / Instagram pause |
-| 2026-12-27 | `760421f` | stories shared / Instagram pause |
-| 2026-12-27 | `c11e837` | powercut: notices written |
-| 2026-12-27 | `355e5fd` | stories shared / Instagram pause |
-| 2026-12-27 | `4d3bb96` | stories shared / Instagram pause |
+| 2026-12-28 | `b320ed9` | stories shared / Instagram pause |
+| 2026-12-28 | `6d2270f` | Reel header: only the look without the red band on every news reel |
+| 2026-12-28 | `9c84b46` | stories shared / Instagram pause |
+| 2026-12-28 | `24acaa1` | powercut: notices written |
+| 2026-12-28 | `b0f6a4f` | stories shared / Instagram pause |
+| 2026-12-28 | `4d7b3ac` | stories shared / Instagram pause |
+| 2026-12-28 | `3586148` | stories shared / Instagram pause |
+| 2026-12-28 | `29625a5` | stories shared / Instagram pause |
+| 2026-12-28 | `0d16903` | stories shared / Instagram pause |
+| 2026-12-28 | `01824c6` | powercut: notices written |
+| 2026-12-28 | `b61abcc` | stories shared / Instagram pause |
+| 2026-12-28 | `1c7df4d` | autofix: corrected held news |
+| 2026-12-28 | `9755b32` | stories shared / Instagram pause |
+| 2026-12-28 | `d8af9d9` | stories shared / Instagram pause |
+| 2026-12-28 | `3f59238` | facebook RN-1090 |
+| 2026-12-28 | `0189161` | posted RN-1090 |
+| 2026-12-28 | `a628230` | goldrate posted |
+| 2026-12-28 | `3d7b1c4` | stories shared / Instagram pause |
+| 2026-12-28 | `993b3f5` | powercut: notices written |
+| 2026-12-28 | `d1be1fe` | facebook RN-1089 |
+| 2026-12-28 | `aafff02` | posted RN-1089 |
+| 2026-12-28 | `2c39910` | stories shared / Instagram pause |
+| 2026-12-28 | `2a4e662` | stories shared / Instagram pause |
+| 2026-12-28 | `08b6fc4` | stories shared / Instagram pause |
+| 2026-12-28 | `8b1ffee` | autofix: corrected held news |
+| 2026-12-28 | `e2fbb45` | stories shared / Instagram pause |
+| 2026-12-28 | `07c34d0` | stories shared / Instagram pause |
+| 2026-12-28 | `b8016ac` | stories shared / Instagram pause |
+| 2026-12-28 | `d2af686` | powercut: notices written |
+| 2026-12-28 | `d9f4275` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
