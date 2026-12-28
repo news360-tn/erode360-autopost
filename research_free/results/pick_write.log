@@ -1,0 +1,206 @@
+writing [N]: சந்தன மரம், செம்மரங்கள் அடுத்த மாதம் ஏலம்
+writing [N]: நீர் திறக்காததால் மேய்ச்சல் நிலமான 24,000 ஏக்கர் ஈரோடு மாவட்
+writing [N]: பாறைகளாக மாறிய பவானி ஆறு டிசம்பரில் கதவை தட்டுது கோடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('சுமார் 7.22 சதுர கிலோ மீட்டர் பரப்பளவும், 33 வார்டுகளையும் க'); 22 ('சுமார் 7.22 சதுர கிலோ மீட்டர் பரப்பளவும், 33 வார்டுகளையும் க'); 33 ('சுமார் 7.22 சதுர கிலோ மீட்டர் பரப்பளவும், 33 வார்டுகளையும் க'); 22 ('தற்போது, ரூ.22.20 கோடி மதிப்பீட்டில் செயல்படுத்தப்பட்ட விளாம'); 20 ('தற்போது, ரூ.22.20 கோடி மதிப்பீட்டில் செயல்படுத்தப்பட்ட விளாம'); 33 ('தற்போது, ரூ.22.20 கோடி மதிப்பீட்டில் செயல்படுத்தப்பட்ட விளாம')
+  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3-flash-preview (15s)
+attempt 1 gemini/gemini-3-flash-preview: 6 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 24504
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('கோபி: தடப்பள்ளி – அரக்கன்கோட்டை பாசனங்களில், இரண்டாம் போக பா'); 24 ('ஈரோடு மாவட்டம், கோபி அருகே கொடிவேரி தடுப்பணையில் இருந்து, தட'); 504 ('ஈரோடு மாவட்டம், கோபி அருகே கொடிவேரி தடுப்பணையில் இருந்து, தட'); 24 ('இரு பாசனங்களில், 24 ஆயிரம் ஏக்கரில், 95 சதவீதம் நெல் சாகுபடி'); 24 ('தண்ணீர் திறக்கப்படாததால், இரு பாசனங்களிலும், 24 ஆயிரம் ஏக்கர')
+  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3-flash-preview (14s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  month 'ஜனவரி' is not in the article (and is not the article's day +-3) - write only dates the article gives
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 2027
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (6s)
+ok gemini/gemini-3.5-flash-lite (6s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.5-flash-lite: 3 -> 0 problems
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+ok groq/openai/gpt-oss-120b (4s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+viral: caption - சத்தியமங்கலத்தில் 96 டன் சந்தன மரம், 168 டன் செம்மரம் ஏலம்: அடுத்த மாதம் விற்பனை
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (2s)
+hl2 shortened at a natural break: 'டிசம்பரிலேயே பாறைகள் தெரிகின்றன' -> 'டிசம்பரிலேயே தெரிகின்றன'
+repair 1 groq/qwen/qwen3.8-27b: 5 -> 1 problems
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-2041","first":"RN-1115"}
+posting job started at once
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+ok groq/openai/gpt-oss-20b (2s)
+ok gemini/gemini-3-flash-preview (5s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The slides mention that farmers (விவசாயிகள்) are worried, but the article only mentions that city residents (நகர மக்கள்) are worried.
+repair 2 groq/openai/gpt-oss-20b: 1 -> 1 problems
+  fact-check: The slides mention that farmers (விவசாயிகள்) are worried, but the article only mentions that city residents (நகர மக்கள்) are worried.
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+ok gemini/gemini-3.5-flash-lite (6s)
+repair 1 gemini/gemini-3.5-flash-lite: 6 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('கோபி: தடப்பள்ளி – அரக்கன்கோட்டை பாசனங்களில், இரண்டாம் போக பா'); 24 ('ஈரோடு மாவட்டம், கோபி அருகே கொடிவேரி தடுப்பணையில் இருந்து, தட'); 504 ('ஈரோடு மாவட்டம், கோபி அருகே கொடிவேரி தடுப்பணையில் இருந்து, தட'); 24 ('இரு பாசனங்களில், 24 ஆயிரம் ஏக்கரில், 95 சதவீதம் நெல் சாகுபடி'); 24 ('தண்ணீர் திறக்கப்படாததால், இரு பாசனங்களிலும், 24 ஆயிரம் ஏக்கர')
+ok gemini/gemini-3.5-flash-lite (2s)
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 2 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (2s)
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+proofread by gemini/gemini-3.5-flash-lite: 0 problems
+viral: caption - கோபி அருகே 24,000 ஏக்கர் நிலம் மேய்ச்சல் நிலமானது: தண்ணீர் திறக்காததால் 1 லட்சம்
+ok gemini/gemini-3-flash-preview (7s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-2042","first":"RN-1116"}
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.5-flash-lite for 1 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+no other free model took it - waiting 47 s for Flash-Lite
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.1-flash-lite (31s)
+attempt 2 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('சுமார் 7.22 சதுர கிலோ மீட்டர் பரப்பளவும், 33 வார்டுகளையும் க')
+ok gemini/gemini-3.1-flash-lite (4s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - மேட்டுப்பாளையம் பவானி ஆறு வறட்சி: டிசம்பரிலேயே பாறைகள் தெரிவதால் மக்கள் கவலை
+ok gemini/gemini-3.1-flash-lite (27s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-2049","first":"RN-1117"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 49 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/the-rock-cut-bhavani-six-knocks-on-the-door-in-december-and-the-summer/4415813
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/a-few-lines-of-news-dec-29/4415598
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/farmers-in-erode-district-which-has-24000-acres-of-pasture-land-suffer-as-water-is-not-released/4415594
+candidate filter: collected=3
+to write: 3 Erode district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 0 of 1 stories ({})
+posting job started at once
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 67 min
+filed: 3 Erode district stories (target 3), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
