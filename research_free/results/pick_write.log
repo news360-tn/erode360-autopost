@@ -1,11 +1,30 @@
-writing [N]: கொடிவேரி அணையில் அலைமோதிய மக்கள் கூட்டம்
+writing [N]: காளிங்கராயன் பாசனத்தில் நெல் நடவு பணி மும்முரம்
+writing [N]: மின்சாரம் தாக்கி மயில் சாவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+writing [N]: தான்தோன்றியம்மன் கோவிலில் மலர் பல்லக்கு
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -16,85 +35,52 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: கொடிவேரியில் குவிந்த சுற்றுலா பயணிகள்
-writing [N]: முதியவரை தாக்கிய வாலிபருக்கு காப்பு
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('விடுமுறை நாளான ஞாயிற்றுக்கிழமை காலை முதலே ஏராளமான சுற்றுலாப்')
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  numbers not found in the article: 10, 10000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('அதன் தொடர்ச்சியாக நேற்று காலை, 8:30 மணி முதல், ஆயிரக்கணக்கான'); 30 ('அதன் தொடர்ச்சியாக நேற்று காலை, 8:30 மணி முதல், ஆயிரக்கணக்கான'); 1 ('கிறிஸ்துமஸ் பண்டிகை மற்றும் அரையாண்டு விடுமுறையால், கடந்த மூ')
-ok gemini/gemini-3.1-flash-lite (4s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  slides must have 3 or 4 items
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: '3 நாட்களில் ஆயிரக்கணக்கானோர் வருகை' -> '3 நாட்களில்'
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The article states that over 1,000 tourists visited in three days, but the caption incorrectly claims '1 thousand' (1,000) as the total, whereas the text implies thousands (plural) and the specific daily counts provided (2,595 + 3,994) already exceed 1,000.
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  fact-check: The article states that over 1,000 tourists visited in three days, but the caption incorrectly claims '1 thousand' (1,000) as the total, whereas the text implies thousands (plural) and the specific daily counts provided (2,595 + 3,994) already exceed 1,000.
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('கிறிஸ்துமஸ் பண்டிகை மற்றும் அரையாண்டு விடுமுறையால், கடந்த மூ')
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோடு நேதாஜி சாலையில் முதியவரை மது பாட்டிலால் தாக்கிய வாலிபர் கைது
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3419, cached 0, cache write 0, out 721)
-claude repair not done: the repair changed nothing
-ok gemini/gemini-3.1-flash-lite (4s)
-hl2 shortened at a natural break: 'பாசி, சேதமடைந்த கம்பிகளால் விபத்து' -> 'பாசி கம்பிகளால் விபத்து'
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('விடுமுறை நாளான ஞாயிற்றுக்கிழமை காலை முதலே ஏராளமான சுற்றுலாப்')
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('அதன் தொடர்ச்சியாக நேற்று காலை, 8:30 மணி முதல், ஆயிரக்கணக்கான'); 30 ('அதன் தொடர்ச்சியாக நேற்று காலை, 8:30 மணி முதல், ஆயிரக்கணக்கான'); 1 ('கிறிஸ்துமஸ் பண்டிகை மற்றும் அரையாண்டு விடுமுறையால், கடந்த மூ')
-viral: caption - கொடிவேரியில் குவிந்த சுற்றுலா பயணிகள்: 3 நாட்களில் ஆயிரக்கணக்கானோர் வருகை
+viral: caption - ஈரோடு பெரியார் நகரில் மின்சாரம் தாக்கி ஆண் மயில் உயிரிழப்பு
 ok gemini/gemini-3.1-flash-lite (2s)
 picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3-flash-preview (11s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_liquor_bottles_seized_1.jpg 75, lib_arrest_escort_1.jpg 85, lib_handcuffs_table_2.jpg 70, tn_assault_01.jpg 75
-opening check: th_arrest_1.jpg 85, th_arrest_2.jpg 80, th_arrest_3.jpg 80, th_arrest_4.jpg 70, th_arrest_5.jpg 75, th_arrest_6.jpg 45, th_crime_1.jpg 60, th_crime_2.jpg 80
+ok gemini/gemini-3.1-flash-lite (2s)
+library check: lib_electrocution_warning_1.jpg 0, tn_death_condolence_01.jpg 0, tn_wild_animals_01.jpg 0
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஈரோடு காளிங்கராயன் பாசனப் பகுதிகளில் நெல் நடவு தீவிரம்: 130 நாள் டீலக்ஸ் பொன்னி 
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+ok gemini/gemini-3.1-flash-lite (1s)
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a glass bottle on railroad tracks, but does not depict any people, assault, or specific news event.
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Youth arrested for assaulting a 65-year-' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+ok gemini/gemini-3.1-flash-lite (30s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('கடந்த, 21ல், சந்தன காப்பு அலங்காரம், 23ல், மாவிளக்கு பூஜை, 2'); 23 ('கடந்த, 21ல், சந்தன காப்பு அலங்காரம், 23ல், மாவிளக்கு பூஜை, 2'); 24 ('கடந்த, 21ல், சந்தன காப்பு அலங்காரம், 23ல், மாவிளக்கு பூஜை, 2'); 25 ('கடந்த, 21ல், சந்தன காப்பு அலங்காரம், 23ல், மாவிளக்கு பூஜை, 2')
+ok gemini/gemini-3.1-flash-lite (1s)
+image match: False The image shows peacocks on the ground near a street pole with onlookers in the background, but it is an AI-generated im
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -103,25 +89,70 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-image match: False The image shows two police officers walking near railway tracks, not an arrest of a youth for assaulting a man.
+second try not made for 'Peacock dies after electrocution at a tr' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: False The image shows a utility pole with a transformer, but there is no peacock visible, nor any indication of electrocution 
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோபி மொடச்சூர் தான்தோன்றியம்மன் கோவிலில் விடிய மலர் பல்லக்கு ஊர்வலம்
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Youth arrested for assaulting a 65-year-' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Youth arrested for assaulting a 65-year-'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0800","first":"RN-1095"}
+second try not made for 'Peacock dies after electrocution at a tr' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The photo shows people observing a live peacock walking on a street, not a dead peacock from electrocution.
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Peacock dies after electrocution at a tr' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Peacock dies after electrocution at a tr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0837","first":"RN-1101"}
 posting job started at once
-writing [N]: குட்கா வைத்திருந்தவர் கைது
-library check: tn_tourism_01.jpg 75
+writing [N]: சூதாட்டத்தில் ஈடுபட்ட ஏழு பேருக்கு காப்பு
+library check: mhs_paddy_planting_1.jpg 95, tn_paddy_03.jpg 40
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  numbers not found in the article: 7
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+opening check: th_farming_1.jpg 85, th_farming_2.jpg 85, th_farming_3.jpg 85, th_farming_4.jpg 90
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (1 problems)
+  numbers not found in the article: 7
+viral: caption - பவானியில் சூதாட்டத்தில் ஈடுபட்ட ஏழு பேர் கைது: போலீசார் அதிரடி நடவடிக்கை
+ok gemini/gemini-3.1-flash-lite (1s)
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -130,7 +161,10 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The photo shows the iconic Kodiveri check dam with a large crowd of tourists bathing in the water under the waterfall du
+image match: True The image shows farmers in a flooded paddy field planting and cultivating rice, which matches the news story context of 
+images made: 3 for 'Paddy planting begins in Erode Kalingara'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0837","first":"RN-1102"}
+library check: nothing fits
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -139,73 +173,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a man-made water cascade or check dam with people standing at the top, but there is no specific visual e
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tourists flock to Kodiveri check dam: th' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows large crowds of tourists gathered around the Kodiveri check dam and river area, consistent with holiday 
-images made: 3 for 'Tourists flock to Kodiveri check dam: th'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0801","first":"RN-1096"}
-writing [N]: மின் மோட்டார் திருட்டு வழக்கில் 4 பேருக்கு காப்பு
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.1-flash-lite after 3 tries - skipped for 3 min
-ok gemini/gemini-3.5-flash-lite (3s)
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-attempt 3 gemini/gemini-3.5-flash-lite: 0 problems
-ok gemini/gemini-3.5-flash-lite (2s)
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-proofread by gemini/gemini-3.5-flash-lite: 0 problems
-viral: caption - கோபி கொடிவேரி அணையில் குவிந்த சுற்றுலாப் பயணிகள்: பாசியால் வழுக்கி விழுந்து 20-க
-ok gemini/gemini-3.5-flash-lite (2s)
-library check: tn_dam_level_01.jpg 40, tn_tourism_01.jpg 30
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.1-flash-lite after 3 tries - skipped for 3 min
-ok gemini/gemini-3.5-flash-lite (2s)
-attempt 1 gemini/gemini-3.5-flash-lite: 3 problems
-  reel_script leaves out the headline's key number(s) 149 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 149
-  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.5-flash-lite (1s)
-repair 1 gemini/gemini-3.5-flash-lite: 3 -> 3 problems
-  reel_script has 41 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (29, 60); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  numbers not found in the article: 149
-ok gemini/gemini-3.5-flash-lite (0s)
-repair 2 gemini/gemini-3.5-flash-lite: 3 -> 2 problems
-  reel_script leaves out the headline's key number(s) 149 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 149
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.5-flash-lite (2s)
-attempt 2 gemini/gemini-3.5-flash-lite: 1 problems
-  numbers not found in the article: 149
-ok gemini/gemini-3.5-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-repair 1 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.5-flash-lite (1s)
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-opening check: th_water_2.jpg 35, th_water_3.jpg 20, th_water_4.jpg 15
+image match: True The image captures a nighttime religious procession featuring an elaborately decorated flower palanquin carrying a deity
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -214,22 +182,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The image clearly shows crowds of tourists gathered at the Kodiveri dam steps near the overflowing water, matching the d
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-proofread by gemini/gemini-3.5-flash-lite: 0 problems
-viral: caption - ஈரோடு பஸ் ஸ்டாண்ட் அருகே தடை செய்யப்பட்ட குட்கா விற்ற நபர் கைது
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.5-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (2s)
-image match: True The image shows moss-covered steps near rushing water matching the Kodiveri dam site mentioned in the news story about t
+image match: True The image shows a elaborately decorated flower palanquin procession on a street, featuring people in traditional Indian 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -238,50 +191,54 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The image shows a large crowd gathered at the Kodiveri dam area, which matches the described news story about crowds flo
-images made: 3 for 'Crowds flock to Kodiveri dam near Gobich'
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.1-flash-lite after 3 tries - skipped for 3 min
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0804","first":"RN-1097"}
-writing [N]: 460 போதை மாத்திரை இரு வாலிபர்கள் கைது
-ok gemini/gemini-3.5-flash-lite (3s)
-attempt 1 gemini/gemini-3.5-flash-lite: 2 problems
-  reel_script has 86 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'புன்செய் புளியம்பட்டி', e.g. 'புன்செய் புளியம்பட்டி: ...' or 'புன்செய் புளியம்பட்டி-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.5-flash-lite (1s)
-repair 1 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
-  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.5-flash-lite (2s)
-attempt 1 gemini/gemini-3.5-flash-lite: 2 problems
-  reel_script has 79 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-fail gemini/gemini-3.5-flash-lite: Expecting ',' delimiter: line 1 column 1300 (char 1299)
-ok gemini/gemini-3.5-flash-lite (1s)
-repair 2 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
-  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.5-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-repair 1 gemini/gemini-3.5-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.5-flash-lite (1s)
-proofread rejected (2 problems)
-  sentence 1 (one-line story) has 20 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 has 20 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
-viral: caption - ஈரோடு ரயில்வே ஸ்டேஷன் பின்புறம் 460 போதை மாத்திரை பறிமுதல்: இரு வாலிபர்கள் கைது
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 4074, cached 0, cache write 0, out 1029)
-hl1 shortened at a natural break: 'புன்செய் புளியம்பட்டி: மின் மோட்டார் திருட்டு' -> 'புன்செய் புளியம்பட்டி மோட்டார் திருட்டு'
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check: lib_gutka_seized_1.jpg 95, lib_handcuffs_table_2.jpg 40, tn_gutka_01.jpg 30
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 0 problems
-ok gemini/gemini-3.5-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (2s)
-opening check: th_drugs_2.jpg 85, th_drugs_3.jpg 20, th_drugs_4.jpg 80, th_drugs_1.jpg 80
+image match: True The image shows a flower-decorated palanquin procession on a street at dusk, heading towards a brightly lit temple tower
+images made: 3 for 'Flower palanquin procession held at Moda'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0838","first":"RN-1103"}
+writing [N]: தாய் இறப்பில் சந்தேகம் இளைய மகள் புகார்
+library check: lib_arrest_escort_1.jpg 50, lib_gambling_arrest_1.jpg 92, lib_handcuffs_table_2.jpg 85
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  slide 2 line 1 longer than 60 characters
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (3s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The reel_script incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter (Mallika) filed the complaint.
+  The reel_script claims police are taking action to conduct a post-mortem, which is not mentioned in the article; the article only states the elder daughter requested it in her complaint.
+  The slides_spec (slide 3) claims police are conducting an investigation, which is not mentioned in the article.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  fact-check: The reel_script incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter (Mallika) filed the complaint.
+  fact-check: The reel_script claims police are taking action to conduct a post-mortem, which is not mentioned in the article; the article only states the elder daughter requested it in her complaint.
+  fact-check: The slides_spec (slide 3) claims police are conducting an investigation, which is not mentioned in the article.
+opening check: th_arrest_2.jpg 88, th_arrest_3.jpg 85, th_arrest_4.jpg 80, th_arrest_5.jpg 80, th_arrest_6.jpg 70, th_crime_1.jpg 85, th_crime_2.jpg 90, th_crime_3.jpg 80
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The headline incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint based on the younger daughter's suspicion.
+  The reel_script incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint.
+  The slides_spec incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  fact-check: The headline incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint based on the younger daughter's suspicion.
+  fact-check: The reel_script incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint.
+  fact-check: The slides_spec incorrectly states that the younger daughter filed the complaint, whereas the article states the elder daughter filed the complaint.
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3193, cached 0, cache write 0, out 559)
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (3s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script and slides_spec claim that police are taking action to conduct a post-mortem or are investigating, but the article only states that the daughter filed a complaint requesting a post-mortem; it does not confirm that police have initiated an investigation or post-mortem process.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  fact-check: The reel_script and slides_spec claim that police are taking action to conduct a post-mortem or are investigating, but the article only states that the daughter filed a complaint requesting a post-mortem; it does not confirm that police have initiated an investigation or post-mortem process.
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பெருந்துறை அருகே தாய் மரணத்தில் சந்தேகம்: இளைய மகள் புகாரால் பிரேத பரிசோதனைக்கு 
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: False The image shows police officers standing near a temple, but there is no depiction of arrests or gambling activity taking
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -290,12 +247,10 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-proofread by gemini/gemini-3.5-flash-lite: 0 problems
-viral: voice send line, caption - புன்செய்புளியம்பட்டி அருகே கிரஷரில் மின் மோட்டார் திருடிய 4 பேர் கைது
-ok gemini/gemini-3.5-flash-lite (1s)
-image match: False The image shows police officers talking on a street in front of shops, not an arrest happening near a bus stand.
+second try not made for 'Seven people arrested for gambling near ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Seven people arrested for gambling near '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0839","first":"RN-1104"}
+library check: tn_blood_eye_camp_01.jpg 20, tn_petition_grievance_01.jpg 40
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -304,11 +259,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Man arrested near Erode bus stand for se' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Man arrested near Erode bus stand for se'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0806","first":"RN-1098"}
-library check: lib_arrest_escort_1.jpg 85, lib_handcuffs_table_2.jpg 80, lib_drug_tablets_1.jpg 75
-opening check: th_drugs_3.jpg 78, th_drugs_4.jpg 70, th_drugs_1.jpg 65
+image match: False The image shows two police officers walking towards a police vehicle in a residential area, which does not depict a spec
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -317,56 +268,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: True The image shows blister packs of pills on a table with a police officer in the background, matching the context of a dru
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a railway station with police officers and a parcel office, but there is no indication of pill seizures 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for '460 pain relief pills seized behind Erod' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for '460 pain relief pills seized behind Erod'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0807","first":"RN-1099"}
-library check: lib_arrest_escort_1.jpg 75, lib_handcuffs_table_2.jpg 70
-opening check: th_theft_2.jpg 35, th_theft_3.jpg 30, th_theft_4.jpg 25
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows police officers investigating a crusher unit (as indicated by the sign 'CRUSHER' in the background), whi
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The photo shows electric motors and copper cables in a workshop or storage area, but there is no visual evidence of an a
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Four arrested for stealing 5 electric mo' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+second try not made for 'Daughter raises suspicion over mother's ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -376,41 +278,54 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 image match check unavailable: 'list' object has no attribute 'get'
-images made: 3 for 'Four arrested for stealing 5 electric mo'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0808","first":"RN-1100"}
-posting job started at once
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a group of people standing on a street, but there is no context indicating a mother's death or a police 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Daughter raises suspicion over mother's ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Daughter raises suspicion over mother's '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0840","first":"RN-1105"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/peacock-electrocuted-to-death/4415331
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/security-for-seven-people-involved-in-gambling/4415318
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/younger-daughter-complains-of-suspicion-in-mothers-death/4415330
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/460-drug-pills-two-young-men-arrested/4415317
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/4415315/4-get-bail-in-e-motor-theft-case
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/owner-of-gutkha-arrested/4415309
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-held-for-assaulting-elderly-man/4415326
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/27/கொடிவேரி-அணையில்-அலைமோதிய-மக்கள்-கூட்டம்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tourists-throng-kodiveri/4415311
-candidate filter: collected=9
-to write: 9 Erode district candidates (max 6 stories)
-round: top 6 of 9 candidates
-candidates waiting: 9 Erode; time left 79 min
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/resolution-demanding-central-and-state-governments-to-formulate-a-new-sandalwood-and-sheep-policy/4415319
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/turmeric-cultivation-on-30000-acres-in-erode-district-collapses/4415313
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/drone-crashes-into-coconut-tree/4415327
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/younger-daughter-complains-of-suspicion-in-mothers-death/4415330
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/security-for-seven-people-involved-in-gambling/4415318
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/peacock-electrocuted-to-death/4415331
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/floral-palanquin-at-thanthondiamman-temple/4415316
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/paddy-plantation-at-kalingarayan-irrigation-is-in-full-swing/4415310
+candidate filter: collected=8
+to write: 8 Erode district candidates (max 5 stories)
+round: top 5 of 8 candidates
+candidates waiting: 8 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
 posting job started at once
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 8})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 9})
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 11})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 14})
-posting job started at once
-candidate loop ended: left 3, tried={'N': 6}, done={'N': 6}, time left 69 min
-filed: 6 Erode district stories (target 6), reels only
+candidate loop ended: left 3, tried={'N': 5}, done={'N': 5}, time left 74 min
+filed: 5 Erode district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":9,"updated":0} 
-stories: 6
+All News sheet: {"ok":true,"added":5,"updated":3} 
+stories: 5
