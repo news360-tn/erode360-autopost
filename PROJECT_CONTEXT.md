@@ -102,6 +102,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `1f67921` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
+| 2026-12-29 | `d31fcfc` | stories shared / Instagram pause |
+| 2026-12-29 | `94c85e2` | stories shared / Instagram pause |
 | 2026-12-29 | `1930b0e` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
 | 2026-12-29 | `0dbdc60` | pick: written and posted |
 | 2026-12-29 | `0d89a5d` | pick: picked news saved |
@@ -129,7 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `16e3c0e` | stories shared / Instagram pause |
 | 2026-12-29 | `324f0aa` | stories shared / Instagram pause |
 | 2026-12-29 | `b5ae4bc` | stories shared / Instagram pause |
-| 2026-12-29 | `4bae81e` | autofix: corrected held news |
-| 2026-12-29 | `b34e0b6` | stories shared / Instagram pause |
-| 2026-12-29 | `1e90bef` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
