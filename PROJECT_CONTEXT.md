@@ -101,6 +101,29 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `800d487` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
+| 2026-12-29 | `2b73a45` | stories shared / Instagram pause |
+| 2026-12-29 | `f06a86c` | facebook RN-1138 |
+| 2026-12-29 | `fdaddfa` | posted RN-1138 |
+| 2026-12-29 | `8c170b2` | autofix: corrected held news |
+| 2026-12-29 | `55ff70a` | stories shared / Instagram pause |
+| 2026-12-29 | `df93694` | pick: written and posted |
+| 2026-12-29 | `b6869a4` | pick: picked news saved |
+| 2026-12-29 | `b354710` | stories shared / Instagram pause |
+| 2026-12-29 | `d35c278` | stories shared / Instagram pause |
+| 2026-12-29 | `89b5c36` | stories shared / Instagram pause |
+| 2026-12-29 | `586c541` | pick: picked news saved |
+| 2026-12-29 | `0c6aa7e` | pick: list sent |
+| 2026-12-29 | `428ac73` | stories shared / Instagram pause |
+| 2026-12-29 | `1ed0c3a` | stories shared / Instagram pause |
+| 2026-12-29 | `11701cd` | stories shared / Instagram pause |
+| 2026-12-29 | `7d5153c` | powercut: notices written |
+| 2026-12-29 | `16e3c0e` | stories shared / Instagram pause |
+| 2026-12-29 | `324f0aa` | stories shared / Instagram pause |
+| 2026-12-29 | `b5ae4bc` | stories shared / Instagram pause |
+| 2026-12-29 | `4bae81e` | autofix: corrected held news |
+| 2026-12-29 | `b34e0b6` | stories shared / Instagram pause |
+| 2026-12-29 | `1e90bef` | stories shared / Instagram pause |
 | 2026-12-29 | `93045c5` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
 | 2026-12-29 | `68bc514` | stories shared / Instagram pause |
 | 2026-12-29 | `5ea06c7` | powercut: notices written |
@@ -108,27 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `7f66f1c` | stories shared / Instagram pause |
 | 2026-12-29 | `ef8555e` | stories shared / Instagram pause |
 | 2026-12-29 | `2e555ad` | stories shared / Instagram pause |
-| 2026-12-29 | `df38357` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
-| 2026-12-29 | `37092ad` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
-| 2026-12-29 | `6073887` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
-| 2026-12-29 | `93e0cf2` | powercut: notices written |
-| 2026-12-29 | `d7c3537` | stories shared / Instagram pause |
-| 2026-12-29 | `bf91291` | autofix: corrected held news |
-| 2026-12-29 | `9be5018` | stories shared / Instagram pause |
-| 2026-12-29 | `9e28f5c` | powercut: notices written |
-| 2026-12-29 | `3b3539e` | stories shared / Instagram pause |
-| 2026-12-29 | `e7657cd` | stories shared / Instagram pause |
-| 2026-12-29 | `4526360` | stories shared / Instagram pause |
-| 2026-12-29 | `85ca0f1` | stories shared / Instagram pause |
-| 2026-12-29 | `12c39e5` | stories shared / Instagram pause |
-| 2026-12-29 | `078af60` | stories shared / Instagram pause |
-| 2026-12-29 | `ca25290` | powercut: notices written |
-| 2026-12-29 | `571fba9` | stories shared / Instagram pause |
-| 2026-12-29 | `feac38f` | stories shared / Instagram pause |
-| 2026-12-29 | `a7c4a4c` | autofix: corrected held news |
-| 2026-12-29 | `076eb81` | stories shared / Instagram pause |
-| 2026-12-29 | `143a233` | stories shared / Instagram pause |
-| 2026-12-29 | `676b64d` | stories shared / Instagram pause |
-| 2026-12-29 | `be1ba35` | stories shared / Instagram pause |
-| 2026-12-29 | `726f96f` | powercut: notices written |
 <!-- recent-changes:end -->
