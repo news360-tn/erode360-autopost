@@ -1,10 +1,6 @@
-09:18:40 1 held news to fix: ['RN-1130']
+10:04:57 1 held news to fix: ['RN-1130']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -15,64 +11,71 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (16s)
+ok gemini/gemini-3-flash-preview (10s)
 attempt 1 gemini/gemini-3-flash-preview: 5 problems
   hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  numbers not found in the article: 166175, 28000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க'); 194 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்'); 141 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்'); 110 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்')
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளிகளுக்குத்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+  reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (செய்யப்பட்டு, 1,, கோதுமை, 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 166175
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க'); 110 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்')
 ok gemini/gemini-3.1-flash-lite (2s)
 hl1 shortened at a natural break: 'ஈரோட்டில் 1.66 லட்சம் கிலோ அரிசி பறிமுதல்' -> 'ஈரோட்டில் 1.66 லட்சம் கிலோ பறிமுதல்'
-hl2 shortened at a natural break: '407 பேர் கைது: போலீசார் அதிரடி' -> '407 பேர் கைது அதிரடி'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 3 problems
-  reel_script writes ages as newspaper shorthand (சேலைகள், 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 4 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   numbers not found in the article: 166175
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 4 problems
-  reel_script writes ages as newspaper shorthand (சேலைகள், 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 shortened at a natural break: 'ஈரோட்டில் 1.66 லட்சம் கிலோ அரிசி பறிமுதல்' -> 'ஈரோட்டில் 1.66 லட்சம் கிலோ பறிமுதல்'
+repair 2 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok gemini/gemini-3-flash-preview (21s)
+hl1 shortened at a natural break: 'ஈரோட்டில் 1.66 லட்சம் கிலோ அரிசி பறிமுதல்' -> 'ஈரோட்டில் 1.66 லட்சம் கிலோ பறிமுதல்'
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  reel_script writes ages as newspaper shorthand (அரிசி, 5,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 166175
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க'); 110 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 5 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (அரிசி, 5,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
   numbers not found in the article: 166175
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளிகளுக்குத்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 5 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (அரிசி, 5,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 166175
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 2 gemini/gemini-3.1-flash-lite: 4 problems
-  numbers not found in the article: 166175
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 3 problems
+attempt 3 gemini/gemini-3.1-flash-lite: 5 problems
   reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-ok gemini/gemini-3.1-flash-lite (5s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 3 problems
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 3 gemini/gemini-3.1-flash-lite: 4 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (சிலிண்டர்கள், 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
   numbers not found in the article: 166175
   slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 3 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 4 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script writes ages as newspaper shorthand (சிலிண்டர்கள், 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
   numbers not found in the article: 166175
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-ok gemini/gemini-3.1-flash-lite (4s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 4 problems
+  reel_script writes ages as newspaper shorthand (சிலிண்டர்கள், 28,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 166175
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (2 problems)
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-viral: voice send line, caption - ஈரோடு: நடப்பாண்டில் 1.66 லட்சம் கிலோ ரேஷன் அரிசி பறிமுதல் - 407 பேர் கைது
-09:19:58 RN-1130 NOT fixed (try 1 of 3 ): still held: held: location is only the district - the town from the article is missing
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+viral: voice send line, caption - ஈரோட்டில் 1.66 லட்சம் கிலோ ரேஷன் அரிசி பறிமுதல்: 407 பேர் கைது
+10:05:47 RN-1130 NOT fixed (try 2 of 3 ): still held: known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and s
