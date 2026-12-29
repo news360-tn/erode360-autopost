@@ -101,6 +101,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `1930b0e` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
+| 2026-12-29 | `0dbdc60` | pick: written and posted |
+| 2026-12-29 | `0d89a5d` | pick: picked news saved |
+| 2026-12-29 | `aaf06b1` | pick: list sent |
+| 2026-12-29 | `e0111c6` | stories shared / Instagram pause |
+| 2026-12-29 | `dc9d7f3` | powercut: daily report |
+| 2026-12-29 | `992e042` | powercut: notices written |
 | 2026-12-29 | `800d487` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
 | 2026-12-29 | `2b73a45` | stories shared / Instagram pause |
 | 2026-12-29 | `f06a86c` | facebook RN-1138 |
@@ -124,11 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `4bae81e` | autofix: corrected held news |
 | 2026-12-29 | `b34e0b6` | stories shared / Instagram pause |
 | 2026-12-29 | `1e90bef` | stories shared / Instagram pause |
-| 2026-12-29 | `93045c5` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
-| 2026-12-29 | `68bc514` | stories shared / Instagram pause |
-| 2026-12-29 | `5ea06c7` | powercut: notices written |
-| 2026-12-29 | `d4b6585` | stories shared / Instagram pause |
-| 2026-12-29 | `7f66f1c` | stories shared / Instagram pause |
-| 2026-12-29 | `ef8555e` | stories shared / Instagram pause |
-| 2026-12-29 | `2e555ad` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
