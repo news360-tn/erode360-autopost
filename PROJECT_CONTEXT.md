@@ -105,6 +105,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `48a3f16` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
+| 2026-12-29 | `fe43fb5` | stories shared / Instagram pause |
+| 2026-12-29 | `63c9534` | stories shared / Instagram pause |
 | 2026-12-29 | `46c2add` | posted RN-1137 |
 | 2026-12-29 | `d994433` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
 | 2026-12-29 | `129bba4` | stories shared / Instagram pause |
@@ -132,7 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `1930b0e` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
 | 2026-12-29 | `0dbdc60` | pick: written and posted |
 | 2026-12-29 | `0d89a5d` | pick: picked news saved |
-| 2026-12-29 | `aaf06b1` | pick: list sent |
-| 2026-12-29 | `e0111c6` | stories shared / Instagram pause |
-| 2026-12-29 | `dc9d7f3` | powercut: daily report |
 <!-- recent-changes:end -->
