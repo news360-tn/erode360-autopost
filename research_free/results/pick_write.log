@@ -1,17 +1,10 @@
-writing [N]: மொபைல்போன் கடைக்காரர் பலி
-writing [N]: புதிய பாலப்பகுதியில் அடிப்படை வசதி தேவை
-writing [N]: அதிக விலைக்கு மது விற்ற 3 பேருக்கு காப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: நாயால் பாதிப்பு; உதவி கோரிய தாய்
+writing [N]: பாரியூரில் தற்காலிக கடை அமைக்கும் பணி மும்முரம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+writing [N]: விவசாயிகள், ஈரோடு கலெக்டர் வழங்கிய மனு
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -22,305 +15,139 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  month 'பிப்ரவரி' is not in the article (and is not the article's day +-3) - write only dates the article gives
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - ஈரோட்டில் தெருநாய்களால் கால்நடைகள் உயிரிழப்பு: இழப்பீடு வழங்க விவசாயிகள் கோரிக்க
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script has 92 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 51 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 55 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4244, cached 0, cache write 0, out 1366)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
-  reel_script has 53 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - ஈரோடு ஐ.டி.ஐ. பாலப்பகுதியில் அடிப்படை வசதி தேவை: கலெக்டரிடம் பொதுமக்கள் மனு
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (23s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  numbers not found in the article: 16
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): காசிபாளையம் ('ஈரோடு; ஈரோடு மதுவிலக்கு போலீசார், நேற்று முன்தினம் காலை சென்'); 52 ('வீதியை சேர்ந்த ரவி, 52; ஈரோடு கருங்கல்பாளையம் செங்குட்டுவன் ')
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 42 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 52 ('வீதியை சேர்ந்த ரவி, 52; ஈரோடு கருங்கல்பாளையம் செங்குட்டுவன் ')
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0907","first":"RN-1123"}
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-posting job started at once
-writing [N]: புலிகள் கணக்கெடுப்பு பணியில் 300 பேர்
-ok gemini/gemini-3.1-flash-lite (3s)
-proofread rejected (2 problems)
-  hl2 is 38 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 1 line 3 longer than 60 characters
-viral: caption - ஈரோட்டில் அதிக விலைக்கு மது விற்ற 3 பேர் கைது: பொது இடத்தில் குடித்த 13 பேர் பிட
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 6
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (1s)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.1-flash-lite (2s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 9 ('காங்கேயம்; காங்கேயம் அருகே தாராபுரம் சாலை, வெள்ளறைப்பாறை செல'); 26 ('விசாரணையில் காங்கேயத்தை சேர்ந்த விஜய், 26; காங்கேயம் பஸ் ஸ்ட')
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('விசாரணையில் காங்கேயத்தை சேர்ந்த விஜய், 26; காங்கேயம் பஸ் ஸ்ட')
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - சத்தியமங்கலம் புலிகள் காப்பகத்தில் கணக்கெடுப்பு: 10 வனச்சரகங்களில் 300 பேர் தீவி
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('விசாரணையில் காங்கேயத்தை சேர்ந்த விஜய், 26; காங்கேயம் பஸ் ஸ்ட')
-ok gemini/gemini-3.1-flash-lite (1s)
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 2733, cached 0, cache write 0, out 596)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('விசாரணையில் காங்கேயத்தை சேர்ந்த விஜய், 26; காங்கேயம் பஸ் ஸ்ட')
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-ok gemini/gemini-3.1-flash-lite (8s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - காங்கேயம் அருகே மொபைல் கடை உரிமையாளர் விபத்தில் பலி
-library check: mhs_forest_watch_1.jpg 95, tn_leopard_tiger_01.jpg 25
-image match: True The image depicts a large group of forest department staff in uniform patrolling or walking through a dense forest path,
-image match: True The image shows a line of forest department staff in uniform hiking along a mountain ridge, matching the context of a fo
-images made: 3 for 'Tiger census in Sathyamangalam Tiger Res'
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0908","first":"RN-1124"}
-writing [N]: டாஸ்மாக் கடையை அகற்ற வலியுறுத்தல்
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (2s)
-library check: lib_liquor_shop_1.jpg 95, lib_liquor_bottles_seized_1.jpg 85, lib_arrest_escort_1.jpg 90, lib_handcuffs_table_2.jpg 80
-ok gemini/gemini-3.1-flash-lite (24s)
+ok gemini/gemini-3.6-flash (20s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('ஈரோடு: ஈரோடு சேனாதிபாளையத்தை சேர்ந்தவர் கோமதி, 33; தனது குழந')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('ஈரோடு: ஈரோடு சேனாதிபாளையத்தை சேர்ந்தவர் கோமதி, 33; தனது குழந')
+library check: tn_death_condolence_01.jpg 20
+ok gemini/gemini-3.6-flash (29s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  slide 3 line 2 longer than 60 characters
+image match: False the text in the image spells 'DETRICTOL DISTRICT COLLECTOR ERIRATE' which is nonsensical or AI-generated, unlike a real 
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (3s)
-opening check: th_arrest_3.jpg 92, th_arrest_4.jpg 85, th_arrest_5.jpg 85, th_arrest_6.jpg 78, th_crime_1.jpg 85, th_crime_2.jpg 95, th_crime_3.jpg 80, th_crime_4.jpg 90
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (3s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - பெருந்துறை அருகே கள்ளியம்புதூர் டாஸ்மாக் கடையை அகற்றக் கோரி கலெக்டரிடம் மனு
 ok gemini/gemini-3.1-flash-lite (2s)
-images made: 3 for '3 arrested for selling liquor at higher '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0909","first":"RN-1125"}
+proofread rejected (1 problems)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 74 ('கடந்த, 2025ல், 74 லட்சம் ரூபாய்க்கு தற்காலிக கடைகள் ஏலம் போன')
+viral: caption - பாரியூர் அம்மன் கோவில் திருவிழா: ரூ.85.29 லட்சத்திற்கு தற்காலிக கடைகள் ஏலம்
 ok gemini/gemini-3.1-flash-lite (2s)
-writing [N]: பைக் மோதி வாலிபர் சாவு
-library check, gemini-3.5-flash-lite: RuntimeError 503
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('பெருந்துறை; நாமக்கல் மாவட்டம் சேந்தமங்கலம், காளப்பநாயக்கன்பட')
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check: tn_liquor_01.jpg 94, tn_petition_grievance_01.jpg 40
-opening check: th_government_3.jpg 85, th_government_4.jpg 70, th_government_1.jpg 40
-image match: False The image shows a TASMAC shop storefront with a scooter parked outside, but there is no petition, protest, or Erode Coll
-image match: False The image shows a storefront labeled 'TASMAC' with the gibberish text 'OPPINIC SHOP & TALL BUS STOP' in what appears to 
-images made: 3 for 'Petition filed at Erode Collectorate to '
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0910","first":"RN-1126"}
-library check: nothing fits
-writing [N]: மயானம் ஆக்கிரமிப்பு மீட்டுத்தர வலியுறுத்தல்
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 55 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('ஈரோடு; பவானி தாலுகா குறிச்சி செல்லிகவுண்டனூர் மக்கள், அகில இ')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
-  reel_script has 53 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('பெருந்துறை; நாமக்கல் மாவட்டம் சேந்தமங்கலம், காளப்பநாயக்கன்பட')
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (3s)
+image match: False The image shows a group of men gathered outside a building with the sign 'CATELEN HAATE', not a government collectorate 
+ok gemini/gemini-3.1-flash-lite (19s)
 repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('பெருந்துறை; நாமக்கல் மாவட்டம் சேந்தமங்கலம், காளப்பநாயக்கன்பட')
-ok gemini/gemini-3.1-flash-lite (2s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 2728, cached 0, cache write 0, out 567)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('ஈரோடு: ஈரோடு சேனாதிபாளையத்தை சேர்ந்தவர் கோமதி, 33; தனது குழந')
+image match: False The text on the document contains gibberish/nonsense words and does not match the real news story about Erode farmers pe
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3459, cached 0, cache write 0, out 927)
 claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('பெருந்துறை; நாமக்கல் மாவட்டம் சேந்தமங்கலம், காளப்பநாயக்கன்பட')
-opening check: th_accident_2.jpg 85, th_accident_3.jpg 70, th_accident_4.jpg 70, th_accident_5.jpg 85, th_accident_6.jpg 65, th_accident_7.jpg 80, th_accident_1.jpg 90, th_accident_8.jpg 75
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - பெருந்துறை அருகே பைக் மோதி வாலிபர் உயிரிழப்பு: போலீசார் விசாரணை
-ok gemini/gemini-3.1-flash-lite (4s)
-proofread rejected (2 problems)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('ஈரோடு; பவானி தாலுகா குறிச்சி செல்லிகவுண்டனூர் மக்கள், அகில இ')
-viral: caption - பூதப்பாடியில் மயான நிலம் ஆக்கிரமிப்பு: உடல்களை அடக்கம் செய்ய முடியாமல் செல்லிகவு
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-image match: False The image shows a close-up of a scooter tire on a dirt road, but there is no visible context, person, or specific locati
-image match: False The photo shows a close-up of a scooter wheel and suspension on a gravel road, with no context regarding a mobile shop o
-image match: False The image shows a rural highway scene with police vehicles and personnel inspecting a car and a motorcycle, whereas the 
-image match: False The image shows a scooter stopped on a highway behind police officers and a car, which does not depict a specific news s
-images made: 3 for 'Mobile shop owner from Kangeyam dies in '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0911","first":"RN-1127"}
-writing [N]: நடப்பாண்டில் கடத்தலுக்கு முயற்சி 1.66 லட்சம் கிலோ ரேஷன் அரிச
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க'); 110 ('ரேஷன் கடை மண்ணெண்ணெய் 194 லிட்டர், மானிய விலையில் கிடைக்கும்')
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-library check: lib_bike_accident_1.jpg 95, mhs_police_inquiry_1.jpg 70, tn_death_condolence_01.jpg 10
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-opening check: th_accident_3.jpg 20, th_accident_4.jpg 20, th_accident_5.jpg 20, th_accident_6.jpg 95, th_accident_7.jpg 20, th_accident_1.jpg 90, th_accident_8.jpg 20
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 2 gemini/gemini-3.1-flash-lite: 4 problems
-  numbers not found in the article: 166175
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: caption calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 3 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-image match: False The image shows a police officer on a motorcycle on an empty road with a police vehicle ahead, which does not depict the
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 3 problems
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-image match: False The photo shows a police officer standing near a parked motorcycle on the side of a road with a vehicle in the distance,
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 3 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-images made: 3 for 'Young man dies after being hit by a bike'
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 3 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  numbers not found in the article: 166175
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0911","first":"RN-1128"}
-ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 3882, cached 0, cache write 0, out 821)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 0 problems
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0911","first":"RN-1129"}
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('ஈரோடு: ஈரோடு சேனாதிபாளையத்தை சேர்ந்தவர் கோமதி, 33; தனது குழந')
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (3 problems)
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 175 ('407 பேர் கைது செய்யப்பட்டு, ஒரு லட்சத்து, 66 ஆயிரத்து, 175 க')
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-viral: caption - ஈரோடு: நடப்பாண்டில் 1.66 லட்சம் கிலோ ரேஷன் அரிசி பறிமுதல்; 407 பேர் கைது
+  sentence 1 (one-line story) has 19 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 has 19 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33 ('ஈரோடு: ஈரோடு சேனாதிபாளையத்தை சேர்ந்தவர் கோமதி, 33; தனது குழந')
+viral: caption - ஈரோட்டில் தெருநாய் கீறியதால் 4 வயது சிறுவன் படுத்த படுக்கை: மருத்துவ உதவி கோரி ஆ
+image match: False The image shows a document labeled 'DISTRICT COLLECTOR' being held, but the text is garbled/gibberish and there is no vi
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: False The image shows a group of officials or people walking outside the District Collectorate in Erode, but it does not depic
+image match: False The photo shows the Erode District Collector Office with people walking outside, but there are no farmers, livestock, or
+images made: 3 for 'Erode farmers petition Collector for liv'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0957","first":"RN-1132"}
+posting job started at once
+writing [N]: ரயில் பயணியை காப்பாற்றிய ஆர்.பி.எப்., வீரருக்கு பாராட்டு
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0957","first":"RN-1133"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0957","first":"RN-1134"}
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+writing [N]: ரயில்வே ஜி.எம்., ஈரோட்டில் ஆய்வு
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
-writing [N]: 5 கிலோ கஞ்சாவுடன் ஒடிசா இளைஞர் கைது
-library check: lib_arrest_escort_2.jpg 75, lib_handcuffs_table_2.jpg 85
-library check, gemini-3.6-flash: RuntimeError 503
-library check, gemini-3.5-flash: RuntimeError 429
-opening check: nothing fits
-image match: True The image shows police officers inspecting a large quantity of bagged goods, which is consistent with a raid or seizure 
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (8s)
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - ஈரோடு ரயில் நிலையத்தில் அம்ரித் பாரத் திட்டப் பணிகள்: தென்னக ரயில்வே பொது மேலாளர
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The reel_script says the RPF soldier rescued the passenger, but the phrasing 'ஆர்.பி.எப். வீரர் காப்பாற்றினார்' (the RPF soldier rescued) is grammatically incomplete as it lacks an object (who was rescued).
+  The slides_spec claims the passenger was 'under the train' (ரயிலுக்கு அடியில்), but the article states the passenger was stuck between the platform and the train carriage (பிளாட்பார்ம், ரயில் பெட்டிக்கு இடையே).
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  fact-check: The reel_script says the RPF soldier rescued the passenger, but the phrasing 'ஆர்.பி.எப். வீரர் காப்பாற்றினார்' (the RPF soldier rescued) is grammatically incomplete as it lacks an object (who was rescued).
+  fact-check: The slides_spec claims the passenger was 'under the train' (ரயிலுக்கு அடியில்), but the article states the passenger was stuck between the platform and the train carriage (பிளாட்பார்ம், ரயில் பெட்டிக்கு இடையே).
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The reel_script incorrectly states the train departed at 10:50 PM, whereas the article states it arrived at the station at 10:50 PM.
+  The reel_script states the RPF soldier rescued the passenger, but the article implies the passenger was rescued from the gap between the platform and the train, not that the soldier 'saved' the passenger from the fall itself in a way that implies the soldier was the only one involved in the rescue process (grammatical/clarity issue).
+  The slides_spec states the train 'departed' at 10:50 PM, but the article states it 'arrived' at 10:50 PM.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  fact-check: The reel_script incorrectly states the train departed at 10:50 PM, whereas the article states it arrived at the station at 10:50 PM.
+  fact-check: The reel_script states the RPF soldier rescued the passenger, but the article implies the passenger was rescued from the gap between the platform and the train, not that the soldier 'saved' the passenger from the fall itself in a way that implies the soldier was the only one involved in the rescue process (grammatical/clarity issue).
+  fact-check: The slides_spec states the train 'departed' at 10:50 PM, but the article states it 'arrived' at 10:50 PM.
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0958","first":"RN-1135"}
 ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
-image match: False The image shows gas cylinders and a sack on the ground, not a ration rice seizure or related arrests.
-image match: True The image shows a large white sack (often used for seized food grains like ration rice) alongside blue cylinders, which 
-image match: True The image shows a large seizure of ration rice in sacks and confiscated vehicles in a yard, along with enforcement offic
-images made: 3 for 'Erode: 1.66 lakh kg ration rice seized t'
+attempt 2 gemini/gemini-3.1-flash-lite: 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - சென்னிமலை அருகே 5 கிலோ கஞ்சா பறிமுதல்: ஒடிசா வாலிபர் கைது
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0912","first":"RN-1130"}
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - ஈரோடு ரயில் நிலையத்தில் ரயிலில் ஏற முயன்ற பயணி: பிளாட்பார்மில் விழுந்தவரை மீட்ட 
 ok gemini/gemini-3.1-flash-lite (1s)
-library check: lib_ganja_seized_1.jpg 95, lib_handcuffs_table_2.jpg 85, tn_ganja_01.jpg 95
-opening check: th_drugs_4.jpg 95, th_drugs_1.jpg 90, th_drugs_2.jpg 78, th_drugs_3.jpg 40
-images made: 3 for '5 kg of ganja seized near Chennimalai; O'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0913","first":"RN-1131"}
 earlier stories still waiting for images: []
 instagram check: 49 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/-man-felicitated-for-saving-train-passenger/4416184
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dog-bites-mother-asks-for-help/4416178
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/railway--survey-at-erode/4416193
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/odisha-youth-with-5-kg-cannabis-arrested/4416200
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/attempted-smuggling-in-current-year-166-lakh-kg-ration-rice-seized/4416179
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/request-for-restoration-of-occupation-of-mayanam/4416186
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-killed-in-bike-truck-collision/4416202
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/pressure-to-remove-tasmac-store/4416188
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/300-people-involved-in-tiger-census/4416190
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-basic-facility-is-required-on-the-new-bridge/4416185
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-held-for-selling-liquor-at-exorbitant-price/4416191
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/mobile-phone-shopkeeper-killed/4416199
-candidate filter: collected=12
-to write: 12 Erode district candidates (max 9 stories)
-round: top 9 of 12 candidates
-candidates waiting: 12 Erode; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/railway--survey-at-erode/4416193
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/-man-felicitated-for-saving-train-passenger/4416184
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/4416182/petition-filed-by-farmers-erode-collector
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/dog-bites-mother-asks-for-help/4416178
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/temporary-shop-set-up-in-periyur/4416180
+candidate filter: collected=5
+to write: 5 Erode district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 0 of 1 stories ({})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 posting job started at once
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 14})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 14})
-candidate loop ended: left 3, tried={'N': 9}, done={'N': 9}, time left 73 min
-filed: 9 Erode district stories (target 9), reels only
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+NOT filed (N) ரயில் பயணியை காப்பாற்றிய ஆர்.பி.எப்., வீரருக்கு பா: duplicate after write
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 77 min
+filed: 4 Erode district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":12,"updated":0} 
-stories: 9
+All News sheet: {"ok":true,"added":2,"updated":3} 
+stories: 4
