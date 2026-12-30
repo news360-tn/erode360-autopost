@@ -113,6 +113,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `1c4bcdd` | Website: the backfill sends only posted news the site does not have, without news of another district |
+| 2026-12-30 | `c738f2a` | stories shared / Instagram pause |
+| 2026-12-30 | `e434bd2` | stories shared / Instagram pause |
+| 2026-12-30 | `11646fe` | stories shared / Instagram pause |
+| 2026-12-30 | `18ac438` | stories shared / Instagram pause |
+| 2026-12-30 | `e037fb7` | powercut: notices written |
+| 2026-12-30 | `1871dc8` | facebook RN-1163 |
+| 2026-12-30 | `36a17e8` | posted RN-1163 |
 | 2026-12-30 | `9000910` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `d7523e9` | stories shared / Instagram pause |
 | 2026-12-30 | `94fb474` | stories shared / Instagram pause |
@@ -135,12 +143,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `3d62062` | posted RN-1162 |
 | 2026-12-30 | `39dd38d` | stories shared / Instagram pause |
 | 2026-12-30 | `9d79656` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
-| 2026-12-30 | `b73c9b6` | stories shared / Instagram pause |
-| 2026-12-30 | `d844824` | stories shared / Instagram pause |
-| 2026-12-30 | `b2aa204` | stories shared / Instagram pause |
-| 2026-12-30 | `f3c6ffb` | powercut: notices written |
-| 2026-12-30 | `63d8c2b` | stories shared / Instagram pause |
-| 2026-12-30 | `145ce5a` | stories shared / Instagram pause |
-| 2026-12-30 | `c4b0809` | stories shared / Instagram pause |
-| 2026-12-30 | `f57ba42` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
