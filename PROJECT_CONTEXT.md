@@ -109,34 +109,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `dc59757` | One news of two papers goes out once: an automatically picked news is compared with the news already on the page; a misprinted total is refused |
-| 2026-12-30 | `2e325d0` | stories shared / Instagram pause |
-| 2026-12-30 | `bb6608b` | powercut: notices written |
-| 2026-12-30 | `9b66518` | stories shared / Instagram pause |
-| 2026-12-30 | `5b8255b` | stories shared / Instagram pause |
-| 2026-12-30 | `4a88fd1` | stories shared / Instagram pause |
-| 2026-12-30 | `a70dc4a` | stories shared / Instagram pause |
-| 2026-12-30 | `d5bc5c4` | autofix: corrected held news |
-| 2026-12-30 | `7f2d9d5` | stories shared / Instagram pause |
-| 2026-12-30 | `ddc6ce1` | powercut: notices written |
-| 2026-12-30 | `2d25d9d` | stories shared / Instagram pause |
-| 2026-12-30 | `419286e` | powercut: notices written |
-| 2026-12-30 | `d5d7d2d` | stories shared / Instagram pause |
-| 2026-12-30 | `0344c76` | stories shared / Instagram pause |
-| 2026-12-30 | `928a391` | stories shared / Instagram pause |
-| 2026-12-30 | `fd14761` | posted RN-1149 |
-| 2026-12-30 | `20b3259` | stories shared / Instagram pause |
-| 2026-12-30 | `cf51440` | stories shared / Instagram pause |
-| 2026-12-30 | `51969e3` | Poster section, colours and topic picture also from words with a case ending (கோவிலில், ரயிலுக்கு); a poster picture of another faith or a wrong mood is refused |
-| 2026-12-30 | `74feb7d` | stories shared / Instagram pause |
-| 2026-12-30 | `ec89fd5` | autofix: corrected held news |
-| 2026-12-30 | `593cf9c` | stories shared / Instagram pause |
-| 2026-12-30 | `3f66fce` | stories shared / Instagram pause |
-| 2026-12-30 | `7a9dc45` | A court news has the court label on its poster |
-| 2026-12-30 | `dd14157` | stories shared / Instagram pause |
-| 2026-12-30 | `c481150` | stories shared / Instagram pause |
-| 2026-12-30 | `51a6bec` | powercut: notices written |
-| 2026-12-30 | `703d95e` | stories shared / Instagram pause |
-| 2026-12-30 | `83eec7c` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age; the writer reads the newest queue |
-| 2026-12-30 | `c32aa6e` | posted RN-1152 |
+| 2026-12-30 | `5fc7a13` | A town of ours that is another district's by the story's place line (Athur, Chengalpattu) is refused before posting |
+| 2026-12-30 | `32762fb` | stories shared / Instagram pause |
+| 2026-12-30 | `8504ed0` | posted RN-1160 |
+| 2026-12-30 | `f25a625` | stories shared / Instagram pause |
+| 2026-12-30 | `3d374d0` | stories shared / Instagram pause |
+| 2026-12-30 | `9a91191` | stories shared / Instagram pause |
+| 2026-12-30 | `293fdde` | powercut: notices written |
+| 2026-12-30 | `391a58a` | stories shared / Instagram pause |
+| 2026-12-30 | `2ec23b5` | autofix: corrected held news |
+| 2026-12-30 | `0b80d5d` | stories shared / Instagram pause |
+| 2026-12-30 | `f8ccf9f` | stories shared / Instagram pause |
+| 2026-12-30 | `4024b28` | stories shared / Instagram pause |
+| 2026-12-30 | `78f9058` | stories shared / Instagram pause |
+| 2026-12-30 | `b3b8c9d` | powercut: notices written |
+| 2026-12-30 | `67c4408` | stories shared / Instagram pause |
+| 2026-12-30 | `fc8dcb1` | stories shared / Instagram pause |
+| 2026-12-30 | `8cb4222` | stories shared / Instagram pause |
+| 2026-12-30 | `74299b0` | stories shared / Instagram pause |
+| 2026-12-30 | `12ef0dc` | stories shared / Instagram pause |
+| 2026-12-30 | `597af0f` | autofix: corrected held news |
+| 2026-12-30 | `f086f63` | stories shared / Instagram pause |
+| 2026-12-30 | `cc1fc22` | powercut: notices written |
+| 2026-12-30 | `2d98ab7` | stories shared / Instagram pause |
+| 2026-12-30 | `b500b1e` | stories shared / Instagram pause |
+| 2026-12-30 | `635a919` | stories shared / Instagram pause |
+| 2026-12-30 | `aa30306` | stories shared / Instagram pause |
+| 2026-12-30 | `7eda430` | posted RN-1158 |
+| 2026-12-30 | `5121ea1` | stories shared / Instagram pause |
+| 2026-12-30 | `124e024` | stories shared / Instagram pause |
+| 2026-12-30 | `5a9b31a` | powercut: notices written |
 <!-- recent-changes:end -->
