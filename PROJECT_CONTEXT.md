@@ -109,6 +109,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `dc59757` | One news of two papers goes out once: an automatically picked news is compared with the news already on the page; a misprinted total is refused |
+| 2026-12-30 | `2e325d0` | stories shared / Instagram pause |
+| 2026-12-30 | `bb6608b` | powercut: notices written |
+| 2026-12-30 | `9b66518` | stories shared / Instagram pause |
+| 2026-12-30 | `5b8255b` | stories shared / Instagram pause |
+| 2026-12-30 | `4a88fd1` | stories shared / Instagram pause |
+| 2026-12-30 | `a70dc4a` | stories shared / Instagram pause |
+| 2026-12-30 | `d5bc5c4` | autofix: corrected held news |
+| 2026-12-30 | `7f2d9d5` | stories shared / Instagram pause |
+| 2026-12-30 | `ddc6ce1` | powercut: notices written |
+| 2026-12-30 | `2d25d9d` | stories shared / Instagram pause |
+| 2026-12-30 | `419286e` | powercut: notices written |
+| 2026-12-30 | `d5d7d2d` | stories shared / Instagram pause |
+| 2026-12-30 | `0344c76` | stories shared / Instagram pause |
+| 2026-12-30 | `928a391` | stories shared / Instagram pause |
+| 2026-12-30 | `fd14761` | posted RN-1149 |
+| 2026-12-30 | `20b3259` | stories shared / Instagram pause |
+| 2026-12-30 | `cf51440` | stories shared / Instagram pause |
 | 2026-12-30 | `51969e3` | Poster section, colours and topic picture also from words with a case ending (கோவிலில், ரயிலுக்கு); a poster picture of another faith or a wrong mood is refused |
 | 2026-12-30 | `74feb7d` | stories shared / Instagram pause |
 | 2026-12-30 | `ec89fd5` | autofix: corrected held news |
@@ -121,22 +139,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `703d95e` | stories shared / Instagram pause |
 | 2026-12-30 | `83eec7c` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age; the writer reads the newest queue |
 | 2026-12-30 | `c32aa6e` | posted RN-1152 |
-| 2026-12-30 | `701ff12` | stories shared / Instagram pause |
-| 2026-12-30 | `5aec2a3` | stories shared / Instagram pause |
-| 2026-12-30 | `1346b1c` | stories shared / Instagram pause |
-| 2026-12-30 | `4b3a90d` | stories shared / Instagram pause |
-| 2026-12-30 | `8b5bba1` | autofix: corrected held news |
-| 2026-12-30 | `2f753a2` | facebook RN-1155 |
-| 2026-12-30 | `c0d5335` | posted RN-1155 |
-| 2026-12-30 | `388c369` | stories shared / Instagram pause |
-| 2026-12-30 | `c765007` | powercut: notices written |
-| 2026-12-30 | `4608366` | stories shared / Instagram pause |
-| 2026-12-30 | `1dc3a3b` | goldrate posted |
-| 2026-12-30 | `6ba26b0` | stories shared / Instagram pause |
-| 2026-12-30 | `b2adb78` | stories shared / Instagram pause |
-| 2026-12-30 | `af72dd2` | stories shared / Instagram pause |
-| 2026-12-30 | `7e5005a` | stories shared / Instagram pause |
-| 2026-12-30 | `e43b918` | stories shared / Instagram pause |
-| 2026-12-30 | `ca981a8` | stories shared / Instagram pause |
-| 2026-12-30 | `287cf76` | powercut: notices written |
 <!-- recent-changes:end -->
