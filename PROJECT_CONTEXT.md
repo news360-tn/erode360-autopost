@@ -114,6 +114,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `3491075` | Cinema news only when it happens in our district |
+| 2026-12-30 | `6bf556c` | stories shared / Instagram pause |
+| 2026-12-30 | `6963056` | powercut: notices written |
+| 2026-12-30 | `e0c1bf7` | stories shared / Instagram pause |
+| 2026-12-30 | `1af89e5` | autofix: corrected held news |
+| 2026-12-30 | `2934baf` | stories shared / Instagram pause |
 | 2026-12-30 | `1c4bcdd` | Website: the backfill sends only posted news the site does not have, without news of another district |
 | 2026-12-30 | `c738f2a` | stories shared / Instagram pause |
 | 2026-12-30 | `e434bd2` | stories shared / Instagram pause |
@@ -138,10 +144,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `b6ebebf` | posted RN-1164 |
 | 2026-12-30 | `0a2f261` | stories shared / Instagram pause |
 | 2026-12-30 | `d4c27be` | powercut: notices written |
-| 2026-12-30 | `f29572f` | stories shared / Instagram pause |
-| 2026-12-30 | `02870fc` | stories shared / Instagram pause |
-| 2026-12-30 | `897a0fb` | autofix: corrected held news |
-| 2026-12-30 | `3d62062` | posted RN-1162 |
-| 2026-12-30 | `39dd38d` | stories shared / Instagram pause |
-| 2026-12-30 | `9d79656` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
 <!-- recent-changes:end -->
