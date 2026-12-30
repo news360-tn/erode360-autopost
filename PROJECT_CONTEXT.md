@@ -111,6 +111,28 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `9d79656` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
+| 2026-12-30 | `b73c9b6` | stories shared / Instagram pause |
+| 2026-12-30 | `d844824` | stories shared / Instagram pause |
+| 2026-12-30 | `b2aa204` | stories shared / Instagram pause |
+| 2026-12-30 | `f3c6ffb` | powercut: notices written |
+| 2026-12-30 | `63d8c2b` | stories shared / Instagram pause |
+| 2026-12-30 | `145ce5a` | stories shared / Instagram pause |
+| 2026-12-30 | `c4b0809` | stories shared / Instagram pause |
+| 2026-12-30 | `f57ba42` | stories shared / Instagram pause |
+| 2026-12-30 | `e8c249d` | stories shared / Instagram pause |
+| 2026-12-30 | `9eda4b0` | pick: written and posted |
+| 2026-12-30 | `8e23861` | pick: picked news saved |
+| 2026-12-30 | `9d8f408` | stories shared / Instagram pause |
+| 2026-12-30 | `2986558` | stories shared / Instagram pause |
+| 2026-12-30 | `f9fc5f2` | autofix: corrected held news |
+| 2026-12-30 | `ca348c4` | posted RN-1159 |
+| 2026-12-30 | `78b178f` | pick: picked news saved |
+| 2026-12-30 | `1492388` | pick: list sent |
+| 2026-12-30 | `13c6608` | stories shared / Instagram pause |
+| 2026-12-30 | `00075bd` | powercut: notices written |
+| 2026-12-30 | `a379772` | stories shared / Instagram pause |
+| 2026-12-30 | `e0800e2` | stories shared / Instagram pause |
 | 2026-12-30 | `5fc7a13` | A town of ours that is another district's by the story's place line (Athur, Chengalpattu) is refused before posting |
 | 2026-12-30 | `32762fb` | stories shared / Instagram pause |
 | 2026-12-30 | `8504ed0` | posted RN-1160 |
@@ -119,26 +141,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `9a91191` | stories shared / Instagram pause |
 | 2026-12-30 | `293fdde` | powercut: notices written |
 | 2026-12-30 | `391a58a` | stories shared / Instagram pause |
-| 2026-12-30 | `2ec23b5` | autofix: corrected held news |
-| 2026-12-30 | `0b80d5d` | stories shared / Instagram pause |
-| 2026-12-30 | `f8ccf9f` | stories shared / Instagram pause |
-| 2026-12-30 | `4024b28` | stories shared / Instagram pause |
-| 2026-12-30 | `78f9058` | stories shared / Instagram pause |
-| 2026-12-30 | `b3b8c9d` | powercut: notices written |
-| 2026-12-30 | `67c4408` | stories shared / Instagram pause |
-| 2026-12-30 | `fc8dcb1` | stories shared / Instagram pause |
-| 2026-12-30 | `8cb4222` | stories shared / Instagram pause |
-| 2026-12-30 | `74299b0` | stories shared / Instagram pause |
-| 2026-12-30 | `12ef0dc` | stories shared / Instagram pause |
-| 2026-12-30 | `597af0f` | autofix: corrected held news |
-| 2026-12-30 | `f086f63` | stories shared / Instagram pause |
-| 2026-12-30 | `cc1fc22` | powercut: notices written |
-| 2026-12-30 | `2d98ab7` | stories shared / Instagram pause |
-| 2026-12-30 | `b500b1e` | stories shared / Instagram pause |
-| 2026-12-30 | `635a919` | stories shared / Instagram pause |
-| 2026-12-30 | `aa30306` | stories shared / Instagram pause |
-| 2026-12-30 | `7eda430` | posted RN-1158 |
-| 2026-12-30 | `5121ea1` | stories shared / Instagram pause |
-| 2026-12-30 | `124e024` | stories shared / Instagram pause |
-| 2026-12-30 | `5a9b31a` | powercut: notices written |
 <!-- recent-changes:end -->
