@@ -107,34 +107,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `c986058` | The same step of a running case from a second paper is not posted twice; towns of far districts are known on every page; child-protection news leaves out the neighbourhood |
-| 2026-12-30 | `288da5c` | stories shared / Instagram pause |
-| 2026-12-30 | `3cccf52` | stories shared / Instagram pause |
-| 2026-12-30 | `03122a8` | stories shared / Instagram pause |
-| 2026-12-30 | `6ac8e99` | stories shared / Instagram pause |
-| 2026-12-30 | `406ddba` | stories shared / Instagram pause |
-| 2026-12-30 | `aa5509c` | autofix: corrected held news |
-| 2026-12-30 | `0681d29` | stories shared / Instagram pause |
-| 2026-12-30 | `b3226cf` | powercut: notices written |
-| 2026-12-30 | `d9a11ef` | stories shared / Instagram pause |
-| 2026-12-30 | `85932ed` | stories shared / Instagram pause |
-| 2026-12-30 | `c911643` | stories shared / Instagram pause |
-| 2026-12-30 | `36dbc73` | stories shared / Instagram pause |
-| 2026-12-30 | `bbff482` | stories shared / Instagram pause |
-| 2026-12-30 | `919b825` | stories shared / Instagram pause |
-| 2026-12-30 | `1c2163d` | powercut: notices written |
-| 2026-12-30 | `448674f` | stories shared / Instagram pause |
-| 2026-12-30 | `b14da39` | posted RN-1146 |
-| 2026-12-30 | `8ef6e26` | stories shared / Instagram pause |
-| 2026-12-30 | `5c16646` | autofix: corrected held news |
-| 2026-12-30 | `6a64d40` | stories shared / Instagram pause |
-| 2026-12-30 | `0c57f92` | stories shared / Instagram pause |
-| 2026-12-30 | `81d8cf3` | stories shared / Instagram pause |
-| 2026-12-30 | `9175907` | posted RN-1147 |
-| 2026-12-30 | `ab35f59` | stories shared / Instagram pause |
-| 2026-12-30 | `07efcf1` | powercut: notices written |
-| 2026-12-30 | `b486f3a` | stories shared / Instagram pause |
-| 2026-12-30 | `85cf21d` | stories shared / Instagram pause |
-| 2026-12-30 | `450103e` | facebook RN-1144 |
-| 2026-12-30 | `fcdf3f0` | posted RN-1144 |
+| 2026-12-30 | `83eec7c` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age; the writer reads the newest queue |
+| 2026-12-30 | `c32aa6e` | posted RN-1152 |
+| 2026-12-30 | `701ff12` | stories shared / Instagram pause |
+| 2026-12-30 | `5aec2a3` | stories shared / Instagram pause |
+| 2026-12-30 | `1346b1c` | stories shared / Instagram pause |
+| 2026-12-30 | `4b3a90d` | stories shared / Instagram pause |
+| 2026-12-30 | `8b5bba1` | autofix: corrected held news |
+| 2026-12-30 | `2f753a2` | facebook RN-1155 |
+| 2026-12-30 | `c0d5335` | posted RN-1155 |
+| 2026-12-30 | `388c369` | stories shared / Instagram pause |
+| 2026-12-30 | `c765007` | powercut: notices written |
+| 2026-12-30 | `4608366` | stories shared / Instagram pause |
+| 2026-12-30 | `1dc3a3b` | goldrate posted |
+| 2026-12-30 | `6ba26b0` | stories shared / Instagram pause |
+| 2026-12-30 | `b2adb78` | stories shared / Instagram pause |
+| 2026-12-30 | `af72dd2` | stories shared / Instagram pause |
+| 2026-12-30 | `7e5005a` | stories shared / Instagram pause |
+| 2026-12-30 | `e43b918` | stories shared / Instagram pause |
+| 2026-12-30 | `ca981a8` | stories shared / Instagram pause |
+| 2026-12-30 | `287cf76` | powercut: notices written |
+| 2026-12-30 | `9ed5772` | autofix: corrected held news |
+| 2026-12-30 | `5a367b9` | stories shared / Instagram pause |
+| 2026-12-30 | `ff24e27` | posted RN-1153 |
+| 2026-12-30 | `0eb0ae1` | stories shared / Instagram pause |
+| 2026-12-30 | `0b4fc69` | stories shared / Instagram pause |
+| 2026-12-30 | `da1343e` | stories shared / Instagram pause |
+| 2026-12-30 | `123e4f0` | autofix: corrected held news |
+| 2026-12-30 | `dfed1ae` | stories shared / Instagram pause |
+| 2026-12-30 | `775fc5d` | powercut: notices written |
+| 2026-12-30 | `07588b8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
