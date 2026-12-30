@@ -27,7 +27,8 @@
    "score": 12.8,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-30T23:31:04.529137+05:30"
+   "listed_at": "2026-12-30T23:31:04.529137+05:30",
+   "picked_at": "2026-12-30T23:34:12.592464+05:30"
   },
   "C998c169": {
    "id": "C998c169",
@@ -40,7 +41,8 @@
    "score": 11.07,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-30T23:31:04.529137+05:30"
+   "listed_at": "2026-12-30T23:31:04.529137+05:30",
+   "picked_at": "2026-12-30T23:34:12.592467+05:30"
   }
  },
  "rounds": {
@@ -664,8 +666,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-31T00:31:04.529137+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 2 by insights",
+    "ids": [
+     "Ce109432",
+     "C998c169"
+    ],
+    "topics": {
+     "Ce109432": "crime",
+     "C998c169": "accident"
+    },
+    "at": "2026-12-30T23:34:12.592453+05:30"
+   },
+   "written": [
+    "C998c169",
+    "Ce109432"
+   ]
   }
  },
  "retry": {},
