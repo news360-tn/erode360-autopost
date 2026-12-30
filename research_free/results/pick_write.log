@@ -1,186 +1,107 @@
-writing [N]: பணி மாறுதல் பெற்றோரை விடுவிக்ககோரி ஆர்ப்பாட்டம்
+writing [N]: பெருந்துறை இடைத்தேர்தல்: அதிமுக வெற்றி உறுதி; தவெக ஆட்சி அவல
+writing [N]: சிவகிரியை கேரளத்தின் மிகப்பெரிய புனிதத் தலமாக மாற்றப்படும்! 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: விவசாயிகள் பெயரில் பட்டா கலெக்டர் அலுவலகத்தில் மனு
-writing [N]: ஆங்கில புத்தாண்டு நாளில் மலை கோவில் பாதையில் 4 சக்கர வாகனங்க
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (37s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (12s)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (14s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
   hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  copied sentences: the caption repeats 23 words in a row of the article - tell the same facts in your own short sentences
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script and headline incorrectly state that Rs. 120 crore is being allocated or promised for the development of Sivagiri; the article states that Rs. 120 crore is the estimated additional cost required to complete the canal project, not a confirmed allocation or grant for the entire development of the pilgrimage site.
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The reel_script and headline incorrectly state that Rs. 120 crore is being allocated or promised for the development of Sivagiri; the article states that Rs. 120 crore is the estimated additional cost required to complete the canal project, not a confirmed allocation or grant for the entire development of the pilgrimage site.
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (9s)
-ok gemini/gemini-3.5-flash (49s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 57 words; need 59-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பெருந்துறை இடைத்தேர்தலில் அதிமுக வெற்றி உறுதி: முன்னாள் அமைச்சர் கே.சி.கருப்பண்ண
+ok gemini/gemini-3.1-flash-lite (5s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (31 letters): 'ஆட்சியரிடம் விவசாயிகள் கோரிக்கை'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோட்டில் 1992 முதல் பட்டா இல்லாத பண்ணை வீடுகளுக்குப் பட்டா வழங்கக் கோரி ஆட்சியர
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (5s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1237","first":"RN-1157"}
-posting job started at once
-writing [N]: மா.திறனாளிகளுக்கு குறைதீர் கூட்டம்
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (11s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 3 problems
-  The reel_script and caption state that the Collector ordered an inquiry, whereas the article states that the petitions were sent to the respective department officials for inquiry (a recommendation/process, not an order).
-  The slides_spec states the meeting was held at the 'Collector office', which is not mentioned in the article.
-  The slides_spec states 'முக்கிய முடிவுகள்' (Important Decisions) for the third slide, but the article describes these as suggestions/proposals (யோசனை), not final decisions.
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  fact-check: The reel_script and caption state that the Collector ordered an inquiry, whereas the article states that the petitions were sent to the respective department officials for inquiry (a recommendation/process, not an order).
-  fact-check: The slides_spec states the meeting was held at the 'Collector office', which is not mentioned in the article.
-  fact-check: The slides_spec states 'முக்கிய முடிவுகள்' (Important Decisions) for the third slide, but the article describes these as suggestions/proposals (யோசனை), not final decisions.
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (3s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோட்டில் மாற்றுத்திறனாளிகள் குறைதீர் கூட்டம்: 19 கோரிக்கை மனுக்கள் அளிப்பு
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - ஈரோடு ஈ.வி.என். சாலையில் மின் ஊழியர்கள் ஆர்ப்பாட்டம்: பணி மாறுதல் பெற்றவர்களை வி
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1238","first":"RN-1158"}
-writing [N]: பறவை காவடி, விமான அலகு குத்தி ஊர்வலம்
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1238","first":"RN-1159"}
-writing [N]: அம்பை, கொளத்தூர், பெருந்துறை.. 2 தொகுதியை குறி வைத்த ஸ்டாலின
-ok gemini/gemini-3.1-flash-lite (4s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+proofread rejected (1 problems)
   reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('ஏனென்றால் கடந்த தேர்தலில் அம்பை தொகுதி திமுக சார்பாக காங்கிர')
-ok gemini/gemini-3.1-flash-lite (2s)
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (30 letters): 'ஜனவரி 1-ல் வாகனங்களுக்குத் தடை'
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption mentions the year 2027, but the article does not specify the year, and the context implies the upcoming New Year relative to the article's publication date of December 30, 2026.
-proofread rejected (1 problems)
-  fact-check: The caption mentions the year 2027, but the article does not specify the year, and the context implies the upcoming New Year relative to the article's publication date of December 30, 2026.
-viral: caption - சென்னிமலை மலைக்கோவில்: ஜனவரி 1-ல் 4 சக்கர வாகனங்களுக்குத் தடை
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1239","first":"RN-1160"}
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  slide 2 title longer than 18 characters
-viral: caption - ஈரோடு வீரப்பன்சத்திரம் மாரியம்மன் கோவில் திருவிழா: பறவை காவடி, அலகு குத்தி பக்தர
-ok gemini/gemini-3.1-flash-lite (2s)
+viral: caption - சிவகிரி கால்வாய் திட்டத்திற்கு ரூ.120 கோடி தேவை: கேரள முதல்வர்
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1527","first":"RN-1163"}
+posting job started at once
+ok gemini/gemini-3-flash-preview (10s)
 picture library: the private copy is used
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+library check: nothing fits
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check, gemini-3.5-flash-lite: RuntimeError 503
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - பெருந்துறை, கொளத்தூர், அம்பை இடைத்தேர்தல்: 2 தொகுதிகளைக் கைப்பற்ற திமுக திட்டம்
-ok gemini/gemini-3.1-flash-lite (4s)
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check: lib_temple_gopuram_1.jpg 75, tn_temple_01.jpg 70, tn_temple_festival_01.jpg 85
-image match: True The illustration depicts a crowd of devotees and a suspended ceremonial statue/figure during a temple festival processio
-image match: True The illustration depicts a temple festival element (a bird kavadi) matching the news story about the Mariamman Temple fe
-image match: True The illustration depicts a dense crowd of devotees participating in a temple festival procession in front of a Hindu tem
-images made: 3 for 'Erode Veerappanchatram Mariamman Temple '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-1241","first":"RN-1161"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-1241","first":"RN-1162"}
+image match: True The scene shows people gathered around a large ceremonial lamp which fits the context of a news story about a major proj
+image match: True The scene depicts a canal project with stone-lined banks and palm trees, fitting the subject of a canal construction new
+image match: False The image depicts a large white Buddhist stupa, which is not related to the Sivagiri canal project in Kerala, India.
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 3 for 'Kerala CM says Rs 120 crore needed for S'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-1529","first":"RN-1164"}
 earlier stories still waiting for images: []
 instagram check: 49 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://tamil.oneindia.com/news/chennai/winning-at-least-2-of-3-bypolls-can-shake-tvk-government-stability-calculates-dmk-chief-stalin-857341.html
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/bird-cavalcade-aircraft-units-carry-out-procession/4417114
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/-grievance-meeting/4417104
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/protest-demanding-release-of-shifting-parents/4417105
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/four-wheelers-banned-on-english-new-years-day-on-hill-temple-road/4417103
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/petition-in-the-name-of-farmers-to-the-patta-collectorate/4417101
-candidate filter: collected=6
-to write: 6 Erode district candidates (max 6 stories)
-round: top 6 of 6 candidates
-candidates waiting: 6 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+manual link added: https://tamil.abplive.com/news/salem/kc-karuppannan-talk-about-aiadmk-perundurai-by-election-tvk-rule-criticism-283045
+manual link added: https://www.dinamani.com/india/2026/Dec/30/satheesan-vows-to-make-sivagiri-keralams-largest-pilgrimage-centre
+candidate filter: collected=2
+to write: 2 Erode district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/india/2026/Dec/30/satheesan-vows-to
+try (N) manual=True: https://tamil.abplive.com/news/salem/kc-karuppannan-talk-abo
 auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://tamil.oneindia.com/news/chennai/winning-at-least-2-o
-auto images: 0 of 1 stories ({})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-candidate loop ended: left 0, tried={'N': 6}, done={'N': 6}, time left 74 min
-filed: 6 Erode district stories (target 6), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 75 min
+filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":2} 
-stories: 6
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
