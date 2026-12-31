@@ -1,1 +1,20 @@
-12:17:47 0 held news to fix: []
+19:28:38 1 held news to fix: ['RN-1189']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.6-flash (45s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slides_spec contains an invented claim: 'மண் கடத்தலில் ஈடுபடுவோர் மீது கடுமையான நடவடிக்கை எச்சரிக்கை' (Warning of strict action against soil smugglers) which is not mentioned in the article.
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  fact-check: The slides_spec contains an invented claim: 'மண் கடத்தலில் ஈடுபடுவோர் மீது கடுமையான நடவடிக்கை எச்சரிக்கை' (Warning of strict action against soil smugglers) which is not mentioned in the article.
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கோபி அருகே 3 யூனிட் கிராவல் மண் கடத்தல்: லாரி பறிமுதல், தப்பிய 2 பேருக்கு வலைவீச
+19:30:35 RN-1189 FIXED - posts with the corrected text: கோபி அருகே 3 யூனிட் கிராவல் மண் கடத்தல்: லாரி பறிமுதல், தப்பிய 2 பேருக்கு வலைவீச
