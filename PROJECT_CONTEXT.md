@@ -128,6 +128,28 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `ceaab78` | Posts 15 minutes apart, a try again after 15 minutes, 15 news a day; Facebook and YouTube at most 10 a day with the power cuts |
+| 2026-12-31 | `9d7116e` | stories shared / Instagram pause |
+| 2026-12-31 | `dc5914a` | powercut: notices written |
+| 2026-12-31 | `b3949fc` | autofix: corrected held news |
+| 2026-12-31 | `aa08dde` | link messages |
+| 2026-12-31 | `ad18397` | powercut: notices written |
+| 2026-12-31 | `4832b78` | autofix: corrected held news |
+| 2026-12-31 | `6a109a0` | link messages |
+| 2026-12-31 | `cc9b98f` | stories shared / Instagram pause |
+| 2026-12-31 | `8f8c4ba` | powercut: daily report |
+| 2026-12-31 | `61c4a5c` | powercut: notices written |
+| 2026-12-31 | `10e6f00` | stories shared / Instagram pause |
+| 2026-12-31 | `aa03968` | stories shared / Instagram pause |
+| 2026-12-31 | `296f567` | posting started again by the owner |
+| 2026-12-31 | `2417d7c` | stories shared / Instagram pause |
+| 2026-12-31 | `f7f6346` | pick: written and posted |
+| 2026-12-31 | `9c74348` | pick: list sent |
+| 2026-12-31 | `566abe9` | stories shared / Instagram pause |
+| 2026-12-31 | `230563b` | autofix: corrected held news |
+| 2026-12-31 | `908d1f9` | stories shared / Instagram pause |
+| 2026-12-31 | `d4d1569` | stories shared / Instagram pause |
+| 2026-12-31 | `63a7838` | stories shared / Instagram pause |
 | 2026-12-31 | `1904d75` | Power cuts: a stopped page gives an empty list, not a failed run |
 | 2026-12-31 | `47cbb17` | autofix: corrected held news |
 | 2026-12-31 | `ddc12e2` | powercut: notices written |
@@ -136,26 +158,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `d611688` | Posting starts again: 15 news a day, the power cuts on top |
 | 2026-12-31 | `8d6c777` | 15 news a day with the power cuts on top, 45 minutes between posts (20 for urgent news); who comments LINK gets paper, date, link and our video by message; new end card; 4 PM mail with the news that was not posted and finished videos to download; the News360 Backend is removed |
 | 2026-12-31 | `70f3f39` | Safe posting: at most 15 a day one hour apart, spread over the day; best news first, 3 crime news at most; sensitive news on Instagram only; suspended pages off; nothing goes out until the owner starts |
-| 2026-12-31 | `db81359` | posted RN-1191 |
-| 2026-12-31 | `a8bcf42` | stories shared / Instagram pause |
-| 2026-12-31 | `2712c14` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
-| 2026-12-31 | `f24585f` | stories shared / Instagram pause |
-| 2026-12-31 | `4fe4117` | stories shared / Instagram pause |
-| 2026-12-31 | `4a54013` | pick: written and posted |
-| 2026-12-31 | `5069b55` | pick: picked news saved |
-| 2026-12-31 | `79b5c6d` | pick: picked news saved |
-| 2026-12-31 | `e05ee18` | pick: list sent |
-| 2026-12-31 | `777b4fc` | link messages |
-| 2026-12-31 | `2f56640` | stories shared / Instagram pause |
-| 2026-12-31 | `1506811` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
-| 2026-12-31 | `33f4a74` | stories shared / Instagram pause |
-| 2026-12-31 | `b2b833c` | posted RN-1185 |
-| 2026-12-31 | `c5791e8` | stories shared / Instagram pause |
-| 2026-12-31 | `92407ec` | powercut: notices written |
-| 2026-12-31 | `5d26360` | autofix: corrected held news |
-| 2026-12-31 | `9c8da38` | stories shared / Instagram pause |
-| 2026-12-31 | `bf44daa` | stories shared / Instagram pause |
-| 2026-12-31 | `10ce1f4` | stories shared / Instagram pause |
-| 2026-12-31 | `17a1f49` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
-| 2026-12-31 | `6c5ea2b` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 <!-- recent-changes:end -->
