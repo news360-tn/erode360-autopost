@@ -116,6 +116,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `1506811` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
+| 2026-12-31 | `33f4a74` | stories shared / Instagram pause |
+| 2026-12-31 | `b2b833c` | posted RN-1185 |
+| 2026-12-31 | `c5791e8` | stories shared / Instagram pause |
+| 2026-12-31 | `92407ec` | powercut: notices written |
+| 2026-12-31 | `5d26360` | autofix: corrected held news |
+| 2026-12-31 | `9c8da38` | stories shared / Instagram pause |
+| 2026-12-31 | `bf44daa` | stories shared / Instagram pause |
+| 2026-12-31 | `10ce1f4` | stories shared / Instagram pause |
 | 2026-12-31 | `17a1f49` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `6c5ea2b` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `218586c` | posted RN-1180 |
@@ -137,13 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `defc41d` | stories shared / Instagram pause |
 | 2026-12-31 | `f44df29` | facebook RN-1172 |
 | 2026-12-31 | `d01ff89` | posted RN-1172 |
-| 2026-12-31 | `b33f5c2` | A thief's home town does not make a theft our news; the day in a dateline is read |
-| 2026-12-31 | `6d2550d` | stories shared / Instagram pause |
-| 2026-12-31 | `b06d4d0` | stories shared / Instagram pause |
-| 2026-12-31 | `c8c10d2` | powercut: notices written |
-| 2026-12-31 | `d445b3c` | autofix: corrected held news |
-| 2026-12-31 | `9da761c` | stories shared / Instagram pause |
-| 2026-12-31 | `5be82df` | stories shared / Instagram pause |
-| 2026-12-31 | `36ffe79` | stories shared / Instagram pause |
-| 2026-12-31 | `e85c959` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
