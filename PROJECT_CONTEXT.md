@@ -116,6 +116,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `17a1f49` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `6c5ea2b` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `218586c` | posted RN-1180 |
 | 2026-12-31 | `ca9302a` | stories shared / Instagram pause |
@@ -145,5 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `5be82df` | stories shared / Instagram pause |
 | 2026-12-31 | `36ffe79` | stories shared / Instagram pause |
 | 2026-12-31 | `e85c959` | stories shared / Instagram pause |
-| 2026-12-31 | `479b0e7` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
