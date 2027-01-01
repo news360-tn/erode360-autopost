@@ -25,7 +25,8 @@
    "score": 12.8,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:33:03.272570+05:30"
+   "listed_at": "2027-01-01T02:33:03.272570+05:30",
+   "picked_at": "2027-01-01T20:36:05.744821+05:30"
   },
   "C14b9aca": {
    "id": "C14b9aca",
@@ -393,7 +394,8 @@
    "score": 10.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T20:33:50.841060+05:30"
+   "listed_at": "2027-01-01T20:33:50.841060+05:30",
+   "picked_at": "2027-01-01T20:36:05.744818+05:30"
   },
   "C9ceb325": {
    "id": "C9ceb325",
@@ -1309,8 +1311,23 @@
    ],
    "sent": false,
    "deadline": "2027-01-01T21:33:50.841060+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 32 by insights + 1 of a must topic",
+    "ids": [
+     "C204ffac",
+     "C2c91d26"
+    ],
+    "topics": {
+     "C204ffac": "other",
+     "C2c91d26": "crime"
+    },
+    "at": "2027-01-01T20:36:05.744739+05:30",
+    "crime": 1
+   },
+   "written": [
+    "C204ffac",
+    "C2c91d26"
+   ]
   }
  },
  "retry": {
