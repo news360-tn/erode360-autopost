@@ -1,13 +1,61 @@
-writing [N]: 12 இன்ஸ்பெக்டர்கள் திடீர் இடமாற்றம்
-writing [N]: குட்டையில் மூழ்கி பெண் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: ஆங்கில புத்தாண்டு விடுமுறையால் கொடிவேரியில் குவிந்த பயணியர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+writing [N]: பெண் குளிப்பதை மொபைலில் படம் எடுத்த டிரைவர் கைது
+ok gemini/gemini-3.6-flash (25s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The article states the accused used a mobile phone placed on the bathroom, but the caption claims he filmed through the bathroom wall, which is an invented detail.
+  The article states the accused is from Natham, Dindigul, but the draft mentions only Dindigul district; while not strictly wrong, the specific location is missing.
+  The article mentions the accused's name (Manickam), but the draft omits it, which is acceptable per instructions; however, the draft refers to him as 'அந்த நபர்' or 'ஓட்டுநர்', which is consistent with the rules.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  fact-check: The article states the accused used a mobile phone placed on the bathroom, but the caption claims he filmed through the bathroom wall, which is an invented detail.
+  fact-check: The article states the accused is from Natham, Dindigul, but the draft mentions only Dindigul district; while not strictly wrong, the specific location is missing.
+  fact-check: The article mentions the accused's name (Manickam), but the draft omits it, which is acceptable per instructions; however, the draft refers to him as 'அந்த நபர்' or 'ஓட்டுநர்', which is consistent with the rules.
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article states the accused was filming from the 'bathroom next door' (பக்கத்தில் உள்ள குளியலறை), but the caption claims he filmed through the 'bathroom wall' (குளியலறை சுவர் வழியாக), which is an invented detail.
+  The article mentions the accused's name (மாணிக்கம்), but the draft uses the name in the headline/script/caption, violating the rule to not name a private person (accused) in a crime news.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  fact-check: The article states the accused was filming from the 'bathroom next door' (பக்கத்தில் உள்ள குளியலறை), but the caption claims he filmed through the 'bathroom wall' (குளியலறை சுவர் வழியாக), which is an invented detail.
+  fact-check: The article mentions the accused's name (மாணிக்கம்), but the draft uses the name in the headline/script/caption, violating the rule to not name a private person (accused) in a crime news.
+hl2 stays whole (30 letters): 'பெண் புகாரில் போலீஸ் நடவடிக்கை'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not state that the accused filmed the woman 'through the bathroom wall' (சுவர் வழியாக), only that he placed the phone on the adjacent bathroom (பக்கத்தில் உள்ள குளியலறை மீது மொபைல்போனை வைத்து).
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3322, cached 0, cache write 0, out 815)
+hl2 stays whole (30 letters): 'பெண் புகாரில் போலீஸ் நடவடிக்கை'
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article states the accused was charged under the 'பெண் வன்கொடுமை தடுப்பு சட்டம்' (Prevention of Atrocities Against Women Act), but the article describes a case of voyeurism/harassment, not the specific 'Prevention of Atrocities Against Women Act' (which usually refers to SC/ST Act). However, even if the article text is taken as literal, the draft mentions 'பெண் வன்கொடுமை தடுப்பு சட்டம்' which is a misinterpretation of the legal context provided in the article.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  fact-check: The article states the accused was charged under the 'பெண் வன்கொடுமை தடுப்பு சட்டம்' (Prevention of Atrocities Against Women Act), but the article describes a case of voyeurism/harassment, not the specific 'Prevention of Atrocities Against Women Act' (which usually refers to SC/ST Act). However, even if the article text is taken as literal, the draft mentions 'பெண் வன்கொடுமை தடுப்பு சட்டம்' which is a misinterpretation of the legal context provided in the article.
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 1261, cached 0, cache write 25442, out 2181)
+hl1 stays whole (45 letters): 'ஈரோட்டில் பெண் குளிப்பதை படம் பிடித்தவர் கைது'
+hl2 stays whole (35 letters): 'மக்கள் பிடித்து போலீசில் ஒப்படைப்பு'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The reel_script and slides_spec mention 'பெண் வன்கொடுமை தடுப்பு சட்டம்' (Prevention of Atrocities against Women Act) which is not mentioned in the article; the article states 'பெண் வன்கொடுமை தடுப்பு சட்டம்' which is factually incorrect as the article refers to a privacy-related crime, and the article actually mentions 'பெண் வன்கொடுமை தடுப்பு சட்டத்தில்' which is a specific legal claim not supported by the standard interpretation of the crime described in the text provided.
+  The slides_spec includes 'விசாரணை நடைபெற்று வருகிறது' (Investigation is ongoing) which is not mentioned in the article.
+  The caption includes the name of the accused 'மாணிக்கம்' which is a violation of the rule regarding naming private persons in crime news.
+claude rewrite anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and slides_spec mention 'பெண் வன்கொடுமை தடுப்பு சட்டம்' (Prevention of Atrocities against Women Act) which is not mentioned in the article; the article states 'பெண் வன்கொடுமை தடுப்பு சட்டம்' which is factually incorrect as the article refers to a privacy-related crime, and the article actually mentions 'பெண் வன்கொடுமை தடுப்பு சட்டத்தில்' which is a specific legal claim not supported by the standard interpretation of the crime described in the text provided.
+  fact-check: The slides_spec includes 'விசாரணை நடைபெற்று வருகிறது' (Investigation is ongoing) which is not mentioned in the article.
+  fact-check: The caption includes the name of the accused 'மாணிக்கம்' which is a violation of the rule regarding naming private persons in crime news.
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 3399, cached 0, cache write 0, out 1037)
+hl2 stays whole (30 letters): 'பெண் புகாரில் போலீஸ் நடவடிக்கை'
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  known issue person_named_in_crime: a private person is named in a crime news (மாணிக்கம்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+hl2 stays whole (30 letters): 'பெண் புகாரில் போலீஸ் நடவடிக்கை'
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (30 letters): 'பெண் புகாரில் போலீஸ் நடவடிக்கை'
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஈரோடு பழைய பாளையத்தில் பெண் குளிப்பதை மொபைலில் படம் எடுத்த டிரைவர் கைது
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -22,29 +70,35 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
     "code": 503,
     "message": "This model is currently experiencing high d
 switching away from gemini/gemini-3.5-flash for 3 min
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (10s)
+ok gemini/gemini-3-flash-preview (12s)
 attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script has 73 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('சத்தியமங்கலம்: சத்தியமங்கலத்தை அடுத்த மாரனூரை சேர்ந்தவர் சுர')
+  reel_script has 76 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok gemini/gemini-3.1-flash-lite (1s)
 repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('சத்தியமங்கலம்: சத்தியமங்கலத்தை அடுத்த மாரனூரை சேர்ந்தவர் சுர')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('சத்தியமங்கலம்: சத்தியமங்கலத்தை அடுத்த மாரனூரை சேர்ந்தவர் சுர')
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - சத்தியமங்கலம் அருகே குட்டையில் மூழ்கி பெண் உயிரிழப்பு
-ok gemini/gemini-3-flash-preview (8s)
+  reel_script has 50 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (2s)
+repair 2 gemini/gemini-3.5-flash-lite: 1 -> 1 problems
+  reel_script has 44 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.5-flash-lite (2s)
+proofread by gemini/gemini-3.5-flash-lite: 1 problems
+viral: caption - கோபி கொடிவேரி அணையில் புத்தாண்டு கொண்டாட்டம்: 654 கன அடி தண்ணீரில் குளித்து மகிழ
+ok gemini/gemini-3-flash-preview (9s)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_death_condolence_01.jpg 35
-image match: True The illustration depicts police officers by a rural pond in India, matching the context of the news story, and does not 
-image match: True The illustration depicts a pond scene in a dry landscape with vehicles and people, which suits the context of a news sto
-image match: True The illustration depicts a rescue worker or official looking over a pond, which fits the context of a body being found i
-images made: 3 for '28-year-old woman found dead in a pond n'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1637","first":"RN-1202"}
+library check: tn_dam_level_01.jpg 85, tn_new_year_01.jpg 40, tn_tourism_01.jpg 80
+opening check: th_water_3.jpg 35, th_water_4.jpg 10, th_water_1.jpg 90, th_water_2.jpg 30
+image match: True The illustration depicts people enjoying coracle boat rides at a dam site, fitting the story about tourism near Kodiveri
+image match: True The scene depicts a large dam with water flowing and tourists, which matches the news story about Kodiveri Dam, but the 
+image match: refused - garbled letters on a board
+image match: True The illustration appropriately depicts a large dam with crowds of tourists and water flow as described in the news story
+images made: 3 for 'New Year crowds at Kodiveri Dam near Gob'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2039","first":"RN-1204"}
 posting job started at once
 fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
@@ -52,48 +106,31 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
     "code": 503,
     "message": "This model is currently experiencing high d
 switching away from gemini/gemini-3.6-flash for 3 min
-ok gemini/gemini-3-flash-preview (19s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('12 இன்ஸ்பெக்டர்கள் திடீர் இடமாற்றம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('12 இன்ஸ்பெக்டர்கள் திடீர் இடமாற்றம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('12 இன்ஸ்பெக்டர்கள் திடீர் இடமாற்றம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - ஈரோடு மாவட்டத்தில் 12 போலீஸ் இன்ஸ்பெக்டர்கள் திடீர் இடமாற்றம்: டி.ஐ.ஜி. அதிரடி உ
-ok gemini/gemini-3-flash-preview (6s)
-library check: nothing fits
-image match: True The scene shows a police vehicle suitable for a news story about police transfers, and the text on the sign 'BAHAL SATS'
-image match: True The illustration shows a police officer or official reviewing documents and paperwork, which suits an administrative sto
-image match: True The police station sign has a spelling error, reading 'PPOLICE STATION'.
-image match: refused - garbled letters on a board
-image match: True The scene shows a police station and a van which fits the story of police transfers, but the large sign reads 'STATHYAMA
-image match: refused - garbled letters on a board
-images made: 3 for '12 Police Inspectors transferred in Erod'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1639","first":"RN-1203"}
+ok gemini/gemini-3-flash-preview (7s)
+library check: lib_arrest_escort_2.jpg 35, lib_handcuffs_table_1.jpg 45
+opening check: th_arrest_5.jpg 85, th_arrest_6.jpg 0, th_crime_1.jpg 0, th_crime_2.jpg 90, th_crime_3.jpg 0, th_crime_5.jpg 0, th_crime_6.jpg 50, th_crime_7.jpg 60
+image match: True The illustration depicts a smartphone on a desk, which directly relates to the story about recording a video on a phone,
+image match: True The illustration depicts a typical street scene in India that matches the general context of local news, and there are n
+images made: 3 for 'Driver arrested in Erode Palaiya Palayam'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2040","first":"RN-1205"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinakaran.com/news/nellai-road-accident-lives-3-youths/amp
 manual link added (reserve): https://www.dinakaran.com/news/nellai-road-accident-lives-3-youths
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/driver-arrested-who-took-a-picture-of-a-woman-taking-a-bath-on-his-mobile/4418913
 manual link added (reserve): https://www.maalaimalar.com/news/tamilnadu/water-level-in-bhavanisagar-dam-drops
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/12-inspectors-transferred-suddenly/4418909
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/woman-drowns-in-pond/4418917
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/traveller-throngs-kodiveri-due-to-english-new-year-holiday/4419204
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/driver-arrested-who-took-a-picture-of-a-woman-taking-a-bath-on-his-mobile/4418913
 candidate filter: collected=5
 to write: 5 Erode district candidates (max 2 stories)
 round: top 2 of 5 candidates
 candidates waiting: 5 Erode; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/traveller-thr
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 75 min
 filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":3} 
