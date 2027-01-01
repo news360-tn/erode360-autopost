@@ -115,7 +115,8 @@
    "score": 12.8,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:33:03.272570+05:30"
+   "listed_at": "2027-01-01T02:33:03.272570+05:30",
+   "picked_at": "2027-01-01T08:36:29.198323+05:30"
   },
   "C2c91d26": {
    "id": "C2c91d26",
@@ -154,7 +155,8 @@
    "score": 12.8,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:33:03.272570+05:30"
+   "listed_at": "2027-01-01T02:33:03.272570+05:30",
+   "picked_at": "2027-01-01T08:36:29.198325+05:30"
   },
   "C4961315": {
    "id": "C4961315",
@@ -406,7 +408,8 @@
    "score": 3.9,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:33:03.272570+05:30"
+   "listed_at": "2027-01-01T02:33:03.272570+05:30",
+   "picked_at": "2027-01-01T08:36:29.198321+05:30"
   },
   "C54c89c0": {
    "id": "C54c89c0",
@@ -1264,8 +1267,26 @@
    ],
    "sent": false,
    "deadline": "2027-01-01T09:33:47.644915+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 34 by insights + 2 of a must topic",
+    "ids": [
+     "C583984d",
+     "Ce0379f4",
+     "C33eb58e"
+    ],
+    "topics": {
+     "C583984d": "civic",
+     "Ce0379f4": "crime",
+     "C33eb58e": "crime"
+    },
+    "at": "2027-01-01T08:36:29.198270+05:30",
+    "crime": 2
+   },
+   "written": [
+    "C33eb58e",
+    "C583984d",
+    "Ce0379f4"
+   ]
   }
  },
  "retry": {
