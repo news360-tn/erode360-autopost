@@ -1,10 +1,38 @@
-writing [N]: பெருந்துறையில் ரூ.40 லட்சம் கடனுக்கு ரூ.10 கோடி நிலத்தை பெற்
+writing [N]: பெண் ஊழியரை தாக்கியவர் கைது
+writing [N]: மயான நில ஆக்கிரமிப்பு கலெக்டர் ஆபீசில் விசாரணை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: ஈரோடு பேருந்து நிலையத்தில் அரசுப் பேருந்து மோதி பெண் உயிரிழப
-writing [N]: ஆடு திருடிய 6 பேர் கைது
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: கஞ்சாவுடன் 2 பேர் கைது
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (38s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The caption mentions the date as '31 December 2026', but the article's context (published 1 January 2027) implies the event occurred on 31 December 2026, however, the draft caption footer uses the year 2026 while the article context implies the current date is 1 January 2027, making the date 31 December 2026 correct; however, the caption lists private individuals 'Murali' and 'Sripalamurugan' by name, which violates the rule against naming private persons in a dispute/crime news.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The caption mentions the date as '31 December 2026', but the article's context (published 1 January 2027) implies the event occurred on 31 December 2026, however, the draft caption footer uses the year 2026 while the article context implies the current date is 1 January 2027, making the date 31 December 2026 correct; however, the caption lists private individuals 'Murali' and 'Sripalamurugan' by name, which violates the rule against naming private persons in a dispute/crime news.
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'ஆட்சியர் அலுவலகத்தில் விசாரணை'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slides_spec claim 'அதிகாரிகள் மனுக்களை ஆய்வு செய்தனர்' (Officials examined the petitions) is not in the article; the article only states that documents were provided.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The slides_spec claim 'அதிகாரிகள் மனுக்களை ஆய்வு செய்தனர்' (Officials examined the petitions) is not in the article; the article only states that documents were provided.
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'ஆட்சியர் அலுவலகத்தில் விசாரணை'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - தாளவாடி மயான நில ஆக்கிரமிப்பு புகார்: ஈரோடு ஆட்சியர் அலுவலகத்தில் டிசம்பர் 31-ல்
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
@@ -15,131 +43,127 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3.6-flash (26s)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 9 problems
+  missing key: tamil_headline
+  missing key: english_headline
+  missing key: category
+  missing key: location
+  missing key: importance
+  missing key: slides_spec
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+ok gemini/gemini-3.1-flash-lite (1s)
+repair not done: 'list' object has no attribute 'get'
+ok gemini/gemini-3.1-flash-lite (1s)
+repair not done: 'list' object has no attribute 'get'
+ok gemini/gemini-3-flash-preview (8s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 82 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 7
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 53 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue person_named_in_crime: a private person is named in a crime news (ராமசாமி) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck: 1 flag(s) dropped - the date is the article's own day word, or the checker itself says it is right
-  The caption and reel_script state the incident happened on December 30, but the article says the woman came to Erode on Wednesday (December 30) and the accident happened after she arrived, implying the date of the incident is December 30, however, the article does not explicitly state the accident date as December 30, it only says she arrived on Wednesday. While the date is logically inferred, the caption and script present it as a definitive fact not explicitly stated as the date of the accident in the text.
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption and reel_script state the incident happened on December 30, but the article says the woman came to Erode on Wednesday (December 30) and the incident occurred then, however, the caption incorrectly lists the date of the event as December 30 in the summary section while the article implies the incident happened on that day; more importantly, the caption includes the name of the victim (Amutha) which is a private person in a crime/accident news, violating the privacy policy.
-proofread rejected (1 problems)
-  fact-check: The caption and reel_script state the incident happened on December 30, but the article says the woman came to Erode on Wednesday (December 30) and the incident occurred then, however, the caption incorrectly lists the date of the event as December 30 in the summary section while the article implies the incident happened on that day; more importantly, the caption includes the name of the victim (Amutha) which is a private person in a crime/accident news, violating the privacy policy.
-viral: caption - ஈரோடு பேருந்து நிலையத்தில் அரசுப் பேருந்து மோதி பெண் உயிரிழப்பு
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 78 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('கடந்த, 30ல் குயிலன்தோப்பு பகுதியில் ஆடு திருட முயன்ற நபரை அப'); 16 ('வீரப்பன்சத்திரம் 16 ரோடு கரிகாலன் வீதி ஆனந்தஜோதி, 24, மற்றும'); வீரப்பன்சத்திரம் ('வீரப்பன்சத்திரம் 16 ரோடு கரிகாலன் வீதி ஆனந்தஜோதி, 24, மற்றும')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  Child-in-crime news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  known issue confession_told: a confession to the police is told ('திருடியதை அவர்கள் ஒப்புக்கொண்ட') - no court has weighed it: leave out what the accused is said to have admitted and how; tell the event, the arrest and what the police are doing - rewrite so it does not happen again
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஈரோட்டில் பெண் ஊழியரை கல்லால் தாக்கிய ரயில்வே ஊழியர் கைது
 ok gemini/gemini-3-flash-preview (7s)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  Child-in-crime news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  known issue accused_home_street: caption tells the home street of an accused person ('கரிகாலன் வீதியைச் சேர்ந்த') - tell only the town or area the person is from (<ஊர் / பகுதி>யைச் சேர்ந்த), never the street or door number; the street where it happened may stay - rewrite so it does not happen again
-hl2 stays whole (30 letters): '4 சிறுவர்கள் உட்பட பிடிபட்டனர்'
-hl2 stays whole (30 letters): '4 சிறுவர்கள் உட்பட பிடிபட்டனர்'
 picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (30 letters): '4 சிறுவர்கள் உட்பட பிடிபட்டனர்'
-proofread rejected (4 problems)
-  not as in the article: reel_script tells a proof (உறுதி), the article does not - tell only what the article says
-  reel_script has 82 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பவானி ('கடந்த, 30ல் குயிலன்தோப்பு பகுதியில் ஆடு திருட முயன்ற நபரை அப'); 16 ('வீரப்பன்சத்திரம் 16 ரோடு கரிகாலன் வீதி ஆனந்தஜோதி, 24, மற்றும'); வீரப்பன்சத்திரம் ('வீரப்பன்சத்திரம் 16 ரோடு கரிகாலன் வீதி ஆனந்தஜோதி, 24, மற்றும')
-viral: caption - ஈரோடு கருங்கல்பாளையத்தில் ஆடு திருடிய 6 பேர் கைது: 4 சிறுவர்கள் உட்பட பிடிபட்டனர
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_death_condolence_01.jpg 40
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+library check: lib_arrest_escort_2.jpg 85, tn_assault_01.jpg 65, lib_handcuffs_table_1.jpg 70
+ok gemini/gemini-3.5-flash (49s)
+attempt 1 gemini/gemini-3.5-flash: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('விசாரணையில் கோவை ஆவாரம்பாளையம் இளங்கோ நகர் குருபிரசாத், 21; ')
+  known issue person_named_in_crime: a private person is named in a crime news (குருபிரசாத்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('விசாரணையில் கோவை ஆவாரம்பாளையம் இளங்கோ நகர் குருபிரசாத், 21; ')
+  known issue person_named_in_crime: a private person is named in a crime news (குருபிரசாத்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - தாராபுரம் அருகே 80 கிராம் கஞ்சா கடத்தல்: கோவையைச் சேர்ந்த 2 இளைஞர்கள் கைது
 ok gemini/gemini-3-flash-preview (6s)
-opening check: th_accident_3.jpg 30, th_accident_4.jpg 30, th_accident_5.jpg 30, th_accident_7.jpg 30, th_accident_1.jpg 30, th_accident_8.jpg 30, th_accident_2.jpg 30, th_accident_6.jpg 30
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-image match: True The scene depicts a government bus and police officers at a bus stand, which suits the story. However, the destination b
+library check, gemini-3.6-flash: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.5-flash: RuntimeError 429
+opening check: nothing fits
+image match: True The scene features a police jeep and station suitable for a police-related news story, but the large sign on the buildin
 image match: refused - garbled letters on a board
-image match: True The scene shows a green bus and police officers which fits the context of a government bus accident in Tamil Nadu, but t
+image match: True The illustration depicts a police station and a police vehicle which matches the context of an arrest news story. The ma
+image match: True The illustration depicts a gritty outdoor setting with train tracks visible in the background, which aligns with the rai
+ok gemini/gemini-3.5-flash (37s)
+image match: True The scene shows a hospital building which fits the context, but the signs on the building contain garbled, meaningless t
 image match: refused - garbled letters on a board
-image match: True The scene depicts a government bus and police officers at a bus stand in India, which matches the news story context, bu
+image match: True The hospital building sign reads 'ERODE GOVERMENT HOSSITAL' and 'ERODE OF HOSPITAL', which contain noticeable spelling e
 image match: refused - garbled letters on a board
-image match: True The illustration matches the news story about a bus accident at a bus stand in Tamil Nadu, depicting buses and a police 
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a TNSTC government bus, which matches the subject of the news story about a government bus acci
-images made: 3 for '47-year-old woman dies after being hit b'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0441","first":"RN-1192"}
+images made: 3 for 'Railway employee arrested in Erode for a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0839","first":"RN-1195"}
 posting job started at once
-library check: lib_arrest_escort_2.jpg 35, lib_handcuffs_table_1.jpg 45
-opening check: th_theft_3.jpg 25, th_theft_4.jpg 30, th_theft_1.jpg 35, th_theft_2.jpg 20
-image match: True The scene shows police and goats matching the news story, but the top sign says 'KARUNGALPALYAM' while the lower sign sa
-image match: refused - garbled letters on a board
-ok gemini/gemini-3.6-flash (29s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script sentence 1 has 17 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): வெள்ளோடு ('ஈரோட்டை அடுத்த வடமுகம் வெள்ளோடு பகுதியை சேர்ந்தவர் தட்சிணாமூ'); 5 ('தற்போது அந்த சொத்தில் இருந்து எங்களை காலி செய்யக்கோரி மிரட்')
-image match: True The illustration depicts police officers and goats in front of a police station, matching the news story about goat thef
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (29 letters): 'அதிமுக கவுன்சிலர் மீது புகார்'
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (29 letters): 'அதிமுக கவுன்சிலர் மீது புகார்'
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl2 stays whole (29 letters): 'அதிமுக கவுன்சிலர் மீது புகார்'
-hl2 stays whole (29 letters): 'அதிமுக கவுன்சிலர் மீது புகார்'
-image match: True The illustration depicts goats, which is the core subject of the news story about goat theft. There are no large misspel
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (29 letters): 'அதிமுக கவுன்சிலர் மீது புகார்'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - பெருந்துறையில் ரூ.40 லட்சம் கடனுக்கு ரூ.10 கோடி நிலத்தைப் பெற்று மோசடி செய்ததாக 
-ok gemini/gemini-3-flash-preview (7s)
-image match: True The illustration depicts a rural pasture landscape which matches a rural news context, and there are no large misspelled
-images made: 3 for 'Six arrested for stealing goats in Erode'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0442","first":"RN-1193"}
-ok gemini/gemini-3-flash-preview (7s)
-library check: lib_police_petition_1.jpg 50, tn_money_fraud_01.jpg 55
-opening check: th_fraud_1.jpg 78, th_fraud_2.jpg 75, th_fraud_3.jpg 75, th_fraud_4.jpg 75
-image match: True The scene depicts a person holding documents, which is relevant to a complaint being filed. However, the text on the doc
-image match: refused - garbled letters on a board
-image match: True The illustration depicts someone holding a document/complaint form with garbled, meaningless text, which matches the new
-image match: refused - garbled letters on a board
-image match: True The text on the large gate sign reads 'ERDISISIITY - ONTTE' instead of Erode District Police, making the large sign garb
-image match: refused - garbled letters on a board
-image match: True The scene depicts an office building entrance with police officers, which suits the story about a complaint lodged at a 
-image match: refused - garbled letters on a board
-images made: 3 for 'Perundurai: Complaint lodged at Erode SP'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0443","first":"RN-1194"}
+library check: lib_govt_office_1.jpg 88, mhs_collector_office_1.jpg 92
+opening check: th_government_3.jpg 85, th_government_2.jpg 70, th_government_4.jpg 80, th_government_1.jpg 65
+image match: True The scene shows people walking towards a government collectorate building, which suits the story about an inquiry held a
+images made: 3 for 'Thalavadi Panahalli cemetery land encroa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0839","first":"RN-1196"}
+library check: lib_ganja_seized_2.jpg 85, tn_ganja_02.jpg 80, lib_handcuffs_table_1.jpg 75
+opening check: th_drugs_1.jpg 85, th_drugs_2.jpg 80, th_drugs_3.jpg 70, th_drugs_4.jpg 85
+image match check unavailable: 'list' object has no attribute 'get'
+image match: True The illustration depicts a police checkpost with officers and vehicles next to a road, which suits the news story of an 
+images made: 3 for 'Two youth from Coimbatore arrested with '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0840","first":"RN-1197"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/woman-drowns-in-pond/4418917
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/funeral-land-encroachment-inquiry-at-collectorate-office/4418900
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-killed-as-bike-rams-into-house/4418904
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/6-people-who-stole-a-goat-arrested/4418910
-manual link added: https://www.dinakaran.com/news/fraud-aiadmk-perundurai/amp
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/31/ஈரோடு-பேருந்து-நிலையத்தில்-அரசுப்-பேருந்து-மோதி-பெண்-உயிரிழப்பு
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-road-at-ardhukurai-periyavalas-was-also-damaged-in-the-repair-of-the-drinking-water-pipeline/4418908
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/funeral-land-encroachment-inquiry-at-collectorate-office/4418900
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/assault-on-female-employee-arrested/4418897
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/2-arrested-with-cannabis/4418918
 candidate filter: collected=6
 to write: 6 Erode district candidates (max 3 stories)
 round: top 3 of 6 candidates
 candidates waiting: 6 Erode; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
-try (N) manual=True: https://www.dinakaran.com/news/fraud-aiadmk-perundurai/amp
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 13})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
 candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 76 min
 filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":6,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":3} 
 stories: 3
