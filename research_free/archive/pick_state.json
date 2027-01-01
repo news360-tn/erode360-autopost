@@ -167,7 +167,8 @@
    "score": 9.9,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:33:03.272570+05:30"
+   "listed_at": "2027-01-01T02:33:03.272570+05:30",
+   "picked_at": "2027-01-01T12:35:29.408827+05:30"
   },
   "Cbb7986d": {
    "id": "Cbb7986d",
@@ -427,7 +428,8 @@
    "score": 11.17,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T12:33:35.345410+05:30"
+   "listed_at": "2027-01-01T12:33:35.345410+05:30",
+   "picked_at": "2027-01-01T12:35:29.408831+05:30"
   },
   "Ce795ea7": {
    "id": "Ce795ea7",
@@ -1279,8 +1281,23 @@
    ],
    "sent": false,
    "deadline": "2027-01-01T13:33:35.345410+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 33 by insights + 1 of a must topic",
+    "ids": [
+     "C7910c36",
+     "C3b83782"
+    ],
+    "topics": {
+     "C7910c36": "civic",
+     "C3b83782": "accident"
+    },
+    "at": "2027-01-01T12:35:29.408754+05:30",
+    "crime": 0
+   },
+   "written": [
+    "C3b83782",
+    "C7910c36"
+   ]
   }
  },
  "retry": {
