@@ -1,50 +1,56 @@
-writing [N]: நெல்லை அருகே நடந்த சாலை விபத்தில் ஈரோட்டைச் சேர்ந்த இளைஞர்கள
+writing [N]: அரசுப்பள்ளியில் திருட முயன்ற ஆசாமி கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (36s)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (37s)
 attempt 1 gemini/gemini-3.6-flash: 1 problems
-  copied sentences: the caption repeats 19 words in a row of the article - tell the same facts in your own short sentences
+  not as in the article: slide 3 line 2 tells a proof (உறுதி), the article does not - tell only what the article says
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  known issue person_named_in_crime: a private person is named in a crime news (மயில்ராஜ், சுபாஷ், சந்திரபோஸ்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - நெல்லை அருகே பேருந்து - கார் மோதி விபத்து: ஈரோட்டைச் சேர்ந்த 3 இளைஞர்கள் உயிரிழப
-ok gemini/gemini-3.6-flash (40s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - தாராபுரம் அருகே அரசுப்பள்ளியில் லேப்டாப் திருட முயன்ற வாலிபர் கையும் களவுமாக கைத
+ok gemini/gemini-3.6-flash (24s)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_death_condolence_01.jpg 40
-library check, gemini-3.6-flash: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check, gemini-3.5-flash: RuntimeError 429
-opening check: nothing fits
-image match: True The scene correctly shows a road accident between a car and a bus, fitting the story context. However, the bus has missp
+library check: lib_arrest_escort_2.jpg 85, lib_handcuffs_table_1.jpg 80
+opening check: th_theft_3.jpg 35, th_theft_4.jpg 30, th_theft_1.jpg 30, th_theft_2.jpg 20
+image match: True The scene depicts police officers and a police vehicle suitable for a news story about an arrest, but the sign above the
 image match: refused - garbled letters on a board
-image match: True The scene depicts a road accident between a bus and a car, which matches the story. However, the text on the bus destina
+image match: True The scene shows a police officer and jeep outside a school, which matches the news story, but the school sign contains m
 image match: refused - garbled letters on a board
-image match: True The scene shows a damaged bus involved in a collision, which matches the subject of a road accident story.
-image match: True The illustration depicts a collision between a car and a bus on a road with police personnel present, which suits the ne
-images made: 3 for 'Three youths from Erode killed as touris'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2056","first":"RN-1206"}
+image match: True The illustration depicts a laptop on a desk, which directly matches the subject of the news story about a laptop theft f
+image match: True The scene shows a police officer standing in front of a government school with a police vehicle, which suits the story o
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a police officer and a police vehicle at a school courtyard, perfectly matching the news story 
+images made: 3 for '32-year-old man caught red-handed while '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0045","first":"RN-1207"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/asami-attempts-stealing-in-government-school-arrested/4418916
-manual link added (reserve): https://www.dinakaran.com/news/nellai-road-accident-lives-3-youths/amp
-manual link added (reserve): https://www.maalaimalar.com/news/tamilnadu/water-level-in-bhavanisagar-dam-drops
-manual link added: https://www.dinakaran.com/news/nellai-road-accident-lives-3-youths
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/gas-leakage-in-cylinder-causes-fire-in-mess/4418901
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/31/fraud-involving-the-acquisition-of-land-worth-rs-10-crore-in-exchange-for-a-loan-of-rs-40-lakh
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-thirunelveli/three-erode-residents-killed-in-bus-tourist-collision/4419191
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/asami-attempts-stealing-in-government-school-arrested/4418916
 candidate filter: collected=4
 to write: 4 Erode district candidates (max 1 stories)
 round: top 1 of 4 candidates
 candidates waiting: 4 Erode; time left 79 min
-try (N) manual=True: https://www.dinakaran.com/news/nellai-road-accident-lives-3-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
 posting job started at once
 candidate loop ended: left 3, tried={'N': 1}, done={'N': 1}, time left 77 min
 filed: 1 Erode district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":3} 
+All News sheet: {"ok":true,"added":3,"updated":1} 
 stories: 1
