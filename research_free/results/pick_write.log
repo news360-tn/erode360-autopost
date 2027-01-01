@@ -1,90 +1,69 @@
-writing [N]: சொந்த ஊருக்கு பைக்கில் சென்ற வாலிபர் பலி
-writing [N]: குடிநீர் குழாய் சீரமைப்பில் அரைகுறை பெரியவலசில் சாலையும் சேத
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: அரசு பஸ் - கார் நேருக்கு நேர் மோதல்; வாலிபர்கள் 3 பேர் பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-ok gemini/gemini-3.5-flash (45s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.5-flash: 0 problems
-ok gemini/gemini-3.5-flash (50s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('சத்தியமங்கலம்:சத்தியமங்கலத்தை அடுத்த கடம்பூர்மலையில் உள்ள கு')
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  reel_script has 73 words; need 52-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-viral: caption - ஈரோடு பெரியவலசில் அரைகுறை குடிநீர் குழாய் சீரமைப்பு: சாலை முழுவதும் சேறும் சகதிய
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+writing [N]: குப்பையோடு குப்பையாக கிடக்கும் விநாயகர் சிலை எஸ்.பி., ஆபீசில
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3-flash-preview (11s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - சத்தியமங்கலம் அருகே லாரி மோதி வாலிபர் உயிரிழப்பு: அரியப்பம்பாளையத்தில் சோகம்
+viral: caption - ஈரோடு எஸ்.பி. அலுவலகத்தில் குப்பைகளுக்கு நடுவே விநாயகர் சிலை: பாஜக முற்றுகை போரா
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1236","first":"RN-1200"}
+posting job started at once
+ok gemini/gemini-3.5-flash (36s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('கடந்த 30ம் தேதி ஊரில் இருந்து புறப்பட்ட இவர்கள், கன்னியாகுமர')
+  copied sentences: the caption repeats 17 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (2 problems)
+  slide 2 line 2 longer than 60 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: voice send line, caption - உவரி அருகே அரசு பஸ் மீது கார் மோதிய விபத்தில் 3 இளைஞர்கள் பலி
 ok gemini/gemini-3-flash-preview (6s)
 picture library: the private copy is used
-ok gemini/gemini-3-flash-preview (6s)
+library check: nothing fits
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_pothole_road_1.jpg 75, lib_drinking_water_project_1.jpg 80, tn_drinking_water_01.jpg 25
-opening check: th_water_3.jpg 25, th_water_4.jpg 30, th_water_1.jpg 35, th_water_2.jpg 45
-image match: True The scene shows a large pothole filled with muddy water on a road with scooters and traffic signs, which visually fits t
-image match: True The illustration depicts damaged and muddy road conditions matching the news story about a water pipeline repair issue, 
-image match: True The scene depicts a damaged and muddy road intersection, which directly matches the news story about incomplete water pi
-images made: 3 for 'Incomplete water pipeline repair at Peri'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0848","first":"RN-1198"}
-posting job started at once
-library check: tn_death_condolence_01.jpg 75
-opening check: th_accident_3.jpg 70, th_accident_4.jpg 70, th_accident_5.jpg 75, th_accident_7.jpg 70, th_accident_1.jpg 88, th_accident_8.jpg 72, th_accident_2.jpg 75, th_accident_6.jpg 85
-image match: True The illustration depicts a damaged motorcycle on a road, which fits the news story about a motorcycle collision, and the
-image match: True The illustration depicts a road accident scene involving a truck, a fallen motorcycle, a police jeep, and police officer
-images made: 3 for 'Young man dies as lorry collides with mo'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0848","first":"RN-1199"}
+opening check: th_accident_3.jpg 85, th_accident_4.jpg 0, th_accident_7.jpg 0, th_accident_1.jpg 75, th_accident_8.jpg 65, th_accident_2.jpg 70, th_accident_6.jpg 75
+image match: True The illustration depicts the wreckage of a car after a collision, which directly matches the story of a car accident. Th
+image match: True The illustration depicts a road with a bus and vehicles, which suits the story of a road accident involving a bus and a 
+images made: 3 for 'Three youths killed in head-on collision'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1236","first":"RN-1201"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/driver-arrested-who-took-a-picture-of-a-woman-taking-a-bath-on-his-mobile/4418913
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/woman-drowns-in-pond/4418917
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/statue-of-ganesha-littered-with-garbage--office-in-disarray/4418898
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/the-road-at-ardhukurai-periyavalas-was-also-damaged-in-the-repair-of-the-drinking-water-pipeline/4418908
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/youth-killed-as-bike-rams-into-house/4418904
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/12-inspectors-transferred-suddenly/4418909
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/statue-of-ganesha-littered-with-garbage--office-in-disarray/4418898
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/government-bus-collides-with-car-3-youths-killed/4419006
 candidate filter: collected=5
 to write: 5 Erode district candidates (max 2 stories)
 round: top 2 of 5 candidates
 candidates waiting: 5 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/government-bu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 0 of 1 stories ({})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
 filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":3} 
