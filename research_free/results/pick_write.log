@@ -1,56 +1,216 @@
-writing [N]: அரசுப்பள்ளியில் திருட முயன்ற ஆசாமி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: பவானிசாகர் அணையின் நீர்மட்டம் 77.03 அடியாக சரிவு
+writing [N]: கோபி மாவட்ட சிறைச்சாலை சுற்றுச்சுவரில் கம்பிவேலி அமைப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-litegemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (37s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  not as in the article: slide 3 line 2 tells a proof (உறுதி), the article does not - tell only what the article says
+writing [N]: அரசு பஸ்– சுற்றுலா கார் மோதல் ஈரோட்டைச் சேர்ந்த மூவர் பலி
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  known issue person_named_in_crime: a private person is named in a crime news (மயில்ராஜ், சுபாஷ், சந்திரபோஸ்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script leaves out the headline's key number(s) 1 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article states 2.47 lakh 'விளை நிலங்கள்' (cultivable lands), but the slides_spec incorrectly mentions 2.47 lakh 'ஏக்கர்' (acres) which is not supported by the text.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  fact-check: The article states 2.47 lakh 'விளை நிலங்கள்' (cultivable lands), but the slides_spec incorrectly mentions 2.47 lakh 'ஏக்கர்' (acres) which is not supported by the text.
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - பவானிசாகர் அணை நீர்மட்டம் 77.03 அடியாக சரிவு: பாசனத்திற்கு 600 கன அடி நீர் திறப்
+ok gemini/gemini-3-flash-preview (15s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('அரசு பஸ்– சுற்றுலா கார் மோதல் ஈரோட்டைச் சேர்ந்த மூவர் பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27, ('ஈரோடு மாவட்டம் பவானி அருகேயுள்ள நாகிரெட்டிபாளையம், வடக்கன்பட'); 26, ('ஈரோடு மாவட்டம் பவானி அருகேயுள்ள நாகிரெட்டிபாளையம், வடக்கன்பட'); 24, ('ஈரோடு மாவட்டம் பவானி அருகேயுள்ள நாகிரெட்டிபாளையம், வடக்கன்பட'); 26 ('ஈரோடு மாவட்டம் பவானி அருகேயுள்ள நாகிரெட்டிபாளையம், வடக்கன்பட'); 30 ('கடந்த 30ம் தேதி ஊரில் இருந்து புறப்பட்ட அவர்கள், கன்னியாகுமர')
 ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (1 problems)
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: voice send line, caption - திருநெல்வேலி உவரி அருகே அரசு பஸ் - கார் மோதல்: ஈரோட்டைச் சேர்ந்த 3 இளைஞர்கள் பலி
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - தாராபுரம் அருகே அரசுப்பள்ளியில் லேப்டாப் திருட முயன்ற வாலிபர் கையும் களவுமாக கைத
-ok gemini/gemini-3.6-flash (24s)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('கடந்த அக்டோபர் மாதம் புழல் மத்திய சிறையில் இருந்து 2 விசாரணை'); 17 ('கடந்த அக்டோபர் மாதம் புழல் மத்திய சிறையில் இருந்து 2 விசாரணை')
+ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 49 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 picture library: the private copy is used
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_arrest_escort_2.jpg 85, lib_handcuffs_table_1.jpg 80
-opening check: th_theft_3.jpg 35, th_theft_4.jpg 30, th_theft_1.jpg 30, th_theft_2.jpg 20
-image match: True The scene depicts police officers and a police vehicle suitable for a news story about an arrest, but the sign above the
-image match: refused - garbled letters on a board
-image match: True The scene shows a police officer and jeep outside a school, which matches the news story, but the school sign contains m
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a laptop on a desk, which directly matches the subject of the news story about a laptop theft f
-image match: True The scene shows a police officer standing in front of a government school with a police vehicle, which suits the story o
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a police officer and a police vehicle at a school courtyard, perfectly matching the news story 
-images made: 3 for '32-year-old man caught red-handed while '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0045","first":"RN-1207"}
+ok gemini/gemini-3.5-flash-lite (2s)
+proofread by gemini/gemini-3.5-flash-lite: 1 problems
+viral: caption - கோபி மாவட்ட சிறையில் 3 அடி அகல முள் கம்பி வேலி: கைதிகள் தப்புவதை தடுக்க நடவடிக்க
+ok gemini/gemini-3-flash-preview (9s)
+library check: lib_barrage_long_1.jpg 85, lib_barrage_shutters_1.jpg 85, lib_irrigation_canal_1.jpg 65, tn_dam_level_01.jpg 80
+ok gemini/gemini-3-flash-preview (9s)
+opening check: th_water_3.jpg 35, th_water_4.jpg 85, th_water_2.jpg 40, th_water_1.jpg 75
+image match: True The image shows rushing water in a canal, which correctly matches a news story about dam water being released for irriga
+image match: True The image shows a dam with low water levels and exposed dry soil/sand, perfectly matching the news story about a water l
+images made: 3 for 'Bhavanisagar Dam water level drops to 77'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0437","first":"RN-1208"}
 posting job started at once
+writing [N]: அரசு பஸ் - கார் நேருக்கு நேர் மோதல்; வாலிபர்கள் 3 பேர் பலி
+library check: tn_goondas_jail_02.jpg 75
+image match: True The illustration depicts workers installing barbed wire fencing on a high wall as described in the news story, and the t
+image match: True The illustration depicts a prison wall with barbed wire fencing, which accurately matches the news story about jail secu
+ok gemini/gemini-3-flash-preview (21s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.5-flash-lite (1s)
+image match: True The illustration depicts a secure facility with high walls and barbed wire, which aligns with the theme of a jail securi
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 1 problems
+  The caption mentions the names of private persons involved in the accident (தினேஷ்குமார், இளங்கோவன், ஸ்ரீதரன், விஷ்ணு, விஜய் ஆனந்த்), which is a violation of the rule against naming private persons (accused, victim, complainant, relative, witness) in a crime or accident news.
+repair 1 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
+  fact-check: The caption mentions the names of private persons involved in the accident (தினேஷ்குமார், இளங்கோவன், ஸ்ரீதரன், விஷ்ணு, விஜய் ஆனந்த்), which is a violation of the rule against naming private persons (accused, victim, complainant, relative, witness) in a crime or accident news.
+images made: 3 for 'Gobichettipalayam District Jail gets 3-f'
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0438","first":"RN-1209"}
+writing [N]: பவானி ஊராட்சி ஒன்றியத்தில் வளா்ச்சிப் பணிகள்: ஆட்சியா் ஆய்வு
+ok groq/openai/gpt-oss-120b (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not state that the police registered a case (வழக்குப்பதிவு), only that they are investigating.
+repair 2 groq/openai/gpt-oss-120b: 2 -> 1 problems
+  fact-check: The article does not state that the police registered a case (வழக்குப்பதிவு), only that they are investigating.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  reel_script sentence 1 has 18 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
+viral: caption - உவரி அருகே அரசு பஸ் - கார் மோதல்: பவானியைச் சேர்ந்த 3 வாலிபர்கள் உயிரிழப்பு
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article states the Collector 'advised' (அறிவுறுத்தினாா்) the officials to complete the pond desilting work quickly, but the draft headline and reel_script incorrectly state he 'ordered' (உத்தரவு) them to do so.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The article states the Collector 'advised' (அறிவுறுத்தினாா்) the officials to complete the pond desilting work quickly, but the draft headline and reel_script incorrectly state he 'ordered' (உத்தரவு) them to do so.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - பவானி அருகே கவுந்தப்பாடி, பெரியபுலியூரில் ஆட்சியர் ஆய்வு: வளர்ச்சிப் பணிகளை விரை
+ok gemini/gemini-3-flash-preview (12s)
+library check: tn_death_condolence_01.jpg 50
+ok gemini/gemini-3-flash-preview (13s)
+library check, gemini-3.6-flash: RuntimeError 429
+library check, gemini-3.5-flash: RuntimeError 429
+opening check: nothing fits
+image match: True The scene shows a car accident with buses, matching the article subject. However, the text on the bus reads 'TAMIL AFART
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a head-on collision between a car and a bus, which matches the news story. The text on the bus 
+image match: True The scene depicts car wreckage on a road with a bus in the background, matching an accident story, but the text on the b
+image match: refused - garbled letters on a board
+image match: True The illustration depicts car wreckage on a road with a bus in the background, matching a road accident story well. The t
+image match: True The illustration depicts a road accident scene between a bus and a car, which matches the news story context, and there 
+images made: 3 for 'Three youths from Bhavani, Erode distric'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0439","first":"RN-1210"}
+library check: lib_officer_inspection_1.jpg 85, tn_leopard_tiger_01.jpg 0
+opening check: th_government_2.jpg 85, th_government_4.jpg 92, th_government_1.jpg 78, th_government_3.jpg 65
+image match: True The illustration shows a nursery/plant growth setting under a shade net, which matches the subject of development works 
+image match: True The scene depicts officials inspecting construction work in a rural setting, matching the news story about a development
+images made: 3 for 'Erode Collector S. Kandasamy inspects de'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0439","first":"RN-1211"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/gas-leakage-in-cylinder-causes-fire-in-mess/4418901
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2026/Dec/31/fraud-involving-the-acquisition-of-land-worth-rs-10-crore-in-exchange-for-a-loan-of-rs-40-lakh
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-thirunelveli/three-erode-residents-killed-in-bus-tourist-collision/4419191
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/asami-attempts-stealing-in-government-school-arrested/4418916
-candidate filter: collected=4
-to write: 4 Erode district candidates (max 1 stories)
-round: top 1 of 4 candidates
-candidates waiting: 4 Erode; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+manual link added (reserve): https://www.dailythanthi.com/news/tamilnadu/will-annamalai-contest-in-the-perundurai-by-election-supporters-urge-him-to-do-so
+manual link added (reserve): https://tamil.oneindia.com/news/chennai/tamil-nadu-dams-run-low-as-monsoon-fails-mettur-and-bhavanisagar-inflow-drops-sharply-857951.html
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2027/Jan/01/development-works-in-bhavani-panchayat-union-collector-conducts-inspection
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/4419006/government-bus-collides-with-car-3-youths-killed
+manual link added: https://www.maalaimalar.com/news/tamilnadu/installation-of-a-wire-fence-on-the-perimeter-wall-of-the-gobi-district-prison
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-thirunelveli/three-erode-residents-killed-in-bus-tourist-collision/4419191
+manual link added: https://www.maalaimalar.com/news/tamilnadu/water-level-in-bhavanisagar-dam-drops
+candidate filter: collected=7
+to write: 7 Erode district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Erode; time left 79 min
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/water-level-in-bh
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-thir
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/installation-of-a
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 3, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Erode district stories (target 1), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/4419006/gover
+NOT filed (N) அரசு பஸ்– சுற்றுலா கார் மோதல் ஈரோட்டைச் சேர்ந்த மூ: duplicate after write
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+candidate loop ended: left 2, tried={'N': 5}, done={'N': 4}, time left 76 min
+filed: 4 Erode district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":1} 
-stories: 1
+All News sheet: {"ok":true,"added":5,"updated":2} 
+stories: 4
