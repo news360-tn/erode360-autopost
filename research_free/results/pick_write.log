@@ -1,187 +1,63 @@
-writing [N]: வீட்டில் கஞ்சா செடி வளர்த்தவர் கைது
+writing [N]: ஸ்ரீ வெங்கடேஸ்வரா ஹை-டெக் பொறியியல் கல்லூரியில் பயிற்சி பட்ட
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3.5-flash after 3 tries - skipped for 3 min
-ok gemini/gemini-3-flash-preview (8s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 73 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 9
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (42 letters): 'சத்தியமங்கலத்தில் 9 கஞ்சா செடிகள் பறிமுதல்'
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  numbers not found in the article: 9
-  known issue person_named_in_crime: a private person is named in a crime news (ராகவன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  numbers not found in the article: 9
-  known issue person_named_in_crime: a private person is named in a crime news (ராகவன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (22s)
-hl1 stays whole (42 letters): 'சத்தியமங்கலத்தில் 9 கஞ்சா செடிகள் பறிமுதல்'
-hl2 stays whole (29 letters): 'வீட்டில் வளர்த்த வாலிபர் கைது'
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  numbers not found in the article: 9
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (29 letters): 'வீட்டில் வளர்த்த வாலிபர் கைது'
+writing [N]: கிணற்றில் விழுந்த கன்றுக்குட்டி மீட்பு
+ok gemini/gemini-3.6-flash (38s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('கோபி:கோபி அருகே கூலைமூப்பனூரை சேர்ந்தவர் ஜெகநாதன், 45; இவருக')
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 3 problems
-  The draft reveals the name of the accused ('ராகவன்'), which violates the policy against naming private persons in crime news.
-  The draft mentions the accused's age ('23'), which is not allowed for a private person in crime news.
-  The draft mentions the accused's home area ('முருகன்கோவில் மேடு'), which is not allowed for a private person in crime news.
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
-  fact-check: The draft reveals the name of the accused ('ராகவன்'), which violates the policy against naming private persons in crime news.
-  fact-check: The draft mentions the accused's age ('23'), which is not allowed for a private person in crime news.
-  fact-check: The draft mentions the accused's home area ('முருகன்கோவில் மேடு'), which is not allowed for a private person in crime news.
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (47 letters): 'சத்தியமங்கலத்தில் ஒன்பது கஞ்சா செடிகள் பறிமுதல்'
-hl2 stays whole (29 letters): 'வீட்டில் வளர்த்த வாலிபர் கைது'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft reveals the name of the accused ('ராகவன்'), which is a private person in a crime news, violating the privacy policy.
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The draft reveals the name of the accused ('ராகவன்'), which is a private person in a crime news, violating the privacy policy.
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 3 gemini/gemini-3.1-flash-lite: 2 problems
-  numbers not found in the article: 9
-  hl1 (the first headline on screen) must name the place 'சத்தியமங்கலம்', e.g. 'சத்தியமங்கலம்: ...' or 'சத்தியமங்கலம்-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  known issue person_named_in_crime: a private person is named in a crime news (ராகவன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft identifies the accused by name (Raghavan), which violates the rule against naming a private person in a crime news.
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The draft identifies the accused by name (Raghavan), which violates the rule against naming a private person in a crime news.
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 2714, cached 0, cache write 0, out 256)
-claude repair not done: the repair changed nothing
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 859, cached 0, cache write 26886, out 1798)
-claude rewrite anthropic/claude-haiku-5-5: 2 problems
-  slides must have 3 or 4 items
-  numbers not found in the article: 9
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 2714, cached 0, cache write 0, out 1023)
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சத்தியமங்கலம்: கஞ்சா செடி வளர்த்தவர் கைது'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft reveals the name of the accused ('ராகவன்') in a crime news, which is prohibited for private persons.
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.6-flash (42s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 shortened at a natural break: 'தீயணைப்புத் துறையினர் அதிரடி மீட்பு' -> 'தீயணைப்புத் துறையினர் மீட்பு'
 proofread rejected (1 problems)
-  fact-check: The draft reveals the name of the accused ('ராகவன்') in a crime news, which is prohibited for private persons.
-viral: caption - சத்தியமங்கலம்: வீட்டில் கஞ்சா செடி வளர்த்தவர் கைது
-ok gemini/gemini-3.1-flash-lite (1s)
-writing [N]: சந்துக்கடையில் மது விற்ற 5 பேர் கைது
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
-  known issue person_named_in_crime: a private person is named in a crime news (சீனிவாசன், மாரசாமி, வீரகுமார், சுரேஷ்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - ஈரோடு மாவட்டத்தில் சட்டவிரோத மது விற்பனை: 5 பேர் கைது, 53 மது பாட்டில்கள் பறிமுத
-ok gemini/gemini-3.1-flash-lite (1s)
-writing [N]: வீட்டில் நுழைந்து மூதாட்டியிடம் நகை பறிக்க முயன்றவர் கைது
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  known issue person_named_in_crime: a private person is named in a crime news (ஈஸ்வரன், கிருஷ்ணம்மாள்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 79 ('சென்னிமலை:சென்னிமலை டவுன் வவ்வால் காடு பகுதியை சேர்ந்தவர் கி')
-ok gemini/gemini-3.1-flash-lite (1s)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - கோபி அருகே 70 அடி ஆழக் கிணற்றில் விழுந்த கன்றுக்குட்டி: 1 மணி நேரப் போராட்டத்தில
+ok gemini/gemini-3.1-flash-lite (18s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption reveals the specific home street of the accused (எல்லை மாகாளியம்மன் கோவில் வீதி), which is prohibited for an accused person.
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The caption reveals the specific home street of the accused (எல்லை மாகாளியம்மன் கோவில் வீதி), which is prohibited for an accused person.
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - சென்னிமலை: வீட்டில் புகுந்து மூதாட்டியிடம் நகை பறிக்க முயன்ற டிரைவர் கைது
-ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_chain_snatching_1.jpg 35, lib_handcuffs_table_1.jpg 72, lib_arrest_escort_1.jpg 80
-opening check: th_arrest_6.jpg 70, th_crime_2.jpg 45, th_crime_3.jpg 10, th_crime_5.jpg 60, th_crime_6.jpg 80, th_crime_7.jpg 60, th_arrest_1.jpg 20, th_arrest_2.jpg 95
-image match: True The illustration depicts a street scene with a building exterior that fits the setting of a home where an incident took 
-image match: True The illustration depicts a police officer, bystanders, and vehicles outside a residential house, fitting the context of 
-images made: 3 for 'Chennimalai: Driver arrested for attempt'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-1519","first":"RN-1218"}
+proofread rejected (3 problems)
+  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 has 18 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
+viral: caption - கோபி அருகே ஒத்தக்குதிரை கல்லூரியில் மின்சார வாகன பேட்டரி பயிற்சி பட்டறை: 2 நாட்க
+ok gemini/gemini-3.6-flash (49s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1636","first":"RN-1219"}
 posting job started at once
+ok gemini/gemini-3.6-flash (49s)
+picture request asked again: SCENE 1 SHOWS 'around the table'. Show the matter of this news itself in its own place (th
+ok gemini/gemini-3.6-flash (34s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-1637","first":"RN-1220"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/a-calf-that-fell-into-a-well-has-been-rescued/4419806
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/man-enters-house-tries-to-snatch-jewellery-from-old-woman-arrested/4419829
-manual link added (reserve): https://www.dinamalar.com/news/business-share-market/4419820/5-people-selling-alcohol-on-the-street-arrested
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/homegrown-cannabis-plant-arrested/4419810
-candidate filter: collected=4
-to write: 4 Erode district candidates (max 1 stories)
-round: top 1 of 4 candidates
-candidates waiting: 4 Erode; time left 79 min
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-coimbatore/erode/2027/Jan/02/kundam-festival-at-sri-sellandiamman-temple-near-gobi
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/worker-injured/4419835
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/kondathukaliamman-temple-bonfire-ceremony-begins-with-wreath-laying/4419804
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/a-calf-that-fell-into-a-well-has-been-rescued/4419806
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/erode/2027/Jan/02/workshop-at-sri-venkateswara-hi-tech-engineering-college
+candidate filter: collected=5
+to write: 5 Erode district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Erode; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/ero
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-NOT filed (N) வீட்டில் கஞ்சா செடி வளர்த்தவர் கைது: duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/business-share-market/4419820
-NOT filed (N) சந்துக்கடையில் மது விற்ற 5 பேர் கைது: duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 0 of 1 stories ({})
 posting job started at once
-candidate loop ended: left 1, tried={'N': 3}, done={'N': 1}, time left 68 min
-filed: 1 Erode district stories (target 1), reels only
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 77 min
+filed: 2 Erode district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":2} 
-stories: 1
+All News sheet: {"ok":true,"added":2,"updated":3} 
+stories: 2
