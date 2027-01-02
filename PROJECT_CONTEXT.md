@@ -134,6 +134,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `cefc352` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
+| 2027-01-02 | `1fc852e` | link messages |
 | 2027-01-02 | `154d319` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
 | 2027-01-02 | `44409da` | News score: the gas price is no fire, a cake that is cut is no stabbing |
 | 2027-01-02 | `8008fe5` | pick: written and posted |
@@ -162,6 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `1e4984c` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
 | 2027-01-02 | `a6c0b4a` | powercut: notices written |
 | 2027-01-02 | `c4d2210` | autofix: corrected held news |
-| 2027-01-02 | `ea8bdea` | powercut: notices written |
-| 2027-01-02 | `6dacc08` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
