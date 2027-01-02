@@ -371,7 +371,8 @@
    },
    "police": true,
    "late_listed": true,
-   "listed_at": "2027-01-02T12:33:52.126704+05:30"
+   "listed_at": "2027-01-02T12:33:52.126704+05:30",
+   "picked_at": "2027-01-02T12:36:08.795443+05:30"
   },
   "C948d661": {
    "id": "C948d661",
@@ -395,7 +396,8 @@
    },
    "police": false,
    "late_listed": true,
-   "listed_at": "2027-01-02T12:33:52.126704+05:30"
+   "listed_at": "2027-01-02T12:33:52.126704+05:30",
+   "picked_at": "2027-01-02T12:36:08.795440+05:30"
   },
   "C2de010e": {
    "id": "C2de010e",
@@ -1343,8 +1345,23 @@
    ],
    "sent": false,
    "deadline": "2027-01-02T13:33:52.126704+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 19 by score",
+    "ids": [
+     "C948d661",
+     "Cd50295f"
+    ],
+    "topics": {
+     "C948d661": "other",
+     "Cd50295f": "crime"
+    },
+    "at": "2027-01-02T12:36:08.795365+05:30",
+    "crime": 1
+   },
+   "written": [
+    "C948d661",
+    "Cd50295f"
+   ]
   }
  },
  "retry": {},
