@@ -132,6 +132,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `9515d0b` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
+| 2027-01-02 | `fa1adf9` | powercut: notices written |
 | 2027-01-02 | `bf07b9d` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
 | 2027-01-02 | `0451ac1` | autofix: corrected held news |
 | 2027-01-02 | `72ad3ea` | autofix: corrected held news |
@@ -160,6 +162,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `e35ef5e` | powercut: notices written |
 | 2027-01-02 | `570ba40` | autofix: corrected held news |
 | 2027-01-02 | `f83da5d` | link messages |
-| 2027-01-02 | `95527dc` | posted RN-1213 |
-| 2027-01-02 | `da1e4f5` | pick: written and posted |
 <!-- recent-changes:end -->
