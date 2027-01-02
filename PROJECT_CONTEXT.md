@@ -137,6 +137,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `f95a5bc` | LINK line asks only for a comment |
+| 2027-01-02 | `be48842` | autofix: corrected held news |
+| 2027-01-02 | `3ac170b` | powercut: notices written |
+| 2027-01-02 | `5616d6e` | link messages |
+| 2027-01-02 | `6425ddb` | powercut: notices written |
+| 2027-01-02 | `0be2e15` | autofix: corrected held news |
+| 2027-01-02 | `7fdae57` | link messages |
+| 2027-01-02 | `818caba` | posted RN-1220 |
 | 2027-01-02 | `575a8ab` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
 | 2027-01-02 | `0103daf` | powercut: notices written |
 | 2027-01-02 | `c56c558` | stories shared / Instagram pause |
@@ -159,12 +167,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `b773f0c` | posted RN-1218 |
 | 2027-01-02 | `5c2bb20` | pick: written and posted |
 | 2027-01-02 | `f004707` | powercut: notices written |
-| 2027-01-02 | `233ae11` | pick: picked news saved |
-| 2027-01-02 | `b824296` | pick: picked news saved |
-| 2027-01-02 | `c3c559a` | pick: list sent |
-| 2027-01-02 | `a4fb727` | autofix: corrected held news |
-| 2027-01-02 | `d41cb32` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
-| 2027-01-02 | `ea9b062` | powercut: notices written |
-| 2027-01-02 | `001f2b3` | link messages |
-| 2027-01-02 | `251505f` | Project notes: the fixes of the review of 2 January |
 <!-- recent-changes:end -->
