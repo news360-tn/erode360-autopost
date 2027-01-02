@@ -135,6 +135,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `d9523ad` | News score: only the views decide, what goes far now counts at once |
+| 2027-01-02 | `89922d6` | link messages |
+| 2027-01-02 | `0f91d18` | facebook RN-1218 |
+| 2027-01-02 | `b773f0c` | posted RN-1218 |
+| 2027-01-02 | `5c2bb20` | pick: written and posted |
+| 2027-01-02 | `f004707` | powercut: notices written |
+| 2027-01-02 | `233ae11` | pick: picked news saved |
+| 2027-01-02 | `b824296` | pick: picked news saved |
+| 2027-01-02 | `c3c559a` | pick: list sent |
+| 2027-01-02 | `a4fb727` | autofix: corrected held news |
 | 2027-01-02 | `d41cb32` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `ea9b062` | powercut: notices written |
 | 2027-01-02 | `001f2b3` | link messages |
@@ -155,14 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `4cfb93d` | powercut: notices written |
 | 2027-01-02 | `289f75a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 | 2027-01-02 | `320ed80` | held by the rule gate RN-1217 |
-| 2027-01-02 | `1c43b70` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
-| 2027-01-02 | `cefc352` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
-| 2027-01-02 | `1fc852e` | link messages |
-| 2027-01-02 | `154d319` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
-| 2027-01-02 | `44409da` | News score: the gas price is no fire, a cake that is cut is no stabbing |
-| 2027-01-02 | `8008fe5` | pick: written and posted |
-| 2027-01-02 | `946a19b` | pick: picked news saved |
-| 2027-01-02 | `41855c0` | stories shared / Instagram pause |
-| 2027-01-02 | `19df34d` | pick: picked news saved |
-| 2027-01-02 | `de35651` | pick: list sent |
 <!-- recent-changes:end -->
