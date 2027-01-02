@@ -134,6 +134,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `9914c82` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
+| 2027-01-02 | `243f0d5` | powercut: notices written |
+| 2027-01-02 | `df8afca` | autofix: corrected held news |
+| 2027-01-02 | `fa4bad1` | powercut: notices written |
+| 2027-01-02 | `ae1c65e` | link messages |
+| 2027-01-02 | `9646493` | autofix: corrected held news |
+| 2027-01-02 | `c367ccf` | facebook RN-1216 |
+| 2027-01-02 | `27cb904` | posted RN-1216 |
+| 2027-01-02 | `4cfb93d` | powercut: notices written |
 | 2027-01-02 | `289f75a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 | 2027-01-02 | `320ed80` | held by the rule gate RN-1217 |
 | 2027-01-02 | `1c43b70` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
@@ -155,13 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `9515d0b` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
 | 2027-01-02 | `fa1adf9` | powercut: notices written |
 | 2027-01-02 | `bf07b9d` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
-| 2027-01-02 | `0451ac1` | autofix: corrected held news |
-| 2027-01-02 | `72ad3ea` | autofix: corrected held news |
-| 2027-01-02 | `338ea39` | powercut: notices written |
-| 2027-01-02 | `9c6f754` | Crime news: the accused person only by town, never the area, street or age; accident news without the driver's name |
-| 2027-01-02 | `78d6b58` | powercut: notices written |
-| 2027-01-02 | `a4b7f02` | autofix: corrected held news |
-| 2027-01-02 | `09cccd3` | link messages |
-| 2027-01-02 | `9f4c3b2` | powercut: notices written |
-| 2027-01-02 | `40f87da` | link messages |
 <!-- recent-changes:end -->
