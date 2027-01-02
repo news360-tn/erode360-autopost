@@ -137,6 +137,22 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `575a8ab` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
+| 2027-01-02 | `0103daf` | powercut: notices written |
+| 2027-01-02 | `c56c558` | stories shared / Instagram pause |
+| 2027-01-02 | `e7b32c5` | link messages |
+| 2027-01-02 | `37d50b7` | stories shared / Instagram pause |
+| 2027-01-02 | `a62e9f8` | posted RN-1219 |
+| 2027-01-02 | `cfd3d25` | pick: written and posted |
+| 2027-01-02 | `ad72f6e` | pick: picked news saved |
+| 2027-01-02 | `d6b889f` | pick: picked news saved |
+| 2027-01-02 | `0fb6a5a` | pick: list sent |
+| 2027-01-02 | `28fe950` | autofix: corrected held news |
+| 2027-01-02 | `ff14325` | powercut: notices written |
+| 2027-01-02 | `555cd77` | powercut: notices written |
+| 2027-01-02 | `ec45fe8` | autofix: corrected held news |
+| 2027-01-02 | `a449316` | powercut: notices written |
+| 2027-01-02 | `9394182` | link messages |
 | 2027-01-02 | `d9523ad` | News score: only the views decide, what goes far now counts at once |
 | 2027-01-02 | `89922d6` | link messages |
 | 2027-01-02 | `0f91d18` | facebook RN-1218 |
@@ -151,20 +167,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `ea9b062` | powercut: notices written |
 | 2027-01-02 | `001f2b3` | link messages |
 | 2027-01-02 | `251505f` | Project notes: the fixes of the review of 2 January |
-| 2027-01-02 | `23364db` | Child check: the older, stricter messages come first; tests follow the new rules |
-| 2027-01-02 | `806ad34` | List of held news: no link of a protected news |
-| 2027-01-02 | `739d2b7` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
-| 2027-01-02 | `e0a1805` | autofix: corrected held news |
-| 2027-01-02 | `8c01e40` | powercut: notices written |
-| 2027-01-02 | `9914c82` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
-| 2027-01-02 | `243f0d5` | powercut: notices written |
-| 2027-01-02 | `df8afca` | autofix: corrected held news |
-| 2027-01-02 | `fa4bad1` | powercut: notices written |
-| 2027-01-02 | `ae1c65e` | link messages |
-| 2027-01-02 | `9646493` | autofix: corrected held news |
-| 2027-01-02 | `c367ccf` | facebook RN-1216 |
-| 2027-01-02 | `27cb904` | posted RN-1216 |
-| 2027-01-02 | `4cfb93d` | powercut: notices written |
-| 2027-01-02 | `289f75a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
-| 2027-01-02 | `320ed80` | held by the rule gate RN-1217 |
 <!-- recent-changes:end -->
