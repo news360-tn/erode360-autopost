@@ -135,6 +135,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `251505f` | Project notes: the fixes of the review of 2 January |
+| 2027-01-02 | `23364db` | Child check: the older, stricter messages come first; tests follow the new rules |
+| 2027-01-02 | `806ad34` | List of held news: no link of a protected news |
+| 2027-01-02 | `739d2b7` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
+| 2027-01-02 | `e0a1805` | autofix: corrected held news |
+| 2027-01-02 | `8c01e40` | powercut: notices written |
 | 2027-01-02 | `9914c82` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
 | 2027-01-02 | `243f0d5` | powercut: notices written |
 | 2027-01-02 | `df8afca` | autofix: corrected held news |
@@ -159,10 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `c37100c` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
 | 2027-01-02 | `34dbb99` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 | 2027-01-02 | `0b73469` | facebook RN-1214 |
-| 2027-01-02 | `24d406c` | posted RN-1214 |
-| 2027-01-02 | `a84d625` | News score: errors of the web are cleaned before they are printed |
-| 2027-01-02 | `f7ec658` | link messages |
-| 2027-01-02 | `9515d0b` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
-| 2027-01-02 | `fa1adf9` | powercut: notices written |
-| 2027-01-02 | `bf07b9d` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
 <!-- recent-changes:end -->
