@@ -135,6 +135,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `d41cb32` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
+| 2027-01-02 | `ea9b062` | powercut: notices written |
+| 2027-01-02 | `001f2b3` | link messages |
 | 2027-01-02 | `251505f` | Project notes: the fixes of the review of 2 January |
 | 2027-01-02 | `23364db` | Child check: the older, stricter messages come first; tests follow the new rules |
 | 2027-01-02 | `806ad34` | List of held news: no link of a protected news |
@@ -162,7 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `41855c0` | stories shared / Instagram pause |
 | 2027-01-02 | `19df34d` | pick: picked news saved |
 | 2027-01-02 | `de35651` | pick: list sent |
-| 2027-01-02 | `c37100c` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
-| 2027-01-02 | `34dbb99` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
-| 2027-01-02 | `0b73469` | facebook RN-1214 |
 <!-- recent-changes:end -->
