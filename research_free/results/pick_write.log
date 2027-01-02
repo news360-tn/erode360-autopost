@@ -1,6 +1,16 @@
-writing [N]: மேட்டூர் மட்டுமல்ல.. பவானிசாகருக்கும் நீர் வரத்து குறைவு! வற
+writing [N]: சந்துக்கடையில் மது விற்ற 5 பேர் கைது
+writing [N]: ஈரோடு-பெருந்துறை ரோட்டில் மண் சாலையாக மாறிய சாலை
+writing [N]: தீ விபத்தில் மூதாட்டி பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -15,48 +25,128 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
 ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('நீர் இருப்பு 25.70 டிஎம்சியாகவும், நீர்வரத்து வினாடிக்கு 240'); 70 ('நீர் இருப்பு 25.70 டிஎம்சியாகவும், நீர்வரத்து வினாடிக்கு 240'); 240 ('நீர் இருப்பு 25.70 டிஎம்சியாகவும், நீர்வரத்து வினாடிக்கு 240'); 1004 ('அதேபோல நீர் வெளியேற்றம் வினாடிக்கு 1004 கன அடியாக உள்ளது.பவா'); 600 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 104 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன')
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  slide 1 line 1 longer than 60 characters
+  reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 104 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 76 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 71 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 15 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 97 ('அதேபோல பவானிசாகர் அணையின் நீர்மட்டம் 97.48 அடியாகவும், நீர் '); 48 ('அதேபோல பவானிசாகர் அணையின் நீர்மட்டம் 97.48 அடியாகவும், நீர் ')
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு ஈரோடு த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 41 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 104 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 76 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 71 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 15 ('நீர் இருப்பு 14.20 டிஎம்சியும், நீர்வரத்து வினாடிக்கு 150 கன'); 97 ('அதேபோல பவானிசாகர் அணையின் நீர்மட்டம் 97.48 அடியாகவும், நீர் '); 48 ('அதேபோல பவானிசாகர் அணையின் நீர்மட்டம் 97.48 அடியாகவும், நீர் ')
+hl2 stays whole (33 letters): 'குமலன்குட்டை அருகே விபத்து அபாயம்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The caption mentions that roadside shops are affected by dust, which is not stated in the article.
+proofread rejected (1 problems)
+  fact-check: The caption mentions that roadside shops are affected by dust, which is not stated in the article.
+viral: caption - ஈரோடு-பெருந்துறை சாலையில் குமலன்குட்டை அருகே புழுதி பறக்கும் மண் சாலை: வாகன ஓட்ட
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (1s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270102-0837","first":"RN-1213"}
+posting job started at once
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
 ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - பவானிசாகர் அணை நீர்மட்டம் 77 அடியாகக் குறைவு: கடந்த ஆண்டை விட 20 அடி சரிவு
-ok gemini/gemini-3-flash-preview (7s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
+  known issue person_named_in_crime: a private person is named in a crime news (லோகநாதன், சீனிவாசன், மாரசாமி, வீரகுமார்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
+hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
+hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (36 letters): '5 பேர் கைது, 53 பாட்டில்கள் பறிமுதல்'
+proofread rejected (2 problems)
+  caption full details are too short - at least 3-4 sentences with every fact of the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 49 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 52 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த'); 45 ('இதன்படி சட்ட விரோத மது விற்பனையில் ஈடுபட்ட, ஈரோடு சீனிவாசா த')
+viral: caption - ஈரோடு மாவட்டத்தில் சட்டவிரோத மது விற்பனை: 5 பேர் கைது, 53 மது பாட்டில்கள் பறிமுத
+ok gemini/gemini-3.1-flash-lite (1s)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_dam_level_01.jpg 70
-opening check: th_water_3.jpg 65, th_water_2.jpg 70, th_water_1.jpg 95
-image match: True The illustration shows cracked, dry earth with a receding water pool, which directly fits a news story about a dam water
-image match: True The illustration appropriately depicts a person overlooking a dried-up reservoir/dam area, matching the news story about
-images made: 3 for 'Bhavani Sagar dam water level drops to 7'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0542","first":"RN-1212"}
-posting job started at once
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not mention that a police case (வழக்குப்பதிவு) was registered, only that police are investigating (விசாரிக்கின்றனர்).
+  The caption incorrectly lists 'டிசம்பர் 31' as the date of the event in the summary section, while the article states the incident happened on 'நேற்று முன்தினம்' (December 31).
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  fact-check: The article does not mention that a police case (வழக்குப்பதிவு) was registered, only that police are investigating (விசாரிக்கின்றனர்).
+  fact-check: The caption incorrectly lists 'டிசம்பர் 31' as the date of the event in the summary section, while the article states the incident happened on 'நேற்று முன்தினம்' (December 31).
+library check: lib_liquor_shop_1.jpg 95, lib_liquor_bottles_seized_1.jpg 85, lib_arrest_escort_2.jpg 90, lib_handcuffs_table_1.jpg 80
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not state that the police registered a case (வழக்குப்பதிவு), only that they are investigating (விசாரிக்கின்றனர்).
+proofread rejected (1 problems)
+  fact-check: The article does not state that the police registered a case (வழக்குப்பதிவு), only that they are investigating (விசாரிக்கின்றனர்).
+viral: caption - கோபி அருகே தீ விபத்தில் 80 வயது மூதாட்டி உயிரிழப்பு
+ok gemini/gemini-3.1-flash-lite (2s)
+opening check: th_arrest_6.jpg 70, th_crime_1.jpg 75, th_crime_2.jpg 85, th_crime_3.jpg 65, th_crime_5.jpg 75, th_crime_6.jpg 82, th_crime_7.jpg 72, th_arrest_1.jpg 84
+images made: 3 for 'Illegal liquor sales in Erode district: '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0839","first":"RN-1214"}
+library check: tn_death_condolence_01.jpg 75
+library check, gemini-3.1-flash-lite: RuntimeError 429
+opening check: th_fire_2.jpg 85, th_fire_3.jpg 80, th_fire_4.jpg 80, th_fire_1.jpg 75
+image match: True The illustration depicts a gas stove with an active flame in a kitchen setting, which directly relates to a fire acciden
+image match: True The illustration depicts a typical residential street in a town like Gobichettipalayam with a police vehicle, which suit
+images made: 3 for '80-year-old woman dies in fire accident '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270102-0840","first":"RN-1215"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.maalaimalar.com/spirituality/worship/kondathukaliamman-temple-festival
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/products-sold-for-rs-1434-crores-in-rm/4419207
-manual link added (reserve): https://www.dailythanthi.com/news/tamilnadu/will-annamalai-contest-in-the-perundurai-by-election-supporters-urge-him-to-do-so
-manual link added: https://tamil.oneindia.com/news/chennai/tamil-nadu-dams-run-low-as-monsoon-fails-mettur-and-bhavanisagar-inflow-drops-sharply-857951.html
-candidate filter: collected=4
-to write: 4 Erode district candidates (max 1 stories)
-round: top 1 of 4 candidates
-candidates waiting: 4 Erode; time left 79 min
-try (N) manual=True: https://tamil.oneindia.com/news/chennai/tamil-nadu-dams-run-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/worker-injured/4419835
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/tree-plantation-in-municipal-corporation/4419802
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-erode/man-enters-house-tries-to-snatch-jewellery-from-old-woman-arrested/4419829
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/road-turned-into-mud-road-on-erode-perundurai-road/4419830
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/5-people-selling-alcohol-on-the-street-arrested/4419832
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/woman-dies-in-fire-accident/4419828
+candidate filter: collected=6
+to write: 6 Erode district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Erode; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
+auto images: 0 of 1 stories ({})
 posting job started at once
-candidate loop ended: left 3, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Erode district stories (target 1), reels only
+auto images: 1 of 1 stories ({})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 76 min
+filed: 3 Erode district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":2} 
-stories: 1
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 3
